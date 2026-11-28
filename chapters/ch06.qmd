@@ -804,61 +804,161 @@ print(round(q_star))
 ::: {.ee-item #prob-6-1 data-id="c06-a-01" data-kind="problem" data-label="6.1"}
 **6.1** ما الفرق بين التكلفة الثابتة والتكلفة المتغيرة؟ أعط مثالا لكل منهما من مصنع ألبان.
 
-[[الحل](#sol-6-1)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الثابتة لا تتغير مع حجم الإنتاج، مثل إيجار المبنى. المتغيرة تتغير مع كل وحدة، مثل الحليب الخام والعبوات.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-2 data-id="c06-a-02" data-kind="problem" data-label="6.2"}
 **6.2** هل الإيجار تكلفة ثابتة دائما؟
 
-[[الحل](#sol-6-2)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+هو ثابت ضمن مدى معين من الإنتاج. إذا زاد الإنتاج كثيرا واحتاجت الشركة مبنى إضافيا، يتغير الإيجار. لذلك نقول ثابتة ضمن مدى ملائم.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-3 data-id="c06-a-03" data-kind="problem" data-label="6.3"}
 **6.3** لماذا ينخفض متوسط تكلفة الوحدة كلما زاد الإنتاج؟
 
-[[الحل](#sol-6-3)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لأن التكاليف الثابتة تتوزع على عدد أكبر من الوحدات، فيقل نصيب كل وحدة منها. التكلفة المتغيرة لكل وحدة لا تتغير.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-4 data-id="c06-a-04" data-kind="problem" data-label="6.4"}
 **6.4** ما معنى هامش المساهمة؟ ولماذا سمي بهذا الاسم؟
 
-[[الحل](#sol-6-4)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+هو سعر الوحدة ناقص تكلفتها المتغيرة. سمي كذلك لأن كل وحدة تساهم بهذا المبلغ في تغطية التكاليف الثابتة، ثم في الربح.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-5 data-id="c06-a-05" data-kind="problem" data-label="6.5"}
 **6.5** ماذا يحدث لنقطة التعادل إذا ارتفعت التكاليف الثابتة؟ وإذا ارتفع السعر؟
 
-[[الحل](#sol-6-5)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+ارتفاع الثابتة يرفع نقطة التعادل، لأن الهامش يحتاج وحدات أكثر لتغطيتها. ارتفاع السعر يخفضها، لأن هامش كل وحدة يكبر.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-6 data-id="c06-a-06" data-kind="problem" data-label="6.6"}
 **6.6** ما التكلفة الغارقة؟ لماذا لا تدخل في القرار؟
 
-[[الحل](#sol-6-6)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+هي مال صرف في الماضي ولا يمكن استرداده. لا تدخل لأن أي قرار اليوم لا يغيرها، فهي نفسها في كل البدائل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-7 data-id="c06-a-07" data-kind="problem" data-label="6.7"}
 **6.7** ما تكلفة الفرصة البديلة؟ لماذا لا تظهر في الدفاتر المحاسبية؟
 
-[[الحل](#sol-6-7)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+هي الدخل الذي نتنازل عنه عندما نستخدم موردا في بديل آخر. لا تظهر في الدفاتر لأنها مال لم يدخل، وليس مالا خرج.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-8 data-id="c06-a-08" data-kind="problem" data-label="6.8"}
 **6.8** لماذا نستخدم التكلفة الحدية، وليس متوسط التكلفة، في قرار زيادة الإنتاج؟
 
-[[الحل](#sol-6-8)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لأن القرار يتعلق بالوحدات الإضافية فقط. متوسط التكلفة يخلط تكاليف الوحدات الحالية، ومنها التكاليف الثابتة التي لا تتغير بالقرار.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-9 data-id="c06-a-09" data-kind="problem" data-label="6.9"}
 **6.9** في قرار التصنيع أو الشراء، لماذا لا نطرح كل التكاليف الثابتة المحملة على القطعة؟
 
-[[الحل](#sol-6-9)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لأن جزءا منها يستمر إذا اشترينا القطعة، مثل إيجار المصنع ورواتب الإدارة. نطرح فقط التكاليف الثابتة التي تختفي فعلا مع القرار.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-10 data-id="c06-a-10" data-kind="problem" data-label="6.10"}
 **6.10** ما تكلفة دورة الحياة؟ ولماذا قد يخطئ من يختار الأصل الأرخص سعرا؟
 
-[[الحل](#sol-6-10)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+هي مجموع كل تكاليف الأصل من الشراء حتى نهاية العمر، بالقيمة الحالية. الأصل الأرخص سعرا قد يكون الأغلى تشغيلا وصيانة، فتكلفة حياته أكبر.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ب: التكاليف الثابتة والمتغيرة {.unnumbered}
@@ -866,73 +966,242 @@ print(round(q_star))
 ::: {.ee-item #prob-6-11 data-id="c06-b-01" data-kind="problem" data-label="6.11"}
 **6.11** صنف تكاليف مصنع خياطة إلى ثابتة ومتغيرة: القماش، وإيجار القاعة، وأجر الخياط بالقطعة، وراتب المشرف، والخيوط والأزرار، واستهلاك ماكينات الخياطة بالقسط الثابت، وكهرباء الإنارة، وكهرباء الماكينات.
 
-[[الحل](#sol-6-11)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| البند | النوع |
+| --- | --- |
+| القماش | متغيرة |
+| إيجار القاعة | ثابتة |
+| أجر الخياط بالقطعة | متغيرة |
+| راتب المشرف | ثابتة |
+| الخيوط والأزرار | متغيرة |
+| الاستهلاك بالقسط الثابت | ثابتة |
+| كهرباء الإنارة | ثابتة تقريبا |
+| كهرباء الماكينات | متغيرة |
+
+لو كان الخياط براتب شهري، لصار أجره ثابتا. نوع التكلفة يعتمد على طريقة دفعها، وليس على اسمها.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-12 data-id="c06-b-02" data-kind="problem" data-label="6.12"}
 **6.12** تكاليف ثابتة 3,000 دينار شهريا، وتكلفة متغيرة 4.00 دينار للوحدة. ما التكلفة الكلية لإنتاج 1,200 وحدة؟
 
-[[الحل](#sol-6-12)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+C = 3\mathord{,}000 + 4.00 \times 1\mathord{,}200 = 7\mathord{,}800.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-13 data-id="c06-b-03" data-kind="problem" data-label="6.13"}
 **6.13** للمسألة السابقة، ما متوسط تكلفة الوحدة؟
 
-[[الحل](#sol-6-13)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+AC = \frac{3\mathord{,}000}{1\mathord{,}200} + 4.00 = 6.50
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-14 data-id="c06-b-04" data-kind="problem" data-label="6.14"}
 **6.14** مصنع تكاليفه الثابتة 6,000 دينار، والمتغيرة 5.00 دينار للوحدة. كانت تكلفته الكلية هذا الشهر 21,000 دينار. كم وحدة أنتج؟
 
-[[الحل](#sol-6-14)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+Q = \frac{C - FC}{v} = \frac{21\mathord{,}000 - 6\mathord{,}000}{5.00} = 3\mathord{,}000.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-15 data-id="c06-b-05" data-kind="problem" data-label="6.15"}
 **6.15** تكلفة إنتاج 1,000 وحدة 9,000 دينار، وتكلفة إنتاج 1,500 وحدة 11,500 دينار. ما التكلفة المتغيرة للوحدة؟ وما التكاليف الثابتة؟
 
-[[الحل](#sol-6-15)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+v = \frac{11\mathord{,}500 - 9\mathord{,}000}{1\mathord{,}500 - 1\mathord{,}000} = 5.00
+$$
+
+$$
+FC = 9\mathord{,}000 - 5.00 \times 1\mathord{,}000 = 4\mathord{,}000.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-16 data-id="c06-b-06" data-kind="problem" data-label="6.16"}
 **6.16** تكاليف ثابتة 12,000 دينار، ومتغيرة 3.00 دينار للوحدة. احسب متوسط التكلفة عند 1,000 و5,000 و10,000 وحدة.
 
-[[الحل](#sol-6-16)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| الكمية | متوسط التكلفة |
+| --- | --- |
+| 1,000 | 15.00 |
+| 5,000 | 5.40 |
+| 10,000 | 4.20 |
+
+المتوسط يقترب من التكلفة المتغيرة 3.00 كلما زادت الكمية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-17 data-id="c06-b-07" data-kind="problem" data-label="6.17"}
 **6.17** مطبعة صغيرة: إيجار 700 دينار، وراتب عامل 450 دينار، وراتب مصمم 1,200 دينار شهريا. ورق وحبر 2.50 دينار لكل كتيب، وتغليف 0.40 دينار لكل كتيب. اكتب معادلة التكلفة الكلية الشهرية.
 
-[[الحل](#sol-6-17)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+FC = 700 + 450 + 1\mathord{,}200 = 2\mathord{,}350, \qquad v = 2.50 + 0.40 = 2.90
+$$
+
+$$
+C = 2\mathord{,}350 + 2.90\,Q
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-18 data-id="c06-b-08" data-kind="problem" data-label="6.18"}
 **6.18** مصنع تكاليفه الثابتة 8,000 دينار، والمتغيرة 6.00 دينار، وينتج 2,000 وحدة. إذا زاد الإنتاج 25%، بأي نسبة تزيد التكلفة الكلية؟ ولماذا أقل من 25%؟
 
-[[الحل](#sol-6-18)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+C_1 = 20\mathord{,}000.00, \qquad C_2 = 23\mathord{,}000.00
+$$
+
+الزيادة 15.00%. أقل من 25% لأن الجزء الثابت لا يزيد.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-19 data-id="c06-b-09" data-kind="problem" data-label="6.19"}
 **6.19** مصنع تكاليفه الثابتة 8,000 دينار، والمتغيرة 6.00 دينار، وينتج 2,000 وحدة. ما نسبة التكاليف الثابتة من التكلفة الكلية؟ ماذا تعني النسبة العالية؟
 
-[[الحل](#sol-6-19)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+\frac{8\mathord{,}000}{20\mathord{,}000.00} = 40.00\%
+$$
+
+النسبة العالية تعني أن المصنع حساس لحجم الإنتاج: أي انخفاض في المبيعات يرفع تكلفة الوحدة كثيرا، وأي زيادة تخفضها كثيرا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-20 data-id="c06-b-10" data-kind="problem" data-label="6.20"}
 **6.20** آلة تكلف 60,000 دينار وعمرها 5 سنوات. هل استهلاكها تكلفة ثابتة أم متغيرة؟ أجب في حالتين: الاستهلاك بالقسط الثابت، وبوحدات الإنتاج على أساس 2,000 ساعة سنويا.
 
-[[الحل](#sol-6-20)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+بالقسط الثابت، 12,000.00 دينار سنويا مهما عملت الآلة، فهو ثابت.
+
+بوحدات الإنتاج، 6.00 دينار لكل ساعة، فهو متغير مع الاستخدام.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-21 data-id="c06-b-11" data-kind="problem" data-label="6.21"}
 **6.21** مصنع تكاليفه الثابتة 15,000 دينار، والمتغيرة 8.00 دينار، ويبيع 3,000 وحدة بسعر 15.00 دينار. ما ربحه؟
 
-[[الحل](#sol-6-21)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+P = 15.00 \times 3\mathord{,}000 - 15\mathord{,}000 - 8.00 \times 3\mathord{,}000 = 6\mathord{,}000.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-22 data-id="c06-b-12" data-kind="problem" data-label="6.22"}
 **6.22** للمصنع السابق، إذا زادت المبيعات 10%، بكم يزيد الربح؟
 
-[[الحل](#sol-6-22)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الربح قبل الزيادة 6,000.00 دينار، وبعدها 8,100.00 دينار.
+
+الربح يزيد بنسبة أكبر من 10%، لأن التكاليف الثابتة لا تزيد. هذا ما يسمى الرافعة التشغيلية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ج: نقطة التعادل {.unnumbered}
@@ -940,91 +1209,313 @@ print(round(q_star))
 ::: {.ee-item #prob-6-23 data-id="c06-c-01" data-kind="problem" data-label="6.23"}
 **6.23** سعر الوحدة 12.00 دينار، وتكلفتها المتغيرة 7.00 دينار. ما هامش المساهمة؟ وما نسبته؟
 
-[[الحل](#sol-6-23)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+CM = 12.00 - 7.00 = 5.00, \qquad \frac{CM}{p} = 41.67\%
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-24 data-id="c06-c-02" data-kind="problem" data-label="6.24"}
 **6.24** تكاليف ثابتة 20,000 دينار، وسعر الوحدة 12.00 دينار، وتكلفتها المتغيرة 7.00 دينار. ما نقطة التعادل بالوحدات؟
 
-[[الحل](#sol-6-24)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+Q^* = \frac{20\mathord{,}000}{12.00 - 7.00} = 4\mathord{,}000.00
+$$
+
+أي 4,000 وحدة على الأقل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-25 data-id="c06-c-03" data-kind="problem" data-label="6.25"}
 **6.25** للمسألة السابقة، ما نقطة التعادل بالمبيعات؟
 
-[[الحل](#sol-6-25)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+R^* = \frac{FC}{CM/p} = \frac{20\mathord{,}000}{0.4167} = 48\mathord{,}000.00
+$$
+
+وهي تساوي نقطة التعادل بالوحدات مضروبة في السعر.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-26 data-id="c06-c-04" data-kind="problem" data-label="6.26"}
 **6.26** ورشة ألمنيوم تكاليفها الثابتة 36,000 دينار سنويا، وتبيع الشباك بسعر 25 دينار، وتكلفته المتغيرة 13 دينار. كم شباكا تبيع لتربح 18,000 دينار؟
 
-[[الحل](#sol-6-26)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+Q = \frac{36\mathord{,}000 + 18\mathord{,}000}{25 - 13} = 4\mathord{,}500.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-27 data-id="c06-c-05" data-kind="problem" data-label="6.27"}
 **6.27** مشروع نقطة تعادله 1,500 وحدة، وسعر الوحدة 20 دينار، وتكلفتها المتغيرة 12 دينار. ما تكاليفه الثابتة؟
 
-[[الحل](#sol-6-27)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+FC = Q^*\,(p - v) = 1\mathord{,}500 \times 8 = 12\mathord{,}000
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-28 data-id="c06-c-06" data-kind="problem" data-label="6.28"}
 **6.28** شركة تكاليفها الثابتة 24,000 دينار، والمتغيرة 9.00 دينار للوحدة، وتتوقع بيع 3,000 وحدة. ما أقل سعر يمنع الخسارة؟
 
-[[الحل](#sol-6-28)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+p = v + \frac{FC}{Q} = 9.00 + \frac{24\mathord{,}000}{3\mathord{,}000} = 17.00
+$$
+
+هذا السعر يساوي متوسط التكلفة عند هذه الكمية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-29 data-id="c06-c-07" data-kind="problem" data-label="6.29"}
 **6.29** مصنع يبيع 6,000 وحدة سنويا. تكاليفه الثابتة 30,000 دينار، والسعر 18 والتكلفة المتغيرة 10 دينار. ما هامش الأمان بالوحدات وبالنسبة؟
 
-[[الحل](#sol-6-29)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+Q^* = 3\mathord{,}750.00, \qquad Q - Q^* = 2\mathord{,}250.00
+$$
+
+هامش الأمان 37.50% من المبيعات.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-30 data-id="c06-c-08" data-kind="problem" data-label="6.30"}
 **6.30** مصنع تكاليفه الثابتة 30,000 دينار، والسعر 18 والتكلفة المتغيرة 10 دينار. استأجر مستودعا إضافيا بمبلغ 6,000 دينار سنويا. كم وحدة إضافية يجب أن يبيع لتغطية الإيجار؟
 
-[[الحل](#sol-6-30)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+\frac{6\mathord{,}000}{8} = 750.00
+$$
+
+نقطة التعادل ترتفع من 3,750.00 إلى 4,500.00 وحدة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-31 data-id="c06-c-09" data-kind="problem" data-label="6.31"}
 **6.31** للمصنع السابق، ارتفعت تكلفة المواد 1.00 دينار للوحدة. ماذا يحدث لنقطة التعادل؟
 
-[[الحل](#sol-6-31)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الهامش يصبح 7.00 دينار:
+
+$$
+Q^* = \frac{30\mathord{,}000}{7.00} = 4\mathord{,}285.71
+$$
+
+ارتفعت من 3,750.00 وحدة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-32 data-id="c06-c-10" data-kind="problem" data-label="6.32"}
 **6.32** المصنع السابق يبيع 5,000 وحدة. ما ربحه أو خسارته؟
 
-[[الحل](#sol-6-32)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+(18 - 10) \times 5\mathord{,}000 - 30\mathord{,}000 = 10\mathord{,}000.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-33 data-id="c06-c-11" data-kind="problem" data-label="6.33"}
 **6.33** شركة تكاليفها الثابتة 30,000 دينار، والمتغيرة 10.00 دينار، وتتوقع بيع 4,000 وحدة. ما السعر اللازم لتحقيق ربح 10,000 دينار؟
 
-[[الحل](#sol-6-33)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+p = v + \frac{FC + T}{Q} = 10.00 + \frac{30\mathord{,}000 + 10\mathord{,}000}{4\mathord{,}000} = 20.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-34 data-id="c06-c-12" data-kind="problem" data-label="6.34"}
 **6.34** محل يبيع منتجين. المنتج أ بسعر 30 وتكلفة متغيرة 18 دينار، والمنتج ب بسعر 50 وتكلفة متغيرة 35 دينار. 60% من الوحدات المبيعة من المنتج أ. التكاليف الثابتة 36,000 دينار. ما نقطة التعادل؟
 
-[[الحل](#sol-6-34)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+نحسب هامشا متوسطا مرجحا بنسبة المبيعات:
+
+$$
+\overline{CM} = 0.6 \times 12 + 0.4 \times 15 = 13.20
+$$
+
+$$
+Q^* = \frac{36\mathord{,}000}{13.20} = 2\mathord{,}727.27
+$$
+
+منها 1,636.36 من المنتج أ، و1,090.91 من المنتج ب. إذا تغيرت نسبة المبيعات تتغير نقطة التعادل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-35 data-id="c06-c-13" data-kind="problem" data-label="6.35"}
 **6.35** شركة تبيع 10,000 وحدة بسعر 20 دينار، وتكلفتها المتغيرة 12 دينار، والثابتة 40,000 دينار. قسم التسويق يتوقع أن خفض السعر 10% يزيد المبيعات 25%. هل يستحق التخفيض؟
 
-[[الحل](#sol-6-35)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الربح الحالي:
+
+$$
+(20 - 12) \times 10\mathord{,}000 - 40\mathord{,}000 = 40\mathord{,}000.00
+$$
+
+بعد التخفيض، السعر 18.00 والكمية 12,500:
+
+$$
+(18.00 - 12) \times 12\mathord{,}500 - 40\mathord{,}000 = 35\mathord{,}000.00
+$$
+
+التخفيض لا يستحق.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-36 data-id="c06-c-14" data-kind="problem" data-label="6.36"}
 **6.36** مقهى تكاليفه الثابتة 18,000 دينار سنويا. يبيع فنجان القهوة بسعر 3.00 دينار، وتكلفته المتغيرة 1.20 دينار. كم فنجانا يجب أن يبيع في الشهر للتعادل؟ وفي اليوم، إذا عمل 26 يوما في الشهر؟
 
-[[الحل](#sol-6-36)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+في الشهر:
+
+$$
+\frac{18\mathord{,}000}{12 \times (3.00 - 1.20)} = 833.33
+$$
+
+في اليوم حوالي 33 فنجانا. تحويل نقطة التعادل إلى رقم يومي يجعلها هدفا واضحا للعاملين.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-37 data-id="c06-c-15" data-kind="problem" data-label="6.37"}
 **6.37** مصنع تكاليفه الثابتة 30,000 دينار، والسعر 18 والتكلفة المتغيرة 10 دينار، ونسبة الضريبة 20%. كم وحدة يجب أن يبيع ليربح بعد الضريبة مبلغا يساوي ربع تكاليفه الثابتة؟
 
-[[الحل](#sol-6-37)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الربح بعد الضريبة المطلوب 7,500 دينار. قبل الضريبة يجب أن يكون:
+
+$$
+\frac{7\mathord{,}500}{1 - 0.20} = 9\mathord{,}375.00
+$$
+
+$$
+Q = \frac{30\mathord{,}000 + 9\mathord{,}375.00}{8} = 4\mathord{,}921.88
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء د: التكاليف شبه المتغيرة {.unnumbered}
@@ -1032,13 +1523,41 @@ print(round(q_star))
 ::: {.ee-item #prob-6-38 data-id="c06-d-01" data-kind="problem" data-label="6.38"}
 **6.38** تكلفة صيانة آلات مصنع 1,300 دينار في شهر عملت فيه 400 ساعة، و2,300 دينار في شهر عملت فيه 900 ساعة. افصل الجزء الثابت عن المتغير.
 
-[[الحل](#sol-6-38)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+v = \frac{2\mathord{,}300 - 1\mathord{,}300}{900 - 400} = 2.00
+$$
+
+$$
+FC = 1\mathord{,}300 - 2.00 \times 400 = 500.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-39 data-id="c06-d-02" data-kind="problem" data-label="6.39"}
 **6.39** للمسألة السابقة، ما تكلفة الصيانة المتوقعة في شهر تعمل فيه الآلات 700 ساعة؟
 
-[[الحل](#sol-6-39)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+C = 500.00 + 2.00 \times 700 = 1\mathord{,}900.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-40 data-id="c06-d-03" data-kind="problem" data-label="6.40"}
@@ -1051,37 +1570,130 @@ print(round(q_star))
 
 استخدم طريقة الحد الأعلى والأدنى لفصل الجزء الثابت عن المتغير.
 
-[[الحل](#sol-6-40)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+نختار أعلى وأدنى إنتاج، وليس أعلى وأدنى فاتورة: الشهر 4 بستين طنا، والشهر 3 بخمسة وثلاثين طنا.
+
+$$
+v = \frac{1{,}740 - 1{,}300}{60 - 35} = 17.60
+$$
+
+$$
+FC = 1{,}300 - 17.60 \times 35 = 684
+$$
+
+الفاتورة تقريبا 684 دينار ثابتة، و17.60 دينار لكل طن.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-41 data-id="c06-d-04" data-kind="problem" data-label="6.41"}
 **6.41** حل المسألة السابقة بالانحدار الخطي في Excel، وقارن بطريقة الحد الأعلى والأدنى.
 
-[[الحل](#sol-6-41)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+ضع الإنتاج في A2 إلى A7 والفاتورة في B2 إلى B7:
+
+```excel
+=SLOPE(B2:B7, A2:A7)
+=INTERCEPT(B2:B7, A2:A7)
+```
+
+الميل 17.83 دينار للطن، والثابت 673.14 دينار. النتيجة قريبة من طريقة الحد الأعلى والأدنى، أي 17.60 و684، لأن البيانات منتظمة. الانحدار أدق لأنه يستخدم الأشهر الستة كلها.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-42 data-id="c06-d-05" data-kind="problem" data-label="6.42"}
 **6.42** عقد هاتف لشركة: رسم ثابت 250 دينار شهريا، و0.12 دينار لكل دقيقة. ما الفاتورة إذا كانت المكالمات 3,000 دقيقة؟ وما متوسط تكلفة الدقيقة؟
 
-[[الحل](#sol-6-42)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+C = 250 + 0.12 \times 3\mathord{,}000 = 610.00
+$$
+
+متوسط تكلفة الدقيقة 0.2033 دينار، وهو أعلى من 0.12 بسبب الرسم الثابت.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-43 data-id="c06-d-06" data-kind="problem" data-label="6.43"}
 **6.43** شركة اتصالات تعرض باقتين: الأولى 50 دينار شهريا و0.15 دينار للدقيقة، والثانية 200 دينار شهريا و0.05 دينار للدقيقة. عند كم دقيقة تتساوى الباقتان؟
 
-[[الحل](#sol-6-43)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+x = \frac{200 - 50}{0.15 - 0.05} = 1\mathord{,}500.00
+$$
+
+من يتكلم أكثر من ذلك يختار الباقة الثانية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-44 data-id="c06-d-07" data-kind="problem" data-label="6.44"}
 **6.44** مندوب مبيعات يأخذ راتبا ثابتا 1,200 دينار شهريا، وعمولة 3% من المبيعات. ما تكلفته إذا باع بمبلغ 20,000 دينار؟ وإذا باع 50,000 دينار؟
 
-[[الحل](#sol-6-44)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+1\mathord{,}200 + 0.03 \times 20{,}000 = 1\mathord{,}800.00
+$$
+
+$$
+1\mathord{,}200 + 0.03 \times 50{,}000 = 2\mathord{,}700.00
+$$
+
+هذه تكلفة شبه متغيرة: جزء ثابت وجزء يتغير مع المبيعات.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-45 data-id="c06-d-08" data-kind="problem" data-label="6.45"}
 **6.45** لماذا قد تعطي طريقة الحد الأعلى والأدنى نتيجة مضللة؟ أعط مثالا.
 
-[[الحل](#sol-6-45)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لأنها تعتمد على نقطتين فقط. إذا كان أحد الشهرين غير عادي، مثل شهر فيه عطل كبير أو صيانة استثنائية، فالميل والثابت يتأثران كثيرا. الحل استبعاد الأشهر الشاذة، أو استخدام الانحدار على كل البيانات.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء هـ: التكلفة الحدية والطلبيات الخاصة {.unnumbered}
@@ -1089,7 +1701,19 @@ print(round(q_star))
 ::: {.ee-item #prob-6-46 data-id="c06-e-01" data-kind="problem" data-label="6.46"}
 **6.46** تكلفة إنتاج 1,000 وحدة 5,000 دينار، وتكلفة 1,200 وحدة 5,600 دينار. ما التكلفة الحدية للوحدة في هذا المدى؟
 
-[[الحل](#sol-6-46)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+MC = \frac{5\mathord{,}600 - 5\mathord{,}000}{1\mathord{,}200 - 1\mathord{,}000} = 3.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-47 data-id="c06-e-02" data-kind="problem" data-label="6.47"}
@@ -1101,49 +1725,169 @@ print(round(q_star))
 
 احسب التكلفة الحدية للوجبة في كل مرحلة، ومتوسط التكلفة. إذا كان سعر الوجبة 7 دنانير، كم وجبة يقدم المطعم؟
 
-[[الحل](#sol-6-47)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| الانتقال | الحدية للوجبة |
+| --- | --- |
+| من 100 إلى 150 | 5.00 |
+| من 150 إلى 200 | 6.00 |
+| من 200 إلى 250 | 8.00 |
+
+متوسط التكلفة عند 100 و150 و200 و250 وجبة: 9.00 و7.67 و7.25 و7.40 دنانير.
+
+المطعم يزيد الوجبات ما دامت التكلفة الحدية أقل من السعر. حتى 200 وجبة كل خمسين وجبة تضيف ربحا. من 200 إلى 250 التكلفة الحدية 8 دنانير، أعلى من السعر، فيتوقف عند 200 وجبة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-48 data-id="c06-e-03" data-kind="problem" data-label="6.48"}
 **6.48** مصنع لديه طاقة فائضة. تكلفته المتغيرة 9.00 دينار للوحدة، وثابتته 20,000 دينار، ويبيع حاليا 4,000 وحدة. جاءت طلبية خاصة لـ 500 وحدة بسعر 11.00 دينار. هل يقبل؟
 
-[[الحل](#sol-6-48)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+التكاليف الثابتة لا تتغير بالطلبية. الربح الإضافي:
+
+$$
+(11.00 - 9.00) \times 500 = 1\mathord{,}000.00
+$$
+
+يقبل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-49 data-id="c06-e-04" data-kind="problem" data-label="6.49"}
 **6.49** مصنع طاقته 10,000 وحدة، ويبيع 9,000 وحدة بسعر 20 دينار. تكلفته المتغيرة 12 دينار. طلبية خاصة لـ 2,000 وحدة بسعر 16.00 دينار. لقبولها يجب أن يتخلى عن جزء من مبيعاته العادية. هل يقبل؟
 
-[[الحل](#sol-6-49)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الطاقة الفائضة 1,000 وحدة فقط، فيتخلى عن 1,000 وحدة من المبيعات العادية. كل وحدة متروكة تكلفه هامشها 8 دينار، وهذه تكلفة فرصة بديلة.
+
+$$
+(16.00 - 12) \times 2\mathord{,}000 - 8 \times 1\mathord{,}000 = 0.00
+$$
+
+الربح الإضافي سالب، فيرفض.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-50 data-id="c06-e-05" data-kind="problem" data-label="6.50"}
 **6.50** طلبية خاصة لـ 1,000 وحدة تحتاج قالبا خاصا بتكلفة 1,500 دينار، إضافة إلى التكلفة المتغيرة 9.00 دينار للوحدة. المصنع فيه طاقة فائضة. ما أقل سعر للوحدة يقبله؟
 
-[[الحل](#sol-6-50)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+p = 9.00 + \frac{1\mathord{,}500}{1\mathord{,}000} = 10.50
+$$
+
+تكلفة القالب تكلفة ثابتة، لكنها خاصة بالطلبية، فتدخل في القرار.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-51 data-id="c06-e-06" data-kind="problem" data-label="6.51"}
 **6.51** شركة تفكر في العمل يوم الجمعة لمدة 6 أيام في الشهر. الأجور الإضافية 80 دينار لليوم، والكهرباء والمواد الإضافية 20% من الأجور. الإيجار الشهري 1,800 دينار. ما التكلفة الإضافية الشهرية؟
 
-[[الحل](#sol-6-51)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الإيجار يدفع في كل الأحوال، فلا يدخل. التكلفة الإضافية:
+
+$$
+6 \times 80 \times (1 + 0.2) = 576.00
+$$
+
+الخطأ الشائع إضافة نصيب أيام الجمعة من الإيجار، أي 511.38 دينار.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-52 data-id="c06-e-07" data-kind="problem" data-label="6.52"}
 **6.52** شركة طيران تبيع مقعدا في آخر لحظة بسعر 40 دينارا، مع أن متوسط تكلفة المقعد 120 دينارا. هل هذا قرار خاطئ؟
 
-[[الحل](#sol-6-52)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لا، إذا كانت الطائرة ستطير في كل الأحوال والمقعد فارغ. أغلب تكلفة الرحلة ثابتة: الوقود والطاقم والطائرة. التكلفة الحدية للراكب الإضافي صغيرة: وجبة وقليل من الوقود. أي سعر أعلى منها يضيف ربحا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-53 data-id="c06-e-08" data-kind="problem" data-label="6.53"}
 **6.53** مصنع فيه طاقة فائضة يبيع 5,000 وحدة بسعر 18 دينار. تكلفته المتغيرة 10 دينار، والثابتة 30,000 دينار. احسب ربحه قبل طلبية خاصة لـ 1,000 وحدة بسعر 12.00 دينار وبعدها.
 
-[[الحل](#sol-6-53)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+قبل الطلبية:
+
+$$
+(18 - 10) \times 5\mathord{,}000 - 30\mathord{,}000 = 10\mathord{,}000.00
+$$
+
+بعد الطلبية:
+
+$$
+10\mathord{,}000.00 + (12.00 - 10) \times 1\mathord{,}000 = 12\mathord{,}000.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-54 data-id="c06-e-09" data-kind="problem" data-label="6.54"}
 **6.54** لماذا يجب الحذر من قبول طلبيات خاصة رخيصة كثيرة، مع أن كل واحدة منها رابحة بالتكلفة الحدية؟
 
-[[الحل](#sol-6-54)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لأسباب منها: الزبائن العاديون قد يطالبون بنفس السعر، والطاقة الفائضة قد تنتهي فتحل الطلبيات محل مبيعات بسعر كامل، والتكاليف الثابتة يجب أن تغطى من مكان ما. على المدى الطويل يجب أن يغطي متوسط السعر كل التكاليف.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-55 data-id="c06-e-10" data-kind="problem" data-label="6.55"}
@@ -1155,19 +1899,63 @@ $$
 
 ما تكلفة الوحدة رقم 1001؟ والوحدة رقم 2001؟
 
-[[الحل](#sol-6-55)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+التكلفة الحدية هي الفرق بين تكلفتين متتاليتين:
+
+$$
+C(1001) - C(1000) = 1\mathord{,}000.50
+$$
+
+$$
+C(2001) - C(2000) = 2\mathord{,}000.50
+$$
+
+التكلفة الحدية تزيد مع الإنتاج، كما يحدث عندما يقترب المصنع من طاقته القصوى.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-56 data-id="c06-e-11" data-kind="problem" data-label="6.56"}
 **6.56** زبون يطلب 400 وحدة إضافية بالسعر العادي 12.00 دينار، لكن الإنتاج يحتاج ساعات عمل إضافية تزيد التكلفة المتغيرة 1.50 دينار للوحدة فوق 8.00 دينار. هل يقبل المصنع؟
 
-[[الحل](#sol-6-56)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+(12.00 - 8.00 - 1.50) \times 400 = 1\mathord{,}000.00
+$$
+
+يقبل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-57 data-id="c06-e-12" data-kind="problem" data-label="6.57"}
 **6.57** ما الفرق بين التكلفة الحدية والتكلفة المتغيرة للوحدة؟ متى تتساويان؟
 
-[[الحل](#sol-6-57)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+التكلفة المتغيرة للوحدة متوسط ثابت في نموذج التكلفة الخطية. التكلفة الحدية هي تكلفة الوحدة الإضافية فعلا. تتساويان عندما تكون التكلفة الكلية خطا مستقيما. تختلفان عندما تزيد التكلفة الإضافية مع الإنتاج، مثل الأجور الإضافية أو الوردية الليلية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء و: التكلفة الغارقة وتكلفة الفرصة البديلة {.unnumbered}
@@ -1175,73 +1963,245 @@ $$
 ::: {.ee-item #prob-6-58 data-id="c06-f-01" data-kind="problem" data-label="6.58"}
 **6.58** شركة اشترت شاحنة قبل 3 سنوات بمبلغ 30,000 دينار. يمكن بيعها اليوم بمبلغ 8,000 دينار، أو تشغيلها سنة أخيرة بإيراد 12,000 دينار وتكلفة 7,000 دينار، ثم لا تساوي شيئا. تجاهل الفائدة. أيهما أفضل؟ وما دور الـ 30,000 دينار في القرار؟
 
-[[الحل](#sol-6-58)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+البيع يعطي 8,000 دينار، والتشغيل يعطي 5,000 دينار. الأفضل البيع.
+
+الـ 30,000 دينار تكلفة غارقة، ولا دور لها في القرار.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-59 data-id="c06-f-02" data-kind="problem" data-label="6.59"}
 **6.59** طالب دفع 400 دينار رسوم دورة تدريبية لا يمكن استردادها. في يوم الدورة الأخير عرض عليه عمل ليوم واحد بأجر 60 دينارا. يقول: لا أستطيع أن أفوت الدورة، دفعت فيها 400 دينار. ما الخطأ في تفكيره؟
 
-[[الحل](#sol-6-59)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الـ 400 دينار غارقة، ستضيع سواء حضر أم لا. القرار يجب أن يقارن قيمة ما سيتعلمه في اليوم الأخير بالأجر 60 دينارا، وليس بالرسوم المدفوعة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-60 data-id="c06-f-03" data-kind="problem" data-label="6.60"}
 **6.60** مهندس يملك محلا يمكن تأجيره بمبلغ 900 دينار شهريا. يفكر في فتح ورشة صيانة فيه، بإيراد 18,000 دينار سنويا وتكاليف 9,000 دينار. هل الورشة أفضل من التأجير؟
 
-[[الحل](#sol-6-60)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الإيجار الضائع تكلفة فرصة بديلة:
+
+$$
+18\mathord{,}000 - 9\mathord{,}000 - 12 \times 900 = -1\mathord{,}800
+$$
+
+التأجير أفضل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-61 data-id="c06-f-04" data-kind="problem" data-label="6.61"}
 **6.61** مهندسة تعمل براتب 1,200 دينار شهريا. تفكر في الاستقالة لفتح مكتب استشارات يتوقع أن يعطي 18,000 دينار سنويا، بتكاليف 6,000 دينار. ما الربح الاقتصادي للمكتب؟
 
-[[الحل](#sol-6-61)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الراتب الذي تتركه تكلفة فرصة بديلة:
+
+$$
+18\mathord{,}000 - 6\mathord{,}000 - 12 \times 1\mathord{,}200 = -2\mathord{,}400
+$$
+
+المكتب يعطي أقل من الوظيفة، مع أن ربحه المحاسبي موجب.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-62 data-id="c06-f-05" data-kind="problem" data-label="6.62"}
 **6.62** شركة تستخدم 50,000 دينار من مدخراتها لشراء مخزون إضافي، يزيد ربحها 6,000 دينار سنويا. البنك يعطي 6% على الودائع. هل القرار مربح؟
 
-[[الحل](#sol-6-62)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المال المستخدم كان سيعطي فائدة:
+
+$$
+50\mathord{,}000 \times 0.06 = 3\mathord{,}000.00
+$$
+
+الربح الاقتصادي:
+
+$$
+6\mathord{,}000 - 3\mathord{,}000.00 = 3\mathord{,}000.00
+$$
+
+هذه فكرة الحد الأدنى للعائد في الفصول السابقة: المال له تكلفة فرصة بديلة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-63 data-id="c06-f-06" data-kind="problem" data-label="6.63"}
 **6.63** صنف كلا مما يلي في قرار استبدال آلة قديمة: (أ) ثمن الآلة القديمة عند شرائها، (ب) ثمن بيعها اليوم، (ج) قيمتها الدفترية، (د) تكلفة تشغيلها في المستقبل، (هـ) ثمن الآلة الجديدة.
 
-[[الحل](#sol-6-63)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| البند | هل يدخل القرار؟ |
+| --- | --- |
+| ثمن الشراء القديم | لا، تكلفة غارقة |
+| ثمن البيع اليوم | نعم، هو تكلفة فرصة الاحتفاظ بالآلة |
+| القيمة الدفترية | لا، إلا عبر أثرها على الضريبة |
+| تكلفة التشغيل المستقبلية | نعم |
+| ثمن الآلة الجديدة | نعم |
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-64 data-id="c06-f-07" data-kind="problem" data-label="6.64"}
 **6.64** مصنع يملك 2,000 كيلوغرام من مادة اشتراها قبل سنة بسعر 3.00 دينار للكيلو، ولم يعد يستخدمها. يمكن بيعها اليوم بسعر 1.20 دينار للكيلو. طلبية خاصة تحتاج 400 كيلو منها. ما تكلفة المادة في حساب الطلبية؟
 
-[[الحل](#sol-6-64)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+سعر الشراء القديم غارق. التكلفة الحقيقية هي ما نتنازل عنه، أي ثمن البيع:
+
+$$
+400 \times 1.20 = 480.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-65 data-id="c06-f-08" data-kind="problem" data-label="6.65"}
 **6.65** مشروع داخلي يحتاج 200 ساعة من وقت فني أجره 15 دينار للساعة. الفني مشغول بالكامل، وكل ساعة يأخذها المشروع منه تعني ساعة لا يعمل فيها على طلبيات تحقق ربحا 25 دينار للساعة. ما تكلفة وقته على المشروع؟
 
-[[الحل](#sol-6-65)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الأجر وحده 3,000 دينار، لكنه يدفع في كل الأحوال. التكلفة الحقيقية هي الربح الضائع:
+
+$$
+200 \times 25 = 5\mathord{,}000
+$$
+
+لو كان الفني غير مشغول، لكانت تكلفة وقته على المشروع صفرا تقريبا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-66 data-id="c06-f-09" data-kind="problem" data-label="6.66"}
 **6.66** شركة صرفت 80,000 دينار على تطوير منتج. إكماله يحتاج 40,000 دينار أخرى، والقيمة الحالية لأرباحه المتوقعة 100,000 دينار. هل تكمل؟
 
-[[الحل](#sol-6-66)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المبلغ المصروف غارق. القرار يقارن ما بقي:
+
+$$
+100\mathord{,}000 - 40\mathord{,}000 = 60\mathord{,}000
+$$
+
+تكمل، لأن الإكمال يضيف قيمة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-67 data-id="c06-f-10" data-kind="problem" data-label="6.67"}
 **6.67** مدير يرفض بيع آلة قديمة بمبلغ 5,000 دينار لأن قيمتها الدفترية 12,000 دينار، ويقول إن البيع يسجل خسارة. ما رأيك؟
 
-[[الحل](#sol-6-67)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+القيمة الدفترية رقم محاسبي، والخسارة المسجلة لا تغير النقد. ما يهم هو مقارنة 5,000 دينار اليوم بما تعطيه الآلة إذا بقيت. الأثر النقدي الوحيد للقيمة الدفترية هو الضريبة: الخسارة الدفترية تخفض الضريبة، فتجعل البيع أفضل قليلا، كما في الفصل الخامس.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-68 data-id="c06-f-11" data-kind="problem" data-label="6.68"}
 **6.68** خط إنتاج يعمل بطاقته الكاملة. مدير قسم آخر يريد استخدام الخط شهرا لاختبار منتج جديد. في هذا الشهر كان الخط سينتج 2,500 وحدة تباع بسعر 20 دينار، وتكلفتها المتغيرة 12 دينار. ما تكلفة الفرصة البديلة للاختبار؟
 
-[[الحل](#sol-6-68)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+هامش الوحدات الضائعة:
+
+$$
+(20 - 12) \times 2\mathord{,}500 = 20\mathord{,}000
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-69 data-id="c06-f-12" data-kind="problem" data-label="6.69"}
 **6.69** اذكر مثالين من حياتك اليومية على التكلفة الغارقة، ومثالين على تكلفة الفرصة البديلة.
 
-[[الحل](#sol-6-69)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+أمثلة على الغارقة: تذكرة سينما مدفوعة لفيلم تبين أنه سيء، وكتاب اشتريته ولم تعد تحتاجه. أمثلة على الفرصة البديلة: وقت المذاكرة الذي كان يمكن أن تعمل فيه بأجر، وغرفة فارغة في البيت كان يمكن تأجيرها.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ز: التكاليف التفاضلية {.unnumbered}
@@ -1251,73 +2211,259 @@ $$
 ::: {.ee-item #prob-6-70 data-id="c06-g-01" data-kind="problem" data-label="6.70"}
 **6.70** مصنع يحتاج 5,000 قطعة سنويا. تصنيعها يكلف 6.00 دينار متغيرة للقطعة، و8,000 دينار تكاليف ثابتة تختفي إذا اشترى. سعر المورد 7.50 دينار. يصنع أم يشتري؟
 
-[[الحل](#sol-6-70)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+\mathrm{make} = 6.00 \times 5\mathord{,}000 + 8\mathord{,}000 = 38\mathord{,}000.00
+$$
+
+$$
+\mathrm{buy} = 7.50 \times 5\mathord{,}000 = 37\mathord{,}500.00
+$$
+
+القرار: يشتري.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-71 data-id="c06-g-02" data-kind="problem" data-label="6.71"}
 **6.71** للمسألة السابقة، عند أي كمية سنوية يتساوى التصنيع والشراء؟
 
-[[الحل](#sol-6-71)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+6.00\,Q + 8\mathord{,}000 = 7.50\,Q \quad\Rightarrow\quad Q = \frac{8\mathord{,}000}{7.50 - 6.00} = 5\mathord{,}333.33
+$$
+
+فوق هذه الكمية التصنيع أرخص.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-72 data-id="c06-g-03" data-kind="problem" data-label="6.72"}
 **6.72** للمسألة الأولى، إذا اشترى المصنع القطعة، يمكن تأجير المساحة المستخدمة لتصنيعها بمبلغ 600 دينار شهريا. هل يتغير القرار؟
 
-[[الحل](#sol-6-72)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الإيجار الضائع يضاف إلى تكلفة التصنيع:
+
+$$
+6.00 \times 5\mathord{,}000 + 8\mathord{,}000 + 12 \times 600 = 45\mathord{,}200.00
+$$
+
+مقابل الشراء 37,500.00 دينار. القرار: يشتري.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-73 data-id="c06-g-04" data-kind="problem" data-label="6.73"}
 **6.73** منتج مبيعاته 90,000 دينار، وتكاليفه المتغيرة 60,000 دينار، وتكاليفه الثابتة الخاصة 18,000 دينار، ونصيبه من التكاليف العامة 20,000 دينار. هل يغلق؟
 
-[[الحل](#sol-6-73)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المنتج يساهم في ربح الشركة بمقدار:
+
+$$
+90\mathord{,}000 - 60\mathord{,}000 - 18\mathord{,}000 = 12\mathord{,}000
+$$
+
+المساهمة موجبة، فلا يغلق، مع أن التقرير قد يظهر خسارة بعد التكاليف العامة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-74 data-id="c06-g-05" data-kind="problem" data-label="6.74"}
 **6.74** طريقة إنتاج أولى: 15,000 دينار ثابتة سنويا و10.00 دينار للوحدة. طريقة ثانية: 40,000 دينار ثابتة و5.00 دينار للوحدة. عند أي كمية تتساويان؟
 
-[[الحل](#sol-6-74)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+x = \frac{40\mathord{,}000 - 15\mathord{,}000}{10.00 - 5.00} = 5\mathord{,}000.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-75 data-id="c06-g-06" data-kind="problem" data-label="6.75"}
 **6.75** ثلاث طرق لطباعة كتيبات. الأولى: 1,000 دينار ثابتة و0.40 دينار للكتيب. الثانية: 3,000 و0.25. الثالثة: 7,000 و0.10. حدد مدى الكمية الذي تكون فيه كل طريقة الأرخص.
 
-[[الحل](#sol-6-75)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+التقاطع بين الأولى والثانية:
+
+$$
+\frac{3\mathord{,}000 - 1\mathord{,}000}{0.40 - 0.25} = 13\mathord{,}333.33
+$$
+
+التقاطع بين الثانية والثالثة:
+
+$$
+\frac{7\mathord{,}000 - 3\mathord{,}000}{0.25 - 0.10} = 26\mathord{,}666.67
+$$
+
+الأولى أرخص تحت التقاطع الأول، والثانية بين التقاطعين، والثالثة فوق التقاطع الثاني.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-76 data-id="c06-g-07" data-kind="problem" data-label="6.76"}
 **6.76** آلة متاحة 500 ساعة فقط في الشهر. المنتج أ يعطي هامشا 12 دينار ويحتاج 2.00 ساعة. المنتج ب يعطي هامشا 15 دينار ويحتاج 3.00 ساعة. الطلب على كل منهما كبير. أيهما ينتج المصنع؟
 
-[[الحل](#sol-6-76)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المورد المحدود هو ساعات الآلة، فنقارن الهامش لكل ساعة، وليس لكل وحدة:
+
+$$
+\frac{12}{2.00} = 6.00, \qquad \frac{15}{3.00} = 5.00
+$$
+
+ينتج المنتج أ. الربح الشهري 3,000.00 دينار.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-77 data-id="c06-g-08" data-kind="problem" data-label="6.77"}
 **6.77** مصنع ينتج 12,000 كيلو جبنة بيضاء، يبيعها بسعر 8.00 دينار للكيلو. يمكنه تحويلها إلى جبنة مدخنة تباع بسعر 14.00 دينار، بتكلفة إضافية 4.00 دينار للكيلو. هل يحولها؟ احسب الربح الإضافي بالألف دينار.
 
-[[الحل](#sol-6-77)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+تكلفة الجبنة البيضاء نفسها لا تهم هنا، لأنها مصروفة في الحالتين. نقارن الإيراد الإضافي بالتكلفة الإضافية:
+
+$$
+(14.00 - 8.00 - 4.00) \times 12\mathord{,}000 / 1000 = 24.00
+$$
+
+يحولها.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-78 data-id="c06-g-09" data-kind="problem" data-label="6.78"}
 **6.78** حملة إعلانية تكلف 5,000 دينار، ويتوقع أن تزيد المبيعات 3,000 وحدة، لكن سعر الوحدة سينخفض بسبب العروض فيصبح هامشها الإضافي 2.00 دينار فقط. هل الحملة مربحة؟
 
-[[الحل](#sol-6-78)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+3\mathord{,}000 \times 2.00 - 5\mathord{,}000 = 1\mathord{,}000.00
+$$
+
+الحملة مربحة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-79 data-id="c06-g-10" data-kind="problem" data-label="6.79"}
 **6.79** مطعم يصنع خبزه بنفسه، ويحتاج 10,000 رغيفا شهريا. تكلفة الرغيف: طحين 1.20، وأجر خباز 0.60، وغاز 0.30 دينار. الفرن يكلف 6,000 دينار شهريا بين إيجار مساحة واستهلاك، وتختفي إذا توقف عن الخبز. مخبز يعرض الرغيف بسعر 2.30 دينار. ماذا يختار؟
 
-[[الحل](#sol-6-79)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+\mathrm{make} = (1.20 + 0.60 + 0.30) \times 10\mathord{,}000 + 6\mathord{,}000 = 27\mathord{,}000.00
+$$
+
+$$
+\mathrm{buy} = 2.30 \times 10\mathord{,}000 = 23\mathord{,}000.00
+$$
+
+القرار: يشتري. اعتبارات أخرى: الجودة، والاعتماد على مورد واحد، والطزاجة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-80 data-id="c06-g-11" data-kind="problem" data-label="6.80"}
 **6.80** اذكر ثلاثة عوامل غير مالية تدخل في قرار التصنيع أو الشراء.
 
-[[الحل](#sol-6-80)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجودة والتحكم بها، والاعتماد على المورد ومخاطر انقطاعه، والحفاظ على المعرفة الفنية داخل الشركة. ويضاف أيضا أثر القرار على العمال.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-81 data-id="c06-g-12" data-kind="problem" data-label="6.81"}
 **6.81** قطعة يحتاج منها 2,000 وحدة سنويا. التصنيع: 25 دينار للقطعة، و12,000 دينار ثابتة تختفي إذا اشترى. الشراء: 30 دينار للقطعة، و1,500 دينار سنويا لفحص الجودة والنقل. أيهما أرخص؟
 
-[[الحل](#sol-6-81)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+\mathrm{make} = 62\mathord{,}000.00, \qquad \mathrm{buy} = 30 \times 2\mathord{,}000 + 1\mathord{,}500 = 61\mathord{,}500.00
+$$
+
+الأرخص: الشراء. تكاليف الشراء لا تقتصر على السعر.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ح: تكلفة دورة الحياة {.unnumbered}
@@ -1325,49 +2471,171 @@ $$
 ::: {.ee-item #prob-6-82 data-id="c06-h-01" data-kind="problem" data-label="6.82"}
 **6.82** مضخة مياه منزلية عادية تكلف 300 دينار وكهرباؤها 45 دينار سنويا. مضخة بمحرك عالي الكفاءة تكلف 900 دينار وكهرباؤها 12 دينار سنويا. العمر 10 سنوات. أيهما أرخص بنسبة 8%؟
 
-[[الحل](#sol-6-82)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+LCC_a = 300 + 45\,(P/A,\ 8\%,\ 10) = 601.95
+$$
+
+$$
+LCC_b = 900 + 12\,(P/A,\ 8\%,\ 10) = 980.52
+$$
+
+الأرخص: العادية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-83 data-id="c06-h-02" data-kind="problem" data-label="6.83"}
 **6.83** مصباح عادي سعره 2.00 دينار ويعيش سنة واحدة، وكهرباؤه 9.00 دينار سنويا. مصباح LED سعره 8.00 دينار ويعيش 15 سنة، وكهرباؤه 1.50 دينار سنويا. قارن تكلفة 15 سنة بنسبة 8%. افترض أن المصباح العادي يشترى في بداية كل سنة، وأن الكهرباء تدفع في بداية السنة أيضا للتبسيط، وكهرباء LED في نهايتها.
 
-[[الحل](#sol-6-83)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المصباح العادي: سعر وكهرباء في بداية كل سنة من السنة 0 إلى السنة 14:
+
+$$
+LCC_{inc} = 11.00 \times \sum_{k=0}^{14}(P/F,\ 8\%,\ k) = 101.69
+$$
+
+$$
+LCC_{LED} = 8.00 + 1.50\,(P/A,\ 8\%,\ 15) = 20.84
+$$
+
+الفرق كبير لصالح LED، مع أن سعره أعلى بكثير.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-84 data-id="c06-h-03" data-kind="problem" data-label="6.84"}
 **6.84** آلة تكلف 80,000 دينار، وتشغيلها 12,000 دينار سنويا، وعمرها 10 سنوات، وتنتج 40,000 وحدة سنويا. ما تكلفة الوحدة على مدى العمر بنسبة 10%؟
 
-[[الحل](#sol-6-84)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+AW = 80\mathord{,}000\,(A/P,\ 10\%,\ 10) + 12\mathord{,}000 = 25\mathord{,}019.63
+$$
+
+$$
+\frac{25\mathord{,}019.63}{40\mathord{,}000} = 0.6255
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-85 data-id="c06-h-04" data-kind="problem" data-label="6.85"}
 **6.85** للآلة السابقة: شركة خارجية تعرض إنتاج الوحدة بسعر 2.50 دينار. عند أي كمية سنوية يتساوى شراء الآلة مع التعاقد الخارجي؟
 
-[[الحل](#sol-6-85)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+Q = \frac{AW}{p} = \frac{25\mathord{,}019.63}{2.50} = 10\mathord{,}007.85
+$$
+
+هذا تحليل تعادل يدمج قيمة المال مع الزمن. فوق هذه الكمية شراء الآلة أرخص.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-86 data-id="c06-h-05" data-kind="problem" data-label="6.86"}
 **6.86** حافلة ديزل تكلف 140,000 دينار وتكلفة طاقتها 0.35 دينار للكيلومتر. حافلة كهربائية تكلف 220,000 دينار وتكلفة طاقتها 0.14 دينار للكيلومتر، وتحتاج صيانة بطارية 4,000 دينار سنويا. الحافلة تقطع 55,000 كيلومتر سنويا لمدة 10 سنوات. قارن تكلفة دورة الحياة بنسبة 8%.
 
-[[الحل](#sol-6-86)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+LCC_d = 140\mathord{,}000 + 0.35 \times 55\mathord{,}000\,(P/A,\ 8\%,\ 10) = 269\mathord{,}169.07
+$$
+
+$$
+LCC_e = 220\mathord{,}000 + (0.14 \times 55\mathord{,}000 + 4\mathord{,}000)\,(P/A,\ 8\%,\ 10) = 298\mathord{,}507.95
+$$
+
+الأرخص: الديزل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-87 data-id="c06-h-06" data-kind="problem" data-label="6.87"}
 **6.87** للحافلتين السابقتين: عند أي مسافة سنوية تتساوى التكلفتان؟
 
-[[الحل](#sol-6-87)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+نحول فرق السعر إلى مبلغ سنوي، ونقسم على فرق تكلفة الكيلومتر:
+
+$$
+x = \frac{80\mathord{,}000\,(A/P,\ 8\%,\ 10) + 4\mathord{,}000}{0.35 - 0.14} = 75\mathord{,}821
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-88 data-id="c06-h-07" data-kind="problem" data-label="6.88"}
 **6.88** رافعة شوكية تكلف 25,000 دينار، وصيانتها 1,500 دينار في السنة الأولى، وتزيد 400 دينار كل سنة، لمدة 8 سنوات. ما تكلفة دورة الحياة بنسبة 10%؟
 
-[[الحل](#sol-6-88)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+LCC = 25\mathord{,}000 + 1\mathord{,}500\,(P/A,\ 10\%,\ 8) + 400\,(P/G,\ 10\%,\ 8) = 39\mathord{,}413.86
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-89 data-id="c06-h-08" data-kind="problem" data-label="6.89"}
 **6.89** اذكر خمسة بنود تدخل في تكلفة دورة الحياة لنظام تكييف مبنى، غير سعر الشراء.
 
-[[الحل](#sol-6-89)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+التركيب، والكهرباء طوال العمر، والصيانة الدورية وقطع الغيار، وتدريب الفنيين، والتخلص من النظام في نهاية عمره. ويضاف أحيانا أثر الأعطال على العمل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ط: تقدير التكاليف {.unnumbered}
@@ -1375,91 +2643,360 @@ $$
 ::: {.ee-item #prob-6-90 data-id="c06-l-01" data-kind="problem" data-label="6.90"}
 **6.90** غلاية كلفت 9,500 دينار عندما كان مؤشر المعدات 210. المؤشر اليوم 252. ما تكلفتها اليوم؟
 
-[[الحل](#sol-6-90)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+9\mathord{,}500 \times \frac{252}{210} = 11\mathord{,}400.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-91 data-id="c06-l-02" data-kind="problem" data-label="6.91"}
 **6.91** ضاغط يكلف اليوم 46,000 دينار، ومؤشر المعدات 180. كم كان يكلف عندما كان المؤشر 135؟
 
-[[الحل](#sol-6-91)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+نفس المعادلة، محلولة للتكلفة القديمة:
+
+$$
+C_k = C_n \times \frac{I_k}{I_n} = 46\mathord{,}000 \times \frac{135}{180} = 34\mathord{,}500.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-92 data-id="c06-l-03" data-kind="problem" data-label="6.92"}
 **6.92** مبنى ورشة كلف 250,000 دينار قبل 4 سنوات. المواد كانت 60% من التكلفة، والعمالة الباقي. مؤشر المواد ارتفع من 120 إلى 150، ومؤشر أجور البناء من 110 إلى 125. قدر تكلفة نفس المبنى اليوم.
 
-[[الحل](#sol-6-92)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+كل جزء يرتفع بمؤشره:
+
+$$
+0.6000 \times \frac{150}{120} + 0.4000 \times \frac{125}{110} = 1.2045
+$$
+
+$$
+250\mathord{,}000 \times 1.2045 = 301\mathord{,}136.36
+$$
+
+مؤشر واحد للمبنى كله يخطئ إذا ارتفعت المواد والأجور بنسب مختلفة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-93 data-id="c06-l-04" data-kind="problem" data-label="6.93"}
 **6.93** بيت مساحته 160 مترا مربعا. تكلفة الهيكل 280 دينار للمتر المربع، والتشطيب يضيف 15%. ما التكلفة المقدرة؟
 
-[[الحل](#sol-6-93)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+160 \times 280 \times (1 + 15\%) = 51\mathord{,}520.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-94 data-id="c06-l-05" data-kind="problem" data-label="6.94"}
 **6.94** طريق زراعي طوله 12 كيلومتر، تكلفة الكيلومتر في طرق مشابهة 85,000 دينار. على الطريق 3 عبارات مياه، تكلفة العبارة 140,000 دينار. ما التكلفة المقدرة؟
 
-[[الحل](#sol-6-94)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+12 \times 85\mathord{,}000 + 3 \times 140\mathord{,}000 = 1\mathord{,}440\mathord{,}000
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-95 data-id="c06-l-06" data-kind="problem" data-label="6.95"}
 **6.95** معدات وحدة معالجة مياه تكلف 250,000 دينار. التركيب 35% من ثمنها، والأنابيب والصمامات 30%، والكهرباء والتحكم 15%. ما التكلفة المقدرة؟
 
-[[الحل](#sol-6-95)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+250\mathord{,}000 \times (1 + 0.35 + 0.30 + 0.15) = 450\mathord{,}000
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-96 data-id="c06-l-07" data-kind="problem" data-label="6.96"}
 **6.96** مصنع كيماويات صغير. ثمن معداته الرئيسية 600,000 دينار، ومعامل لانغ لهذا النوع 2.80، أي أن المصنع المركب يكلف 2.80 ضعف ثمن معداته. أضف 12% للهندسة والإشراف، ثم 10% احتياطا للطوارئ. ما التقدير؟
 
-[[الحل](#sol-6-96)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+600\mathord{,}000 \times 2.80 = 1\mathord{,}680\mathord{,}000
+$$
+
+$$
+1\mathord{,}680\mathord{,}000 \times (1 + 12\%) = 1\mathord{,}881\mathord{,}600.00
+$$
+
+$$
+1\mathord{,}881\mathord{,}600.00 \times (1 + 10\%) = 2\mathord{,}069\mathord{,}760.00
+$$
+
+الاحتياط للطوارئ ليس هامش ربح. هو اعتراف بأن التقدير المبكر ناقص، وأن بنودا ستظهر لاحقا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-97 data-id="c06-l-08" data-kind="problem" data-label="6.97"}
 **6.97** ضاغط هواء قدرته 200 كيلوواط يكلف 30,000 دينار. قدر تكلفة ضاغط قدرته 350 كيلوواط، بأس 0.70.
 
-[[الحل](#sol-6-97)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+30\mathord{,}000 \times \left(\frac{350}{200}\right)^{0.70} = 44\mathord{,}386.19
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-98 data-id="c06-l-09" data-kind="problem" data-label="6.98"}
 **6.98** خزان سعته 50 مترا مكعبا كلف 12,000 دينار قبل 3 سنوات، عندما كان المؤشر 118. المؤشر اليوم 136. قدر تكلفة خزان سعته 80 مترا مكعبا اليوم، بقاعدة الستة أعشار.
 
-[[الحل](#sol-6-98)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+\left(\frac{80}{50}\right)^{0.6} = 1.3258
+$$
+
+$$
+12\mathord{,}000 \times 1.3258 \times \frac{136}{118} = 18\mathord{,}336.23
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-99 data-id="c06-l-10" data-kind="problem" data-label="6.99"}
 **6.99** مصنعان من نفس النوع بنيا في نفس السنة: الأول طاقته 40,000 طن وكلف 2,500,000 دينار، والثاني طاقته 100,000 طن وكلف 4,800,000 دينار. ما أس الحجم لهذا النوع؟
 
-[[الحل](#sol-6-99)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+من قاعدة الحجم والقوة:
+
+$$
+\frac{C_2}{C_1} = \left(\frac{Q_2}{Q_1}\right)^X
+$$
+
+نأخذ اللوغاريتم للطرفين:
+
+$$
+X = \frac{\ln (C_2 / C_1)}{\ln (Q_2 / Q_1)} = \frac{\ln 1.9200}{\ln 2.5000} = 0.7119
+$$
+
+تأكد أن المصنعين بنيا في نفس السنة، أو عدل التكلفة بالرقم القياسي أولا. وإلا خلطت أثر الحجم بأثر الأسعار.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-100 data-id="c06-l-11" data-kind="problem" data-label="6.100"}
 **6.100** أول وحدة تأخذ 50 ساعة، ومنحنى التعلم 90%. ما زمن الوحدة الرابعة؟ وما زمن الوحدة السادسة عشرة؟
 
-[[الحل](#sol-6-100)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الرابعة بعد مضاعفتين، والسادسة عشرة بعد أربع:
+
+$$
+Z_4 = 50 \times 0.90^2 = 40.50
+$$
+
+$$
+Z_{16} = 50 \times 0.90^4 = 32.81
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-101 data-id="c06-l-12" data-kind="problem" data-label="6.101"}
 **6.101** أول وحدة تأخذ 50 ساعة، ومنحنى التعلم 90%. ما مجموع ساعات أول أربع وحدات؟
 
-[[الحل](#sol-6-101)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الوحدة الثانية والرابعة مضاعفات، والثالثة تحتاج المعادلة:
+
+$$
+b = \frac{\log 0.90}{\log 2} = -0.1520
+$$
+
+$$
+Z_3 = 50 \times 3^{-0.1520} = 42.31
+$$
+
+| الوحدة | الزمن |
+| --- | --- |
+| 1 | 50.00 |
+| 2 | 45.00 |
+| 3 | 42.31 |
+| 4 | 40.50 |
+
+$$
+50.00 + 45.00 + 42.31 + 40.50 = 177.81
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-102 data-id="c06-l-13" data-kind="problem" data-label="6.102"}
 **6.102** الوحدة الأولى أخذت 100 ساعة، والوحدة الثامنة 64 ساعة. ما نسبة منحنى التعلم؟
 
-[[الحل](#sol-6-102)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الثامنة بعد ثلاث مضاعفات:
+
+$$
+100\,s^3 = 64
+$$
+
+$$
+s = \left(\frac{64}{100}\right)^{1/3} = 0.8618
+$$
+
+أي منحنى تعلم 86.18% تقريبا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-103 data-id="c06-l-14" data-kind="problem" data-label="6.103"}
 **6.103** ورشة تقدم عرضا لتصنيع 8 هياكل معدنية. الهيكل الأول يحتاج 300 ساعة عمل، ومنحنى التعلم 80%، وأجر الساعة 12 دينار. موظف يقترح تسعير العمالة بزمن الوحدة الأخيرة ضرب عدد الوحدات. ما تكلفة العمالة الصحيحة؟ وكم يخطئ اقتراحه؟
 
-[[الحل](#sol-6-103)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+زمن الوحدة الأخيرة:
+
+$$
+Z_{8} = 300 \times 8^{\log 0.80 / \log 2} = 153.60
+$$
+
+مجموع الساعات بجمع الوحدات واحدة واحدة:
+
+```excel
+=SUMPRODUCT(300*ROW(1:8)^(LOG(0.8)/LOG(2)))
+```
+
+المجموع 1,603.77 ساعة. تكلفة العمالة:
+
+$$
+1\mathord{,}603.77 \times 12 = 19\mathord{,}245.29
+$$
+
+اقتراح الموظف:
+
+$$
+8 \times 153.60 \times 12 = 14\mathord{,}745.60
+$$
+
+الاقتراح أقل من الصحيح بـ 4,499.69 دينار، لأن الوحدات الأولى أبطأ بكثير من الأخيرة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-104 data-id="c06-l-15" data-kind="problem" data-label="6.104"}
 **6.104** شركة حللت تكاليف آلاتها السابقة، فوجدت أن التكلفة تساوي 5,200 دينار زائد 47.10 دينار لكل كيلوغرام من الوزن. بياناتها لآلات من 200 إلى 1,000 كغ. قدر تكلفة آلة وزنها 720 كغ.
 
-[[الحل](#sol-6-104)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+C = 5\mathord{,}200 + 47.10 \times 720 = 39\mathord{,}112.00
+$$
+
+الوزن داخل مدى البيانات، فالتقدير مقبول. آلة وزنها 3,000 كغ خارج المدى، والعلاقة قد لا تبقى خطية هناك.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-105 data-id="c06-l-16" data-kind="problem" data-label="6.105"}
@@ -1471,31 +3008,119 @@ $$
 
 أوجد خط المربعات الصغرى، وقدر تكلفة لوحة قدرتها 250 كيلوواط.
 
-[[الحل](#sol-6-105)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المتوسطان:
+
+$$
+\bar{x} = 250.00 \qquad \bar{y} = 17\mathord{,}000.00
+$$
+
+الميل:
+
+$$
+b_1 = \frac{\sum (x - \bar{x})(y - \bar{y})}{\sum (x - \bar{x})^2} = \frac{2\mathord{,}700\mathord{,}000.00}{50\mathord{,}000.00} = 54.0000
+$$
+
+المقطع:
+
+$$
+b_0 = \bar{y} - b_1\,\bar{x} = 17\mathord{,}000.00 - 54.0000 \times 250.00 = 3\mathord{,}500.00
+$$
+
+التقدير:
+
+$$
+C = 3\mathord{,}500.00 + 54.0000 \times 250 = 17\mathord{,}000.00
+$$
+
+```excel
+=FORECAST(250, B2:E2, B1:E1)
+```
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-106 data-id="c06-l-17" data-kind="problem" data-label="6.106"}
 **6.106** تقدير أولي لمشروع 2,400,000 دينار. ما المدى المتوقع للتكلفة الفعلية؟ وما المدى بعد التصميم المبدئي، إذا بقي التقدير كما هو؟ استخدم جدول دقة التقدير في هذا القسم.
 
-[[الحل](#sol-6-106)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+التقدير الأولي، من -30% إلى +50%:
+
+$$
+2\mathord{,}400\mathord{,}000 \times 0.70 = 1\mathord{,}680\mathord{,}000 \qquad 2\mathord{,}400\mathord{,}000 \times 1.50 = 3\mathord{,}600\mathord{,}000
+$$
+
+تقدير الموازنة، من -15% إلى +30%:
+
+$$
+2\mathord{,}400\mathord{,}000 \times 0.85 = 2\mathord{,}040\mathord{,}000 \qquad 2\mathord{,}400\mathord{,}000 \times 1.30 = 3\mathord{,}120\mathord{,}000
+$$
+
+لا تطلب تمويلا بالتقدير الأولي وحده: الفرق بين الحدين أكبر من نصف قيمة المشروع.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-107 data-id="c06-l-18" data-kind="problem" data-label="6.107"}
 **6.107** لماذا يكون أس الحجم في قاعدة الحجم والقوة أقل من واحد عادة؟
 
-[[الحل](#sol-6-107)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+بعض التكاليف لا تتضاعف مع الحجم: التصميم، والتحكم، والطرق، وجزء من العمالة. ومساحة سطح الخزان تزيد أبطأ من حجمه. فالتكلفة تزيد بنسبة أقل من زيادة الطاقة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-108 data-id="c06-l-19" data-kind="problem" data-label="6.108"}
 **6.108** لماذا لا نستخدم علاقة تقدير التكلفة خارج مدى البيانات التي بنيت منها؟
 
-[[الحل](#sol-6-108)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+العلاقة الخطية وصفت البيانات في مداها فقط. خارج المدى قد تتغير طريقة التصنيع أو المواد، فلا يبقى الخط صحيحا، ولا يوجد ما يدل على حجم الخطأ.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-109 data-id="c06-l-20" data-kind="problem" data-label="6.109"}
 **6.109** عقد لتصنيع 50 وحدة. لماذا يخسر المقاول إذا سعر كل الوحدات بزمن الوحدة الخمسين؟
 
-[[الحل](#sol-6-109)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+منحنى التعلم يجعل الوحدات الأولى أبطأ بكثير من الأخيرة. متوسط الزمن لكل الوحدات أعلى من زمن الوحدة الخمسين، فالتسعير بها يغطي أقل من ساعات العمل الفعلية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ي: مسائل Excel وPython {.unnumbered}
@@ -1505,37 +3130,148 @@ $$
 ::: {.ee-item #prob-6-110 data-id="c06-i-01" data-kind="problem" data-label="6.110"}
 **6.110** ابن في Excel جدولا للإيراد والتكلفة الكلية والربح لكميات من 0 إلى 10,000 بخطوة 500، لتكاليف ثابتة 20,000 دينار، وسعر 15، وتكلفة متغيرة 9 دينار. ارسم الخطين، واحسب نقطة التعادل بصيغة.
 
-[[الحل](#sol-6-110)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الكميات في العمود A من A2، ثم:
+
+```excel
+=15*A2
+=20000 + 9*A2
+=B2 - C2
+```
+
+ونقطة التعادل في خلية مستقلة:
+
+```excel
+=20000 / (15 - 9)
+```
+
+النتيجة 3,333.33 وحدة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-111 data-id="c06-i-02" data-kind="problem" data-label="6.111"}
 **6.111** استخدم Goal Seek في Excel لإيجاد السعر الذي يجعل الربح 15,000 دينار، لمصنع تكاليفه الثابتة 40,000 دينار، والمتغيرة 12 دينار للوحدة، ويبيع 5,000 وحدة.
 
-[[الحل](#sol-6-111)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+ضع السعر في B1، واكتب الربح في B2:
+
+```excel
+=(B1 - 12)*5000 - 40000
+```
+
+Goal Seek: اجعل B2 تساوي 15000 بتغيير B1. السعر 23 دينارا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-112 data-id="c06-i-03" data-kind="problem" data-label="6.112"}
 **6.112** اكتب في Python دالة تحسب نقطة التعادل والربح، واطبع جدول حساسية لنقطة التعادل عند أسعار 12 و14 و16 و18 دينار، وتكاليف ثابتة 20,000 و30,000 دينار، وتكلفة متغيرة 8 دنانير.
 
-[[الحل](#sol-6-112)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```python
+def breakeven(F, p, v):
+    return F / (p - v)
+
+for F in [20000, 30000]:
+    row = [round(breakeven(F, p, 8)) for p in [12, 14, 16, 18]]
+    print(F, row)
+```
+
+| الثابتة | 12 | 14 | 16 | 18 |
+| --- | --- | --- | --- | --- |
+| 20,000 | 5,000 | 3,333 | 2,500 | 2,000 |
+| 30,000 | 7,500 | 5,000 | 3,750 | 3,000 |
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-113 data-id="c06-i-04" data-kind="problem" data-label="6.113"}
 **6.113** استخدم Python لتقدير الجزء الثابت والمتغير في فاتورة الماء من بيانات الأشهر الستة في الجزء د، بالانحدار الخطي.
 
-[[الحل](#sol-6-113)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```python
+import numpy as np
+tons = [40, 55, 35, 60, 50, 45]
+bill = [1380, 1650, 1300, 1740, 1580, 1470]
+v, F = np.polyfit(tons, bill, 1)
+print(round(v, 2), round(F, 2))
+```
+
+النتيجة 17.83 دينار للطن، و673.14 دينار ثابتة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-114 data-id="c06-i-05" data-kind="problem" data-label="6.114"}
 **6.114** اكتب في Python برنامجا يقارن التصنيع والشراء لكميات من 1,000 إلى 10,000 قطعة، لتكلفة تصنيع متغيرة 6 دنانير وثابتة تختفي 8,000 دينار، وسعر شراء 7.50 دينار. اطبع القرار لكل كمية.
 
-[[الحل](#sol-6-114)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```python
+for Q in range(1000, 10001, 1000):
+    make = 6 * Q + 8000
+    buy = 7.5 * Q
+    print(Q, make, buy, "make" if make <= buy else "buy")
+```
+
+نقطة التساوي 5,333 قطعة تقريبا. من 6,000 قطعة فصاعدا يصبح التصنيع أرخص.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-115 data-id="c06-i-06" data-kind="problem" data-label="6.115"}
 **6.115** للمكيفين في مثال تكلفة دورة الحياة، بأسعار 4,000 و6,500 دينار وكهرباء 1,800 و1,100 دينار سنويا وصيانة 150 دينار: احسب في Excel الفرق بين تكلفتي دورة الحياة بنسبتي 6% و12%.
 
-[[الحل](#sol-6-115)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```excel
+=(4000 + PV(6%, 10, -(1800 + 150))) - (6500 + PV(6%, 10, -(1100 + 150)))
+```
+
+الفرق، أي المكيف أ ناقص المكيف ب: 2,652.06 دينار بنسبة 6%، و1,455.16 دينار بنسبة 12%. النسبة العالية تقلل قيمة التوفير المستقبلي، فتضعف حجة المكيف الأغلى.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-116 data-id="c06-i-07" data-kind="problem" data-label="6.116"}
@@ -1547,13 +3283,59 @@ $$
 
 للكميات من 100 إلى 3,000. عند أي كمية يكون متوسط التكلفة أقل ما يمكن؟
 
-[[الحل](#sol-6-116)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+Q = np.arange(100, 3001, 50)
+C = 2000 + 3 * Q + 0.002 * Q ** 2
+AC = C / Q
+MC = 3 + 0.004 * Q
+plt.plot(Q, AC, label="AC")
+plt.plot(Q, MC, label="MC")
+plt.legend()
+plt.show()
+print(Q[np.argmin(AC)])
+```
+
+أقل متوسط عند 1,000 وحدة تقريبا، حيث يتقاطع المنحنيان: التكلفة الحدية تساوي متوسط التكلفة عند أقل قيمة له.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-117 data-id="c06-i-08" data-kind="problem" data-label="6.117"}
 **6.117** ابن في Excel جدولا يحسب الهامش لكل ساعة آلة لخمسة منتجات، ويرتبها تنازليا بالدالة SORTBY.
 
-[[الحل](#sol-6-117)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+في الأعمدة: اسم المنتج، والسعر، والتكلفة المتغيرة، وساعات الآلة للوحدة. في العمود E:
+
+```excel
+=(B2 - C2) / D2
+```
+
+ثم الترتيب:
+
+```excel
+=SORTBY(A2:E6, E2:E6, -1)
+```
+
+المنتج في الأعلى يأخذ ساعات الآلة أولا، حتى يغطي طلبه، ثم الذي يليه.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ك: اختيار من متعدد {.unnumbered}
@@ -1568,7 +3350,17 @@ $$
 ج) الفواكه المستخدمة\
 د) تأمين المبنى
 
-[[الحل](#sol-6-118)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ج). الفواكه تزيد مع كل لتر عصير. الباقي لا يتغير مع حجم الإنتاج.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-119 data-id="c06-j-02" data-kind="problem" data-label="6.119"}
@@ -1579,7 +3371,23 @@ $$
 ج) 4,000.00 وحدة\
 د) 1,600.60 وحدة
 
-[[الحل](#sol-6-119)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ج).
+
+$$
+Q^* = \frac{24\mathord{,}000}{15 - 9} = 4\mathord{,}000.00
+$$
+
+الخيار (أ) نسي التكلفة المتغيرة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-120 data-id="c06-j-03" data-kind="problem" data-label="6.120"}
@@ -1590,7 +3398,17 @@ $$
 ج) يرفع السعر إلى متوسط التكلفة\
 د) لا يمكن الحكم
 
-[[الحل](#sol-6-120)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ب). التكاليف الثابتة تدفع في كل الأحوال. ما دام السعر أعلى من التكلفة المتغيرة، فكل وحدة تضيف ربحا، بشرط ألا تؤثر الطلبية على الأسعار العادية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-121 data-id="c06-j-04" data-kind="problem" data-label="6.121"}
@@ -1601,7 +3419,17 @@ $$
 ج) لا تدخل في القرار\
 د) توزع على سنوات المشروع
 
-[[الحل](#sol-6-121)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ج). تكلفة الدراسة غارقة، دفعت سواء نفذ المشروع أم لا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-122 data-id="c06-j-05" data-kind="problem" data-label="6.122"}
@@ -1612,7 +3440,17 @@ $$
 ج) قيمته الدفترية\
 د) استهلاكه السنوي
 
-[[الحل](#sol-6-122)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ب). الإيجار الضائع تكلفة فرصة بديلة حقيقية، مع أنها لا تظهر في الدفاتر.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-123 data-id="c06-j-06" data-kind="problem" data-label="6.123"}
@@ -1623,7 +3461,21 @@ $$
 ج) 2,500.00\
 د) 5,000.00
 
-[[الحل](#sol-6-123)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (د).
+
+$$
+x = \frac{30\mathord{,}000 - 10\mathord{,}000}{8.00 - 4.00} = 5\mathord{,}000.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-124 data-id="c06-j-07" data-kind="problem" data-label="6.124"}
@@ -1634,7 +3486,17 @@ $$
 ج) لا يتغير\
 د) يزيد بمقدار الخسارة في التقرير
 
-[[الحل](#sol-6-124)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ب). التكاليف العامة تبقى بعد الإغلاق. الشركة تخسر مساهمة المنتج في تغطيتها، فينقص الربح.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-125 data-id="c06-j-08" data-kind="problem" data-label="6.125"}
@@ -1645,7 +3507,17 @@ $$
 ج) حسب هامش المساهمة لكل ساعة آلة\
 د) حسب الطلب
 
-[[الحل](#sol-6-125)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ج). عندما يكون المورد محدودا، نقيس ما يعطيه كل منتج لكل وحدة من المورد المحدود.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-126 data-id="c06-j-09" data-kind="problem" data-label="6.126"}
@@ -1656,7 +3528,23 @@ $$
 ج) 75.00%\
 د) 60.00%
 
-[[الحل](#sol-6-126)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ب).
+
+$$
+\frac{2\mathord{,}000 - 1\mathord{,}500.00}{2\mathord{,}000} = 25.00\%
+$$
+
+الخيار (أ) قسم على نقطة التعادل بدل المبيعات.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-127 data-id="c06-j-10" data-kind="problem" data-label="6.127"}
@@ -1667,7 +3555,17 @@ $$
 ج) لا تتغير\
 د) تتساوى التكلفتان
 
-[[الحل](#sol-6-127)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ب). النسبة الأعلى تقلل القيمة الحالية لتوفير الكهرباء في المستقبل، فتضعف ميزة المكيف ب.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ل: حالات مصغرة {.unnumbered}
@@ -1693,7 +3591,53 @@ $$
 
 (أ) صنف التكاليف واكتب معادلة التكلفة الكلية. (ب) ما نقطة التعادل الشهرية؟ وكم عبوة يوميا؟ (ج) ما الربح إذا باع 15,000 عبوة في الشهر؟ (د) سلسلة مطاعم تطلب 3,000 عبوة إضافية شهريا بسعر 0.95 دينار، والمصنع فيه طاقة فائضة. هل يقبل؟
 
-[[الحل](#sol-6-128)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+(أ) الثابتة: الإيجار والرواتب وقسط القرض والتأمين.
+
+$$
+FC = 3{,}500 + 1{,}800 + 2{,}400 + 500 = 8\mathord{,}200
+$$
+
+المتغيرة للعبوة:
+
+$$
+v = 0.45 + 0.08 + 0.12 = 0.65
+$$
+
+$$
+C = 8\mathord{,}200 + 0.65\,Q
+$$
+
+(ب) الهامش 0.55 دينار للعبوة:
+
+$$
+Q^* = \frac{8\mathord{,}200}{0.55} = 14\mathord{,}909
+$$
+
+أي حوالي 574 عبوة يوميا.
+
+(ج)
+
+$$
+0.55 \times 15{,}000 - 8\mathord{,}200 = 50.00
+$$
+
+(د) الطلبية تضيف التكلفة المتغيرة فقط:
+
+$$
+(0.95 - 0.65) \times 3{,}000 = 900.00
+$$
+
+يقبل، بشرط أن لا تعلم المحلات بالسعر فتطالب به.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-129 data-id="c06-k-02" data-kind="problem" data-label="6.129"}
@@ -1703,7 +3647,43 @@ $$
 
 (أ) المحاسب يقول: نوفر 2.80 دينار في كل قطعة إذا اشترينا. ما الخطأ؟ (ب) قارن التصنيع والشراء بشكل صحيح. (ج) إذا اشترى المصنع القطعة، يمكنه تأجير المساحة بمبلغ 800 دينار شهريا. هل يتغير القرار؟ (د) عند أي كمية سنوية يتساوى التصنيع والشراء، بدون التأجير؟
 
-[[الحل](#sol-6-129)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+(أ) المحاسب اعتبر أن كل التكاليف الثابتة تختفي. لكن 15,000 دينار منها تستمر في الحالتين، فلا تدخل في القرار.
+
+(ب)
+
+$$
+\mathrm{make} = (4.20 + 2.80 + 1.00) \times 6{,}000 + 9{,}000 = 57\mathord{,}000
+$$
+
+$$
+\mathrm{buy} = 9.20 \times 6{,}000 = 55\mathord{,}200
+$$
+
+التصنيع أغلى بمقدار 1,800 دينار سنويا.
+
+(ج) الإيجار الضائع يضاف إلى التصنيع:
+
+$$
+57\mathord{,}000 + 12 \times 800 = 66\mathord{,}600
+$$
+
+مقابل 55,200 للشراء. القرار: الشراء.
+
+(د)
+
+$$
+8.00\,Q + 9{,}000 = 9.20\,Q \quad\Rightarrow\quad Q = 7\mathord{,}500
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-6-130 data-id="c06-k-03" data-kind="problem" data-label="6.130"}
@@ -1720,7 +3700,33 @@ $$
 
 (أ) ما تكلفة الكهرباء السنوية لكل ضاغط؟ (ب) ما تكلفة دورة الحياة لكل منهما؟ (ج) ما التكلفة السنوية المكافئة؟ (د) ما تكلفة الضاغط لكل قطعة مدهونة؟ (هـ) قسم المشتريات يفضل أ لأن سعره أقل بكثير. ما ردك؟
 
-[[الحل](#sol-6-130)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+(أ) الكهرباء تساوي القدرة مضروبة في الساعات والسعر: 750 دينار للضاغط أ، و450 دينار للضاغط ب.
+
+(ب)
+
+$$
+LCC_a = 18{,}000 + (750 + 1{,}200)\,(P/A,\ 10\%,\ 8) = 28\mathord{,}403.11
+$$
+
+$$
+LCC_b = 32{,}000 + (450 + 600)\,(P/A,\ 10\%,\ 8) - 4{,}000\,(P/F,\ 10\%,\ 8) = 35\mathord{,}735.64
+$$
+
+(ج) التكلفة السنوية: 5,323.99 للضاغط أ، و6,698.43 للضاغط ب.
+
+(د) لكل قطعة: 0.1331 للضاغط أ، و0.1675 للضاغط ب.
+
+(هـ) الأرخص على مدى العمر: الضاغط أ. سعر الشراء جزء فقط من تكلفة الضاغط. القرار الصحيح بتكلفة دورة الحياة، وليس بالسعر وحده.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ## المراجع {.unnumbered #refs-ch06}

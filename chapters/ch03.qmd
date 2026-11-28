@@ -794,61 +794,161 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ::: {.ee-item #prob-3-1 data-id="c03-a-01" data-kind="problem" data-label="3.1"}
 **3.1** ما الفرق بين النسبة الاسمية والنسبة الفعلية؟ ومتى تتساويان؟
 
-[[الحل](#sol-3-1)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+النسبة الاسمية هي النسبة المعلنة في السنة بدون أثر تراكم الفائدة داخل السنة. النسبة الفعلية هي الزيادة الحقيقية في سنة. تتساويان عندما تحسب الفائدة مرة واحدة في السنة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-2 data-id="c03-a-02" data-kind="problem" data-label="3.2"}
 **3.2** قرض بأقساط شهرية ونسبة سنوية معلنة. ما النسبة وعدد الفترات اللذان تستخدمهما في المعامل A/P؟
 
-[[الحل](#sol-3-2)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+نسبة الشهر، وهي النسبة الاسمية مقسومة على 12، وعدد الأشهر. النسبة يجب أن تطابق فترة الدفعات دائما.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-3 data-id="c03-a-03" data-kind="problem" data-label="3.3"}
 **3.3** ماذا يعني الحد الأدنى للعائد؟ ولماذا لا تقبل شركة مشروعا عائده أقل منه؟
 
-[[الحل](#sol-3-3)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+هو أقل عائد تقبله الشركة على استثمار جديد، لأنها تستطيع تحقيقه في مكان آخر، أو لأنه تكلفة المال الذي تقترضه. المشروع الذي يعطي أقل منه يخسر مقارنة بالبديل المتاح.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-4 data-id="c03-a-04" data-kind="problem" data-label="3.4"}
 **3.4** مشروع قيمته الحالية صفر. هل هو مشروع خاسر؟
 
-[[الحل](#sol-3-4)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لا. القيمة الحالية صفر تعني أن المشروع يسترد تكلفته ويعطي الحد الأدنى للعائد بالضبط. الشركة لا تربح ولا تخسر مقارنة باستثمار المال بالحد الأدنى.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-5 data-id="c03-a-05" data-kind="problem" data-label="3.5"}
 **3.5** ما الفرق بين بدائل التكاليف وبدائل الإيرادات؟ وكيف تختار في كل حالة؟
 
-[[الحل](#sol-3-5)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+بدائل التكاليف تؤدي نفس الخدمة، فالإيراد واحد ولا يدخل الحساب. نختار الأقل قيمة حالية للتكاليف. بدائل الإيرادات لكل منها دخل مختلف. نختار الأكبر قيمة حالية، بشرط أن تكون موجبة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-6 data-id="c03-a-06" data-kind="problem" data-label="3.6"}
 **3.6** لماذا لا نقارن القيمة الحالية لآلة عمرها 3 سنوات مع آلة عمرها 5 سنوات مباشرة؟
 
-[[الحل](#sol-3-6)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لأن الثانية تقدم خدمة أطول، فتكاليفها تغطي مدة أطول. المقارنة العادلة تحتاج مدة خدمة واحدة: مضاعف مشترك، أو فترة دراسة، أو قيمة سنوية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-7 data-id="c03-a-07" data-kind="problem" data-label="3.7"}
 **3.7** ما الافتراض الذي تبنى عليه طريقة المضاعف المشترك؟ اذكر حالة لا يصح فيها.
 
-[[الحل](#sol-3-7)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+أن كل بديل يتكرر بنفس التكاليف والإيرادات حتى نهاية المدة. لا يصح عندما تتغير التقنية أو الأسعار كثيرا، أو عندما تحتاج الخدمة مدة محددة أقصر من المضاعف المشترك.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-8 data-id="c03-a-08" data-kind="problem" data-label="3.8"}
 **3.8** لماذا تعطي القيمة الحالية والقيمة السنوية نفس القرار دائما؟
 
-[[الحل](#sol-3-8)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+القيمة السنوية تساوي القيمة الحالية مضروبة في المعامل A/P، وهو رقم موجب. الضرب في رقم موجب لا يغير الإشارة ولا ترتيب البدائل التي لها نفس المدة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-9 data-id="c03-a-09" data-kind="problem" data-label="3.9"}
 **3.9** ما عيوب فترة الاسترداد معيارا وحيدا لقبول المشاريع؟
 
-[[الحل](#sol-3-9)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الفترة البسيطة تتجاهل قيمة المال مع الزمن. والفترتان تتجاهلان كل ما يحدث بعد الاسترداد، فمشروع يسترد بسرعة ثم يتوقف قد يفضل على مشروع أبطأ يعطي ربحا أكبر بكثير.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-10 data-id="c03-a-10" data-kind="problem" data-label="3.10"}
 **3.10** لماذا تستخدم التكلفة المرسملة لمشاريع مثل الطرق وشبكات المياه؟ وما معنى رقمها؟
 
-[[الحل](#sol-3-10)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لأن هذه المشاريع تخدم مدة طويلة جدا، فنعاملها كأن عمرها بلا نهاية. رقمها هو المبلغ الذي يكفي اليوم لبناء المشروع وتمويل تكاليفه المتكررة إلى الأبد من فائدته.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ب: الفائدة الاسمية والفعلية {.unnumbered}
@@ -858,139 +958,526 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ::: {.ee-item #prob-3-11 data-id="c03-b-01" data-kind="problem" data-label="3.11"}
 **3.11** بنك يعلن 12% سنويا تحسب شهريا. ما نسبة الشهر؟ وما النسبة الفعلية السنوية؟
 
-[[الحل](#sol-3-11)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_m = \frac{12\%}{12} = 1.00\%
+$$
+
+$$
+i_a = (1 + 0.01)^{12} - 1 = 12.68\%
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-12 data-id="c03-b-02" data-kind="problem" data-label="3.12"}
 **3.12** النسبة الفعلية السنوية 10%. ما نسبة الشهر التي تكافئها؟ وما النسبة الاسمية السنوية التي يعلنها البنك؟
 
-[[الحل](#sol-3-12)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_m = (1 + 0.1)^{1/12} - 1 = 0.80\%
+$$
+
+$$
+r = 12 \times 0.80\% = 9.57\%
+$$
+
+في Excel:
+
+```excel
+=NOMINAL(10%, 12)
+```
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-13 data-id="c03-b-03" data-kind="problem" data-label="3.13"}
 **3.13** قرض 25,000 دينار بفائدة 8% سنويا تحسب شهريا، يسدد بأقساط شهرية لمدة 5 سنوات. ما القسط الشهري؟
 
-[[الحل](#sol-3-13)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+A = 25\mathord{,}000\,(A/P,\ 0.67\%,\ 60) = 506.91
+$$
+
+```excel
+=PMT(8%/12, 60, -25000)
+```
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-14 data-id="c03-b-04" data-kind="problem" data-label="3.14"}
 **3.14** يودع شخص 300 دينار في نهاية كل شهر لمدة 10 سنوات بفائدة 6% سنويا تحسب شهريا. كم يصبح رصيده؟
 
-[[الحل](#sol-3-14)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+F = 300\,(F/A,\ 0.50\%,\ 120) = 49\mathord{,}163.80
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-15 data-id="c03-b-05" data-kind="problem" data-label="3.15"}
 **3.15** يستطيع موظف دفع 650 دينار شهريا قسطا لسيارة. ما أكبر قرض يأخذه بفائدة 9% سنويا تحسب شهريا لمدة 4 سنوات؟
 
-[[الحل](#sol-3-15)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+P = 650\,(P/A,\ 0.75\%,\ 48) = 26\mathord{,}120.11
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-16 data-id="c03-b-06" data-kind="problem" data-label="3.16"}
 **3.16** قرض بأحد عرضين: 10.00% سنويا تحسب شهريا، أو 10.40% سنويا تحسب مرة في السنة. أي العرضين أرخص للمقترض؟
 
-[[الحل](#sol-3-16)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_a = \left(1 + \frac{0.1}{12}\right)^{12} - 1 = 10.47\%
+$$
+
+النسبة الفعلية للعرض الثاني 10.40%. العرض الأرخص هو الثاني.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-17 data-id="c03-b-07" data-kind="problem" data-label="3.17"}
 **3.17** طالبة تريد جمع 15,000 دينار بعد 3 سنوات لدراسة الماجستير. البنك يعطي 8% نسبة فعلية سنوية. كم تودع في نهاية كل شهر؟
 
-[[الحل](#sol-3-17)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_m = (1 + 0.08)^{1/12} - 1 = 0.64\%
+$$
+
+$$
+A = 15\mathord{,}000\,(A/F,\ 0.64\%,\ 36) = 371.61
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-18 data-id="c03-b-08" data-kind="problem" data-label="3.18"}
 **3.18** أودع 10,000 دينار لمدة 3 سنوات بنسبة 9% سنويا. كم يصبح الرصيد إذا حسبت الفائدة شهريا؟ وكم إذا حسبت سنويا؟ وما الفرق؟
 
-[[الحل](#sol-3-18)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+F_m = 10\mathord{,}000\,(F/P,\ 0.75\%,\ 36) = 13\mathord{,}086.45
+$$
+
+$$
+F_a = 10\mathord{,}000\,(F/P,\ 9\%,\ 3) = 12\mathord{,}950.29
+$$
+
+الحساب الشهري يعطي 136.16 دينار زيادة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-19 data-id="c03-b-09" data-kind="problem" data-label="3.19"}
 **3.19** قرض سكني 120,000 دينار بفائدة 7.00% سنويا تحسب شهريا لمدة 20 سنة. ما القسط الشهري؟ وما مجموع الفوائد؟
 
-[[الحل](#sol-3-19)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+A = 120\mathord{,}000\,(A/P,\ 0.58\%,\ 240) = 930.36
+$$
+
+مجموع الفوائد 103,286.09 دينار.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-20 data-id="c03-b-10" data-kind="problem" data-label="3.20"}
 **3.20** للقرض السكني 120,000 دينار بفائدة 7.00% سنويا تحسب شهريا لمدة 20 سنة: كم يبقى على المقترض بعد 5 سنوات من السداد؟
 
-[[الحل](#sol-3-20)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+القسط الشهري:
+
+$$
+A = 120\mathord{,}000\,(A/P,\ 0.58\%,\ 240) = 930.36
+$$
+
+الرصيد هو القيمة الحالية للأقساط الباقية، وعددها 180 قسطا:
+
+$$
+B = 930.36\,(P/A,\ 0.58\%,\ 180) = 103\mathord{,}507.95
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-21 data-id="c03-b-11" data-kind="problem" data-label="3.21"}
 **3.21** محل أجهزة يبيع جهازا بسعر 8,000 دينار نقدا، أو بأقساط 260 دينار شهريا لمدة 3 سنوات. ما النسبة الفعلية السنوية التي يدفعها المشتري بالتقسيط؟
 
-[[الحل](#sol-3-21)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+نبحث عن نسبة الشهر التي تجعل القيمة الحالية للأقساط تساوي السعر النقدي:
+
+$$
+260\,(P/A,\ i_m,\ 36) = 8\mathord{,}000
+$$
+
+```excel
+=RATE(36, 260, -8000)
+```
+
+نسبة الشهر 0.87%، والنسبة الاسمية 10.49%، والنسبة الفعلية:
+
+$$
+i_a = (1 + 0.0087)^{12} - 1 = 11.01\%
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-22 data-id="c03-b-12" data-kind="problem" data-label="3.22"}
 **3.22** صندوق ادخار يعطي 6% نسبة فعلية سنوية. يودع موظف 400 دينار شهريا لمدة 15 سنة. كم يصبح رصيده؟ وكم يكون الخطأ لو قسم النسبة على 12؟
 
-[[الحل](#sol-3-22)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_m = (1 + 0.06)^{1/12} - 1 = 0.49\%
+$$
+
+$$
+F = 400\,(F/A,\ 0.49\%,\ 180) = 114\mathord{,}764.76
+$$
+
+قسمة النسبة على 12 تعطي 116,327.48 دينار، أي زيادة غير حقيقية قدرها 1,562.72 دينار.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-23 data-id="c03-b-13" data-kind="problem" data-label="3.23"}
 **3.23** قرض 30,000 دينار بنسبة 10% لمدة 4 سنوات. قارن بين السداد بأقساط شهرية بفائدة تحسب شهريا، والسداد بأقساط سنوية بفائدة تحسب سنويا. ما مجموع ما يدفع في كل حالة؟ ولماذا يختلف؟
 
-[[الحل](#sol-3-23)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+A_m = 30\mathord{,}000\,(A/P,\ 0.83\%,\ 48) = 760.88
+$$
+
+$$
+A_y = 30\mathord{,}000\,(A/P,\ 10\%,\ 4) = 9\mathord{,}464.12
+$$
+
+مجموع الأقساط الشهرية 36,522.12 دينار، ومجموع الأقساط السنوية 37,856.50 دينار. الأقساط الشهرية تسدد الأصل أبكر، فيبقى الرصيد أقل خلال السنة وتقل الفوائد، مع أن النسبة الفعلية أعلى.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-24 data-id="c03-b-14" data-kind="problem" data-label="3.24"}
 **3.24** قرض 50,000 دينار بفائدة 8% سنويا تحسب شهريا. يستطيع المقترض دفع 800 دينار شهريا. كم شهرا يحتاج للسداد؟
 
-[[الحل](#sol-3-24)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+800\,(P/A,\ 0.67\%,\ m) = 50\mathord{,}000
+$$
+
+```excel
+=NPER(8%/12, 800, -50000)
+```
+
+$$
+m = \frac{-\ln\left(1 - \frac{50\mathord{,}000 \times 0.0067}{800}\right)}{\ln(1 + 0.0067)} = 81.12
+$$
+
+يحتاج 82 شهرا، والقسط الأخير أصغر من القسط العادي.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-25 data-id="c03-b-15" data-kind="problem" data-label="3.25"}
 **3.25** احسب النسبة الفعلية السنوية لنسبة اسمية 12% إذا حسبت الفائدة كل نصف سنة، وكل ربع سنة، وكل شهر، وكل يوم. ماذا تلاحظ؟
 
-[[الحل](#sol-3-25)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| عدد مرات الحساب في السنة | النسبة الفعلية |
+| --- | --- |
+| 2 | 12.36% |
+| 4 | 12.55% |
+| 12 | 12.68% |
+| 365 | 12.75% |
+
+النسبة الفعلية تزيد مع عدد مرات الحساب، لكن الزيادة تصغر بسرعة. الفرق بين الحساب الشهري واليومي صغير جدا في الواقع العملي.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-26 data-id="c03-b-16" data-kind="problem" data-label="3.26"}
 **3.26** نسبة اسمية 10% تحسب كل ثلاثة أشهر. ما نسبة الربع؟ وما النسبة الفعلية السنوية؟
 
-[[الحل](#sol-3-26)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_q = \frac{10\%}{4} = 2.50\%
+$$
+
+$$
+i_a = (1 + 0.0250)^4 - 1 = 10.38\%
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-27 data-id="c03-b-17" data-kind="problem" data-label="3.27"}
 **3.27** إيداع 1,500 دينار في نهاية كل ثلاثة أشهر، بنسبة 8% سنويا تحسب شهريا. كم يصبح الرصيد بعد 4 سنوات؟
 
-[[الحل](#sol-3-27)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+النسبة الفعلية للربع:
+
+$$
+i_q = \left(1 + \frac{0.08}{12}\right)^3 - 1 = 2.01\%
+$$
+
+$$
+F = 1\mathord{,}500\,(F/A,\ 2.01\%,\ 16) = 27\mathord{,}987.96
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-28 data-id="c03-b-18" data-kind="problem" data-label="3.28"}
 **3.28** قرض 20,000 دينار يسدد كل ستة أشهر لمدة 5 سنوات، بنسبة 9% سنويا تحسب شهريا. ما القسط؟
 
-[[الحل](#sol-3-28)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_h = \left(1 + \frac{0.09}{12}\right)^6 - 1 = 4.59\%
+$$
+
+$$
+A = 20\mathord{,}000\,(A/P,\ 4.59\%,\ 10) = 2\mathord{,}538.18
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-29 data-id="c03-b-19" data-kind="problem" data-label="3.29"}
 **3.29** النسبة الفعلية السنوية 10%. ما النسبة الفعلية لثلاثة أشهر؟ ولشهر؟
 
-[[الحل](#sol-3-29)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_q = (1 + 0.1)^{1/4} - 1 = 2.41\%
+$$
+
+$$
+i_m = (1 + 0.1)^{1/12} - 1 = 0.80\%
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-30 data-id="c03-b-20" data-kind="problem" data-label="3.30"}
 **3.30** ما النسبة الفعلية لنسبة اسمية 8% تحسب بشكل مستمر؟ وكم تزيد عن الحساب الشهري؟
 
-[[الحل](#sol-3-30)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_a = e^{0.08} - 1 = 8.33\%
+$$
+
+الحساب الشهري يعطي 8.30%. الفرق 0.03% نقطة مئوية فقط.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-31 data-id="c03-b-21" data-kind="problem" data-label="3.31"}
 **3.31** بنك يريد أن يعطي المودعين نسبة فعلية سنوية 12% بفائدة تحسب شهريا. ما النسبة الاسمية التي يعلنها؟
 
-[[الحل](#sol-3-31)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+r = 12\left[(1 + 0.12)^{1/12} - 1\right] = 11.39\%
+$$
+
+```excel
+=NOMINAL(12%, 12)
+```
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-32 data-id="c03-b-22" data-kind="problem" data-label="3.32"}
 **3.32** ثلاثة بنوك تعرض قرضا: الأول 9.60% تحسب شهريا، والثاني 9.80% تحسب كل ثلاثة أشهر، والثالث 10.00% تحسب سنويا. أيها أرخص؟
 
-[[الحل](#sol-3-32)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| البنك | النسبة الفعلية |
+| --- | --- |
+| الأول | 10.03% |
+| الثاني | 10.17% |
+| الثالث | 10.00% |
+
+الأرخص البنك الثالث.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-33 data-id="c03-b-23" data-kind="problem" data-label="3.33"}
 **3.33** ما القيمة الحالية لدفعة 6,000 دينار في نهاية كل سنة لمدة 8 سنوات، بنسبة 10% سنويا تحسب كل ثلاثة أشهر؟
 
-[[الحل](#sol-3-33)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_a = \left(1 + \frac{0.1}{4}\right)^4 - 1 = 10.38\%
+$$
+
+$$
+P = 6\mathord{,}000\,(P/A,\ 10.38\%,\ 8) = 31\mathord{,}570.04
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ج: القيمة الحالية لمشروع واحد {.unnumbered}
@@ -998,7 +1485,21 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ::: {.ee-item #prob-3-34 data-id="c03-c-01" data-kind="problem" data-label="3.34"}
 **3.34** مشروع يكلف 50,000 دينار، ويعطي 14,000 دينار سنويا لمدة 5 سنوات بدون قيمة بيع. احسب القيمة الحالية بنسبة 10%. هل يقبل؟
 
-[[الحل](#sol-3-34)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW = -50\mathord{,}000 + 14\mathord{,}000\,(P/A,\ 10\%,\ 5) = 3\mathord{,}071.01
+$$
+
+المشروع مقبول.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-35 data-id="c03-c-02" data-kind="problem" data-label="3.35"}
@@ -1007,73 +1508,258 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ![مخطط التدفق النقدي](../_generated/fig/ch03-p035){width=70%}
 
 
-[[الحل](#sol-3-35)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW = -75\mathord{,}000 + 16\mathord{,}000\,(P/A,\ 12\%,\ 7) + 10\mathord{,}000\,(P/F,\ 12\%,\ 7) = 2\mathord{,}543.60
+$$
+
+الشراء مقبول.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-36 data-id="c03-c-03" data-kind="problem" data-label="3.36"}
 **3.36** مصنع صغير للتعبئة يكلف 200,000 دينار. إيراده السنوي 70,000 دينار، وتكاليف تشغيله 25,000 دينار سنويا. عمره 10 سنوات، وقيمة بيعه 30,000 دينار. احسب القيمة الحالية بنسبة 15%.
 
-[[الحل](#sol-3-36)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+صافي التدفق السنوي يساوي الإيراد ناقص التشغيل، أي 45,000 دينار:
+
+$$
+PW = -200\mathord{,}000 + 45\mathord{,}000\,(P/A,\ 15\%,\ 10) + 30\mathord{,}000\,(P/F,\ 15\%,\ 10) = 33\mathord{,}260.13
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-37 data-id="c03-c-04" data-kind="problem" data-label="3.37"}
 **3.37** متجر إلكتروني جديد يكلف 40,000 دينار. صافي دخله 8,000 دينار في السنة الأولى، ويزيد 1,500 دينار كل سنة لمدة 6 سنوات. هل المشروع مقبول بنسبة 10%؟
 
-[[الحل](#sol-3-37)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW = -40\mathord{,}000 + 8\mathord{,}000\,(P/A,\ 10\%,\ 6) + 1\mathord{,}500\,(P/G,\ 10\%,\ 6) = 9\mathord{,}368.34
+$$
+
+المشروع مقبول.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-38 data-id="c03-c-05" data-kind="problem" data-label="3.38"}
 **3.38** نظام طاقة شمسية يكلف 100,000 دينار، ويوفر 20,000 دينار في السنة الأولى. التوفير يزيد 5% سنويا مع ارتفاع سعر الكهرباء، لمدة 8 سنوات. احسب القيمة الحالية بنسبة 12%.
 
-[[الحل](#sol-3-38)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+P_S = 20\mathord{,}000 \times \frac{1 - \left(\frac{1.05}{1.12}\right)^{8}}{0.12 - 0.05} = 115\mathord{,}223.01
+$$
+
+$$
+PW = -100\mathord{,}000 + 115\mathord{,}223.01 = 15\mathord{,}223.01
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-39 data-id="c03-c-06" data-kind="problem" data-label="3.39"}
 **3.39** مشروع يكلف 60,000 دينار ويعطي 15,000 دينار سنويا لمدة 6 سنوات. ما أقل قيمة بيع في نهاية المدة تجعل المشروع مقبولا بنسبة 10%؟
 
-[[الحل](#sol-3-39)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+نضع القيمة الحالية صفرا ونحل لقيمة البيع:
+
+$$
+-60\mathord{,}000 + 15\mathord{,}000\,(P/A,\ 10\%,\ 6) + S\,(P/F,\ 10\%,\ 6) = 0
+$$
+
+$$
+S = -9\mathord{,}440.49
+$$
+
+القيمة سالبة، فالمشروع مقبول حتى بدون قيمة بيع.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-40 data-id="c03-c-07" data-kind="problem" data-label="3.40"}
 **3.40** آلة توفر 12,000 دينار سنويا لمدة 6 سنوات، وتباع بعدها بقيمة 8,000 دينار. ما أعلى سعر تدفعه شركة حدها الأدنى للعائد 10%؟
 
-[[الحل](#sol-3-40)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+أعلى سعر يجعل القيمة الحالية صفرا:
+
+$$
+C_{max} = 12\mathord{,}000\,(P/A,\ 10\%,\ 6) + 8\mathord{,}000\,(P/F,\ 10\%,\ 6) = 56\mathord{,}778.92
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-41 data-id="c03-c-08" data-kind="problem" data-label="3.41"}
 **3.41** مشروع يكلف 90,000 دينار ويعطي 22,000 دينار سنويا لمدة 8 سنوات. احسب القيمة الحالية عند النسب 6% و10% و14% و18%. ماذا يحدث للقيمة الحالية كلما زادت النسبة؟
 
-[[الحل](#sol-3-41)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| النسبة | القيمة الحالية |
+| --- | --- |
+| 6% | 46,615.46 |
+| 10% | 27,368.38 |
+| 14% | 12,055.01 |
+| 18% | -293.55 |
+
+القيمة الحالية تقل كلما زادت النسبة، لأن الدخل يأتي في المستقبل ويخصم أكثر. النسبة التي تجعلها صفرا هي معدل العائد الداخلي، وهو موضوع الفصل التالي.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-42 data-id="c03-c-09" data-kind="problem" data-label="3.42"}
 **3.42** معدات تكلف 35,000 دينار، وتعطي 9,000 دينار سنويا، وصيانتها 1,500 دينار سنويا، لمدة 6 سنوات. تحتاج تجديدا في السنة 3 بتكلفة 6,000 دينار. احسب القيمة الحالية بنسبة 9%.
 
-[[الحل](#sol-3-42)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW = -35\mathord{,}000 + 7\mathord{,}500\,(P/A,\ 9\%,\ 6) - 6\mathord{,}000\,(P/F,\ 9\%,\ 3) = -5\mathord{,}988.71
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-43 data-id="c03-c-10" data-kind="problem" data-label="3.43"}
 **3.43** مشروع يكلف 30,000 دينار اليوم، لكن الدخل لا يبدأ إلا بعد فترة إنشاء مدتها سنتين. بعدها يعطي 8,000 دينار سنويا لمدة 6 سنوات. احسب القيمة الحالية بنسبة 12%.
 
-[[الحل](#sol-3-43)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الدفعة الأولى في السنة 3. المعامل P/A يضع قيمة السلسلة في السنة 2، ثم ننقلها إلى السنة 0:
+
+$$
+PW = -30\mathord{,}000 + 8\mathord{,}000\,(P/A,\ 12\%,\ 6)\,(P/F,\ 12\%,\ 2) = -3\mathord{,}779.29
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-44 data-id="c03-c-11" data-kind="problem" data-label="3.44"}
 **3.44** احسب القيمة المستقبلية في السنة 7 لمشروع يكلف 45,000 دينار ويعطي 11,000 دينار سنويا لمدة 7 سنوات بنسبة 10%. هل تعطي نفس قرار القيمة الحالية؟
 
-[[الحل](#sol-3-44)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+FW = -45\mathord{,}000\,(F/P,\ 10\%,\ 7) + 11\mathord{,}000\,(F/A,\ 10\%,\ 7) = 16\mathord{,}666.61
+$$
+
+القيمة الحالية 8,552.61 دينار. القيمة المستقبلية تساوي القيمة الحالية مضروبة في المعامل F/P، فلهما نفس الإشارة ونفس القرار دائما.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-45 data-id="c03-c-12" data-kind="problem" data-label="3.45"}
 **3.45** مطعم يشتري آلة قهوة بسعر 25,000 دينار، فيزيد ربحه 600 دينار شهريا لمدة 5 سنوات. الحد الأدنى للعائد 10% نسبة فعلية سنوية. هل الشراء مقبول؟
 
-[[الحل](#sol-3-45)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+i_m = (1 + 0.1)^{1/12} - 1 = 0.80\%
+$$
+
+$$
+PW = -25\mathord{,}000 + 600\,(P/A,\ 0.80\%,\ 60) = 3\mathord{,}523.10
+$$
+
+الشراء مقبول.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-46 data-id="c03-c-13" data-kind="problem" data-label="3.46"}
 **3.46** شركتان تدرسان نفس المشروع: يكلف 150,000 دينار ويعطي 30,000 دينار سنويا لمدة 10 سنوات. الحد الأدنى للعائد في الشركة الأولى 8%، وفي الثانية 14%. هل تتخذان نفس القرار؟ لماذا؟
 
-[[الحل](#sol-3-46)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW_1 = -150\mathord{,}000 + 30\mathord{,}000\,(P/A,\ 8\%,\ 10) = 51\mathord{,}302.44
+$$
+
+$$
+PW_2 = -150\mathord{,}000 + 30\mathord{,}000\,(P/A,\ 14\%,\ 10) = 6\mathord{,}483.47
+$$
+
+الشركة الأولى تقبل، والثانية تقبل. نفس المشروع قد يقبل في شركة ويرفض في أخرى، لأن الحد الأدنى للعائد يعكس فرص كل شركة وتكلفة تمويلها.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء د: مقارنة بدائل بأعمار متساوية {.unnumbered}
@@ -1083,55 +1769,235 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ::: {.ee-item #prob-3-47 data-id="c03-d-01" data-kind="problem" data-label="3.47"}
 **3.47** آلتان لنفس العمل، عمر كل منهما 5 سنوات بدون قيمة بيع. الآلة أ تكلف 25,000 دينار وتشغيلها 6,000 دينار سنويا. الآلة ب تكلف 32,000 دينار وتشغيلها 4,500 دينار سنويا. أيهما تختار بنسبة 10%؟
 
-[[الحل](#sol-3-47)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW_a = 25\mathord{,}000 + 6\mathord{,}000\,(P/A,\ 10\%,\ 5) = 47\mathord{,}744.72
+$$
+
+$$
+PW_b = 32\mathord{,}000 + 4\mathord{,}500\,(P/A,\ 10\%,\ 5) = 49\mathord{,}058.54
+$$
+
+الأقل تكلفة الآلة أ.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-48 data-id="c03-d-02" data-kind="problem" data-label="3.48"}
 **3.48** نظاما تكييف لمبنى، عمر كل منهما 8 سنوات. النظام أ يكلف 40,000 دينار، وكهرباؤه 9,000 دينار سنويا، وقيمة بيعه 5,000 دينار. النظام ب يكلف 52,000 دينار، وكهرباؤه 7,000 دينار سنويا، وقيمة بيعه 9,000 دينار. أيهما أفضل بنسبة 8%؟
 
-[[الحل](#sol-3-48)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW_a = 40\mathord{,}000 + 9\mathord{,}000\,(P/A,\ 8\%,\ 8) - 5\mathord{,}000\,(P/F,\ 8\%,\ 8) = 89\mathord{,}018.41
+$$
+
+$$
+PW_b = 52\mathord{,}000 + 7\mathord{,}000\,(P/A,\ 8\%,\ 8) - 9\mathord{,}000\,(P/F,\ 8\%,\ 8) = 87\mathord{,}364.05
+$$
+
+الأفضل النظام ب.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-49 data-id="c03-d-03" data-kind="problem" data-label="3.49"}
 **3.49** مشروعان متنافيان، عمر كل منهما 6 سنوات. الأول يكلف 60,000 دينار ويعطي 17,000 دينار سنويا. الثاني يكلف 90,000 دينار ويعطي 24,000 دينار سنويا. ماذا تختار بنسبة 12%؟
 
-[[الحل](#sol-3-49)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW_1 = -60\mathord{,}000 + 17\mathord{,}000\,(P/A,\ 12\%,\ 6) = 9\mathord{,}893.92
+$$
+
+$$
+PW_2 = -90\mathord{,}000 + 24\mathord{,}000\,(P/A,\ 12\%,\ 6) = 8\mathord{,}673.78
+$$
+
+القرار: المشروع الأول.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-50 data-id="c03-d-04" data-kind="problem" data-label="3.50"}
 **3.50** للمشروعين في المسألة السابقة، احسب القيمة الحالية للفرق بينهما: الاستثمار الإضافي في المشروع الثاني مقابل الدخل الإضافي. ما علاقة النتيجة بالفرق بين القيمتين الحاليتين؟
 
-[[الحل](#sol-3-50)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الاستثمار الإضافي 30,000 دينار، والدخل الإضافي 7,000 دينار سنويا:
+
+$$
+PW_{2-1} = -30\mathord{,}000 + 7\mathord{,}000\,(P/A,\ 12\%,\ 6) = -1\mathord{,}220.15
+$$
+
+هذا يساوي الفرق بين القيمتين الحاليتين:
+
+$$
+8\mathord{,}673.78 - 9\mathord{,}893.92 = -1\mathord{,}220.15
+$$
+
+إذا كانت موجبة فالاستثمار الإضافي يستحق. هذه فكرة التحليل التزايدي في الفصل التالي.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-51 data-id="c03-d-05" data-kind="problem" data-label="3.51"}
 **3.51** شركة تحتاج سيارة لمدة 8 سنوات. شراؤها يكلف 12,000 دينار، وصيانتها 900 دينار سنويا، ولا قيمة لها في النهاية. ما أعلى إيجار سنوي يدفع في بداية كل سنة، ويشمل الصيانة، يجعل الإيجار أفضل من الشراء بنسبة 10%؟
 
-[[الحل](#sol-3-51)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+القيمة الحالية لتكلفة الشراء:
+
+$$
+PW_{buy} = 12\mathord{,}000 + 900\,(P/A,\ 10\%,\ 8) = 16\mathord{,}801.43
+$$
+
+الإيجار في بداية كل سنة، فهو سلسلة من السنة 0 إلى السنة 7. القيمة الحالية لإيجار سنوي X:
+
+$$
+PW_{lease} = X\,(P/A,\ 10\%,\ 8)\,(1 + 0.1)
+$$
+
+نساوي القيمتين ونحل:
+
+$$
+X = \frac{16\mathord{,}801.43\,(A/P,\ 10\%,\ 8)}{1.1} = 2\mathord{,}863.03
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-52 data-id="c03-d-06" data-kind="problem" data-label="3.52"}
 **3.52** مصنع يحتاج محركا بقدرة 30 كيلوواط يعمل 4,000 ساعة سنويا لمدة 10 سنوات. سعر الكيلوواط ساعة 0.15 دينار. المحرك أ يكلف 8,000 دينار وكفاءته 85%. المحرك ب يكلف 11,000 دينار وكفاءته 93%. أيهما تختار بنسبة 10%؟
 
-[[الحل](#sol-3-52)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+تكلفة الكهرباء السنوية تساوي القدرة مضروبة في الساعات والسعر، مقسومة على الكفاءة:
+
+$$
+O_a = \frac{30 \times 4\mathord{,}000 \times 0.15}{0.85} = 21\mathord{,}176.47, \qquad O_b = \frac{30 \times 4\mathord{,}000 \times 0.15}{0.93} = 19\mathord{,}354.84
+$$
+
+$$
+PW_a = 8\mathord{,}000 + 21\mathord{,}176.47\,(P/A,\ 10\%,\ 10) = 138\mathord{,}120.24
+$$
+
+$$
+PW_b = 11\mathord{,}000 + 19\mathord{,}354.84\,(P/A,\ 10\%,\ 10) = 129\mathord{,}927.11
+$$
+
+الأقل تكلفة: المحرك ب. فرق صغير في الكفاءة يصنع فرقا كبيرا في تكلفة الكهرباء على 10 سنوات.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-53 data-id="c03-d-07" data-kind="problem" data-label="3.53"}
 **3.53** الآلة أ تكلف 30,000 دينار وتشغيلها 7,000 دينار سنويا. الآلة ب تكلف 42,000 دينار. عمر كل منهما 6 سنوات. ما أعلى تكلفة تشغيل سنوية للآلة ب تجعلها مساوية للآلة أ بنسبة 10%؟
 
-[[الحل](#sol-3-53)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+نساوي القيمتين الحاليتين:
+
+$$
+30\mathord{,}000 + 7\mathord{,}000\,(P/A,\ 10\%,\ 6) = 42\mathord{,}000 + O_b\,(P/A,\ 10\%,\ 6)
+$$
+
+$$
+O_b = 7\mathord{,}000 - 12\mathord{,}000\,(A/P,\ 10\%,\ 6) = 4\mathord{,}244.71
+$$
+
+إذا كان تشغيل الآلة ب أقل من هذا المبلغ فهي الأفضل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-54 data-id="c03-d-08" data-kind="problem" data-label="3.54"}
 **3.54** الخيار أ يكلف 70,000 دينار، ويعطي 30,000 دينار في السنة الأولى، ثم يقل 3,000 دينار كل سنة. الخيار ب يكلف 70,000 دينار، ويعطي 24,000 دينار ثابتة كل سنة. المدة 5 سنوات. أيهما تختار بنسبة 10%؟
 
-[[الحل](#sol-3-54)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW_a = -70\mathord{,}000 + 30\mathord{,}000\,(P/A,\ 10\%,\ 5) - 3\mathord{,}000\,(P/G,\ 10\%,\ 5) = 23\mathord{,}138.20
+$$
+
+$$
+PW_b = -70\mathord{,}000 + 24\mathord{,}000\,(P/A,\ 10\%,\ 5) = 20\mathord{,}978.88
+$$
+
+القرار: الخيار أ.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-55 data-id="c03-d-09" data-kind="problem" data-label="3.55"}
 **3.55** استثمار في عزل مبنى يكلف 20,000 دينار ويوفر 4,500 دينار سنويا لمدة 6 سنوات. هل يتغير القرار إذا كان الحد الأدنى للعائد 5% أو 10% أو 15%؟
 
-[[الحل](#sol-3-55)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| النسبة | القيمة الحالية |
+| --- | --- |
+| 5% | 2,840.61 |
+| 10% | -401.33 |
+| 15% | -2,969.83 |
+
+القرار يتغير عندما تتغير إشارة القيمة الحالية. لذلك يجب تحديد الحد الأدنى للعائد بعناية قبل المقارنة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-56 data-id="c03-d-10" data-kind="problem" data-label="3.56"}
@@ -1144,25 +2010,94 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 | 3 | 30,000 | 8,000 |
 | 4 | 100,000 | 25,000 |
 
-[[الحل](#sol-3-56)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+(P/A,\ 10\%,\ 6) = 4.3553
+$$
+
+| المشروع | القيمة الحالية |
+| --- | --- |
+| 1 | 10,973.65 |
+| 2 | 11,460.47 |
+| 3 | 4,842.09 |
+| 4 | 8,881.52 |
+
+الخيار الأفضل: المشروع 2.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-57 data-id="c03-d-11" data-kind="problem" data-label="3.57"}
 **3.57** في المسألة السابقة، إذا كانت المشاريع مستقلة وليست متنافية، والميزانية 80,000 دينار، فأي مجموعة تنفذ الشركة؟ قارن مجموعة المشروعين 1 و3 مع المشروع 2 وحده.
 
-[[الحل](#sol-3-57)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المشاريع المستقلة يمكن تنفيذ أكثر من واحد منها. المجموعتان تكلفان 80,000 دينار. القيمة الحالية لمجموعة تساوي مجموع قيم مشاريعها:
+
+$$
+PW_{1+3} = 10\mathord{,}973.65 + 4\mathord{,}842.09 = 15\mathord{,}815.74
+$$
+
+القيمة الحالية للمشروع 2 وحده 11,460.47 دينار. تختار الشركة المجموعة صاحبة القيمة الأكبر، بشرط أن تكون موجبة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-58 data-id="c03-d-12" data-kind="problem" data-label="3.58"}
 **3.58** مقاول يختار بين حفارة جديدة بسعر 45,000 دينار، وصيانتها 3,000 دينار سنويا، وتباع بعد 5 سنوات بقيمة 15,000 دينار، وحفارة مستعملة بسعر 20,000 دينار، وصيانتها 7,000 دينار سنويا، وتباع بعد 5 سنوات بقيمة 4,000 دينار. أيهما أفضل بنسبة 10%؟
 
-[[الحل](#sol-3-58)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW_{new} = 45\mathord{,}000 + 3\mathord{,}000\,(P/A,\ 10\%,\ 5) - 15\mathord{,}000\,(P/F,\ 10\%,\ 5) = 47\mathord{,}058.54
+$$
+
+$$
+PW_{used} = 20\mathord{,}000 + 7\mathord{,}000\,(P/A,\ 10\%,\ 5) - 4\mathord{,}000\,(P/F,\ 10\%,\ 5) = 44\mathord{,}051.82
+$$
+
+الأفضل الحفارة المستعملة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-59 data-id="c03-d-13" data-kind="problem" data-label="3.59"}
 **3.59** شركة تشتري معدات بسعر 100,000 دينار. البائع يعرض الدفع نقدا، أو بأقساط سنوية 15,582.01 دينار لمدة 10 سنوات. الحد الأدنى للعائد في الشركة 9%. أيهما أفضل؟
 
-[[الحل](#sol-3-59)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW_{inst} = 15\mathord{,}582.01\,(P/A,\ 9\%,\ 10) = 100\mathord{,}000.00
+$$
+
+القيمة الحالية للأقساط تساوي السعر النقدي، لأن البائع يحسب الأقساط بنفس نسبة الشركة. الخياران متكافئان. لو كان الحد الأدنى للعائد أعلى من نسبة البائع، لكانت الأقساط أفضل، لأن الشركة تستثمر المال المؤجل بعائد أعلى.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء هـ: بدائل بأعمار مختلفة {.unnumbered}
@@ -1172,73 +2107,323 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ::: {.ee-item #prob-3-60 data-id="c03-e-01" data-kind="problem" data-label="3.60"}
 **3.60** الآلة أ تكلف 10,000 دينار، وتشغيلها 2,500 دينار سنويا، وعمرها سنتان. الآلة ب تكلف 16,000 دينار، وتشغيلها 2,000 دينار سنويا، وعمرها 3 سنوات. لا قيمة بيع لأي منهما. قارن بالقيمة الحالية على المضاعف المشترك بنسبة 10%.
 
-[[الحل](#sol-3-60)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المضاعف المشترك 6 سنوات. الآلة أ تشترى في السنوات 0 و2 و4، والآلة ب في السنتين 0 و3:
+
+$$
+PW_a = 10\mathord{,}000\left[1 + (P/F,\ 10\%,\ 2) + (P/F,\ 10\%,\ 4)\right] + 2\mathord{,}500\,(P/A,\ 10\%,\ 6) = 35\mathord{,}982.75
+$$
+
+$$
+PW_b = 16\mathord{,}000\left[1 + (P/F,\ 10\%,\ 3)\right] + 2\mathord{,}000\,(P/A,\ 10\%,\ 6) = 36\mathord{,}731.56
+$$
+
+الأقل تكلفة الآلة أ.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-61 data-id="c03-e-02" data-kind="problem" data-label="3.61"}
 **3.61** حل المسألة السابقة بالقيمة السنوية، وتأكد أن القيمة السنوية مضروبة في المعامل P/A لست سنوات تعطي القيمة الحالية على المضاعف المشترك.
 
-[[الحل](#sol-3-61)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+AW_a = 10\mathord{,}000\,(A/P,\ 10\%,\ 2) + 2\mathord{,}500 = 8\mathord{,}261.90
+$$
+
+$$
+AW_b = 16\mathord{,}000\,(A/P,\ 10\%,\ 3) + 2\mathord{,}000 = 8\mathord{,}433.84
+$$
+
+التحويل إلى القيمة الحالية على 6 سنوات:
+
+$$
+8\mathord{,}261.90\,(P/A,\ 10\%,\ 6) = 35\mathord{,}982.75, \qquad 8\mathord{,}433.84\,(P/A,\ 10\%,\ 6) = 36\mathord{,}731.56
+$$
+
+نفس نتائج المسألة السابقة، بحساب أقصر.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-62 data-id="c03-e-03" data-kind="problem" data-label="3.62"}
 **3.62** البديل أ يكلف 24,000 دينار، وتشغيله 5,000 دينار سنويا، وعمره 4 سنوات، وقيمة بيعه 3,000 دينار. البديل ب يكلف 38,000 دينار، وتشغيله 3,500 دينار سنويا، وعمره 6 سنوات، وقيمة بيعه 6,000 دينار. ما المضاعف المشترك؟ قارن بالقيمة الحالية عليه، ثم بالقيمة السنوية، بنسبة 12%.
 
-[[الحل](#sol-3-62)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المضاعف المشترك 12 سنة. البديل أ يتكرر 6 مرات، والبديل ب 4 مرات:
+
+$$
+PW_a = 95\mathord{,}544.09, \qquad PW_b = 93\mathord{,}436.88
+$$
+
+بالقيمة السنوية لعمر واحد:
+
+$$
+AW_a = 24\mathord{,}000\,(A/P,\ 12\%,\ 4) - 3\mathord{,}000\,(A/F,\ 12\%,\ 4) + 5\mathord{,}000 = 12\mathord{,}273.92
+$$
+
+$$
+AW_b = 38\mathord{,}000\,(A/P,\ 12\%,\ 6) - 6\mathord{,}000\,(A/F,\ 12\%,\ 6) + 3\mathord{,}500 = 12\mathord{,}003.22
+$$
+
+الطريقتان تختاران البديل ب.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-63 data-id="c03-e-04" data-kind="problem" data-label="3.63"}
 **3.63** مشروع إنشائي مدته 4 سنوات. الرافعة أ تكلف 18,000 دينار، وتشغيلها 3,000 دينار سنويا، وعمرها 8 سنوات، وقيمتها السوقية بعد 4 سنوات 7,000 دينار. الرافعة ب تكلف 12,000 دينار، وتشغيلها 4,200 دينار سنويا، وعمرها 4 سنوات، وقيمة بيعها 1,000 دينار. أيهما تختار بنسبة 10%؟
 
-[[الحل](#sol-3-63)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+فترة الدراسة مدة المشروع، 4 سنوات:
+
+$$
+PW_a = 18\mathord{,}000 + 3\mathord{,}000\,(P/A,\ 10\%,\ 4) - 7\mathord{,}000\,(P/F,\ 10\%,\ 4) = 22\mathord{,}728.50
+$$
+
+$$
+PW_b = 12\mathord{,}000 + 4\mathord{,}200\,(P/A,\ 10\%,\ 4) - 1\mathord{,}000\,(P/F,\ 10\%,\ 4) = 24\mathord{,}630.42
+$$
+
+الأقل تكلفة الرافعة أ.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-64 data-id="c03-e-05" data-kind="problem" data-label="3.64"}
 **3.64** في المسألة السابقة، ما أقل قيمة سوقية للرافعة أ بعد 4 سنوات تجعلها مساوية للرافعة ب؟
 
-[[الحل](#sol-3-64)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+نساوي القيمتين الحاليتين ونحل للقيمة السوقية:
+
+$$
+18\mathord{,}000 + 3\mathord{,}000\,(P/A,\ 10\%,\ 4) - M\,(P/F,\ 10\%,\ 4) = 24\mathord{,}630.42
+$$
+
+$$
+M = 4\mathord{,}215.40
+$$
+
+إذا كانت القيمة السوقية المتوقعة أعلى من هذا الرقم، فالرافعة أ أفضل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-65 data-id="c03-e-06" data-kind="problem" data-label="3.65"}
 **3.65** حاسوب من النوع أ يكلف 5,000 دينار وصيانته 1,200 دينار سنويا ويستبدل كل 3 سنوات. النوع ب يكلف 9,000 دينار وصيانته 800 دينار سنويا ويستبدل كل 5 سنوات. أيهما أرخص بنسبة 8%؟ لماذا الأفضل هنا القيمة السنوية؟
 
-[[الحل](#sol-3-65)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المضاعف المشترك 15 سنة، والحساب عليه طويل. القيمة السنوية أسرع:
+
+$$
+AW_a = 5\mathord{,}000\,(A/P,\ 8\%,\ 3) + 1\mathord{,}200 = 3\mathord{,}140.17
+$$
+
+$$
+AW_b = 9\mathord{,}000\,(A/P,\ 8\%,\ 5) + 800 = 3\mathord{,}054.11
+$$
+
+الأرخص النوع ب.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-66 data-id="c03-e-07" data-kind="problem" data-label="3.66"}
 **3.66** البديل أ عمره 5 سنوات: يكلف 40,000 دينار، وتشغيله 6,000 دينار سنويا، وقيمة بيعه 5,000 دينار. البديل ب عمره 10 سنوات: يكلف 65,000 دينار، وتشغيله 4,000 دينار سنويا، وقيمة بيعه في النهاية 10,000 دينار، وقيمته السوقية بعد 5 سنوات 30,000 دينار. قارن بفترة دراسة 5 سنوات، ثم بالقيمة السنوية لكل عمر. هل يتفق القراران؟ بنسبة 10%.
 
-[[الحل](#sol-3-66)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+فترة الدراسة 5 سنوات:
+
+$$
+PW_a = 59\mathord{,}640.11, \qquad PW_b = 65\mathord{,}000 + 4\mathord{,}000\,(P/A,\ 10\%,\ 5) - 30\mathord{,}000\,(P/F,\ 10\%,\ 5) = 61\mathord{,}535.51
+$$
+
+القيمة السنوية لكل عمر:
+
+$$
+AW_a = 15\mathord{,}732.91, \qquad AW_b = 13\mathord{,}951.00
+$$
+
+فترة الدراسة تختار أ، والقيمة السنوية تختار ب. القراران مختلفان. الطريقتان مبنيتان على افتراضين مختلفين: الأولى تفترض أن الحاجة تنتهي بعد 5 سنوات، والثانية تفترض أن الحاجة مستمرة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-67 data-id="c03-e-08" data-kind="problem" data-label="3.67"}
 **3.67** عيادة تختار جهاز تعقيم. الأول يكلف 3,000 دينار، وصيانته 400 دينار سنويا، ويستبدل كل سنتين. الثاني يكلف 4,500 دينار، وصيانته 300 دينار سنويا، ويستبدل كل 3 سنوات. أيهما أرخص بنسبة 10%؟
 
-[[الحل](#sol-3-67)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+AW_1 = 3\mathord{,}000\,(A/P,\ 10\%,\ 2) + 400 = 2\mathord{,}128.57
+$$
+
+$$
+AW_2 = 4\mathord{,}500\,(A/P,\ 10\%,\ 3) + 300 = 2\mathord{,}109.52
+$$
+
+الأرخص الجهاز الثاني.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-68 data-id="c03-e-09" data-kind="problem" data-label="3.68"}
 **3.68** مشروع أول يكلف 50,000 دينار ويعطي 16,000 دينار سنويا لمدة 5 سنوات. مشروع ثان يكلف 80,000 دينار ويعطي 18,000 دينار سنويا لمدة 10 سنوات. بافتراض إمكان تكرار المشروع الأول، ماذا تختار بنسبة 12%؟
 
-[[الحل](#sol-3-68)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+AW_1 = 16\mathord{,}000 - 50\mathord{,}000\,(A/P,\ 12\%,\ 5) = 2\mathord{,}129.51
+$$
+
+$$
+AW_2 = 18\mathord{,}000 - 80\mathord{,}000\,(A/P,\ 12\%,\ 10) = 3\mathord{,}841.27
+$$
+
+القرار: المشروع الثاني.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-69 data-id="c03-e-10" data-kind="problem" data-label="3.69"}
 **3.69** طالب قارن المشروعين في المسألة السابقة بالقيمة الحالية لعمر كل منهما مباشرة. ما الخطأ في ذلك؟ صحح الحل.
 
-[[الحل](#sol-3-69)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المقارنة المباشرة:
+
+$$
+PW_1 = 7\mathord{,}676.42, \qquad PW_2 = 21\mathord{,}704.01
+$$
+
+الخطأ أن المشروع الأول يغطي 5 سنوات فقط. على 10 سنوات يتكرر مرة ثانية في السنة 5:
+
+$$
+PW_1 = 7\mathord{,}676.42\left[1 + (P/F,\ 12\%,\ 5)\right] = 12\mathord{,}032.23
+$$
+
+الآن تصح المقارنة مع 21,704.01 دينار للمشروع الثاني.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-70 data-id="c03-e-11" data-kind="problem" data-label="3.70"}
 **3.70** خزان مياه معدني يكلف 3,500 دينار، وصيانته 150 دينار سنويا، وعمره 12 سنة. خزان بلاستيكي يكلف 900 دينار، وصيانته 120 دينار سنويا، وعمره 3 سنوات. أيهما أرخص بنسبة 8%؟
 
-[[الحل](#sol-3-70)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+AW_{metal} = 3\mathord{,}500\,(A/P,\ 8\%,\ 12) + 150 = 614.43
+$$
+
+$$
+AW_{plastic} = 900\,(A/P,\ 8\%,\ 3) + 120 = 469.23
+$$
+
+الأرخص الخزان البلاستيكي.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-71 data-id="c03-e-12" data-kind="problem" data-label="3.71"}
 **3.71** البديل أ يكلف 20,000 دينار، وتشغيله 2,000 دينار سنويا، وعمره 4 سنوات. البديل ب يكلف 30,000 دينار، وتشغيله 1,500 دينار سنويا، وعمره 6 سنوات. قارن بالقيمة السنوية بنسبة 10%. ثم افترض أن سعر البديل أ يرتفع 25% عند كل استبدال، وأعد المقارنة على 12 سنة.
 
-[[الحل](#sol-3-71)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+بافتراض تكرار الأسعار:
+
+$$
+AW_a = 20\mathord{,}000\,(A/P,\ 10\%,\ 4) + 2\mathord{,}000 = 8\mathord{,}309.42, \qquad AW_b = 30\mathord{,}000\,(A/P,\ 10\%,\ 6) + 1\mathord{,}500 = 8\mathord{,}388.22
+$$
+
+إذا ارتفع السعر 25% عند كل استبدال، فشراء السنة 4 يكلف 25,000 دينار، وشراء السنة 8 يكلف 31,250 دينار. لم يعد التكرار متطابقا، فنحسب على 12 سنة:
+
+$$
+AW_a = 20\mathord{,}000\left[1 + 1.25\,(P/F,\ 10\%,\ 4) + 1.5625\,(P/F,\ 10\%,\ 8)\right](A/P,\ 10\%,\ 12) + 2\mathord{,}000 = 9\mathord{,}580.87
+$$
+
+القيمة السنوية لعمر واحد لا تصح عندما تتغير التكاليف بين الدورات. في هذه الحالة البديل الأفضل ب.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء و: القيمة السنوية وتكلفة استرداد رأس المال {.unnumbered}
@@ -1246,91 +2431,345 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ::: {.ee-item #prob-3-72 data-id="c03-f-01" data-kind="problem" data-label="3.72"}
 **3.72** احسب تكلفة استرداد رأس المال لأصل يكلف 40,000 دينار ويباع بعد 6 سنوات بقيمة 6,000 دينار، بنسبة 10%.
 
-[[الحل](#sol-3-72)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+CR = 40\mathord{,}000\,(A/P,\ 10\%,\ 6) - 6\mathord{,}000\,(A/F,\ 10\%,\ 6) = 8\mathord{,}406.65
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-73 data-id="c03-f-02" data-kind="problem" data-label="3.73"}
 **3.73** حل المسألة السابقة بالصيغة الثانية لتكلفة استرداد رأس المال، واشرح معنى كل حد.
 
-[[الحل](#sol-3-73)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+CR = 34\mathord{,}000\,(A/P,\ 10\%,\ 6) + 6\mathord{,}000 \times 0.1 = 8\mathord{,}406.65
+$$
+
+الحد الأول يسترد الجزء الذي يضيع من قيمة الأصل. الحد الثاني فائدة سنوية على قيمة البيع، لأن هذا المبلغ محبوس في الأصل حتى يباع.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-74 data-id="c03-f-03" data-kind="problem" data-label="3.74"}
 **3.74** مشروع يكلف 70,000 دينار، وإيراده 20,000 دينار سنويا، وتشغيله 4,000 دينار سنويا، وعمره 8 سنوات، وقيمة بيعه 10,000 دينار. احسب القيمة السنوية بنسبة 12%.
 
-[[الحل](#sol-3-74)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+CR = 70\mathord{,}000\,(A/P,\ 12\%,\ 8) - 10\mathord{,}000\,(A/F,\ 12\%,\ 8) = 13\mathord{,}278.17
+$$
+
+$$
+AW = 20\mathord{,}000 - 4\mathord{,}000 - 13\mathord{,}278.17 = 2\mathord{,}721.83
+$$
+
+المشروع مقبول.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-75 data-id="c03-f-04" data-kind="problem" data-label="3.75"}
 **3.75** آلة تكلف 55,000 دينار بدون قيمة بيع. تكلفة صيانتها 3,000 دينار في السنة الأولى، وتزيد 400 دينار كل سنة، لمدة 7 سنوات. ما التكلفة السنوية المكافئة بنسبة 9%؟
 
-[[الحل](#sol-3-75)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+AW = 55\mathord{,}000\,(A/P,\ 9\%,\ 7) + 3\mathord{,}000 + 400\,(A/G,\ 9\%,\ 7) = 14\mathord{,}990.94
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-76 data-id="c03-f-05" data-kind="problem" data-label="3.76"}
 **3.76** سيارة توصيل تكلف 25,000 دينار وتباع بعد 5 سنوات بقيمة 4,000 دينار. صاحب المطعم يريد أن يعرف كم يجب أن يكسب منها شهريا ليسترد ثمنها مع عائد 10%. احسب الرقم السنوي، ثم قسمه على 12 تقريبيا.
 
-[[الحل](#sol-3-76)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+CR = 25\mathord{,}000\,(A/P,\ 10\%,\ 5) - 4\mathord{,}000\,(A/F,\ 10\%,\ 5) = 5\mathord{,}939.75
+$$
+
+حوالي 494.98 دينار شهريا. هذا تقريب، لأن الدخل الشهري يأتي قبل نهاية السنة. للحساب الدقيق استخدم نسبة شهرية كما في قسم الفائدة الشهرية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-77 data-id="c03-f-06" data-kind="problem" data-label="3.77"}
 **3.77** معدات تكلف 150,000 دينار وتعطي 40,000 دينار سنويا لمدة 10 سنوات. ما أقل قيمة بيع تجعل القيمة السنوية صفرا بنسبة 12%؟
 
-[[الحل](#sol-3-77)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+40\mathord{,}000 - 150\mathord{,}000\,(A/P,\ 12\%,\ 10) + S\,(A/F,\ 12\%,\ 10) = 0
+$$
+
+$$
+S = -236\mathord{,}072.17
+$$
+
+الناتج سالب، فالمشروع مقبول حتى بدون قيمة بيع.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-78 data-id="c03-f-07" data-kind="problem" data-label="3.78"}
 **3.78** مشروع يكلف 20,000 دينار، ويعطي في السنوات من 1 إلى 4 المبالغ 5,000 و8,000 و9,000 و6,000 دينار. ما قيمته السنوية بنسبة 10%؟
 
-[[الحل](#sol-3-78)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+PW = 2\mathord{,}016.94
+$$
+
+$$
+AW = 2\mathord{,}016.94\,(A/P,\ 10\%,\ 4) = 636.29
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-79 data-id="c03-f-08" data-kind="problem" data-label="3.79"}
 **3.79** حافلة تكلف 80,000 دينار، وتشغيلها 12,000 دينار سنويا لمدة 8 سنوات. تحتاج تجديد محرك في السنة 4 بتكلفة 15,000 دينار، وتباع بقيمة 10,000 دينار. ما التكلفة السنوية المكافئة بنسبة 10%؟
 
-[[الحل](#sol-3-79)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+تكلفة التجديد مبلغ واحد في السنة 4. ننقله إلى السنة 0، ثم نوزعه على 8 سنوات:
+
+$$
+AW = 80\mathord{,}000\,(A/P,\ 10\%,\ 8) + 12\mathord{,}000 + 15\mathord{,}000\,(P/F,\ 10\%,\ 4)\,(A/P,\ 10\%,\ 8) - 10\mathord{,}000\,(A/F,\ 10\%,\ 8)
+$$
+
+$$
+AW = 28\mathord{,}041.48
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-80 data-id="c03-f-09" data-kind="problem" data-label="3.80"}
 **3.80** معدات تكلف 30,000 دينار، وصيانتها 5,000 دينار سنويا، وعمرها 6 سنوات. الحد الأدنى للعائد 10% نسبة فعلية سنوية. ما التكلفة السنوية المكافئة؟ وما المبلغ الشهري الذي يكافئها، لو وزعت على أشهر السنة؟
 
-[[الحل](#sol-3-80)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+AW = 30\mathord{,}000\,(A/P,\ 10\%,\ 6) + 5\mathord{,}000 = 11\mathord{,}888.22
+$$
+
+المبلغ السنوي في نهاية السنة، والمبالغ الشهرية في نهاية كل شهر، فالمبلغ السنوي قيمة مستقبلية لاثني عشر مبلغا شهريا:
+
+$$
+i_m = 0.80\%, \qquad A_m = 11\mathord{,}888.22\,(A/F,\ 0.80\%,\ 12) = 947.98
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-81 data-id="c03-f-10" data-kind="problem" data-label="3.81"}
 **3.81** أصل يكلف 12,000 دينار، وعمره 5 سنوات بدون قيمة بيع. احسب تكلفة استرداد رأس المال عند 5% و10% و15%. قارنها بالمبلغ الذي تحصل عليه بقسمة السعر على العمر.
 
-[[الحل](#sol-3-81)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| النسبة | تكلفة استرداد رأس المال |
+| --- | --- |
+| 5% | 2,771.70 |
+| 10% | 3,165.57 |
+| 15% | 3,579.79 |
+
+قسمة السعر على العمر تعطي 2,400.00 دينار، وهي تكلفة استرداد بنسبة صفر. الفرق بينها وبين كل رقم في الجدول هو العائد على المال المستثمر في الأصل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-82 data-id="c03-f-11" data-kind="problem" data-label="3.82"}
 **3.82** مشروع يكلف 45,000 دينار، ويعطي 9,000 دينار سنويا لمدة 8 سنوات، وقيمة بيعه 5,000 دينار. احسب القيمة السنوية عند 6% و10% و14%.
 
-[[الحل](#sol-3-82)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| النسبة | القيمة السنوية |
+| --- | --- |
+| 6% | 2,258.56 |
+| 10% | 1,002.24 |
+| 14% | -322.80 |
+
+المشروع مقبول عند كل نسبة تعطي قيمة سنوية موجبة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-83 data-id="c03-f-12" data-kind="problem" data-label="3.83"}
 **3.83** بلدية تقترض 300,000 دينار لمشروع صرف صحي بنسبة 7% لمدة 15 سنة. احسب القسط السنوي، ثم قسمه إلى فائدة سنوية على كامل القرض، وادخار سنوي يجمع أصل القرض في النهاية.
 
-[[الحل](#sol-3-83)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+A = 300\mathord{,}000\,(A/P,\ 7\%,\ 15) = 32\mathord{,}938.39
+$$
+
+الفائدة على كامل القرض:
+
+$$
+300\mathord{,}000 \times 0.07 = 21\mathord{,}000.00
+$$
+
+الادخار السنوي الذي يجمع 300,000 دينار بعد 15 سنة:
+
+$$
+300\mathord{,}000\,(A/F,\ 7\%,\ 15) = 11\mathord{,}938.39
+$$
+
+المجموع يساوي القسط، وهذا معنى العلاقة بين المعاملين A/P وA/F.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-84 data-id="c03-f-13" data-kind="problem" data-label="3.84"}
 **3.84** خياران لإضاءة مستودع لمدة 6 سنوات. الأول يكلف 9,000 دينار وكهرباؤه 1,800 دينار سنويا. الثاني يكلف 14,000 دينار وكهرباؤه 1,100 دينار سنويا. احسب الفرق في التكلفة السنوية بنسبة 10%.
 
-[[الحل](#sol-3-84)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+AW_1 = 9\mathord{,}000\,(A/P,\ 10\%,\ 6) + 1\mathord{,}800 = 3\mathord{,}866.47
+$$
+
+$$
+AW_2 = 14\mathord{,}000\,(A/P,\ 10\%,\ 6) + 1\mathord{,}100 = 4\mathord{,}314.50
+$$
+
+الخيار الأول أرخص بمقدار 448.04 دينار سنويا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-85 data-id="c03-f-14" data-kind="problem" data-label="3.85"}
 **3.85** مشروع يكلف 60,000 دينار، ودخله 15,000 دينار في السنة الأولى، ويزيد 4% سنويا لمدة 8 سنوات. ما قيمته السنوية بنسبة 10%؟
 
-[[الحل](#sol-3-85)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+لا يوجد معامل جاهز يحول السلسلة النسبية إلى سلسلة متساوية. نحسب القيمة الحالية أولا:
+
+$$
+PW = -60\mathord{,}000 + 15\mathord{,}000 \times 6.0259 = 30\mathord{,}388.11
+$$
+
+$$
+AW = 30\mathord{,}388.11\,(A/P,\ 10\%,\ 8) = 5\mathord{,}696.07
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-86 data-id="c03-f-15" data-kind="problem" data-label="3.86"}
 **3.86** ورشة تشتري آلة قص بسعر 50,000 دينار، وتبيعها بعد 6 سنوات بقيمة 8,000 دينار. تعمل الآلة 1,500 ساعة في السنة. كم يجب أن تحمل الورشة على كل ساعة عمل لتسترد ثمن الآلة بنسبة 10%، قبل تكاليف التشغيل؟
 
-[[الحل](#sol-3-86)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+CR = 50\mathord{,}000\,(A/P,\ 10\%,\ 6) - 8\mathord{,}000\,(A/F,\ 10\%,\ 6) = 10\mathord{,}443.51
+$$
+
+تكلفة الساعة:
+
+$$
+\frac{10\mathord{,}443.51}{1\mathord{,}500} = 6.96
+$$
+
+هذا الرقم يدخل في تسعير الطلبيات، وهو ما يسمى معدل تحميل الآلة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ز: التكلفة المرسملة {.unnumbered}
@@ -1338,49 +2777,177 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ::: {.ee-item #prob-3-87 data-id="c03-g-01" data-kind="problem" data-label="3.87"}
 **3.87** كم يجب أن تودع جامعة اليوم لتمول منحة دراسية قيمتها 20,000 دينار كل سنة إلى الأبد، إذا كان العائد 8%؟ الدفعة الأولى بعد سنة.
 
-[[الحل](#sol-3-87)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+P = \frac{20\mathord{,}000}{0.08} = 250\mathord{,}000.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-88 data-id="c03-g-02" data-kind="problem" data-label="3.88"}
 **3.88** في المسألة السابقة، إذا أرادت الجامعة صرف المنحة الأولى اليوم، كم تودع؟
 
-[[الحل](#sol-3-88)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المنحة الأولى تدفع اليوم من المبلغ نفسه، والباقي سلسلة دائمة تبدأ بعد سنة:
+
+$$
+P = 20\mathord{,}000 + \frac{20\mathord{,}000}{0.08} = 270\mathord{,}000.00
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-89 data-id="c03-g-03" data-kind="problem" data-label="3.89"}
 **3.89** سد صغير يكلف 1,500,000 دينار، وصيانته 40,000 دينار سنويا إلى الأبد. ما التكلفة المرسملة بنسبة 6%؟
 
-[[الحل](#sol-3-89)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+CC = 1\mathord{,}500\mathord{,}000 + \frac{40\mathord{,}000}{0.06} = 2\mathord{,}166\mathord{,}666.67
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-90 data-id="c03-g-04" data-kind="problem" data-label="3.90"}
 **3.90** جسر مشاة يكلف 600,000 دينار، وصيانته 15,000 دينار سنويا، ويحتاج دهانا كل 8 سنوات بتكلفة 80,000 دينار. ما التكلفة المرسملة بنسبة 7%؟
 
-[[الحل](#sol-3-90)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+A_R = 80\mathord{,}000\,(A/F,\ 7\%,\ 8) = 7\mathord{,}797.42
+$$
+
+$$
+CC = 600\mathord{,}000 + \frac{15\mathord{,}000 + 7\mathord{,}797.42}{0.07} = 925\mathord{,}677.44
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-91 data-id="c03-g-05" data-kind="problem" data-label="3.91"}
 **3.91** خياران لخط مياه رئيسي. الأول أنابيب حديد تكلف 900,000 دينار وصيانتها 30,000 دينار سنويا. الثاني أنابيب بلاستيك عالي الكثافة تكلف 1,200,000 دينار وصيانتها 12,000 دينار سنويا. بافتراض عمر بلا نهاية، أيهما أرخص بنسبة 6%؟
 
-[[الحل](#sol-3-91)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+CC_1 = 900\mathord{,}000 + \frac{30\mathord{,}000}{0.06} = 1\mathord{,}400\mathord{,}000.00
+$$
+
+$$
+CC_2 = 1\mathord{,}200\mathord{,}000 + \frac{12\mathord{,}000}{0.06} = 1\mathord{,}400\mathord{,}000.00
+$$
+
+الأرخص الخيار الأول.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-92 data-id="c03-g-06" data-kind="problem" data-label="3.92"}
 **3.92** مبنى مدرسة يكلف 250,000 دينار ويحتاج إعادة بناء كاملة كل 25 سنة بنفس التكلفة، إلى الأبد. ما التكلفة المرسملة بنسبة 6%؟
 
-[[الحل](#sol-3-92)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+كل دورة تبدأ ببناء في أولها. نحول تكلفة الدورة إلى دفعة سنوية بالمعامل A/P، لأن البناء في بداية الدورة:
+
+$$
+A = 250\mathord{,}000\,(A/P,\ 6\%,\ 25) = 19\mathord{,}556.68
+$$
+
+$$
+CC = \frac{19\mathord{,}556.68}{0.06} = 325\mathord{,}944.66
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-93 data-id="c03-g-07" data-kind="problem" data-label="3.93"}
 **3.93** وقف خيري قيمته 500,000 دينار يستثمر بعائد 7%. ما المبلغ الذي يصرف سنويا إلى الأبد دون أن ينقص أصل الوقف؟
 
-[[الحل](#sol-3-93)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+A = 500\mathord{,}000 \times 0.07 = 35\mathord{,}000.00
+$$
+
+أي مبلغ أكبر يأكل من الأصل، فينقص العائد في السنوات التالية حتى ينتهي الوقف.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-94 data-id="c03-g-08" data-kind="problem" data-label="3.94"}
 **3.94** شبكة صرف صحي جديدة تكلف 700,000 دينار. صيانتها 10,000 دينار سنويا في أول 10 سنوات، ثم 25,000 دينار سنويا إلى الأبد. ما التكلفة المرسملة بنسبة 6%؟
 
-[[الحل](#sol-3-94)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+صيانة أول 10 سنوات سلسلة عادية:
+
+$$
+P_1 = 10\mathord{,}000\,(P/A,\ 6\%,\ 10) = 73\mathord{,}600.87
+$$
+
+الصيانة بعدها سلسلة دائمة تبدأ في السنة 11. قيمتها في السنة 10 تساوي الدفعة مقسومة على النسبة، ثم ننقلها إلى السنة 0:
+
+$$
+P_2 = \frac{25\mathord{,}000}{0.06}\,(P/F,\ 6\%,\ 10) = 232\mathord{,}664.49
+$$
+
+$$
+CC = 700\mathord{,}000 + 73\mathord{,}600.87 + 232\mathord{,}664.49 = 1\mathord{,}006\mathord{,}265.36
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ح: فترة الاسترداد ونقطة التعادل {.unnumbered}
@@ -1388,43 +2955,176 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ::: {.ee-item #prob-3-95 data-id="c03-h-01" data-kind="problem" data-label="3.95"}
 **3.95** استثمار يكلف 24,000 دينار ويوفر 6,000 دينار سنويا. احسب فترة الاسترداد البسيطة والمخصومة بنسبة 10%.
 
-[[الحل](#sol-3-95)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+n_s = \frac{24\mathord{,}000}{6\mathord{,}000} = 4.00
+$$
+
+$$
+n_d = \frac{-\ln\left(1 - \frac{24\mathord{,}000 \times 0.1}{6\mathord{,}000}\right)}{\ln(1.1)} = 5.36
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-96 data-id="c03-h-02" data-kind="problem" data-label="3.96"}
 **3.96** المشروع أ يكلف 30,000 دينار ويعطي 10,000 دينار سنويا لمدة 3 سنوات فقط. المشروع ب يكلف 30,000 دينار ويعطي 6,000 و8,000 و10,000 و12,000 و14,000 دينار في السنوات من 1 إلى 5. أي المشروعين أسرع استردادا؟ وأيهما أفضل بالقيمة الحالية بنسبة 10%؟
 
-[[الحل](#sol-3-96)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+المشروع أ يسترد تكلفته في 3 سنوات بالضبط. المشروع ب يجمع 24,000 دينار في 3 سنوات، ويكمل في السنة الرابعة، فاسترداده 3.5 سنة. فترة الاسترداد تفضل المشروع أ.
+
+$$
+PW_a = -30{,}000 + 10{,}000\,(P/A,\ 10\%,\ 3) = -5\mathord{,}131.48
+$$
+
+$$
+PW_b = 6\mathord{,}468.32
+$$
+
+القيمة الحالية تفضل المشروع ب بوضوح. فترة الاسترداد تجاهلت السنتين الأخيرتين من المشروع ب، وتجاهلت أن المشروع أ لا يعطي إلا عائدا صغيرا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-97 data-id="c03-h-03" data-kind="problem" data-label="3.97"}
 **3.97** برنامج إدارة مخازن يكلف 35,000 دينار، وعمره 6 سنوات، وقيمته في النهاية 0 دينار. ما أقل توفير سنوي يبرر شراءه بنسبة 12%؟
 
-[[الحل](#sol-3-97)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+$$
+R = 35\mathord{,}000\,(A/P,\ 12\%,\ 6) - 0\,(A/F,\ 12\%,\ 6) = 8\mathord{,}512.90
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-98 data-id="c03-h-04" data-kind="problem" data-label="3.98"}
 **3.98** مشروع يكلف 40,000 دينار ويعطي 9,000 دينار سنويا. ما أقل عمر يجعل المشروع مقبولا بنسبة 10%؟
 
-[[الحل](#sol-3-98)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+أقل عمر هو فترة الاسترداد المخصومة: عدد السنوات الذي يجعل القيمة الحالية صفرا.
+
+$$
+9\mathord{,}000\,(P/A,\ 10\%,\ n) = 40\mathord{,}000
+$$
+
+```excel
+=NPER(10%, 9000, -40000)
+```
+
+$$
+n = 6.17
+$$
+
+إذا كان عمر المشروع أقل من 7 سنة فهو مرفوض.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-99 data-id="c03-h-05" data-kind="problem" data-label="3.99"}
 **3.99** طريقتان لإنتاج قطعة. الطريقة أ تحتاج قالبا بتكلفة 2,000 دينار، وتكلفة القطعة 12 دينار. الطريقة ب تحتاج قالبا بتكلفة 6,000 دينار، وتكلفة القطعة 8 دينار. عمر القالب 5 سنوات. ما عدد القطع السنوي الذي تتساوى عنده الطريقتان بنسبة 10%؟
 
-[[الحل](#sol-3-99)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+التكلفة السنوية لكل طريقة تساوي تكلفة استرداد القالب، زائد تكلفة القطعة مضروبة في عدد القطع x:
+
+$$
+2\mathord{,}000\,(A/P,\ 10\%,\ 5) + 12\,x = 6\mathord{,}000\,(A/P,\ 10\%,\ 5) + 8\,x
+$$
+
+$$
+527.59 + 12\,x = 1\mathord{,}582.78 + 8\,x \quad\Rightarrow\quad x = 263.80
+$$
+
+إذا زاد الإنتاج عن 264 قطعة سنويا فالطريقة ب أرخص، لأن تكلفة قطعتها أقل.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-100 data-id="c03-h-06" data-kind="problem" data-label="3.100"}
 **3.100** سائق تاكسي يفكر في تحويل سيارته إلى الغاز بتكلفة 8,000 دينار، وعمر التحويل 8 سنوات. تكلفة الوقود تنخفض من 0.12 إلى 0.06 دينار لكل كيلومتر. يقطع السائق 15,000 كيلومتر سنويا. ما أقل مسافة سنوية تبرر التحويل بنسبة 10%؟ وهل يحول؟
 
-[[الحل](#sol-3-100)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+التحويل يستحق عندما يساوي التوفير السنوي تكلفة استرداد رأس المال:
+
+$$
+8\mathord{,}000\,(A/P,\ 10\%,\ 8) = 1\mathord{,}499.55
+$$
+
+التوفير لكل كيلومتر 0.06 دينار، فالمسافة:
+
+$$
+x = \frac{1\mathord{,}499.55}{0.06} = 24\mathord{,}993
+$$
+
+السائق يقطع 15,000 كيلومتر، فالتحويل لا يستحق.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-101 data-id="c03-h-07" data-kind="problem" data-label="3.101"}
 **3.101** مشروع يكلف 20,000 دينار، ودخله 3,000 دينار في السنة الأولى، ويزيد 1,000 دينار كل سنة. ابن جدول القيمة الحالية التراكمية لست سنوات بنسبة 10%. في أي سنة يسترد المشروع تكلفته؟
 
-[[الحل](#sol-3-101)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+| السنة | الدخل | التراكمي المخصوم |
+| --- | --- | --- |
+| 1 | 3,000 | -17,272.73 |
+| 2 | 4,000 | -13,966.94 |
+| 3 | 5,000 | -10,210.37 |
+| 4 | 6,000 | -6,112.29 |
+| 5 | 7,000 | -1,765.84 |
+| 6 | 8,000 | 2,749.95 |
+
+يسترد تكلفته خلال السنة السادسة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ط: مسائل Excel وPython {.unnumbered}
@@ -1434,61 +3134,302 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ::: {.ee-item #prob-3-102 data-id="c03-i-01" data-kind="problem" data-label="3.102"}
 **3.102** اكتب التدفقات -50000 و12000 و15000 و18000 و15000 و10000 للسنوات من 0 إلى 5 في عمود Excel، واحسب القيمة الحالية بنسبة 10% بالصيغة الصحيحة. ما الرقم الخاطئ الذي يظهر لو أدخلت السنة 0 داخل الدالة NPV؟
 
-[[الحل](#sol-3-102)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+التدفقات في الخلايا من B1 إلى B6:
+
+```excel
+=B1 + NPV(10%, B2:B6)
+```
+
+القيمة الحالية 3,283.87 دينار.
+
+الصيغة الخاطئة:
+
+```excel
+=NPV(10%, B1:B6)
+```
+
+تعطي 2,985.33 دينار، لأن الدالة تخصم كل التدفقات سنة زائدة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-103 data-id="c03-i-02" data-kind="problem" data-label="3.103"}
 **3.103** مشروع يكلف 60,000 دينار، ويعطي 16,000 دينار سنويا لمدة 6 سنوات، وقيمة بيعه 8,000 دينار. ارسم في Python منحنى القيمة الحالية مقابل النسبة من 0% إلى 25%. ما القيم عند 4% و8% و12% و16% و20%؟
 
-[[الحل](#sol-3-103)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```python
+import numpy as np
+import numpy_financial as npf
+import matplotlib.pyplot as plt
+
+C, R, S, n = 60000, 16000, 8000, 6
+rates = np.linspace(0, 0.25, 51)
+pw = [-C + npf.pv(r, n, -R, -S) for r in rates]
+plt.plot(rates * 100, pw)
+plt.axhline(0, color="gray")
+plt.xlabel("rate %")
+plt.ylabel("PW")
+plt.show()
+```
+
+| النسبة | القيمة الحالية |
+| --- | --- |
+| 4% | 30,196.71 |
+| 8% | 19,007.43 |
+| 12% | 9,835.57 |
+| 16% | 2,239.31 |
+| 20% | -4,112.65 |
+
+النقطة التي يقطع فيها المنحنى المحور الأفقي هي معدل العائد الداخلي.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-104 data-id="c03-i-03" data-kind="problem" data-label="3.104"}
 **3.104** ابن في Excel جدول إطفاء شهري لقرض 20,000 دينار بفائدة 9% سنويا تحسب شهريا لمدة 3 سنوات. ما القسط؟ وما الرصيد بعد 12 شهرا؟ وكم دفع المقترض فوائد في السنة الأولى؟
 
-[[الحل](#sol-3-104)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+القسط في خلية ثابتة:
+
+```excel
+=PMT(9%/12, 36, -20000)
+```
+
+فائدة كل شهر تساوي الرصيد في بداية الشهر مضروبا في نسبة الشهر، والباقي من القسط يسدد الأصل. القسط 635.99 دينار.
+
+الرصيد بعد 12 شهرا:
+
+```excel
+=PV(9%/12, 24, -635.99)
+```
+
+الرصيد 13,921.38 دينار. فوائد السنة الأولى 1,553.32 دينار، ويمكن حسابها مباشرة:
+
+```excel
+=-CUMIPMT(9%/12, 36, 20000, 1, 12, 0)
+```
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-105 data-id="c03-i-04" data-kind="problem" data-label="3.105"}
 **3.105** اكتب دالة Python تأخذ السعر والتشغيل وقيمة البيع والعمر والنسبة، وتعيد القيمة السنوية للتكاليف. استخدمها لمقارنة ثلاث آلات بنسبة 10%: الآلة أ بسعر 18,000 وتشغيل 4,000 وبيع 2,000 وعمر 4 سنوات، والآلة ب بسعر 30,000 وتشغيل 3,000 وبيع 4,000 وعمر 6 سنوات، والآلة ج بسعر 45,000 وتشغيل 2,200 وبيع 6,000 وعمر 9 سنوات.
 
-[[الحل](#sol-3-105)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```python
+import numpy_financial as npf
+
+def aw_cost(cost, oper, salvage, life, i):
+    return npf.pmt(i, life, -cost, salvage) + oper
+
+i = 0.1
+for name, m in [("A", (18000, 4000, 2000, 4)),
+                ("B", (30000, 3000, 4000, 6)),
+                ("C", (45000, 2200, 6000, 9))]:
+    print(name, round(aw_cost(*m, i), 2))
+```
+
+| الآلة | القيمة السنوية |
+| --- | --- |
+| أ | 9,247.53 |
+| ب | 9,369.79 |
+| ج | 9,571.98 |
+
+الأرخص الآلة أ.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-106 data-id="c03-i-05" data-kind="problem" data-label="3.106"}
 **3.106** حول النسبة الاسمية 10% المحسوبة شهريا إلى نسبة فعلية بالدالة EFFECT، ثم أرجعها بالدالة NOMINAL. اكتب نفس الحساب في Python.
 
-[[الحل](#sol-3-106)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```excel
+=EFFECT(10%, 12)
+=NOMINAL(B1, 12)
+```
+
+```python
+r = 0.1
+ia = (1 + r / 12) ** 12 - 1
+back = 12 * ((1 + ia) ** (1 / 12) - 1)
+print(round(ia, 6), round(back, 6))
+```
+
+النسبة الفعلية 10.47%، والرجوع يعطي 10.00% كما بدأنا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-107 data-id="c03-i-06" data-kind="problem" data-label="3.107"}
 **3.107** ابن في Excel جدولا يبين أقل توفير سنوي يبرر شراء معدات بسعر 45,000 دينار وقيمة بيع 5,000 دينار، لأعمار من 3 إلى 12 سنة ونسب من 6% إلى 14%. ما القيمة عند عمر 7 سنوات ونسبتي 8% و12%؟
 
-[[الحل](#sol-3-107)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+ضع النسب في الصف الأول من B1، والأعمار في العمود الأول من A2، ثم اكتب في B2 واسحب:
+
+```excel
+=PMT(B$1, $A2, -45000, 5000)
+```
+
+عند عمر 7 سنوات: 8,082.90 دينار بنسبة 8%، و9,364.71 دينار بنسبة 12%.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-108 data-id="c03-i-07" data-kind="problem" data-label="3.108"}
 **3.108** اكتب برنامج Python يحسب فترة الاسترداد المخصومة لمشروع يكلف 30,000 دينار، ودخله 4,000 دينار في السنة الأولى ويزيد 1,500 دينار كل سنة، بنسبة 10%. البرنامج يقف عند أول سنة يصبح فيها التراكمي موجبا، ويحسب الكسر داخل السنة.
 
-[[الحل](#sol-3-108)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```python
+C, A1, G, i = 30000, 4000, 1500, 0.1
+cum, year = -C, 0
+while cum < 0 and year < 50:
+    year += 1
+    flow = (A1 + G * (year - 1)) / (1 + i) ** year
+    if cum + flow >= 0:
+        print(round(year - 1 + (-cum) / flow, 2))
+    cum += flow
+```
+
+التراكمي المخصوم في أول 8 سنوات:
+
+| السنة | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| التراكمي | -26,364 | -21,818 | -16,559 | -10,753 | -4,544 | 1,947 | 8,618 | 15,383 |
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-109 data-id="c03-i-08" data-kind="problem" data-label="3.109"}
 **3.109** الآلة أ تكلف 20,000 دينار وتشغيلها 5,000 دينار سنويا. الآلة ب تكلف 32,000 دينار وتشغيلها 3,000 دينار سنويا. عمر كل منهما 8 سنوات. استخدم Goal Seek في Excel لإيجاد النسبة التي تتساوى عندها الآلتان.
 
-[[الحل](#sol-3-109)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+ضع نسبة تجريبية في B1، واكتب في B2 الفرق بين القيمتين الحاليتين:
+
+```excel
+=(20000 + PV(B1, 8, -5000)) - (32000 + PV(B1, 8, -3000))
+```
+
+ثم Goal Seek: اجعل B2 صفرا بتغيير B1. النسبة 6.88%. تحتها الآلة ب أرخص، وفوقها الآلة أ أرخص. الدالة RATE تعطي نفس الجواب مباشرة:
+
+```excel
+=RATE(8, 2000, -12000)
+```
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-110 data-id="c03-i-09" data-kind="problem" data-label="3.110"}
 **3.110** اكتب برنامج Python يحسب القيمة الحالية لشقة تشترى بسعر 75,000 دينار، وتؤجر بمبلغ 400 دينار شهريا لمدة 10 سنوات، ثم تباع بسعر 85,000 دينار. الحد الأدنى للعائد 8% نسبة فعلية سنوية. اكتب كل التدفقات في قائمة شهرية واحدة.
 
-[[الحل](#sol-3-110)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```python
+import numpy_financial as npf
+C, rent, S, ia = 75000, 400, 85000, 0.08
+im = (1 + ia) ** (1 / 12) - 1
+flows = [-C] + [rent] * 120
+flows[120] += S
+print(round(npf.npv(im, flows), 2))
+```
+
+القيمة الحالية -2,255.60 دينار. بيع الشقة في الشهر 120، فخصمه بالنسبة الشهرية على 120 شهرا يساوي خصمه بالنسبة السنوية على 10 سنوات.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-111 data-id="c03-i-10" data-kind="problem" data-label="3.111"}
 **3.111** مشروع بنية تحتية يكلف 100,000 دينار، وصيانته 12,000 دينار سنويا، ويحتاج تجديدا كل 10 سنوات بتكلفة 50,000 دينار. احسب في Python التكلفة المرسملة عند 4% و6% و8%. لماذا تتغير كثيرا مع النسبة؟
 
-[[الحل](#sol-3-111)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+```python
+def capitalized(C, M, R, k, i):
+    af = i / ((1 + i) ** k - 1)
+    return C + (M + R * af) / i
+
+for i in [0.04, 0.06, 0.08]:
+    print(i, round(capitalized(100000, 12000, 50000, 10, i), 2))
+```
+
+| النسبة | التكلفة المرسملة |
+| --- | --- |
+| 4% | 504,113.68 |
+| 6% | 363,223.30 |
+| 8% | 293,143.43 |
+
+التكاليف المتكررة مقسومة على النسبة، فالنسبة الصغيرة تكبرها كثيرا. لذلك يجب اختيار النسبة بعناية في مشاريع البنية التحتية.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ي: اختيار من متعدد {.unnumbered}
@@ -1503,7 +3444,23 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) 2,441.28 دينار\
 د) 755.56 دينار
 
-[[الحل](#sol-3-112)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ب).
+
+$$
+A = 20\mathord{,}000\,(A/P,\ 1.00\%,\ 36) = 664.29
+$$
+
+الخيار (أ) حسب قسطا سنويا وقسمه على 12. الخيار (ج) استخدم النسبة السنوية مع عدد الأشهر. الخيار (د) استخدم فائدة بسيطة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-113 data-id="c03-j-02" data-kind="problem" data-label="3.113"}
@@ -1514,7 +3471,21 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) 12.68%\
 د) 289.60%
 
-[[الحل](#sol-3-113)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ج).
+
+$$
+i_a = \left(1 + \frac{0.12}{12}\right)^{12} - 1 = 12.68\%
+$$
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-114 data-id="c03-j-03" data-kind="problem" data-label="3.114"}
@@ -1525,7 +3496,17 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) القيمة السنوية لعمر كل آلة\
 د) فترة الاسترداد
 
-[[الحل](#sol-3-114)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ج). القيمة السنوية لعمر واحد تكافئ المقارنة على المضاعف المشترك، وهو 12 سنة هنا. الخيار (أ) يقارن مددا مختلفة. الخيار (ب) ليست مضاعفا مشتركا للأعمار الثلاثة. الخيار (د) لا يقيس التكلفة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-115 data-id="c03-j-04" data-kind="problem" data-label="3.115"}
@@ -1536,7 +3517,23 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) 500,000.00 دينار\
 د) 28,301.89 دينار
 
-[[الحل](#sol-3-115)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ج).
+
+$$
+P = \frac{30\mathord{,}000}{0.06} = 500\mathord{,}000.00
+$$
+
+الخيار (ب) قريب لأن 50 سنة مدة طويلة، لكنه ليس الجواب الدقيق.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-116 data-id="c03-j-05" data-kind="problem" data-label="3.116"}
@@ -1547,7 +3544,17 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) أكبر من قيمتها بنسبة 12% لمشروع تكاليفه في البداية ودخله بعدها\
 د) تساوي قيمتها بنسبة 12%
 
-[[الحل](#sol-3-116)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ج). في المشروع العادي، التكلفة في البداية والدخل في المستقبل. تخفيض النسبة يقلل خصم الدخل، فتزيد القيمة الحالية. لكنها قد تبقى سالبة أو تصبح موجبة، حسب المشروع.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-117 data-id="c03-j-06" data-kind="problem" data-label="3.117"}
@@ -1558,7 +3565,23 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) 10,551.90 دينار\
 د) 9,732.91 دينار
 
-[[الحل](#sol-3-117)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (د).
+
+$$
+CR = 40\mathord{,}000\,(A/P,\ 10\%,\ 5) - 5\mathord{,}000\,(A/F,\ 10\%,\ 5) = 9\mathord{,}732.91
+$$
+
+الخيار (أ) يتجاهل الفائدة. الخيار (ب) عامل قيمة البيع كأنها في السنة 0. الخيار (ج) نسي قيمة البيع.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-118 data-id="c03-j-07" data-kind="problem" data-label="3.118"}
@@ -1569,7 +3592,17 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) البديل الثالث\
 د) عدم التنفيذ لأن كل القيم تكاليف
 
-[[الحل](#sol-3-118)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ب). في بدائل التكاليف نختار الأقل تكلفة. خيار عدم التنفيذ غير متاح، لأن الخدمة مطلوبة على أي حال.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-119 data-id="c03-j-08" data-kind="problem" data-label="3.119"}
@@ -1580,7 +3613,23 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) 9.38%\
 د) 9.00%
 
-[[الحل](#sol-3-119)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ب).
+
+$$
+i_m = (1 + 0.09)^{1/12} - 1 = 0.72\%
+$$
+
+الخيار (أ) قسم النسبة الفعلية على 12، فأعطى نسبة أعلى من الصحيحة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-120 data-id="c03-j-09" data-kind="problem" data-label="3.120"}
@@ -1591,7 +3640,17 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) المشروعين معا\
 د) لا يمكن الحكم
 
-[[الحل](#sol-3-120)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ب). القيمة الحالية هي معيار القرار. فترة الاسترداد معيار مساعد يهم عندما تكون السيولة قليلة أو الخطر كبيرا.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-121 data-id="c03-j-10" data-kind="problem" data-label="3.121"}
@@ -1602,7 +3661,17 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 ج) نطرح قيمتها السوقية المتوقعة في نهاية الفترة\
 د) نضيف تكلفة استبدالها
 
-[[الحل](#sol-3-121)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+الجواب (ج). الآلة ما زالت صالحة في نهاية الفترة ولها قيمة سوقية. هذه القيمة تطرح من التكاليف في نهاية الفترة.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ### الجزء ك: حالات مصغرة {.unnumbered}
@@ -1616,7 +3685,41 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 
 (أ) ما القسط الشهري للقرض؟ (ب) ما القيمة الحالية لتكلفة الاستئجار على 15 سنة؟ (ج) ما القيمة الحالية لتكلفة الشراء؟ (د) ماذا يختار المصنع؟ (هـ) لماذا لا نحتاج حساب أقساط القرض في الجزء (ج)؟
 
-[[الحل](#sol-3-122)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+(أ) قرض 900,000 دينار على 180 شهرا بنسبة شهرية:
+
+$$
+i_m = \frac{7.5\%}{12} = 0.625\%
+$$
+
+$$
+A = 900{,}000\,(A/P,\ 0.625\%,\ 180) = 8\mathord{,}343.11
+$$
+
+(ب) الإيجار في بداية كل سنة، فهو سلسلة من السنة 0 إلى السنة 14:
+
+$$
+PW_{rent} = 110{,}000\,(P/A,\ 10\%,\ 15)\,(1.10) = 920\mathord{,}335.62
+$$
+
+(ج) نحسب الشراء بسعر المبنى كاملا في السنة 0:
+
+$$
+PW_{buy} = 1{,}200{,}000 + 28{,}000\,(P/A,\ 10\%,\ 15) - 600{,}000\,(P/F,\ 10\%,\ 15) = 1\mathord{,}269\mathord{,}335.00
+$$
+
+(د) المصنع يبقى مستأجرا، لأن تكلفة الاستئجار أقل. الفرق 348,999.38 دينار بالقيمة الحالية.
+
+(هـ) القرض بنسبة 7.5% أقل من الحد الأدنى للعائد 10%. لكن مقارنة طريقة التمويل قرار منفصل عن قرار الشراء. نقيم الشراء أولا بسعره النقدي. إذا أردنا إدخال القرض، فالقيمة الحالية لأقساطه بنسبة 10% أقل من 900,000 دينار، وهذا يجعل الشراء أفضل قليلا. القاعدة العملية: لا تخلط قرار الاستثمار بقرار التمويل، إلا إذا كان التمويل مرتبطا بالمشروع وحده.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-123 data-id="c03-k-02" data-kind="problem" data-label="3.123"}
@@ -1637,7 +3740,57 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 
 (أ) ما تكلفة الطاقة السنوية لكل حافلة؟ (ب) ما القيمة السنوية لكل خيار؟ (ج) أيهما تختار؟ (د) ما المسافة السنوية التي يتساوى عندها الخياران؟
 
-[[الحل](#sol-3-123)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+(أ) تكلفة الطاقة للديزل:
+
+$$
+55{,}000 \times 0.35 \times 1.2 = 23\mathord{,}100.00
+$$
+
+وللكهربائية:
+
+$$
+55{,}000 \times 1.2 \times 0.12 = 7\mathord{,}920.00
+$$
+
+(ب) الأعمار مختلفة، فنقارن بالقيمة السنوية:
+
+$$
+AW_d = 140{,}000\,(A/P,\ 10\%,\ 8) - 20{,}000\,(A/F,\ 10\%,\ 8) + 23\mathord{,}100.00 = 47\mathord{,}593.28
+$$
+
+$$
+AW_e = 220{,}000\,(A/P,\ 10\%,\ 10) - 30{,}000\,(A/F,\ 10\%,\ 10) + 7\mathord{,}920.00 + 4{,}000 = 45\mathord{,}841.63
+$$
+
+(ج) تختار الشركة الحافلة الكهربائية، والفرق 1,751.66 دينار سنويا.
+
+(د) تكلفة الطاقة لكل كيلومتر 0.42 دينار للديزل، و0.144 دينار للكهربائية. تكلفة استرداد رأس المال:
+
+$$
+CR_d = 24\mathord{,}493.28, \qquad CR_e = 33\mathord{,}921.63
+$$
+
+نساوي القيمتين السنويتين مع مسافة مجهولة x:
+
+$$
+24\mathord{,}493.28 + 0.42\,x = 33\mathord{,}921.63 + 4{,}000 + 0.144\,x
+$$
+
+$$
+x = \frac{33\mathord{,}921.63 + 4{,}000 - 24\mathord{,}493.28}{0.42 - 0.144} = 48\mathord{,}653
+$$
+
+إذا قطعت الحافلة أكثر من 48,653 كيلومتر سنويا فالكهربائية أرخص. الخطوط الطويلة تناسب الحافلة الكهربائية، لأن الاستثمار الإضافي يسترد من كل كيلومتر.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ::: {.ee-item #prob-3-124 data-id="c03-k-03" data-kind="problem" data-label="3.124"}
@@ -1652,7 +3805,37 @@ for r in [0.06, 0.09, 0.12, 0.15, 0.18]:
 
 (أ) ما التكلفة المرسملة لكل تصميم؟ (ب) أيهما تختار البلدية؟ (ج) جهة مانحة تقترح نسبة 4% للمشاريع العامة. هل يتغير القرار؟ (د) لماذا تؤثر النسبة في هذا القرار أكثر من قرارات المصانع؟
 
-[[الحل](#sol-3-124)]{.ee-sol-link .content-visible when-format="html"}
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="ee-sol"><summary>إظهار الحل</summary>
+```
+
+(أ) نحول التجديد إلى دفعة سنوية بالمعامل A/F، ثم نقسم كل التكاليف السنوية على النسبة:
+
+$$
+CC_1 = 2{,}500{,}000 + \frac{60{,}000 + 300{,}000\,(A/F,\ 6\%,\ 20)}{0.06} = 3\mathord{,}635\mathord{,}922.78
+$$
+
+$$
+CC_2 = 3{,}400{,}000 + \frac{25{,}000 + 150{,}000\,(A/F,\ 6\%,\ 25)}{0.06} = 3\mathord{,}862\mathord{,}233.46
+$$
+
+(ب) تختار البلدية التصميم الأول.
+
+(ج) بنسبة 4%، مع إعادة حساب المعامل A/F بالنسبة الجديدة:
+
+$$
+CC_1 = 4\mathord{,}251\mathord{,}863.13, \qquad CC_2 = 4\mathord{,}115\mathord{,}044.86
+$$
+
+بنسبة 4% يختار التصميم الثاني.
+
+(د) التكلفة المرسملة تقسم التكاليف المتكررة على النسبة، وتمتد إلى الأبد. النسبة المنخفضة تعطي وزنا كبيرا للتكاليف البعيدة، فتفضل التصميم الأغلى بناء والأرخص تشغيلا. في المصانع المدة أقصر، فأثر النسبة أصغر.
+
+```{=html}
+</details>
+```
+:::
 :::
 
 ## المراجع {.unnumbered #refs-ch03}

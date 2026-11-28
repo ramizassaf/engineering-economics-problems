@@ -144,12 +144,17 @@ def build_chapter(ch: str):
             st = statement(it, env)
             fig = figure(it, env, f"{ch}-p{k:03d}")
             first, _, rest = st.partition("\n\n")
+            body = solution(it, env)
+            # Website: the solution sits under the problem behind a button, the same
+            # button the new-numbers mode uses. The PDF keeps it in the solutions appendix.
             p_lines.append(
                 f'::: {{.ee-item #prob-{num}-{k} data-id="{it["id"]}" data-kind="problem" data-label="{tag}"}}\n'
                 f"**{tag}** {first}" + (f"\n\n{rest}" if rest else "") + fig +
                 en_block(f"**{tag}**", statement_en(it, env)) +
-                f"\n\n[[الحل](#sol-{num}-{k})]{{.ee-sol-link .content-visible when-format=\"html\"}}\n:::\n")
-            body = solution(it, env)
+                '\n\n::: {.content-visible when-format="html"}\n'
+                '```{=html}\n<details class="ee-sol"><summary>إظهار الحل</summary>\n```\n\n'
+                f"{body}\n\n"
+                '```{=html}\n</details>\n```\n:::\n:::\n')
             # A solution that opens with a block (code, display math, table, list)
             # needs the block on its own line, or Markdown reads it as plain text.
             sep = "\n\n" if body.lstrip().startswith(("```", "$$", "|", "- ")) else " "
