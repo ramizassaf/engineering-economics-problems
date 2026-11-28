@@ -1006,6 +1006,41 @@ CHECKS.update({
 })
 
 
+# ---------------------------------------------------------------- chapters 12 and 13: remaining items, from cash flow lists
+def pw_list(i, flows):
+    return npv_(i, flows)
+
+
+CHECKS.update({
+    "c12-d-04": {"Dmax": lambda v: brentq(lambda d: (v["PB"] - d) / v["PC"] - 1, 0, v["PB"])},
+    "c12-e-05": {"r": lambda v: brentq(lambda r: (v["B"] - v["M"]) / r - v["I"], 1e-6, 10)},
+    "c12-f-02": {"rX": lambda v: pw_list(v["i"], [0] + [170000] * 25) / pw_list(v["i"], [1500000] + [40000] * 25),
+                 "dYX": lambda v: pw_list(v["i"], [0] + [70000] * 25) / pw_list(v["i"], [800000] + [10000] * 25),
+                 "rY": lambda v: pw_list(v["i"], [0] + [240000] * 25) / pw_list(v["i"], [2300000] + [50000] * 25)},
+    "c12-f-11": {"Nb": lambda v: max(0, v["B1"] - v["C1"], v["B2"] - v["C2"], v["B3"] - v["C3"])},
+    "c12-f-12": {"ra": lambda v: pw_list(v["i"], [0] + [95000] * 20) / pw_list(v["i"], [600000] + [30000] * 20),
+                 "dba": lambda v: pw_list(v["i"], [0] + [30000] * 20) / pw_list(v["i"], [300000] + [-5000] * 20),
+                 "rb": lambda v: pw_list(v["i"], [0] + [125000] * 20) / pw_list(v["i"], [900000] + [25000] * 20)},
+    "c12-h-01": {"r4": lambda v: pw_list(0.04, [0] + [330000] * 30) / pw_list(0.04, [3000000] + [80000] * 30),
+                 "r8": lambda v: pw_list(0.08, [0] + [330000] * 30) / pw_list(0.08, [3000000] + [80000] * 30),
+                 "x": lambda v: brentq(lambda r: pw_list(r, [0] + [330000] * 30) - pw_list(r, [3000000] + [80000] * 30), 0.001, 0.5)},
+    "c12-h-02": {"N" + a: (lambda B, I, M: lambda v: pw_list(0.06, [-I] + [B - M] * 30))(B, I, M)
+                 for a, B, I, M in (("A", 480000, 4000000, 120000), ("B", 630000, 5500000, 150000), ("C", 760000, 7500000, 180000))},
+    "c12-h-04": {"r2": lambda v: pw_list(0.05, [0] + [2 * 40000 * 300 * 10 / 60] * 30) / pw_list(0.05, [25000000] + [400000] * 30),
+                 "r8": lambda v: pw_list(0.05, [0] + [8 * 40000 * 300 * 10 / 60] * 30) / pw_list(0.05, [25000000] + [400000] * 30),
+                 "w": lambda v: brentq(lambda w: pw_list(0.05, [0] + [w * 2000000] * 30) - pw_list(0.05, [25000000] + [400000] * 30), 0.01, 100)},
+    "c12-h-05": {"R": lambda v: pw_list(0.06, [0] + [200000 * 1.03 ** k for k in range(25)]) / pw_list(0.06, [2500000] + [50000] * 25)},
+    "c12-h-08": {"x": lambda v: brentq(lambda r: pw_list(r, [0] + [650000] * 40) - pw_list(r, [8000000] + [100000] * 40), 0.001, 0.5)},
+    "c12-j-02": {"rA": lambda v: pw_list(0.04, [0] + [820000] * 40) / pw_list(0.04, [9000000] + [260000] * 40),
+                 "dBA": lambda v: pw_list(0.04, [0] + [260000] * 40) / pw_list(0.04, [3500000] + [40000] * 40),
+                 "dCB": lambda v: pw_list(0.04, [0] + [150000] * 40) / pw_list(0.04, [3500000] + [30000] * 40),
+                 "dCA": lambda v: pw_list(0.04, [0] + [410000] * 40) / pw_list(0.04, [7000000] + [70000] * 40)},
+    "c13-g-02": {"ws": lambda v: brentq(lambda w: (1 - w) * 1 - w * 1, 0, 1)},
+    "c13-g-07": {"s%d" % k: (lambda k: lambda v: (max(v["P1"], v["P2"], v["P3"]) - v["P%d" % k]) /
+                             (max(v["P1"], v["P2"], v["P3"]) - min(v["P1"], v["P2"], v["P3"])))(k) for k in (1, 2, 3)},
+})
+
+
 def main():
     items = {}
     for f in sorted((ROOT / "bank").glob("ch*/*.yaml")):

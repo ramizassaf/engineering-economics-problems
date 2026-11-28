@@ -9,8 +9,8 @@ c08: 85 of 101 items with a calculation are checked independently (a recomputed 
 c09: 87 of 92 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
 c10: 101 of 104 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
 c11: 87 of 96 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
-c12: 59 of 70 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
-c13: 42 of 44 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
+c12: 70 of 70 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
+c13: 44 of 44 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
 
 Items without an independent check:
 c01-b-14
@@ -112,16 +112,3 @@ c11-h-03
 c11-h-05
 c11-h-06
 c11-h-07
-c12-d-04
-c12-e-05
-c12-f-02
-c12-f-11
-c12-f-12
-c12-h-01
-c12-h-02
-c12-h-04
-c12-h-05
-c12-h-08
-c12-j-02
-c13-g-02
-c13-g-07

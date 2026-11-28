@@ -73,3 +73,10 @@
 \renewcommand*{\chapterformat}{\ifeeappendix الملحق \thechapter\else الفصل \eeordinal{\value{chapter}}\fi}
 \setkomafont{chapterprefix}{\normalfont\Large\bfseries\color{eeNavy}}
 \RedeclareSectionCommand[afterindent=false, beforeskip=0pt, afterskip=1.6\baselineskip, innerskip=0.4\baselineskip]{chapter}
+
+% Display equations never run past the margin: a wide one shrinks to the line (tex/boxes.lua).
+\usepackage{adjustbox}
+\newcommand{\eqfit}[1]{\[\adjustbox{max width=\displaywidth}{$\displaystyle #1$}\]}
+% Running head: "12. title", not the babel chapter name.
+\renewcommand*{\chaptermarkformat}{\thechapter.\enskip}
+\addto\captionsarabic{\renewcommand{\chaptername}{الفصل}}

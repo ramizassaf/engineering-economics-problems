@@ -20,7 +20,7 @@ end
 local function box_equation(tex)
   if FORMAT:match("latex") then
     return pandoc.RawBlock("latex",
-      "\\begin{center}\\eqbox{$\\displaystyle " .. tex .. "$}\\end{center}")
+      "\\begin{center}\\eqbox{\\adjustbox{max width=0.9\\linewidth}{$\\displaystyle " .. tex .. "$}}\\end{center}")
   end
   return pandoc.Div({ pandoc.Para({ pandoc.Math("DisplayMath", tex) }) },
     pandoc.Attr("", { "ee-eqbox" }))
@@ -40,10 +40,23 @@ local function example_box(div)
   return div
 end
 
+-- PDF: a display equation wider than the line shrinks to fit instead of
+-- running past the margin (long calculation lines in the solutions).
+local function fit_math(el)
+  if el.mathtype == "DisplayMath" then
+    return pandoc.RawInline("latex", "\\eqfit{" .. el.text .. "}")
+  end
+end
+
 function Pandoc(doc)
+  -- The PDF book is one document, so the current chapter comes from its heading;
+  -- the website renders one file at a time, so the file name decides there.
   local plain = is_plain_file()
   local blocks = {}
   for _, b in ipairs(doc.blocks) do
+    if b.t == "Header" and b.level == 1 then
+      plain = is_plain_file() or b.identifier:match("^sec%-sol") ~= nil or b.identifier == "sec-derivations"
+    end
     if b.t == "Div" and b.classes:includes("ee-item") and b.attributes["data-kind"] == "example" then
       local r = example_box(b)
       if r.t then table.insert(blocks, r) else for _, x in ipairs(r) do table.insert(blocks, x) end end
@@ -54,5 +67,8 @@ function Pandoc(doc)
     end
   end
   doc.blocks = blocks
+  if FORMAT:match("latex") then
+    doc = doc:walk({ Math = fit_math })
+  end
   return doc
 end
