@@ -133,7 +133,7 @@ print(round(irr_bisect(two_roots, 0.0, 0.15), 6), round(irr_bisect(two_roots, 0.
 import numpy as np
 rates = np.linspace(0, 0.3, 7)
 for r in rates:
-    print(f"{r:5.0%}  {npv(r, two_roots):8.2f}")
+    print(f"{r:5.0%}  {round(npv(r, two_roots), 2) + 0.0:8.2f}")
 ```
 
 ## مسائل {#sec-4-problems}

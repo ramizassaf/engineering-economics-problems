@@ -82,7 +82,7 @@ format:
     html-math-method: mathml
     css: styles.css
     default-image-extension: svg
-    number-depth: 2
+    number-depth: 3
     include-after-body: tex/load-scripts.html
     filters: [tex/minus-ltr.lua, tex/boxes.lua]
   pdf:
@@ -98,7 +98,7 @@ format:
     sansfontoptions: ["Script=Arabic", "Renderer=HarfBuzz"]
     monofont: "DejaVu Sans Mono"
     default-image-extension: pdf
-    number-depth: 2
+    number-depth: 3
     include-in-header: tex/preamble.tex
     include-before-body: tex/frontmatter.tex
     filters: [tex/percent-ltr.lua, tex/en-ltr.lua, tex/boxes.lua]

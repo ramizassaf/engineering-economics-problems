@@ -133,10 +133,12 @@ def build_chapter(ch: str):
         group = [it for it in probs if it["part"] == part["key"]]
         if not group:
             continue
-        p_lines.append(f"### {part['title']} {{.unnumbered}}\n")
+        # numbered like any section (4.9.1), without the old letter prefix "الجزء أ:"
+        title = re.sub(r"^الجزء \S+:\s*", "", part["title"])
+        p_lines.append(f"### {title}\n")
         if part.get("intro"):
             p_lines.append(part["intro"].strip() + "\n")
-        s_lines.append(f"## {part['title']} {{.unnumbered}}\n")
+        s_lines.append(f"## {title}\n")
         for it in group:
             k += 1
             env = compute(it)
@@ -160,6 +162,8 @@ def build_chapter(ch: str):
             sep = "\n\n" if body.lstrip().startswith(("```", "$$", "|", "- ")) else " "
             s_lines.append(f"[**{tag}**]{{#sol-{num}-{k}}}" + sep + body + "\n")
     out = out.replace("@problems", "\n".join(p_lines))
+    # the problems section is named after its chapter: "مسائل الفصل الرابع"
+    out = re.sub(r"^## مسائل \{", f"## مسائل الفصل {num_word(num)} {{", out, count=1, flags=re.M)
 
     # ---- references to the three textbooks, at the end of the chapter.
     # At the end, its unnumbered heading does not become the running head

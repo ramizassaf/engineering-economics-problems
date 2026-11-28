@@ -84,3 +84,11 @@
 % (English, left to right) otherwise printed 165 as 561.
 \renewcommand*{\pagemark}{{\usekomafont{pagenumber}\babelsublr{\thepage}}}
 \usepackage{needspace}
+
+% Appendices are numbered 1, 2, 3 like chapters, not A, B, C. Their link targets get
+% their own prefix so "appendix 1" and "chapter 1" do not collide in the PDF.
+\AtBeginDocument{\appto\appendix{%
+  \renewcommand{\thechapter}{\arabic{chapter}}%
+  \renewcommand{\theHchapter}{app.\arabic{chapter}}}}
+% Four numbered levels: chapter, section, subsection, subsubsection (6.9.4.1).
+\setcounter{secnumdepth}{3}
