@@ -84,7 +84,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     مصنع يختار آلة تغليف:
 
@@ -122,7 +127,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-02
   kind: problem
   part: E
@@ -208,7 +213,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     بلدية تختار موقعا لمدرسة:
 
@@ -246,7 +256,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-03
   kind: problem
   part: E
@@ -332,7 +342,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     مستشفى يختار جهاز تصوير:
 
@@ -370,7 +385,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-04
   kind: problem
   part: E
@@ -456,7 +471,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     شركة نقل تختار شاحنة:
 
@@ -494,7 +514,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-05
   kind: problem
   part: E
@@ -580,7 +600,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     جامعة تختار نظاما لإدارة التعلم:
 
@@ -618,7 +643,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-06
   kind: problem
   part: E
@@ -704,7 +729,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     مصنع يختار مقاولا:
 
@@ -742,7 +772,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-07
   kind: problem
   part: E
@@ -828,7 +858,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     شركة تختار مكتبا:
 
@@ -866,7 +901,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-08
   kind: problem
   part: E
@@ -952,7 +987,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     مزرعة تختار نظام ري:
 
@@ -990,7 +1030,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-09
   kind: problem
   part: E
@@ -1076,7 +1116,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     مطعم يختار موردا للخضار:
 
@@ -1114,7 +1159,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-10
   kind: problem
   part: E
@@ -1200,7 +1245,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     شركة تختار برنامج محاسبة:
 
@@ -1238,7 +1288,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-11
   kind: problem
   part: E
@@ -1324,7 +1374,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     شركة تختار مزود إنترنت:
 
@@ -1362,7 +1417,7 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]
 - id: c13-e-12
   kind: problem
   part: E
@@ -1376,7 +1431,7 @@ items:
     x13: 25
     x23: 18
     x33: 30
-    w1: 0.5
+    w1: 0.4
     w2: 0.3
   random:
     x11:
@@ -1448,7 +1503,12 @@ items:
   - S2 = w1*s21 + w2*s22 + w3*s23
   - S3 = w1*s31 + w2*s32 + w3*s33
   - Sb = max(S1, S2, S3)
-  - who = pick(S1 == Sb, "A", pick(S2 == Sb, "B", "C"))
+  - tA = pick(abs(S1 - Sb) < 1e-9, 1, 0)
+  - tB = pick(abs(S2 - Sb) < 1e-9, 1, 0)
+  - tC = pick(abs(S3 - Sb) < 1e-9, 1, 0)
+  - nt = tA + tB + tC
+  - who = pick(tA > 0, "A", pick(tB > 0, "B", "C"))
+  - tied = pick(tA > 0, "A", "") + pick(tB > 0, pick(tA > 0, " و", "") + "B", "") + pick(tC > 0, pick(tA + tB > 0, " و", "") + "C", "")
   text: |
     وزارة تختار شركة تنظيف:
 
@@ -1486,4 +1546,4 @@ items:
     U_C = [[w1|g]] \times [[s31|f4]] + [[w2|g]] \times [[s32|f4]] + [[w3|g]] \times [[s33|f4]] = [[S3|f4]]
     $$
 
-    الأفضل: [[who]]، بدرجة [[Sb|f4]].
+    [[pick(nt > 1, 'تعادل ' + tied + ' بأعلى درجة', 'الأفضل: ' + who + '، بدرجة')]] [[Sb|f4]].[[pick(nt > 1, ' المجموع المرجح لا يكفي هنا للاختيار، ويحتاج القرار معيارا إضافيا أو مراجعة الأوزان.', '')]]

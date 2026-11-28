@@ -126,6 +126,7 @@ items:
     - VABCD = v1 + v2 + v3 + v4
     - FABCD = pick(CABCD <= B, VABCD, -1)
     - best = max(FA, FB, FC, FD, FAB, FAC, FAD, FBC, FBD, FCD, FABC, FABD, FACD, FBCD, FABCD)
+    - nt = pick(abs(FA - best) < 1e-6, 1, 0) + pick(abs(FB - best) < 1e-6, 1, 0) + pick(abs(FC - best) < 1e-6, 1, 0) + pick(abs(FD - best) < 1e-6, 1, 0) + pick(abs(FAB - best) < 1e-6, 1, 0) + pick(abs(FAC - best) < 1e-6, 1, 0) + pick(abs(FAD - best) < 1e-6, 1, 0) + pick(abs(FBC - best) < 1e-6, 1, 0) + pick(abs(FBD - best) < 1e-6, 1, 0) + pick(abs(FCD - best) < 1e-6, 1, 0) + pick(abs(FABC - best) < 1e-6, 1, 0) + pick(abs(FABD - best) < 1e-6, 1, 0) + pick(abs(FACD - best) < 1e-6, 1, 0) + pick(abs(FBCD - best) < 1e-6, 1, 0) + pick(abs(FABCD - best) < 1e-6, 1, 0)
     - who = pick(FA == best, "A", pick(FB == best, "B", pick(FC == best, "C", pick(FD == best, "D", pick(FAB == best, "A و B", pick(FAC == best, "A و C", pick(FAD == best, "A و D", pick(FBC == best, "B و C", pick(FBD == best, "B و D", pick(FCD == best, "C و D", pick(FABC == best, "A و B و C", pick(FABD == best, "A و B و D", pick(FACD == best, "A و C و D", pick(FBCD == best, "B و C و D", pick(FABCD == best, "A و B و C و D", "لا شيء")))))))))))))))
   text: |
     ميزانية شركة [[B|g]] دينار. أمامها أربعة مشاريع مستقلة:
@@ -159,7 +160,7 @@ items:
     | B و C و D | [[CBCD|g]] | [[pick(CBCD <= B, VBCD, "تتجاوز الميزانية")|g]] |
     | A و B و C و D | [[CABCD|g]] | [[pick(CABCD <= B, VABCD, "تتجاوز الميزانية")|g]] |
 
-    أفضل مجموعة: [[who]]، بقيمة حالية [[best|g]] دينار.
+    أفضل مجموعة: [[who]]، بقيمة حالية [[best|g]] دينار.[[pick(nt > 1, ' مجموعة أخرى تعطي نفس القيمة الحالية، فالاختيار بينهما يحتاج معيارا آخر.', '')]]
 
 - id: c11-k-05
   kind: problem
@@ -215,6 +216,7 @@ items:
     - CABCD = c1 + c2 + c3 + c4
     - VABCD = v1 + v2 + v3 + v4
     - best = max(FA, FB, FC, FD, FAC, FAD, FBC, FBD, FCD, FACD, FBCD)
+    - nt = pick(abs(FA - best) < 1e-6, 1, 0) + pick(abs(FB - best) < 1e-6, 1, 0) + pick(abs(FC - best) < 1e-6, 1, 0) + pick(abs(FD - best) < 1e-6, 1, 0) + pick(abs(FAC - best) < 1e-6, 1, 0) + pick(abs(FAD - best) < 1e-6, 1, 0) + pick(abs(FBC - best) < 1e-6, 1, 0) + pick(abs(FBD - best) < 1e-6, 1, 0) + pick(abs(FCD - best) < 1e-6, 1, 0) + pick(abs(FACD - best) < 1e-6, 1, 0) + pick(abs(FBCD - best) < 1e-6, 1, 0)
     - who = pick(FA == best, "A", pick(FB == best, "B", pick(FC == best, "C", pick(FD == best, "D", pick(FAC == best, "A و C", pick(FAD == best, "A و D", pick(FBC == best, "B و C", pick(FBD == best, "B و D", pick(FCD == best, "C و D", pick(FACD == best, "A و C و D", pick(FBCD == best, "B و C و D", "لا شيء")))))))))))
   text: |
     ميزانية شركة [[B|g]] دينار. أمامها أربعة مشاريع مستقلة:
@@ -250,7 +252,7 @@ items:
     | B و C و D | [[CBCD|g]] | [[pick(CBCD <= B, VBCD, "تتجاوز الميزانية")|g]] |
     | A و B و C و D | [[CABCD|g]] | ممنوعة |
 
-    أفضل مجموعة: [[who]]، بقيمة حالية [[best|g]] دينار.
+    أفضل مجموعة: [[who]]، بقيمة حالية [[best|g]] دينار.[[pick(nt > 1, ' مجموعة أخرى تعطي نفس القيمة الحالية، فالاختيار بينهما يحتاج معيارا آخر.', '')]]
 
 - id: c11-k-06
   kind: problem
@@ -306,6 +308,7 @@ items:
     - VABCD = v1 + v2 + v3 + v4
     - FABCD = pick(CABCD <= B, VABCD, -1)
     - best = max(FA, FB, FD, FAB, FAD, FBC, FBD, FABC, FABD, FBCD, FABCD)
+    - nt = pick(abs(FA - best) < 1e-6, 1, 0) + pick(abs(FB - best) < 1e-6, 1, 0) + pick(abs(FD - best) < 1e-6, 1, 0) + pick(abs(FAB - best) < 1e-6, 1, 0) + pick(abs(FAD - best) < 1e-6, 1, 0) + pick(abs(FBC - best) < 1e-6, 1, 0) + pick(abs(FBD - best) < 1e-6, 1, 0) + pick(abs(FABC - best) < 1e-6, 1, 0) + pick(abs(FABD - best) < 1e-6, 1, 0) + pick(abs(FBCD - best) < 1e-6, 1, 0) + pick(abs(FABCD - best) < 1e-6, 1, 0)
     - who = pick(FA == best, "A", pick(FB == best, "B", pick(FD == best, "D", pick(FAB == best, "A و B", pick(FAD == best, "A و D", pick(FBC == best, "B و C", pick(FBD == best, "B و D", pick(FABC == best, "A و B و C", pick(FABD == best, "A و B و D", pick(FBCD == best, "B و C و D", pick(FABCD == best, "A و B و C و D", "لا شيء")))))))))))
   text: |
     ميزانية شركة [[B|g]] دينار. أمامها أربعة مشاريع مستقلة:
@@ -341,7 +344,7 @@ items:
     | B و C و D | [[CBCD|g]] | [[pick(CBCD <= B, VBCD, "تتجاوز الميزانية")|g]] |
     | A و B و C و D | [[CABCD|g]] | [[pick(CABCD <= B, VABCD, "تتجاوز الميزانية")|g]] |
 
-    أفضل مجموعة: [[who]]، بقيمة حالية [[best|g]] دينار.
+    أفضل مجموعة: [[who]]، بقيمة حالية [[best|g]] دينار.[[pick(nt > 1, ' مجموعة أخرى تعطي نفس القيمة الحالية، فالاختيار بينهما يحتاج معيارا آخر.', '')]]
 
 - id: c11-k-07
   kind: problem

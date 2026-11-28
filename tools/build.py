@@ -163,7 +163,7 @@ def build_chapter(ch: str):
             s_lines.append(f"[**{tag}**]{{#sol-{num}-{k}}}" + sep + body + "\n")
     out = out.replace("@problems", "\n".join(p_lines))
     # the problems section is named after its chapter: "مسائل الفصل الرابع"
-    out = re.sub(r"^## مسائل \{", f"## مسائل الفصل {num_word(num)} {{", out, count=1, flags=re.M)
+    out = re.sub(r"^## مسائل (?:الفصل )?\{", f"## مسائل الفصل {num_word(num)} {{", out, count=1, flags=re.M)
 
     # ---- references to the three textbooks, at the end of the chapter.
     # At the end, its unnumbered heading does not become the running head
