@@ -786,8 +786,8 @@ A = 30\mathord{,}000\,(A/P,\ 8\%,\ 3) = 11\mathord{,}641.01
 </tr>
 </tbody>
 </table>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mrow><mi>r</mi><mi>e</mi><mi>a</mi><mi>l</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mn>0.08</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>0.06</mn></mrow></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mn>1.89</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
-r_{real} = \frac{1 + 0.08}{1 + 0.06} - 1 = 1.89\%
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mo>′</mo></msup><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mn>0.08</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>0.06</mn></mrow></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mn>1.89</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i' = \frac{1 + 0.08}{1 + 0.06} - 1 = 1.89\%
 </annotation></semantics></math></p>
 <p>المقترض يدفع فعلا أقل مما تظهره الفائدة المعلنة. التضخم ينقل قيمة من المقرض إلى المقترض.</p>
 </div>
@@ -874,7 +874,7 @@ i_{\mathrm{dollar}} = \frac{1.1200}{1.0400} - 1 = 7.69\%
 <section id="sec-8-python" class="level2" data-number="8.9">
 <h2 data-number="8.9" class="anchored" data-anchor-id="sec-8-python"><span class="header-section-number">8.9</span> Python: الطريقتان معا</h2>
 <p>هذا البرنامج يقيم مشروعا بالطريقتين، ويبين أن النتيجة واحدة. ثم يعيد الحساب بخطأ شائع: وفر بأسعار اليوم مع نسبة سوقية.</p>
-<div id="899071b7" class="cell" data-execution_count="1">
+<div id="fa72d21f" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>C, R, n <span class="op">=</span> <span class="dv">50000</span>, <span class="dv">16000</span>, <span class="dv">4</span></span>
@@ -1828,7 +1828,7 @@ A = 50\mathord{,}000\,(A/P,\ 6\%,\ 5) = 11\mathord{,}869.82
 <div id="prob-8-72" class="ee-item" data-id="c08-f-09" data-kind="problem" data-label="8.72">
 <p><strong>8.72</strong> مشروع لمدة 3 سنوات يحتاج مخزونا قيمته 20,000 دينار بأسعار اليوم. قيمة المخزون ترتفع مع التضخم 8%، ويجب أن يكون الرصيد جاهزا في بداية كل سنة. ما تدفقات رأس المال العامل بالدينار الفعلي؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
-<p>الرصيد المطلوب في بداية السنوات 1 و2 و3: 20,000 ثم 21,600 ثم 23,328 دينار. في النهاية يسترد المخزون بأسعار السنة 3، 25,194 دينار.</p>
+<p>الرصيد المطلوب في بداية السنوات 1 و2 و3: 20,000 ثم 21,600 ثم 23,328 دينار. في النهاية يسترد المشروع الرصيد المتراكم، 23,328 دينار، وهو مجموع ما استثمره في المخزون.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
