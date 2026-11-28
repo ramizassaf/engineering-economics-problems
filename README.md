@@ -58,7 +58,7 @@ tools/check_all.sh              # every check below
 | `lint_rtl.py` | no equation or code inside an Arabic sentence |
 | `dump_py.py` + `check_js.mjs` | Python and JavaScript render every item identically (consistency, not correctness) |
 | `check_equations.py` | every printed step `... = number` in every solution is recomputed from the numbers shown, with factors from `numpy_financial`, not from the engine |
-| `verify_answers.py` | answers recomputed independently with `numpy_financial` and `scipy`; prints coverage of both checks and writes the unchecked list to `tools/coverage.txt` |
+| `verify_answers.py` | answers recomputed by separate code (`numpy_financial`, `scipy`, or the item's own relation restated); catches arithmetic and template errors, not a wrong model; prints coverage of both checks and writes the unchecked list to `tools/coverage.txt` |
 | `scan_ranges.py` | solved rates and year counts stay realistic over many random draws |
 
 Rate solvers (`RATE`, `RATEF`, `YTM`, `GROWTH`, `IRR`) use bisection only when the ends bracket a root. Otherwise they try one wider range, then raise an error instead of returning an end point. Negative rates are allowed. Flows that change sign more than once can have several rates; give `IRR` a range that holds only the one you want.

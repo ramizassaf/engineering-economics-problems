@@ -1,7 +1,14 @@
 """Independent check of answers: recompute with numpy_financial, not with the bank's own calc lines.
 
 Each check names an item, the variable in its computed environment, and an
-independent formula. Run for the fixed numbers and for random draws."""
+formula written separately from the bank.
+
+Separate code is not the same as an independent model. Many checks use a library
+(numpy_financial, scipy) or sum the cash flows one by one, but some restate the
+same closed-form relation as the solution (for example a break-even equation).
+Those catch arithmetic, rounding and template errors, not a wrong choice of
+model; the model itself needs a human reader. Run for the fixed numbers and for
+random draws."""
 import math
 import random
 import sys
@@ -1277,7 +1284,7 @@ def main():
                 if not math.isclose(got, exp, rel_tol=1e-9, abs_tol=1e-6):
                     bad += 1
                     print(f"{iid} {var}: bank {got} vs independent {exp}  values={vals}")
-    print(f"{len(CHECKS)} items, {n} answers checked independently, {bad} differ")
+    print(f"{len(CHECKS)} items, {n} answers recomputed by separate code, {bad} differ")
     coverage(items)
     sys.exit(1 if bad else 0)
 
@@ -1299,14 +1306,14 @@ def coverage(items):
         ch = iid[:3]
         tot, cov = by_ch.get(ch, (0, 0))
         by_ch[ch] = (tot + 1, cov + (iid in covered))
-    lines = [f"{ch}: {cov} of {tot} items with a calculation are checked independently "
+    lines = [f"{ch}: {cov} of {tot} items with a calculation are recomputed by separate code "
              "(a recomputed answer, or printed steps that recompute)"
              for ch, (tot, cov) in sorted(by_ch.items())]
     missing = sorted(i for i, it in items.items() if it.get("calc") and i not in covered)
     T = sum(t for t, _ in by_ch.values())
     C = sum(c for _, c in by_ch.values())
     (ROOT / "tools" / "coverage.txt").write_text(
-        "\n".join(lines) + "\n\nItems without an independent check:\n" + "\n".join(missing) + "\n",
+        "\n".join(lines) + "\n\nItems without a separate check:\n" + "\n".join(missing) + "\n",
         encoding="utf-8")
     print(f"coverage: {C} of {T} items with a calculation ({C / T:.0%}); details in tools/coverage.txt")
 
