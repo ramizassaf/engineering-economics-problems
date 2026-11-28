@@ -405,7 +405,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#sec-2-npv" id="toc-sec-2-npv" class="nav-link" data-scroll-target="#sec-2-npv"><span class="header-section-number">2.9</span> تدفقات غير منتظمة</a></li>
   <li><a href="#sec-2-python" id="toc-sec-2-python" class="nav-link" data-scroll-target="#sec-2-python"><span class="header-section-number">2.10</span> Python: جدول إطفاء قرض</a></li>
   <li><a href="#sec-2-summary" id="toc-sec-2-summary" class="nav-link" data-scroll-target="#sec-2-summary"><span class="header-section-number">2.11</span> ملخص الفصل</a></li>
-  <li><a href="#sec-2-problems" id="toc-sec-2-problems" class="nav-link" data-scroll-target="#sec-2-problems"><span class="header-section-number">2.12</span> مسائل الفصل</a>
+  <li><a href="#sec-2-problems" id="toc-sec-2-problems" class="nav-link" data-scroll-target="#sec-2-problems"><span class="header-section-number">2.12</span> مسائل الفصل الثاني</a>
   <ul class="collapse">
   <li><a href="#أسئلة-مفاهيم" id="toc-أسئلة-مفاهيم" class="nav-link" data-scroll-target="#أسئلة-مفاهيم"><span class="header-section-number">2.12.1</span> أسئلة مفاهيم</a></li>
   <li><a href="#الأقساط-والقيمة-الحالية-لسلسلة-دفعات" id="toc-الأقساط-والقيمة-الحالية-لسلسلة-دفعات" class="nav-link" data-scroll-target="#الأقساط-والقيمة-الحالية-لسلسلة-دفعات"><span class="header-section-number">2.12.2</span> الأقساط والقيمة الحالية لسلسلة دفعات</a></li>
@@ -1027,7 +1027,7 @@ P = -50\mathord{,}000 + 10\mathord{,}909.09 + 33\mathord{,}911.62 + 12\mathord{,
 <section id="sec-2-python" class="level2" data-number="2.10">
 <h2 data-number="2.10" class="anchored" data-anchor-id="sec-2-python"><span class="header-section-number">2.10</span> Python: جدول إطفاء قرض</h2>
 <p>حلقة تكرار تبني جدول الإطفاء سنة بسنة. غير المدخلات في أول سطرين لأي قرض:</p>
-<div id="b75ea0c3" class="cell" data-execution_count="1">
+<div id="4c585b75" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>P, i, n <span class="op">=</span> <span class="dv">30000</span>, <span class="fl">0.08</span>, <span class="dv">5</span></span>
@@ -1049,7 +1049,7 @@ P = -50\mathord{,}000 + 10\mathord{,}909.09 + 33\mathord{,}911.62 + 12\mathord{,
 </div>
 </div>
 <p>والقيمة الحالية لتكاليف متدرجة بدون جداول:</p>
-<div id="5020f822" class="cell" data-execution_count="2">
+<div id="327b4ad1" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>A1, G, n, i <span class="op">=</span> <span class="dv">1500</span>, <span class="dv">300</span>, <span class="dv">8</span>, <span class="fl">0.10</span></span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>costs <span class="op">=</span> [A1 <span class="op">+</span> G <span class="op">*</span> (t <span class="op">-</span> <span class="dv">1</span>) <span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n <span class="op">+</span> <span class="dv">1</span>)]</span>
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(costs)</span>
@@ -1093,7 +1093,7 @@ P = -50\mathord{,}000 + 10\mathord{,}909.09 + 33\mathord{,}911.62 + 12\mathord{,
 </ul>
 </section>
 <section id="sec-2-problems" class="level2" data-number="2.12">
-<h2 data-number="2.12" class="anchored" data-anchor-id="sec-2-problems"><span class="header-section-number">2.12</span> مسائل الفصل</h2>
+<h2 data-number="2.12" class="anchored" data-anchor-id="sec-2-problems"><span class="header-section-number">2.12</span> مسائل الفصل الثاني</h2>
 <section id="أسئلة-مفاهيم" class="level3" data-number="2.12.1">
 <h3 data-number="2.12.1" class="anchored" data-anchor-id="أسئلة-مفاهيم"><span class="header-section-number">2.12.1</span> أسئلة مفاهيم</h3>
 <p>أجب بجملة أو جملتين، بدون حساب.</p>

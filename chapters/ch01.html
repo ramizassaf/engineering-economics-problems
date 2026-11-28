@@ -401,7 +401,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#sec-1-equivalence" id="toc-sec-1-equivalence" class="nav-link" data-scroll-target="#sec-1-equivalence"><span class="header-section-number">1.7</span> التكافؤ</a></li>
   <li><a href="#sec-1-find" id="toc-sec-1-find" class="nav-link" data-scroll-target="#sec-1-find"><span class="header-section-number">1.8</span> إيجاد نسبة الفائدة وعدد السنوات</a></li>
   <li><a href="#sec-1-summary" id="toc-sec-1-summary" class="nav-link" data-scroll-target="#sec-1-summary"><span class="header-section-number">1.9</span> ملخص الفصل</a></li>
-  <li><a href="#sec-1-problems" id="toc-sec-1-problems" class="nav-link" data-scroll-target="#sec-1-problems"><span class="header-section-number">1.10</span> مسائل الفصل</a>
+  <li><a href="#sec-1-problems" id="toc-sec-1-problems" class="nav-link" data-scroll-target="#sec-1-problems"><span class="header-section-number">1.10</span> مسائل الفصل الأول</a>
   <ul class="collapse">
   <li><a href="#أسئلة-مفاهيم" id="toc-أسئلة-مفاهيم" class="nav-link" data-scroll-target="#أسئلة-مفاهيم"><span class="header-section-number">1.10.1</span> أسئلة مفاهيم</a></li>
   <li><a href="#الفائدة-البسيطة-والمركبة" id="toc-الفائدة-البسيطة-والمركبة" class="nav-link" data-scroll-target="#الفائدة-البسيطة-والمركبة"><span class="header-section-number">1.10.2</span> الفائدة البسيطة والمركبة</a></li>
@@ -751,7 +751,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 <section id="تكتب-القانون-بنفسك" class="level3" data-number="1.5.1">
 <h3 data-number="1.5.1" class="anchored" data-anchor-id="تكتب-القانون-بنفسك"><span class="header-section-number">1.5.1</span> تكتب القانون بنفسك</h3>
 <p>في Python تكتب الأس بنجمتين متتاليتين. قانون القيمة المستقبلية يكتب هكذا:</p>
-<div id="1d3fe238" class="cell" data-execution_count="1">
+<div id="933afa45" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>P <span class="op">=</span> <span class="dv">1400</span>      <span class="co"># present worth</span></span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.04</span>      <span class="co"># interest rate</span></span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">6</span>         <span class="co"># number of years</span></span>
@@ -763,7 +763,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 </div>
 <p>نسبة الفائدة تكتب كسرا عشريا: 4% تكتب 0.04.</p>
 <p>إذا كنت ستستخدم القانون كثيرا، اكتبه مرة واحدة كدالة، ثم استدعها بأرقام مختلفة:</p>
-<div id="46f3055a" class="cell" data-execution_count="2">
+<div id="868439e4" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> FP(i, n):</span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Future worth factor, single payment"""</span></span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> (<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> n</span>
@@ -783,7 +783,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 <section id="جدول-بحلقة-تكرار" class="level3" data-number="1.5.2">
 <h3 data-number="1.5.2" class="anchored" data-anchor-id="جدول-بحلقة-تكرار"><span class="header-section-number">1.5.2</span> جدول بحلقة تكرار</h3>
 <p>الحلقة for تكرر نفس الحساب لكل سنة. هكذا تبني جدول الرصيد سنة بسنة، مثل جدول المثال الأول:</p>
-<div id="2f8e9d1e" class="cell" data-execution_count="3">
+<div id="3d905962" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>P, i <span class="op">=</span> <span class="dv">5000</span>, <span class="fl">0.10</span></span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>balance <span class="op">=</span> P</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> year <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, <span class="dv">4</span>):</span>
@@ -800,7 +800,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 <section id="المكتبة-numpy_financial" class="level3" data-number="1.5.3">
 <h3 data-number="1.5.3" class="anchored" data-anchor-id="المكتبة-numpy_financial"><span class="header-section-number">1.5.3</span> المكتبة numpy_financial</h3>
 <p>المكتبة فيها دوال بنفس أسماء دوال Excel ونفس اتفاقية الإشارة:</p>
-<div id="069e749b" class="cell" data-execution_count="4">
+<div id="79868d78" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(npf.fv(<span class="fl">0.04</span>, <span class="dv">6</span>, <span class="dv">0</span>, <span class="op">-</span><span class="dv">1400</span>), <span class="dv">2</span>))     <span class="co"># same as FV in Excel</span></span>
@@ -1136,7 +1136,7 @@ n = \frac{\ln(F/P)}{\ln(1+i)} = \frac{\ln(8\mathord{,}000 / 5\mathord{,}000)}{\l
 </ul>
 </section>
 <section id="sec-1-problems" class="level2" data-number="1.10">
-<h2 data-number="1.10" class="anchored" data-anchor-id="sec-1-problems"><span class="header-section-number">1.10</span> مسائل الفصل</h2>
+<h2 data-number="1.10" class="anchored" data-anchor-id="sec-1-problems"><span class="header-section-number">1.10</span> مسائل الفصل الأول</h2>
 <section id="أسئلة-مفاهيم" class="level3" data-number="1.10.1">
 <h3 data-number="1.10.1" class="anchored" data-anchor-id="أسئلة-مفاهيم"><span class="header-section-number">1.10.1</span> أسئلة مفاهيم</h3>
 <p>أجب بجملة أو جملتين، بدون حساب.</p>
