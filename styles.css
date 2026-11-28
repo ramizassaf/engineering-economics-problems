@@ -21,7 +21,6 @@ pre.excel, div.sourceCode:has(> pre.excel) { background: #f1f6f1; }
   background: #FCF5E3; border: 1px solid #E0B04A; border-radius: 4px; padding: 0.15em 1em; }
 .ee-eqbox math[display="block"] { margin: 0.3em auto; }
 .ee-item[data-kind="problem"] { border-bottom: 1px solid #e5e7eb; padding-bottom: 0.6em; }
-.ee-sol-link { font-size: 0.9em; }
 .ee-item svg, .ee-fig svg { max-width: 100%; height: auto; direction: ltr; }
 .ee-fig { text-align: center; margin: 0.8em 0; }
 

@@ -1012,7 +1012,7 @@ t = t_2 + t_1(1 - t_2) = t_1 + t_2(1 - t_1) = 20.80\%
 <section id="sec-5-python" class="level2" data-number="5.8">
 <h2 data-number="5.8" class="anchored" data-anchor-id="sec-5-python"><span class="header-section-number">5.8</span> Python: جداول الاستهلاك</h2>
 <p>هذا البرنامج يبني جداول الطرق الأربع لنفس الأصل، ويقارن القيمة الحالية للاستهلاك بنسبة 10%:</p>
-<div id="72fec5c3" class="cell" data-execution_count="1">
+<div id="e98b1c61" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> straight_line(B, S, n):</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> [(B <span class="op">-</span> S) <span class="op">/</span> n] <span class="op">*</span> n</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1050,341 +1050,1008 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 <p>أجب بجملة أو جملتين، بدون حساب.</p>
 <div id="prob-5-1" class="ee-item" data-id="c05-a-01" data-kind="problem" data-label="5.1">
 <p><strong>5.1</strong> لماذا لا يحمل ثمن الآلة كاملا على سنة شرائها؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-1">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لأن الآلة تخدم سنوات وتساهم في دخل كل منها. توزيع تكلفتها على عمرها يعطي صورة صحيحة عن ربح كل سنة.</p>
+</details>
 </div>
 <div id="prob-5-2" class="ee-item" data-id="c05-a-02" data-kind="problem" data-label="5.2">
 <p><strong>5.2</strong> هل الاستهلاك تدفق نقدي؟ لماذا يدخل إذن في التحليل الاقتصادي بعد الضريبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-2">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لا. النقد خرج مرة واحدة عند الشراء. لكن الاستهلاك مصروف يطرح من الدخل الخاضع للضريبة، فيخفض الضريبة، والضريبة تدفق نقدي حقيقي.</p>
+</details>
 </div>
 <div id="prob-5-3" class="ee-item" data-id="c05-a-03" data-kind="problem" data-label="5.3">
 <p><strong>5.3</strong> ما الفرق بين القيمة الدفترية والقيمة السوقية لأصل؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-3">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>القيمة الدفترية رقم محاسبي: الأساس ناقص الاستهلاك المتراكم. القيمة السوقية هي ما يدفعه مشتر حقيقي اليوم. قد تكون أعلى أو أقل من الدفترية.</p>
+</details>
 </div>
 <div id="prob-5-4" class="ee-item" data-id="c05-a-04" data-kind="problem" data-label="5.4">
 <p><strong>5.4</strong> لماذا لا تستهلك الأرض؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-4">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لأنها لا تفقد قيمتها بالاستخدام أو بمرور الزمن، وقد ترتفع قيمتها.</p>
+</details>
 </div>
 <div id="prob-5-5" class="ee-item" data-id="c05-a-05" data-kind="problem" data-label="5.5">
 <p><strong>5.5</strong> مجموع الاستهلاك واحد في كل الطرق. لماذا تفضل الشركة الطرق السريعة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-5">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لأن الاستهلاك السريع يخفض الضريبة في السنوات الأولى ويرفعها في الأخيرة. الضريبة المؤجلة أقل قيمة حالية، فالشركة تكسب قيمة المال مع الزمن.</p>
+</details>
 </div>
 <div id="prob-5-6" class="ee-item" data-id="c05-a-06" data-kind="problem" data-label="5.6">
 <p><strong>5.6</strong> ما المشكلة في القسط المتناقص وحده؟ وكيف تحل؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-6">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لا يصل إلى القيمة المقدرة في نهاية العمر، فيبقى جزء من الأساس بدون استهلاك. الحل التحول إلى القسط الثابت في السنة التي يصبح فيها أكبر.</p>
+</details>
 </div>
 <div id="prob-5-7" class="ee-item" data-id="c05-a-07" data-kind="problem" data-label="5.7">
 <p><strong>5.7</strong> ما الوفر الضريبي من الاستهلاك؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-7">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>هو النقص في الضريبة بسبب طرح الاستهلاك من الدخل، ويساوي نسبة الضريبة مضروبة في الاستهلاك.</p>
+</details>
 </div>
 <div id="prob-5-8" class="ee-item" data-id="c05-a-08" data-kind="problem" data-label="5.8">
 <p><strong>5.8</strong> بيع أصل بأكثر من قيمته الدفترية. لماذا يخضع الفرق للضريبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-8">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لأن الشركة طرحت في السنوات السابقة استهلاكا أكبر من النقص الحقيقي في قيمة الأصل، فدفعت ضريبة أقل. الضريبة على الفرق تسترد هذا الزائد.</p>
+</details>
 </div>
 <div id="prob-5-9" class="ee-item" data-id="c05-a-09" data-kind="problem" data-label="5.9">
 <p><strong>5.9</strong> لماذا قد تختلف طريقة الاستهلاك في الدفاتر المحاسبية عنها في الإقرار الضريبي؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-9">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المحاسبة تختار الطريقة التي تعكس الاستهلاك الحقيقي للأصل. القانون الضريبي يحدد ما يسمح بطرحه من الدخل. في التحليل الاقتصادي نستخدم الاستهلاك الضريبي.</p>
+</details>
 </div>
 <div id="prob-5-10" class="ee-item" data-id="c05-a-10" data-kind="problem" data-label="5.10">
 <p><strong>5.10</strong> شركة خاسرة لا تدفع ضريبة هذه السنة. هل يفيدها الاستهلاك؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-10">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>نعم، إذا سمح القانون بترحيل الخسارة. الاستهلاك يزيد الخسارة المرحلة، فيخفض الضريبة في سنوات الربح القادمة. لكن قيمته أقل لأن الوفر يتأخر.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ب-القسط-الثابت" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-ب-القسط-الثابت">الجزء ب: القسط الثابت</h3>
 <div id="prob-5-11" class="ee-item" data-id="c05-b-01" data-kind="problem" data-label="5.11">
 <p><strong>5.11</strong> أصل أساسه 45,000 دينار، وقيمته المقدرة 5,000 دينار، وعمره 8 سنوات. ما الاستهلاك السنوي بالقسط الثابت؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-11">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mfrac><mrow><mn>45</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>5</mn><mi>,</mi><mn>000</mn></mrow><mn>8</mn></mfrac><mo>=</mo><mn>5</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+D = \frac{45\mathord{,}000 - 5\mathord{,}000}{8} = 5\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-12" class="ee-item" data-id="c05-b-02" data-kind="problem" data-label="5.12">
 <p><strong>5.12</strong> للأصل السابق، ما القيمة الدفترية بعد 3 سنوات؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-12">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><msub><mi>V</mi><mn>3</mn></msub><mo>=</mo><mn>45</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mo>×</mo><mn>5</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>30</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+BV_{3} = 45\mathord{,}000 - 3 \times 5\mathord{,}000.00 = 30\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-13" class="ee-item" data-id="c05-b-03" data-kind="problem" data-label="5.13">
 <p><strong>5.13</strong> آلة سعرها 70,000 دينار، ونقلها 2,500 وتركيبها 6,000 دينار. عمرها 10 سنوات وقيمتها المقدرة 7,000 دينار. ما الاستهلاك السنوي بالقسط الثابت؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-13">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>70</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>2</mn><mi>,</mi><mn>500</mn><mo>+</mo><mn>6</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>78</mn><mi>,</mi><mn>500</mn></mrow><annotation encoding="application/x-tex">
+I = 70\mathord{,}000 + 2\mathord{,}500 + 6\mathord{,}000 = 78\mathord{,}500
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mfrac><mrow><mn>78</mn><mi>,</mi><mn>500</mn><mo>−</mo><mn>7</mn><mi>,</mi><mn>000</mn></mrow><mn>10</mn></mfrac><mo>=</mo><mn>7</mn><mi>,</mi><mn>150.00</mn></mrow><annotation encoding="application/x-tex">
+D = \frac{78\mathord{,}500 - 7\mathord{,}000}{10} = 7\mathord{,}150.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-14" class="ee-item" data-id="c05-b-04" data-kind="problem" data-label="5.14">
 <p><strong>5.14</strong> القيمة الدفترية لأصل بعد 4 سنوات 16,500 دينار، وأساسه 30,000 دينار. ما الاستهلاك السنوي بالقسط الثابت؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-14">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mfrac><mrow><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>16</mn><mi>,</mi><mn>500</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mn>3</mn><mi>,</mi><mn>375.00</mn></mrow><annotation encoding="application/x-tex">
+D = \frac{30\mathord{,}000 - 16\mathord{,}500}{4} = 3\mathord{,}375.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-15" class="ee-item" data-id="c05-b-05" data-kind="problem" data-label="5.15">
 <p><strong>5.15</strong> أصل أساسه 30,000 دينار، وقيمته المقدرة 3,000 دينار، واستهلاكه السنوي بالقسط الثابت 2,700.00 دينار. ما عمره؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-15">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mfrac><mrow><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>700.00</mn></mrow></mfrac><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">
+n = \frac{30\mathord{,}000 - 3\mathord{,}000}{2\mathord{,}700.00} = 10
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-16" class="ee-item" data-id="c05-b-06" data-kind="problem" data-label="5.16">
 <p><strong>5.16</strong> حاسوب خادم أساسه 24,000 دينار، وعمره 6 سنوات بدون قيمة مقدرة. ما نسبة الاستهلاك السنوية؟ وما الاستهلاك؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-16">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mo>=</mo><mn>16.67</mn><mi>%</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>D</mi><mo>=</mo><mn>16.67</mn><mi>%</mi><mo>×</mo><mn>24</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>4</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+r = \frac{1}{6} = 16.67\%, \qquad D = 16.67\% \times 24\mathord{,}000 = 4\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-17" class="ee-item" data-id="c05-b-07" data-kind="problem" data-label="5.17">
 <p><strong>5.17</strong> ابن جدول القيمة الدفترية لأول ثلاث سنوات لأصل أساسه 50,000 دينار، وقيمته المقدرة 5,000 دينار، وعمره 5 سنوات، بالقسط الثابت.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-17">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الاستهلاك السنوي 9,000.00 دينار.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>الاستهلاك</th>
+<th>القيمة الدفترية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>9,000.00</td>
+<td>41,000.00</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>9,000.00</td>
+<td>32,000.00</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>9,000.00</td>
+<td>23,000.00</td>
+</tr>
+</tbody>
+</table>
+</details>
 </div>
 <div id="prob-5-18" class="ee-item" data-id="c05-b-08" data-kind="problem" data-label="5.18">
 <p><strong>5.18</strong> شركة اشترت مبنى مع أرضه بمبلغ 400,000 دينار، منها 100,000 دينار قيمة الأرض. عمر المبنى 25 سنة بدون قيمة مقدرة. ما الاستهلاك السنوي؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-18">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الأرض لا تستهلك، فنطرحها من الأساس:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mfrac><mrow><mn>400</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>100</mn><mi>,</mi><mn>000</mn></mrow><mn>25</mn></mfrac><mo>=</mo><mn>12</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+D = \frac{400\mathord{,}000 - 100\mathord{,}000}{25} = 12\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-19" class="ee-item" data-id="c05-b-09" data-kind="problem" data-label="5.19">
 <p><strong>5.19</strong> آلة CNC أساسها 90,000 دينار، وقيمتها المقدرة 10,000 دينار، وعمرها 8 سنوات. تعمل 3,000 ساعة في السنة. ما تكلفة الاستهلاك لكل ساعة تشغيل؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-19">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>10</mn><mi>,</mi><mn>000.00</mn><mo>,</mo><mspace width="2.0em"></mspace><mfrac><mrow><mn>10</mn><mi>,</mi><mn>000.00</mn></mrow><mrow><mn>3</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>3.33</mn></mrow><annotation encoding="application/x-tex">
+D = 10\mathord{,}000.00, \qquad \frac{10\mathord{,}000.00}{3\mathord{,}000} = 3.33
+</annotation></semantics></math></p>
+<p>هذا الرقم يدخل في تسعير ساعة الآلة عند تقدير تكلفة الطلبيات.</p>
+</details>
 </div>
 <div id="prob-5-20" class="ee-item" data-id="c05-b-10" data-kind="problem" data-label="5.20">
 <p><strong>5.20</strong> آلة أساسها 60,000 دينار، وعمرها المقدر 6 سنوات بدون قيمة مقدرة. بعد سنتين تبين أنها ستعمل 6 سنوات أخرى. ما الاستهلاك السنوي الجديد بالقسط الثابت؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-20">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>نوزع القيمة الدفترية الحالية على العمر الباقي الجديد، ولا نعدل السنوات الماضية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><msub><mi>V</mi><mn>2</mn></msub><mo>=</mo><mn>60</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>10</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>40</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+BV_{2} = 60\mathord{,}000 - 2 \times 10\mathord{,}000.00 = 40\mathord{,}000.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mo>′</mo></msup><mo>=</mo><mfrac><mrow><mn>40</mn><mi>,</mi><mn>000.00</mn></mrow><mn>6</mn></mfrac><mo>=</mo><mn>6</mn><mi>,</mi><mn>666.67</mn></mrow><annotation encoding="application/x-tex">
+D' = \frac{40\mathord{,}000.00}{6} = 6\mathord{,}666.67
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-21" class="ee-item" data-id="c05-b-11" data-kind="problem" data-label="5.21">
 <p><strong>5.21</strong> ما القيمة الحالية لاستهلاك أصل أساسه 25,000 دينار، وقيمته المقدرة 2,500 دينار، وعمره 5 سنوات، بالقسط الثابت بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-21">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>4</mn><mi>,</mi><mn>500.00</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>17</mn><mi>,</mi><mn>058.54</mn></mrow><annotation encoding="application/x-tex">
+P = 4\mathord{,}500.00\,(P/A,\ 10\%,\ 5) = 17\mathord{,}058.54
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-22" class="ee-item" data-id="c05-b-12" data-kind="problem" data-label="5.22">
 <p><strong>5.22</strong> أصل أساسه 40,000 دينار، وقيمته المقدرة 4,000 دينار، وعمره 6 سنوات. قيمته السوقية بعد 4 سنوات 15,000 دينار. قارن القيمة السوقية بالقيمة الدفترية.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-22">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>V</mi><mo>=</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>4</mn><mo>×</mo><mn>6</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>16</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+BV = 40\mathord{,}000 - 4 \times 6\mathord{,}000.00 = 16\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>الفرق ‎-1,000.00 دينار. القيمة السوقية أقل، فالأصل يفقد قيمته أسرع من الاستهلاك المحاسبي.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ج-القسط-المتناقص" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-ج-القسط-المتناقص">الجزء ج: القسط المتناقص</h3>
 <div id="prob-5-23" class="ee-item" data-id="c05-c-01" data-kind="problem" data-label="5.23">
 <p><strong>5.23</strong> أصل أساسه 40,000 دينار، وعمره 5 سنوات. ما نسبة القسط المتناقص المضاعف؟ وما استهلاك أول سنتين؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-23">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>40.00</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+d = \frac{2}{5} = 40.00\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><mn>0.4</mn><mo>×</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>16</mn><mi>,</mi><mn>000.00</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mn>2</mn></msub><mo>=</mo><mn>0.4</mn><mo>×</mo><mn>24</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>9</mn><mi>,</mi><mn>600.00</mn></mrow><annotation encoding="application/x-tex">
+D_1 = 0.4 \times 40\mathord{,}000 = 16\mathord{,}000.00, \qquad D_2 = 0.4 \times 24\mathord{,}000.00 = 9\mathord{,}600.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-24" class="ee-item" data-id="c05-c-02" data-kind="problem" data-label="5.24">
 <p><strong>5.24</strong> للأصل السابق، ما القيمة الدفترية بعد 3 سنوات بالقسط المتناقص المضاعف، بدون تحول؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-24">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>كل سنة تبقى نسبة ثابتة من القيمة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><msub><mi>V</mi><mn>3</mn></msub><mo>=</mo><mi>I</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>3</mn></msup><mo>=</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo>×</mo><msup><mn>0.6</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn><mi>,</mi><mn>640.00</mn></mrow><annotation encoding="application/x-tex">
+BV_{3} = I(1 - d)^{3} = 40\mathord{,}000 \times 0.6^{3} = 8\mathord{,}640.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-25" class="ee-item" data-id="c05-c-03" data-kind="problem" data-label="5.25">
 <p><strong>5.25</strong> للأصل السابق، ما استهلاك السنة 3 وحدها، بالقسط المتناقص المضاعف؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-25">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>3</mn></msub><mo>=</mo><mi>d</mi><mspace width="0.167em"></mspace><mi>I</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>5</mn><mi>,</mi><mn>760.00</mn></mrow><annotation encoding="application/x-tex">
+D_{3} = d\,I\,(1 - d)^{2} = 5\mathord{,}760.00
+</annotation></semantics></math></p>
+<pre class="excel"><code>=DDB(40000, 0, 5, 3)</code></pre>
+</details>
 </div>
 <div id="prob-5-26" class="ee-item" data-id="c05-c-04" data-kind="problem" data-label="5.26">
 <p><strong>5.26</strong> قانون ضريبة يسمح بالقسط المتناقص بنسبة 25% لمعدات أساسها 30,000 دينار. ابن جدول أول ثلاث سنوات.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-26">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>البداية</th>
+<th>الاستهلاك</th>
+<th>النهاية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>30,000.00</td>
+<td>7,500.00</td>
+<td>22,500.00</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>22,500.00</td>
+<td>5,625.00</td>
+<td>16,875.00</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>16,875.00</td>
+<td>4,218.75</td>
+<td>12,656.25</td>
+</tr>
+</tbody>
+</table>
+</details>
 </div>
 <div id="prob-5-27" class="ee-item" data-id="c05-c-05" data-kind="problem" data-label="5.27">
 <p><strong>5.27</strong> بالقسط المتناقص بنسبة 25%، بعد كم سنة تنزل القيمة الدفترية لأصل أساسه 30,000 دينار إلى 10% من أساسه؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-27">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.25</mn><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup><mo>=</mo><mn>0.10</mn><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>n</mi><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>⁡</mo></mrow><mn>0.10</mn></mrow><mrow><mrow><mi mathvariant="normal">ln</mi><mo>⁡</mo></mrow><mn>0.75</mn></mrow></mfrac><mo>=</mo><mn>8.00</mn></mrow><annotation encoding="application/x-tex">
+(1 - 0.25)^n = 0.10 \quad\Rightarrow\quad n = \frac{\ln 0.10}{\ln 0.75} = 8.00
+</annotation></semantics></math></p>
+<p>القسط المتناقص يطول كثيرا قبل أن يقترب من الصفر، ولا يصل إليه أبدا.</p>
+</details>
 </div>
 <div id="prob-5-28" class="ee-item" data-id="c05-c-06" data-kind="problem" data-label="5.28">
 <p><strong>5.28</strong> سيارة توصيل أساسها 60,000 دينار، وعمرها 5 سنوات، وقيمتها المقدرة 6,000 دينار. ابن جدول القسط المتناقص المضاعف، بحيث لا تنزل القيمة الدفترية تحت القيمة المقدرة.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-28">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>الاستهلاك</th>
+<th>القيمة الدفترية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>24,000.00</td>
+<td>36,000.00</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>14,400.00</td>
+<td>21,600.00</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>8,640.00</td>
+<td>12,960.00</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>5,184.00</td>
+<td>7,776.00</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>1,776.00</td>
+<td>6,000.00</td>
+</tr>
+</tbody>
+</table>
+<p>عندما يكون الاستهلاك المحسوب أكبر مما يبقى فوق القيمة المقدرة، نأخذ الباقي فقط.</p>
+</details>
 </div>
 <div id="prob-5-29" class="ee-item" data-id="c05-c-07" data-kind="problem" data-label="5.29">
 <p><strong>5.29</strong> أصل أساسه 60,000 دينار، وعمره 5 سنوات بدون قيمة مقدرة. ابن جدول القسط المتناقص المضاعف مع التحول إلى القسط الثابت. في أي سنة يحدث التحول؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-29">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>المتناقص</th>
+<th>الثابت للباقي</th>
+<th>الاستهلاك</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>24,000.00</td>
+<td>12,000.00</td>
+<td>24,000.00</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>14,400.00</td>
+<td>9,000.00</td>
+<td>14,400.00</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>8,640.00</td>
+<td>7,200.00</td>
+<td>8,640.00</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>5,184.00</td>
+<td>6,480.00</td>
+<td>6,480.00</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td></td>
+<td>6,480.00</td>
+<td>6,480.00</td>
+</tr>
+</tbody>
+</table>
+<p>التحول في السنة 4: الثابت للباقي يصبح أكبر من المتناقص لأول مرة.</p>
+</details>
 </div>
 <div id="prob-5-30" class="ee-item" data-id="c05-c-08" data-kind="problem" data-label="5.30">
 <p><strong>5.30</strong> بعض القوانين تستخدم القسط المتناقص بنسبة 150% من نسبة القسط الثابت. ما النسبة لأصل عمره 8 سنوات؟ وما استهلاك أول سنتين لأصل أساسه 80,000 دينار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-30">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mfrac><mn>1.5</mn><mn>8</mn></mfrac><mo>=</mo><mn>18.75</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+d = \frac{1.5}{8} = 18.75\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><mn>15</mn><mi>,</mi><mn>000.00</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mn>2</mn></msub><mo>=</mo><mn>12</mn><mi>,</mi><mn>187.50</mn></mrow><annotation encoding="application/x-tex">
+D_1 = 15\mathord{,}000.00, \qquad D_2 = 12\mathord{,}187.50
+</annotation></semantics></math></p>
+<pre class="excel"><code>=DDB(80000, 8000, 8, 1, 1.5)</code></pre>
+<p>المدخل الأخير في الدالة DDB يحدد مضاعف النسبة، والقيمة الافتراضية 2.</p>
+</details>
 </div>
 <div id="prob-5-31" class="ee-item" data-id="c05-c-09" data-kind="problem" data-label="5.31">
 <p><strong>5.31</strong> قارن القيمة الحالية للاستهلاك بنسبة 10% لأصل أساسه 50,000 دينار وعمره 5 سنوات بدون قيمة مقدرة: بالقسط الثابت، وبالمتناقص المضاعف مع التحول.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-31">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>القسط الثابت 10,000.00 دينار كل سنة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>S</mi><mi>L</mi></mrow></msub><mo>=</mo><mn>37</mn><mi>,</mi><mn>907.87</mn></mrow><annotation encoding="application/x-tex">
+P_{SL} = 37\mathord{,}907.87
+</annotation></semantics></math></p>
+<p>المتناقص المضاعف مع التحول: 40% ثم 24% ثم 14.4% ثم 10.8% و10.8% من الأساس:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>D</mi><mi>D</mi><mi>B</mi></mrow></msub><mo>=</mo><mn>40</mn><mi>,</mi><mn>549.89</mn></mrow><annotation encoding="application/x-tex">
+P_{DDB} = 40\mathord{,}549.89
+</annotation></semantics></math></p>
+<p>الفرق 2,642.02 دينار لصالح الطريقة السريعة.</p>
+</details>
 </div>
 <div id="prob-5-32" class="ee-item" data-id="c05-c-10" data-kind="problem" data-label="5.32">
 <p><strong>5.32</strong> ما النسبة الثابتة للقسط المتناقص التي تجعل القيمة الدفترية لأصل أساسه 20,000 دينار تساوي قيمته المقدرة 2,000 دينار بالضبط بعد 4 سنوات؟ لماذا لا تصلح إذا كانت القيمة المقدرة صفرا؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-32">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup><mo>=</mo><mi>S</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>d</mi><mo>=</mo><mn>1</mn><mo>−</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>S</mi><mi>I</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mi>n</mi></mrow></msup></mrow><annotation encoding="application/x-tex">
+I(1 - d)^n = S \quad\Rightarrow\quad d = 1 - \left(\frac{S}{I}\right)^{1/n}
+</annotation></semantics></math></p>
+<p>النسبة 43.77%. إذا كانت القيمة المقدرة صفرا فالنسبة 100%، أي يستهلك الأصل كاملا في السنة الأولى، لأن القسط المتناقص لا يصل إلى الصفر بأي نسبة أقل. هذه فكرة الدالة DB في Excel.</p>
+</details>
 </div>
 <div id="prob-5-33" class="ee-item" data-id="c05-c-11" data-kind="problem" data-label="5.33">
 <p><strong>5.33</strong> بالقسط المتناقص بنسبة 25%، ما مجموع الاستهلاك خلال أول 4 سنوات لأصل أساسه 30,000 دينار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-33">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>مجموع الاستهلاك يساوي الأساس ناقص القيمة الدفترية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mi>,</mi><mn>000</mn><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.25</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>4</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>20</mn><mi>,</mi><mn>507.81</mn></mrow><annotation encoding="application/x-tex">
+30\mathord{,}000\left[1 - (1 - 0.25)^{4}\right] = 20\mathord{,}507.81
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-34" class="ee-item" data-id="c05-c-12" data-kind="problem" data-label="5.34">
 <p><strong>5.34</strong> ما الوفر الضريبي في السنة الأولى لأصل أساسه 45,000 دينار وعمره 6 سنوات، بنسبة ضريبة 20%: بالقسط الثابت، وبالمتناقص المضاعف؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-34">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>القسط الثابت: استهلاك 7,500.00 دينار، ووفر 1,500.00 دينار.</p>
+<p>المتناقص المضاعف: استهلاك 15,000.00 دينار، ووفر 3,000.00 دينار، أي ضعف الوفر بالقسط الثابت في السنة الأولى.</p>
+</details>
 </div>
 <div id="prob-5-35" class="ee-item" data-id="c05-c-13" data-kind="problem" data-label="5.35">
 <p><strong>5.35</strong> احسب الاستهلاك بالدالة DB في Excel لأصل أساسه 50,000 دينار، وقيمته المقدرة 5,000 دينار، وعمره 5 سنوات. ما النسبة التي تستخدمها الدالة؟ وما استهلاك أول سنتين؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-35">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الدالة DB تحسب نسبة تجعل القيمة الدفترية تصل إلى القيمة المقدرة، وتقربها إلى 3 منازل عشرية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>1</mn><mo>−</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>5</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>50</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow></msup><mo>≈</mo><mn>0.3690</mn></mrow><annotation encoding="application/x-tex">
+r = 1 - \left(\frac{5\mathord{,}000}{50\mathord{,}000}\right)^{1/5} \approx 0.3690
+</annotation></semantics></math></p>
+<pre class="excel"><code>=DB(50000, 5000, 5, 1)
+=DB(50000, 5000, 5, 2)</code></pre>
+<p>الاستهلاك 18,450.00 ثم 11,641.95 دينار.</p>
+</details>
 </div>
 <div id="prob-5-36" class="ee-item" data-id="c05-c-14" data-kind="problem" data-label="5.36">
 <p><strong>5.36</strong> قانون ضريبة يسمح باستهلاك الحواسيب بنسبة 50% في السنة الأولى، ثم 25% من الرصيد الباقي في كل سنة بعدها. ما استهلاك أول ثلاث سنوات لحواسيب أساسها 25,000 دينار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-36">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><mn>0.50</mn><mo>×</mo><mn>25</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>12</mn><mi>,</mi><mn>500.00</mn></mrow><annotation encoding="application/x-tex">
+D_1 = 0.50 \times 25\mathord{,}000 = 12\mathord{,}500.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>12</mn><mi>,</mi><mn>500.00</mn><mo>=</mo><mn>3</mn><mi>,</mi><mn>125.00</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mn>3</mn></msub><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>9</mn><mi>,</mi><mn>375.00</mn><mo>=</mo><mn>2</mn><mi>,</mi><mn>343.75</mn></mrow><annotation encoding="application/x-tex">
+D_2 = 0.25 \times 12\mathord{,}500.00 = 3\mathord{,}125.00, \qquad D_3 = 0.25 \times 9\mathord{,}375.00 = 2\mathord{,}343.75
+</annotation></semantics></math></p>
+<p>هذه قواعد مختلطة تضعها بعض القوانين للأصول التي تتقادم بسرعة.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-د-مجموع-أرقام-السنوات-ووحدات-الإنتاج" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-د-مجموع-أرقام-السنوات-ووحدات-الإنتاج">الجزء د: مجموع أرقام السنوات ووحدات الإنتاج</h3>
 <div id="prob-5-37" class="ee-item" data-id="c05-d-01" data-kind="problem" data-label="5.37">
 <p><strong>5.37</strong> أصل أساسه 30,000 دينار، وقيمته المقدرة 3,000 دينار، وعمره 4 سنوات. احسب بطريقة مجموع أرقام السنوات استهلاك السنة الأولى والأخيرة.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-37">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mi>⋯</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">
+1 + 2 + \cdots + 4 = 10
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>4</mn><mn>10</mn></mfrac><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>10</mn><mi>,</mi><mn>800.00</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mn>4</mn></msub><mo>=</mo><mfrac><mn>1</mn><mn>10</mn></mfrac><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>,</mi><mn>700.00</mn></mrow><annotation encoding="application/x-tex">
+D_1 = \frac{4}{10}\,(30\mathord{,}000 - 3\mathord{,}000) = 10\mathord{,}800.00, \qquad D_{4} = \frac{1}{10}\,(30\mathord{,}000 - 3\mathord{,}000) = 2\mathord{,}700.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-38" class="ee-item" data-id="c05-d-02" data-kind="problem" data-label="5.38">
 <p><strong>5.38</strong> بطريقة مجموع أرقام السنوات، ما استهلاك السنة 3 لأصل أساسه 30,000 دينار، وقيمته المقدرة 3,000 دينار، وعمره 6 سنوات؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-38">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>3</mn></msub><mo>=</mo><mfrac><mrow><mn>6</mn><mo>−</mo><mn>3</mn><mo>+</mo><mn>1</mn></mrow><mn>21</mn></mfrac><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5</mn><mi>,</mi><mn>142.86</mn></mrow><annotation encoding="application/x-tex">
+D_{3} = \frac{6 - 3 + 1}{21}\,(30\mathord{,}000 - 3\mathord{,}000) = 5\mathord{,}142.86
+</annotation></semantics></math></p>
+<pre class="excel"><code>=SYD(30000, 3000, 6, 3)</code></pre>
+</details>
 </div>
 <div id="prob-5-39" class="ee-item" data-id="c05-d-03" data-kind="problem" data-label="5.39">
 <p><strong>5.39</strong> للأصل السابق، ما القيمة الدفترية بعد 3 سنوات؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-39">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>مجموع الكسور لأول 3 سنة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mn>6</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>⋯</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>−</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>21</mn></mfrac><annotation encoding="application/x-tex">
+\frac{6 + (6 - 1) + \cdots + (6 - 3 + 1)}{21}
+</annotation></semantics></math></p>
+<p>الاستهلاك المتراكم 19,285.71 دينار، فالقيمة الدفترية 10,714.29 دينار.</p>
+</details>
 </div>
 <div id="prob-5-40" class="ee-item" data-id="c05-d-04" data-kind="problem" data-label="5.40">
 <p><strong>5.40</strong> قارن القيمة الحالية للاستهلاك بنسبة 10% بطريقتي مجموع أرقام السنوات والقسط الثابت، لأصل أساسه 40,000 دينار، وقيمته المقدرة 4,000 دينار، وعمره 4 سنوات.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-40">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>مجموع أرقام السنوات يساوي 10:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>S</mi><mi>Y</mi><mi>D</mi></mrow></msub><mo>=</mo><mn>36</mn><mi>,</mi><mn>000</mn><mo>×</mo><mfrac><mrow><mn>4</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>3</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>2</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>10</mn></mfrac><mo>=</mo><mn>29</mn><mi>,</mi><mn>884.84</mn></mrow><annotation encoding="application/x-tex">
+P_{SYD} = 36\mathord{,}000 \times \frac{4\,(P/F,\ 10\%,\ 1) + 3\,(P/F,\ 10\%,\ 2) + 2\,(P/F,\ 10\%,\ 3) + (P/F,\ 10\%,\ 4)}{10} = 29\mathord{,}884.84
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>S</mi><mi>L</mi></mrow></msub><mo>=</mo><mn>9</mn><mi>,</mi><mn>000.00</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>28</mn><mi>,</mi><mn>528.79</mn></mrow><annotation encoding="application/x-tex">
+P_{SL} = 9\mathord{,}000.00\,(P/A,\ 10\%,\ 4) = 28\mathord{,}528.79
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-41" class="ee-item" data-id="c05-d-05" data-kind="problem" data-label="5.41">
 <p><strong>5.41</strong> شاحنة أساسها 120,000 دينار، وقيمتها المقدرة 10,000 دينار، وتقطع خلال عمرها 500,000 كيلومتر. قطعت هذه السنة 85,000 كيلومتر. ما الاستهلاك بطريقة وحدات الإنتاج؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-41">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mn>120</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>10</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>500</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>0.2200</mn></mrow><annotation encoding="application/x-tex">
+r = \frac{120\mathord{,}000 - 10\mathord{,}000}{500\mathord{,}000} = 0.2200
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0.2200</mn><mo>×</mo><mn>85</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>18</mn><mi>,</mi><mn>700.00</mn></mrow><annotation encoding="application/x-tex">
+D = 0.2200 \times 85\mathord{,}000 = 18\mathord{,}700.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-42" class="ee-item" data-id="c05-d-06" data-kind="problem" data-label="5.42">
 <p><strong>5.42</strong> حفارة أساسها 90,000 دينار، وقيمتها المقدرة 6,000 دينار، وعمرها 20,000 ساعة عمل. عملت 3,500 و5,200 و4,800 ساعة في أول ثلاث سنوات. احسب الاستهلاك والقيمة الدفترية بعد ثلاث سنوات.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-42">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>استهلاك الساعة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mn>90</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>6</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>20</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>4.2000</mn></mrow><annotation encoding="application/x-tex">
+r = \frac{90\mathord{,}000 - 6\mathord{,}000}{20\mathord{,}000} = 4.2000
+</annotation></semantics></math></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>الساعات</th>
+<th>الاستهلاك</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>3,500</td>
+<td>14,700.00</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>5,200</td>
+<td>21,840.00</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>4,800</td>
+<td>20,160.00</td>
+</tr>
+</tbody>
+</table>
+<p>القيمة الدفترية بعد ثلاث سنوات 33,300.00 دينار.</p>
+</details>
 </div>
 <div id="prob-5-43" class="ee-item" data-id="c05-d-07" data-kind="problem" data-label="5.43">
 <p><strong>5.43</strong> لأصل أساسه 50,000 دينار، وقيمته المقدرة 5,000 دينار، وعمره 5 سنوات: قارن استهلاك السنة الأولى بالقسط الثابت، ومجموع أرقام السنوات، والمتناقص المضاعف.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-43">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الطريقة</th>
+<th>استهلاك السنة الأولى</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>القسط الثابت</td>
+<td>9,000.00</td>
+</tr>
+<tr class="even">
+<td>مجموع أرقام السنوات</td>
+<td>15,000.00</td>
+</tr>
+<tr class="odd">
+<td>المتناقص المضاعف</td>
+<td>20,000.00</td>
+</tr>
+</tbody>
+</table>
+<p>المتناقص المضاعف لا يطرح القيمة المقدرة من الأساس في البداية، فاستهلاكه الأول أكبر.</p>
+</details>
 </div>
 <div id="prob-5-44" class="ee-item" data-id="c05-d-08" data-kind="problem" data-label="5.44">
 <p><strong>5.44</strong> برنامج حاسوب أساسه 30,000 دينار، وعمره 3 سنوات بدون قيمة مقدرة. احسب الاستهلاك بطريقة مجموع أرقام السنوات.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-44">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>مجموع الأرقام 6. الاستهلاك 15,000.00 ثم 10,000.00 ثم 5,000.00 دينار.</p>
+</details>
 </div>
 <div id="prob-5-45" class="ee-item" data-id="c05-d-09" data-kind="problem" data-label="5.45">
 <p><strong>5.45</strong> قالب حقن بلاستيك أساسه 70,000 دينار، وقيمته المقدرة 5,000 دينار، وينتج خلال عمره 1,000,000 قطعة، أو يعيش 5 سنوات. أنتج في السنة الأولى 300,000 قطعة. قارن الاستهلاك بوحدات الإنتاج وبالقسط الثابت. أي الطريقتين أنسب؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-45">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>بوحدات الإنتاج 19,500.00 دينار، وبالقسط الثابت 13,000.00 دينار.</p>
+<p>القالب يتلف بعدد القطع وليس بالزمن، فطريقة وحدات الإنتاج تعكس تلفه الحقيقي. لكن القانون الضريبي قد لا يسمح بها، فتستخدم في الدفاتر فقط.</p>
+</details>
 </div>
 <div id="prob-5-46" class="ee-item" data-id="c05-d-10" data-kind="problem" data-label="5.46">
 <p><strong>5.46</strong> ما الكسر الذي يستهلك في السنة الأولى بطريقة مجموع أرقام السنوات لأصل عمره 8 سنوات؟ قارنه بنسبة القسط المتناقص المضاعف.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-46">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>8</mn><mn>36</mn></mfrac><mo>=</mo><mn>22.22</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+\frac{8}{36} = 22.22\%
+</annotation></semantics></math></p>
+<p>نسبة المتناقص المضاعف 25.00%. الكسر الأول في مجموع أرقام السنوات يساوي:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>n</mi><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mn>2</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding="application/x-tex">
+\frac{n}{n(n+1)/2} = \frac{2}{n+1}
+</annotation></semantics></math></p>
+<p>فهو أقل قليلا من نسبة المتناقص المضاعف، لكنه يطبق على الأساس ناقص القيمة المقدرة.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-هـ-نصف-السنة-والمجموعات" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-هـ-نصف-السنة-والمجموعات">الجزء هـ: نصف السنة والمجموعات</h3>
 <div id="prob-5-47" class="ee-item" data-id="c05-e-01" data-kind="problem" data-label="5.47">
 <p><strong>5.47</strong> معدات أساسها 48,000 دينار، وعمرها 6 سنوات بدون قيمة مقدرة. وزع الاستهلاك بالقسط الثابت مع قاعدة نصف السنة.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-47">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>القسط الكامل 8,000.00 دينار. في السنة الأولى نصفه 4,000.00 دينار، ثم 8,000.00 دينار في السنوات من 2 إلى 6، ثم 4,000.00 دينار في السنة 7.</p>
+</details>
 </div>
 <div id="prob-5-48" class="ee-item" data-id="c05-e-02" data-kind="problem" data-label="5.48">
 <p><strong>5.48</strong> للمعدات السابقة: كم تخسر الشركة من القيمة الحالية للاستهلاك بنسبة 10% بسبب قاعدة نصف السنة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-48">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>بدون القاعدة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>,</mi><mn>000.00</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>34</mn><mi>,</mi><mn>842.09</mn></mrow><annotation encoding="application/x-tex">
+8\mathord{,}000.00\,(P/A,\ 10\%,\ 6) = 34\mathord{,}842.09
+</annotation></semantics></math></p>
+<p>مع القاعدة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>,</mi><mn>000.00</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>8</mn><mi>,</mi><mn>000.00</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>4</mn><mi>,</mi><mn>000.00</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>33</mn><mi>,</mi><mn>258.35</mn></mrow><annotation encoding="application/x-tex">
+4\mathord{,}000.00\,(P/F,\ 10\%,\ 1) + 8\mathord{,}000.00\,(P/A,\ 10\%,\ 5)\,(P/F,\ 10\%,\ 1) + 4\mathord{,}000.00\,(P/F,\ 10\%,\ 7) = 33\mathord{,}258.35
+</annotation></semantics></math></p>
+<p>الفرق 1,583.73 دينار.</p>
+</details>
 </div>
 <div id="prob-5-49" class="ee-item" data-id="c05-e-03" data-kind="problem" data-label="5.49">
 <p><strong>5.49</strong> قانون ضريبة ينص على أن الأصل الذي يدخل الخدمة في النصف الأول من السنة يستهلك عن سنة كاملة، والذي يدخل في النصف الثاني يستهلك عن نصف سنة. شركة اشترت معدات بمبلغ 36,000 دينار في الشهر 9، وعمرها 4 سنوات. ما استهلاك السنة الأولى بالقسط الثابت؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-49">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الشهر 9 في النصف الثاني من السنة، فالاستهلاك عن نصف سنة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><mn>4</mn><mi>,</mi><mn>500.00</mn></mrow><annotation encoding="application/x-tex">
+D_1 = 4\mathord{,}500.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-50" class="ee-item" data-id="c05-e-04" data-kind="problem" data-label="5.50">
 <p><strong>5.50</strong> مجموعة آلات رصيدها في بداية السنة 150,000 دينار. أضيفت آلات بمبلغ 40,000 دينار، وبيعت آلات بمبلغ 10,000 دينار. النسبة 25% على الرصيد. ما الاستهلاك ورصيد نهاية السنة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-50">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>10</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>180</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+150\mathord{,}000 + 40\mathord{,}000 - 10\mathord{,}000 = 180\mathord{,}000
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>180</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>45</mn><mi>,</mi><mn>000.00</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>C</mi><mo>=</mo><mn>135</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+D = 0.25 \times 180\mathord{,}000 = 45\mathord{,}000.00, \qquad C = 135\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-51" class="ee-item" data-id="c05-e-05" data-kind="problem" data-label="5.51">
 <p><strong>5.51</strong> أعد المسألة السابقة إذا كان القانون يضيف نصف المشتريات ويطرح نصف المبيعات فقط في سنتها، والنصف الآخر في السنة التالية.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-51">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الرصيد الذي تطبق عليه النسبة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>10</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>165</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+150\mathord{,}000 + 0.5 \times (40\mathord{,}000 - 10\mathord{,}000) = 165\mathord{,}000.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>165</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>41</mn><mi>,</mi><mn>250.00</mn></mrow><annotation encoding="application/x-tex">
+D = 0.25 \times 165\mathord{,}000.00 = 41\mathord{,}250.00
+</annotation></semantics></math></p>
+<p>رصيد نهاية السنة يشمل كامل المشتريات والمبيعات، لأن النصف الثاني يدخل حساب السنة التالية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>10</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>41</mn><mi>,</mi><mn>250.00</mn><mo>=</mo><mn>138</mn><mi>,</mi><mn>750.00</mn></mrow><annotation encoding="application/x-tex">
+150\mathord{,}000 + 40\mathord{,}000 - 10\mathord{,}000 - 41\mathord{,}250.00 = 138\mathord{,}750.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-52" class="ee-item" data-id="c05-e-06" data-kind="problem" data-label="5.52">
 <p><strong>5.52</strong> شركة جديدة اشترت معدات بمبلغ 100,000 دينار، ولا تملك أصولا أخرى في المجموعة. النسبة 25% على الرصيد. ما استهلاك أول ثلاث سنوات إذا لم تشتر أو تبع شيئا؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-52">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><mn>25</mn><mi>,</mi><mn>000.00</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mn>2</mn></msub><mo>=</mo><mn>18</mn><mi>,</mi><mn>750.00</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mn>3</mn></msub><mo>=</mo><mn>14</mn><mi>,</mi><mn>062.50</mn></mrow><annotation encoding="application/x-tex">
+D_1 = 25\mathord{,}000.00, \qquad D_2 = 18\mathord{,}750.00, \qquad D_3 = 14\mathord{,}062.50
+</annotation></semantics></math></p>
+<p>مجموعة فيها أصل واحد تتصرف تماما مثل القسط المتناقص.</p>
+</details>
 </div>
 <div id="prob-5-53" class="ee-item" data-id="c05-e-07" data-kind="problem" data-label="5.53">
 <p><strong>5.53</strong> مجموعة آلات رصيدها 20,000 دينار. باعت الشركة آلات قديمة بمبلغ 35,000 دينار، أكثر من الرصيد كله. ماذا يحدث؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-53">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الرصيد لا يكون سالبا. الزيادة 15,000 دينار تعني أن الاستهلاك الذي نزل سابقا كان أكثر من النقص الحقيقي في قيمة الآلات. أغلب القوانين تعامل هذه الزيادة كدخل خاضع للضريبة في سنة البيع، ويصبح رصيد المجموعة صفرا.</p>
+</details>
 </div>
 <div id="prob-5-54" class="ee-item" data-id="c05-e-08" data-kind="problem" data-label="5.54">
 <p><strong>5.54</strong> معدات أساسها 60,000 دينار، وعمرها 5 سنوات، تستهلك بالقسط الثابت مع قاعدة نصف السنة. ما القيمة الدفترية في نهاية السنة 5؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-54">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>حتى نهاية السنة 5 نزل نصف قسط ثم 4 قسطا كاملا:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>V</mi><mo>=</mo><mn>60</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>6</mn><mi>,</mi><mn>000.00</mn><mo>−</mo><mn>4</mn><mo>×</mo><mn>12</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>6</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+BV = 60\mathord{,}000 - 6\mathord{,}000.00 - 4 \times 12\mathord{,}000.00 = 6\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>الباقي ينزل في السنة 6.</p>
+</details>
 </div>
 <div id="prob-5-55" class="ee-item" data-id="c05-e-09" data-kind="problem" data-label="5.55">
 <p><strong>5.55</strong> قانون ضريبة يحدد للآلات نسبة 20% بالقسط الثابت، ويسمح للمكلف بزيادتها حتى ثلاثة أمثالها بشرط الثبات على النسبة. شركة اختارت 3 أمثال النسبة لآلات أساسها 25,000 دينار. ما الاستهلاك السنوي؟ وكم سنة تستغرق؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-55">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>النسبة 60%، فالاستهلاك 15,000.00 دينار سنويا، وتستهلك الآلات في أقل من سنتين: سنة كاملة بنسبة 60% ثم 40% في السنة الثانية.</p>
+</details>
 </div>
 <div id="prob-5-56" class="ee-item" data-id="c05-e-10" data-kind="problem" data-label="5.56">
 <p><strong>5.56</strong> قارن القيمة الحالية للوفر الضريبي لمدة 5 سنوات بنسبة 10% وضريبة 20% لآلة أساسها 50,000 دينار: بالقسط الثابت 20%، وبطريقة المجموعة بنسبة 25%.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-56">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>بالقسط الثابت، الوفر 2,000.00 دينار كل سنة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>7</mn><mi>,</mi><mn>581.57</mn></mrow><annotation encoding="application/x-tex">
+P = 7\mathord{,}581.57
+</annotation></semantics></math></p>
+<p>بالمجموعة 25%: الاستهلاك 25% ثم 18.75% ثم 14.06% ثم 10.55% ثم 7.91% من الأساس:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>6</mn><mi>,</mi><mn>090.37</mn></mrow><annotation encoding="application/x-tex">
+P = 6\mathord{,}090.37
+</annotation></semantics></math></p>
+<p>طريقة المجموعة لا تنتهي في 5 سنوات: يبقى 11,865.23 دينار في الرصيد يستهلك بعدها. الجواب لأول 5 سنوات فقط.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-و-ضريبة-الدخل-والوفر-الضريبي" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-و-ضريبة-الدخل-والوفر-الضريبي">الجزء و: ضريبة الدخل والوفر الضريبي</h3>
 <div id="prob-5-57" class="ee-item" data-id="c05-f-01" data-kind="problem" data-label="5.57">
 <p><strong>5.57</strong> إيراد شركة 200,000 دينار، وتكاليفها النقدية 90,000 دينار، واستهلاكها 25,000 دينار. نسبة الضريبة 15%. ما الدخل الخاضع للضريبة؟ وما الضريبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-57">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mi>I</mi><mo>=</mo><mn>200</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>90</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>25</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>85</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+TI = 200\mathord{,}000 - 90\mathord{,}000 - 25\mathord{,}000 = 85\mathord{,}000.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.15</mn><mo>×</mo><mn>85</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>12</mn><mi>,</mi><mn>750.00</mn></mrow><annotation encoding="application/x-tex">
+T = 0.15 \times 85\mathord{,}000.00 = 12\mathord{,}750.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-58" class="ee-item" data-id="c05-f-02" data-kind="problem" data-label="5.58">
 <p><strong>5.58</strong> للشركة السابقة: احسب صافي الربح والتدفق النقدي بعد الضريبة. لماذا يختلفان؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-58">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>I</mi><mo>=</mo><mn>200</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>90</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>25</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>12</mn><mi>,</mi><mn>750.00</mn><mo>=</mo><mn>72</mn><mi>,</mi><mn>250.00</mn></mrow><annotation encoding="application/x-tex">
+NI = 200\mathord{,}000 - 90\mathord{,}000 - 25\mathord{,}000 - 12\mathord{,}750.00 = 72\mathord{,}250.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>F</mi><mo>=</mo><mn>200</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>90</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>12</mn><mi>,</mi><mn>750.00</mn><mo>=</mo><mn>97</mn><mi>,</mi><mn>250.00</mn></mrow><annotation encoding="application/x-tex">
+CF = 200\mathord{,}000 - 90\mathord{,}000 - 12\mathord{,}750.00 = 97\mathord{,}250.00
+</annotation></semantics></math></p>
+<p>الفرق يساوي الاستهلاك 25,000 دينار، لأنه مصروف في الحسابات وليس نقدا يخرج.</p>
+</details>
 </div>
 <div id="prob-5-59" class="ee-item" data-id="c05-f-03" data-kind="problem" data-label="5.59">
 <p><strong>5.59</strong> مشروع إيراده 50,000 دينار، وتكاليفه 20,000 دينار، واستهلاكه 8,000 دينار. نسبة الضريبة 20%. احسب التدفق النقدي بعد الضريبة بصيغة الوفر الضريبي، وتأكد بالحساب المباشر.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-59">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>F</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>20</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>8</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>25</mn><mi>,</mi><mn>600.00</mn></mrow><annotation encoding="application/x-tex">
+CF = (50\mathord{,}000 - 20\mathord{,}000)(1 - 0.2) + 0.2 \times 8\mathord{,}000 = 25\mathord{,}600.00
+</annotation></semantics></math></p>
+<p>الحساب المباشر:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>20</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>0.2</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>20</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>8</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>25</mn><mi>,</mi><mn>600.00</mn></mrow><annotation encoding="application/x-tex">
+50\mathord{,}000 - 20\mathord{,}000 - 0.2\,(50\mathord{,}000 - 20\mathord{,}000 - 8\mathord{,}000) = 25\mathord{,}600.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-60" class="ee-item" data-id="c05-f-04" data-kind="problem" data-label="5.60">
 <p><strong>5.60</strong> استهلاك سنوي 12,000 دينار، ونسبة الضريبة 20%. ما الوفر الضريبي؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-60">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mo>×</mo><mn>12</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>2</mn><mi>,</mi><mn>400.00</mn></mrow><annotation encoding="application/x-tex">
+0.2 \times 12\mathord{,}000 = 2\mathord{,}400.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-61" class="ee-item" data-id="c05-f-05" data-kind="problem" data-label="5.61">
 <p><strong>5.61</strong> آلة تكلف 90,000 دينار، وتستهلك بالقسط الثابت على 6 سنوات. ما القيمة الحالية للوفر الضريبي بنسبة 12% وضريبة 20%؟ وما نسبتها من ثمن الآلة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-61">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>0.2</mn><mo>×</mo><mfrac><mrow><mn>90</mn><mi>,</mi><mn>000</mn></mrow><mn>6</mn></mfrac><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12</mn><mi>,</mi><mn>334.22</mn></mrow><annotation encoding="application/x-tex">
+P = 0.2 \times \frac{90\mathord{,}000}{6}\,(P/A,\ 12\%,\ 6) = 12\mathord{,}334.22
+</annotation></semantics></math></p>
+<p>هذا 13.70% من ثمن الآلة.</p>
+</details>
 </div>
 <div id="prob-5-62" class="ee-item" data-id="c05-f-06" data-kind="problem" data-label="5.62">
 <p><strong>5.62</strong> شركة رابحة تدفع راتبا إضافيا لمهندس جودة 30,000 دينار سنويا. نسبة الضريبة 20%. ما التكلفة الحقيقية للراتب على الشركة بعد الضريبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-62">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الراتب مصروف يخفض الدخل الخاضع للضريبة، فالضريبة تقل بمقدار 6,000.00 دينار:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>24</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+30\mathord{,}000\,(1 - 0.2) = 24\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-63" class="ee-item" data-id="c05-f-07" data-kind="problem" data-label="5.63">
 <p><strong>5.63</strong> مشروع يوفر 25,000 دينار سنويا من تكاليف الطاقة. نسبة الضريبة 20%. كم يبقى من التوفير بعد الضريبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-63">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>التوفير يزيد الربح، فتزيد الضريبة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>20</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+25\mathord{,}000\,(1 - 0.2) = 20\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-64" class="ee-item" data-id="c05-f-08" data-kind="problem" data-label="5.64">
 <p><strong>5.64</strong> آلة تكلف 60,000 دينار، وتوفر 22,000 دينار سنويا قبل الضريبة لمدة 5 سنوات، وتستهلك بالقسط الثابت. نسبة الضريبة 20%. ما التدفق النقدي السنوي بعد الضريبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-64">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>F</mi><mo>=</mo><mn>22</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>12</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>20</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+CF = 22\mathord{,}000\,(1 - 0.2) + 0.2 \times 12\mathord{,}000.00 = 20\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-65" class="ee-item" data-id="c05-f-09" data-kind="problem" data-label="5.65">
 <p><strong>5.65</strong> للآلة السابقة: احسب القيمة الحالية بعد الضريبة بنسبة 10%. قارنها بالقيمة الحالية قبل الضريبة.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-65">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mi>a</mi><mi>f</mi><mi>t</mi><mi>e</mi><mi>r</mi></mrow></msub><mo>=</mo><mi>−</mi><mn>60</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>20</mn><mi>,</mi><mn>000.00</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>15</mn><mi>,</mi><mn>815.74</mn></mrow><annotation encoding="application/x-tex">
+PW_{after} = -60\mathord{,}000 + 20\mathord{,}000.00\,(P/A,\ 10\%,\ 5) = 15\mathord{,}815.74
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mi>b</mi><mi>e</mi><mi>f</mi><mi>o</mi><mi>r</mi><mi>e</mi></mrow></msub><mo>=</mo><mi>−</mi><mn>60</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>22</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>23</mn><mi>,</mi><mn>397.31</mn></mrow><annotation encoding="application/x-tex">
+PW_{before} = -60\mathord{,}000 + 22\mathord{,}000\,(P/A,\ 10\%,\ 5) = 23\mathord{,}397.31
+</annotation></semantics></math></p>
+<p>الضريبة تخفض القيمة الحالية. لكن الحد الأدنى للعائد بعد الضريبة أقل عادة منه قبلها، وهذا موضوع الفصل التالي.</p>
+</details>
 </div>
 <div id="prob-5-66" class="ee-item" data-id="c05-f-10" data-kind="problem" data-label="5.66">
 <p><strong>5.66</strong> شركة دخلها الخاضع 300,000 دينار، وتدفع ضريبة دخل 20% ومساهمة 1% على نفس الدخل. ما مجموع الضريبتين؟ وما النسبة الفعلية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-66">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>النسبة الفعلية 21%، والمجموع:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.21000000000000002</mn><mo>×</mo><mn>300</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>63</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+0.21000000000000002 \times 300\mathord{,}000 = 63\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-67" class="ee-item" data-id="c05-f-11" data-kind="problem" data-label="5.67">
 <p><strong>5.67</strong> ضريبة محلية 5% تطرح كمصروف قبل حساب ضريبة الدخل 20%. ما النسبة الفعلية الكلية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-67">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.2</mn><mo>+</mo><mn>0.05</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>24.00</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+t = 0.2 + 0.05\,(1 - 0.2) = 24.00\%
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-68" class="ee-item" data-id="c05-f-12" data-kind="problem" data-label="5.68">
 <p><strong>5.68</strong> شركة إيرادها 100,000 دينار وتكاليفها 40,000 دينار، واشترت معدات بمبلغ 120,000 دينار عمرها 5 سنوات. نسبة الضريبة 20%. قارن ضريبة السنة الأولى بالقسط الثابت وبالمتناقص المضاعف.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-68">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الطريقة</th>
+<th>الاستهلاك</th>
+<th>الضريبة</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>القسط الثابت</td>
+<td>24,000.00</td>
+<td>7,200.00</td>
+</tr>
+<tr class="even">
+<td>المتناقص المضاعف</td>
+<td>48,000.00</td>
+<td>2,400.00</td>
+</tr>
+</tbody>
+</table>
+<p>الفرق 4,800.00 دينار ضريبة أقل في السنة الأولى. الضريبة لا تلغى، بل تؤجل إلى السنوات الأخيرة.</p>
+</details>
 </div>
 <div id="prob-5-69" class="ee-item" data-id="c05-f-13" data-kind="problem" data-label="5.69">
 <p><strong>5.69</strong> عقد صيانة يكلف 15,000 دينار سنويا لمدة 6 سنوات. ما القيمة الحالية لتكلفته بعد الضريبة بنسبة 10% وضريبة 20%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-69">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>15</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>52</mn><mi>,</mi><mn>263.13</mn></mrow><annotation encoding="application/x-tex">
+P = 15\mathord{,}000\,(1 - 0.2)\,(P/A,\ 10\%,\ 6) = 52\mathord{,}263.13
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-70" class="ee-item" data-id="c05-f-14" data-kind="problem" data-label="5.70">
 <p><strong>5.70</strong> شركة تحتاج أداة بمبلغ 40,000 دينار. القانون يسمح بطرحها مصروفا في سنة الشراء، أو باستهلاكها على 4 سنوات بالقسط الثابت. نسبة الضريبة 20%. ما التكلفة بعد الضريبة بالقيمة الحالية في كل حالة بنسبة 10%؟ افترض أن الوفر يأتي في نهاية كل سنة.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-70">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>كمصروف، الوفر كله في السنة الأولى:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>0.2</mn><mo>×</mo><mn>40</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>32</mn><mi>,</mi><mn>727.27</mn></mrow><annotation encoding="application/x-tex">
+40\mathord{,}000 - 0.2 \times 40\mathord{,}000\,(P/F,\ 10\%,\ 1) = 32\mathord{,}727.27
+</annotation></semantics></math></p>
+<p>كاستهلاك على 4 سنوات:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>0.2</mn><mo>×</mo><mn>10</mn><mi>,</mi><mn>000.00</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>33</mn><mi>,</mi><mn>660.27</mn></mrow><annotation encoding="application/x-tex">
+40\mathord{,}000 - 0.2 \times 10\mathord{,}000.00\,(P/A,\ 10\%,\ 4) = 33\mathord{,}660.27
+</annotation></semantics></math></p>
+<p>الطرح الفوري أرخص، لأن الوفر يأتي أبكر.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ز-بيع-الأصل-وترحيل-الخسائر" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-ز-بيع-الأصل-وترحيل-الخسائر">الجزء ز: بيع الأصل وترحيل الخسائر</h3>
 <div id="prob-5-71" class="ee-item" data-id="c05-g-01" data-kind="problem" data-label="5.71">
 <p><strong>5.71</strong> آلة أساسها 50,000 دينار، وتستهلك بالقسط الثابت على 5 سنوات بدون قيمة مقدرة. بيعت بعد 3 سنوات بمبلغ 25,000 دينار. نسبة الضريبة 20%. ما صافي ما يبقى من البيع بعد الضريبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-71">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>V</mi><mo>=</mo><mn>50</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mo>×</mo><mn>10</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>20</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+BV = 50\mathord{,}000 - 3 \times 10\mathord{,}000.00 = 20\mathord{,}000.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mn>25</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>20</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>5</mn><mi>,</mi><mn>000.00</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>T</mi><mo>=</mo><mn>0.2</mn><mo>×</mo><mn>5</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>1</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+G = 25\mathord{,}000 - 20\mathord{,}000.00 = 5\mathord{,}000.00, \qquad T = 0.2 \times 5\mathord{,}000.00 = 1\mathord{,}000.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>1</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>24</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+25\mathord{,}000 - 1\mathord{,}000.00 = 24\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-72" class="ee-item" data-id="c05-g-02" data-kind="problem" data-label="5.72">
 <p><strong>5.72</strong> آلة أساسها 50,000 دينار، وعمرها 5 سنوات، تستهلك بالمتناقص المضاعف. بيعت بعد سنتين بمبلغ 8,000 دينار. نسبة الضريبة 20%. ما الربح أو الخسارة؟ وما صافي ما يبقى؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-72">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>بعد سنتين تبقى 60% ثم 60% منها:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>V</mi><mo>=</mo><mn>50</mn><mi>,</mi><mn>000</mn><mo>×</mo><msup><mn>0.6</mn><mn>2</mn></msup><mo>=</mo><mn>18</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+BV = 50\mathord{,}000 \times 0.6^2 = 18\mathord{,}000.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mn>8</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>18</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mi>−</mi><mn>10</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+G = 8\mathord{,}000 - 18\mathord{,}000.00 = -10\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>خسارة تخفض الضريبة. صافي ما يبقى:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>0.2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>10</mn><mi>,</mi><mn>000.00</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>10</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+8\mathord{,}000 - 0.2 \times (-10\mathord{,}000.00) = 10\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-73" class="ee-item" data-id="c05-g-03" data-kind="problem" data-label="5.73">
 <p><strong>5.73</strong> أصل قيمته الدفترية 12,000 دينار بيع بمبلغ 20,000 دينار. نسبة الضريبة 20%. ما صافي ما يبقى؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-73">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>−</mo><mi>t</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mo>−</mo><mi>B</mi><mi>V</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>0.2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>8</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>18</mn><mi>,</mi><mn>400.00</mn></mrow><annotation encoding="application/x-tex">
+M - t\,(M - BV) = 20\mathord{,}000 - 0.2 \times (8\mathord{,}000) = 18\mathord{,}400.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-74" class="ee-item" data-id="c05-g-04" data-kind="problem" data-label="5.74">
 <p><strong>5.74</strong> آلة أساسها 80,000 دينار، وتستهلك بالقسط الثابت على 8 سنوات. بعد 5 سنوات تريد الشركة بيعها. بأي ثمن لا يكون للبيع أثر ضريبي؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-74">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>عندما يساوي الثمن القيمة الدفترية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>V</mi><mo>=</mo><mn>80</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>5</mn><mo>×</mo><mn>10</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>30</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+BV = 80\mathord{,}000 - 5 \times 10\mathord{,}000.00 = 30\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-75" class="ee-item" data-id="c05-g-05" data-kind="problem" data-label="5.75">
 <p><strong>5.75</strong> آلة أساسها 30,000 دينار، وتستهلك بالقسط الثابت على 5 سنوات. تعطلت بعد 3 سنوات ولا قيمة لها. نسبة الضريبة 20%. هل تستفيد الشركة ضريبيا من التخلص منها؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-75">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>القيمة الدفترية 12,000.00 دينار تصبح خسارة تطرح من الدخل، فتوفر:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mo>×</mo><mn>12</mn><mi>,</mi><mn>000.00</mn><mo>=</mo><mn>2</mn><mi>,</mi><mn>400.00</mn></mrow><annotation encoding="application/x-tex">
+0.2 \times 12\mathord{,}000.00 = 2\mathord{,}400.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-76" class="ee-item" data-id="c05-g-06" data-kind="problem" data-label="5.76">
 <p><strong>5.76</strong> شركة ترحل الخسائر لخمس سنوات، ونسبة الضريبة 20%. نتائجها قبل الضريبة: ‎-50,000 ثم ‎-30,000 ثم 70,000 ثم 60,000 ثم 70,000. احسب الضريبة كل سنة.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-76">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>الربح</th>
+<th>خسارة مستخدمة</th>
+<th>الباقي</th>
+<th>الضريبة</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>‎-50,000</td>
+<td>0</td>
+<td>50,000</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>‎-30,000</td>
+<td>0</td>
+<td>80,000</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>70,000</td>
+<td>70,000</td>
+<td>10,000</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>60,000</td>
+<td>10,000</td>
+<td>0</td>
+<td>10,000.00</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>70,000</td>
+<td>0</td>
+<td>0</td>
+<td>14,000.00</td>
+</tr>
+</tbody>
+</table>
+</details>
 </div>
 <div id="prob-5-77" class="ee-item" data-id="c05-g-07" data-kind="problem" data-label="5.77">
 <p><strong>5.77</strong> قانون يسمح بترحيل الخسائر بدون حد زمني، لكن لا يجوز أن تطرح في أي سنة أكثر من 25% من ربح تلك السنة. شركة لديها خسارة مرحلة 120,000 دينار، وتربح 100,000 دينار سنويا. نسبة الضريبة 20%. احسب الضريبة في أول أربع سنوات، وما يبقى من الخسارة.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-77">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>كل سنة تطرح 25,000 دينار فقط، فالدخل الخاضع 75,000 دينار والضريبة 15,000.00 دينار في كل سنة من الأربع.</p>
+<p>الخسارة المستخدمة 100,000 دينار، ويبقى 20,000 دينار للسنة الخامسة. هذا الحد يبطئ الاستفادة من الخسارة حتى لو لم تنته مدتها.</p>
+</details>
 </div>
 <div id="prob-5-78" class="ee-item" data-id="c05-g-08" data-kind="problem" data-label="5.78">
 <p><strong>5.78</strong> مشروع خسر 90,000 دينار في سنته الأولى، ثم ربح 10,000 و15,000 و20,000 و25,000 ثم 0 في السنوات من 2 إلى 6. القانون يسمح بالترحيل خمس سنوات. كم يضيع من الخسارة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-78">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الأرباح خلال خمس سنوات بعد الخسارة مجموعها 70,000 دينار. يضيع 20,000 دينار من الخسارة، ولا يمكن طرحها بعد ذلك.</p>
+</details>
 </div>
 <div id="prob-5-79" class="ee-item" data-id="c05-g-09" data-kind="problem" data-label="5.79">
 <p><strong>5.79</strong> معدات أساسها 70,000 دينار، وعمرها 5 سنوات بدون قيمة مقدرة، تستهلك بمجموع أرقام السنوات. بيعت بعد 3 سنوات بمبلغ 30,000 دينار. نسبة الضريبة 20%. ما صافي ما يبقى؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-79">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الاستهلاك المتراكم 56,000.00 دينار، فالقيمة الدفترية 14,000.00 دينار.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>0.2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>14</mn><mi>,</mi><mn>000.00</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>26</mn><mi>,</mi><mn>800.00</mn></mrow><annotation encoding="application/x-tex">
+30\mathord{,}000 - 0.2 \times (30\mathord{,}000 - 14\mathord{,}000.00) = 26\mathord{,}800.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-80" class="ee-item" data-id="c05-g-10" data-kind="problem" data-label="5.80">
 <p><strong>5.80</strong> آلة أساسها 50,000 دينار، وعمرها 5 سنوات، بيعت بعد سنتين بمبلغ 20,000 دينار. نسبة الضريبة 20%. قارن صافي البيع إذا كانت تستهلك بالقسط الثابت، أو بالمتناقص المضاعف. لماذا يختلف؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-80">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الطريقة</th>
+<th>القيمة الدفترية</th>
+<th>صافي البيع</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>القسط الثابت</td>
+<td>30,000.00</td>
+<td>22,000.00</td>
+</tr>
+<tr class="even">
+<td>المتناقص المضاعف</td>
+<td>18,000.00</td>
+<td>19,600.00</td>
+</tr>
+</tbody>
+</table>
+<p>المتناقص المضاعف أعطى استهلاكا أكبر في أول سنتين، فوفر ضريبة أكثر. عند البيع يسترد جزء من هذا الوفر عبر ضريبة أكبر على الربح. السرعة تكسب قيمة المال مع الزمن، لكنها لا تلغي الضريبة.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ح-مسائل-excel-وpython" class="level3 unnumbered">
@@ -1392,43 +2059,136 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 <p>حل هذه المسائل بجدول في Excel أو ببرنامج Python، وليس باليد.</p>
 <div id="prob-5-81" class="ee-item" data-id="c05-h-01" data-kind="problem" data-label="5.81">
 <p><strong>5.81</strong> ابن في Excel جدولا يقارن الاستهلاك السنوي بالطرق SLN وSYD وDDB وVDB لأصل أساسه 50,000 دينار، وقيمته المقدرة 5,000 دينار، وعمره 5 سنوات. ما استهلاك السنة الأولى بالقسط الثابت ومجموع أرقام السنوات؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-81">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>السنوات في العمود A من A2، ثم في B2 وC2 وD2 وE2:</p>
+<pre class="excel"><code>=SLN(50000, 5000, 5)
+=SYD(50000, 5000, 5, A2)
+=DDB(50000, 5000, 5, A2)
+=VDB(50000, 5000, 5, A2-1, A2)</code></pre>
+<p>القسط الثابت 9,000.00 دينار، ومجموع أرقام السنوات في السنة الأولى 15,000.00 دينار.</p>
+</details>
 </div>
 <div id="prob-5-82" class="ee-item" data-id="c05-h-02" data-kind="problem" data-label="5.82">
 <p><strong>5.82</strong> اكتب في Python دالة تبني جدول القسط المتناقص المضاعف مع التحول إلى القسط الثابت، وجربها على أصل أساسه 50,000 دينار، وقيمته المقدرة 5,000 دينار، وعمره 5 سنوات.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-82">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> ddb_switch(B, S, n):</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    d, bv, rows <span class="op">=</span> <span class="dv">2</span> <span class="op">/</span> n, B, []</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n <span class="op">+</span> <span class="dv">1</span>):</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>        dep <span class="op">=</span> <span class="bu">max</span>(d <span class="op">*</span> bv, (bv <span class="op">-</span> S) <span class="op">/</span> (n <span class="op">-</span> t <span class="op">+</span> <span class="dv">1</span>))</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>        dep <span class="op">=</span> <span class="bu">min</span>(dep, bv <span class="op">-</span> S)</span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>        bv <span class="op">-=</span> dep</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>        rows.append((t, <span class="bu">round</span>(dep, <span class="dv">2</span>), <span class="bu">round</span>(bv, <span class="dv">2</span>)))</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> rows</span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> row <span class="kw">in</span> ddb_switch(<span class="dv">50000</span>, <span class="dv">5000</span>, <span class="dv">5</span>):</span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(row)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>أول ثلاث سنوات: 20,000.00 ثم 12,000.00 ثم 7,200.00 دينار.</p>
+</details>
 </div>
 <div id="prob-5-83" class="ee-item" data-id="c05-h-03" data-kind="problem" data-label="5.83">
 <p><strong>5.83</strong> ابن في Excel جدولا يبين القيمة الحالية للوفر الضريبي من استهلاك أصل أساسه 100,000 دينار بالقسط الثابت على 5 سنوات، بضريبة 20%، عند النسب 5% و10% و15%.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-83">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<pre class="excel"><code>=PV(A2, 5, -20%*SLN(100000, 0, 5))</code></pre>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>النسبة</th>
+<th>القيمة الحالية للوفر</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5%</td>
+<td>17,317.91</td>
+</tr>
+<tr class="even">
+<td>10%</td>
+<td>15,163.15</td>
+</tr>
+<tr class="odd">
+<td>15%</td>
+<td>13,408.62</td>
+</tr>
+</tbody>
+</table>
+</details>
 </div>
 <div id="prob-5-84" class="ee-item" data-id="c05-h-04" data-kind="problem" data-label="5.84">
 <p><strong>5.84</strong> ابن في Excel قائمة دخل لخمس سنوات لمشروع إيراده 150,000 دينار، وتكاليفه 70,000 دينار، ومعداته 120,000 دينار تستهلك بالقسط الثابت على 5 سنوات. نسبة الضريبة 20%. ما التدفق النقدي السنوي بعد الضريبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-84">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الصفوف: الإيراد، التكاليف، الاستهلاك، الدخل الخاضع، الضريبة، صافي الربح، ثم التدفق النقدي يساوي صافي الربح زائد الاستهلاك.</p>
+<pre class="excel"><code>=(B2 - B3 - B4) * 20%</code></pre>
+<p>التدفق النقدي 68,800.00 دينار كل سنة.</p>
+</details>
 </div>
 <div id="prob-5-85" class="ee-item" data-id="c05-h-05" data-kind="problem" data-label="5.85">
 <p><strong>5.85</strong> اكتب في Python برنامجا يتابع رصيد مجموعة آلات بنسبة 25% لثلاث سنوات. الرصيد الأول 300,000 دينار، والمشتريات 50,000 ثم 80,000 ثم 30,000 دينار، بدون مبيعات.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-85">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>balance, rate <span class="op">=</span> <span class="dv">300000</span>, <span class="fl">0.25</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> year, add <span class="kw">in</span> <span class="bu">enumerate</span>([ <span class="dv">50000</span>, <span class="dv">80000</span>, <span class="dv">30000</span> ], start<span class="op">=</span><span class="dv">1</span>):</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    balance <span class="op">+=</span> add</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>    dep <span class="op">=</span> rate <span class="op">*</span> balance</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>    balance <span class="op">-=</span> dep</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(year, <span class="bu">round</span>(dep, <span class="dv">2</span>), <span class="bu">round</span>(balance, <span class="dv">2</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>الاستهلاك 87,500.00 ثم 85,625.00 ثم 71,718.75 دينار.</p>
+</details>
 </div>
 <div id="prob-5-86" class="ee-item" data-id="c05-h-06" data-kind="problem" data-label="5.86">
 <p><strong>5.86</strong> استخدم الدالة DB لحساب استهلاك أصل أساسه 30,000 دينار، وقيمته المقدرة 3,000 دينار، وعمره 4 سنوات. ما النسبة؟ وما استهلاك السنة الأولى؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-86">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<pre class="excel"><code>=DB(30000, 3000, 4, 1)</code></pre>
+<p>النسبة المقربة 0.4380، واستهلاك السنة الأولى 13,140.00 دينار.</p>
+</details>
 </div>
 <div id="prob-5-87" class="ee-item" data-id="c05-h-07" data-kind="problem" data-label="5.87">
 <p><strong>5.87</strong> اكتب في Excel صيغة واحدة تحسب صافي البيع بعد الضريبة لآلة أساسها 60,000 دينار، تستهلك بالقسط الثابت على 6 سنوات، وبيعت بعد 3 سنوات بمبلغ 20,000 دينار، بضريبة 20%.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-87">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<pre class="excel"><code>=20000 - 20%*(20000 - (60000 - 3*SLN(60000, 0, 6)))</code></pre>
+<p>النتيجة 22,000.00 دينار.</p>
+</details>
 </div>
 <div id="prob-5-88" class="ee-item" data-id="c05-h-08" data-kind="problem" data-label="5.88">
 <p><strong>5.88</strong> اكتب في Python دالة تحسب الضريبة كل سنة مع ترحيل الخسائر لخمس سنوات. جربها على النتائج ‎-40,000 ثم 15,000 و20,000 و30,000 و35,000، بنسبة 15%.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-88">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> taxes(profits, rate, years<span class="op">=</span><span class="dv">5</span>):</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>    losses, out <span class="op">=</span> [], []</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> year, p <span class="kw">in</span> <span class="bu">enumerate</span>(profits):</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>        losses <span class="op">=</span> [(y, l) <span class="cf">for</span> y, l <span class="kw">in</span> losses <span class="cf">if</span> year <span class="op">-</span> y <span class="op">&lt;=</span> years]</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> p <span class="op">&lt;</span> <span class="dv">0</span>:</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>            losses.append((year, <span class="op">-</span>p))</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>            out.append(<span class="dv">0</span>)</span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>            <span class="cf">continue</span></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>        taxable <span class="op">=</span> p</span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>        kept <span class="op">=</span> []</span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> y, l <span class="kw">in</span> losses:</span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>            use <span class="op">=</span> <span class="bu">min</span>(l, taxable)</span>
+<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a>            taxable <span class="op">-=</span> use</span>
+<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> l <span class="op">-</span> use <span class="op">&gt;</span> <span class="dv">0</span>:</span>
+<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a>                kept.append((y, l <span class="op">-</span> use))</span>
+<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a>        losses <span class="op">=</span> kept</span>
+<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a>        out.append(<span class="bu">round</span>(rate <span class="op">*</span> taxable, <span class="dv">2</span>))</span>
+<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> out</span>
+<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(taxes([<span class="op">-</span><span class="dv">40000</span>, <span class="dv">15000</span>, <span class="dv">20000</span>, <span class="dv">30000</span>, <span class="dv">35000</span>], <span class="fl">0.15</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>الضريبة 0 و0 و0 و3,750.00 و5,250 دينار، كما في مثال ترحيل الخسائر.</p>
+</details>
 </div>
 <div id="prob-5-89" class="ee-item" data-id="c05-h-09" data-kind="problem" data-label="5.89">
 <p><strong>5.89</strong> قارن في Python القيمة الحالية للوفر الضريبي لأول 10 سنوات لأصل أساسه 80,000 دينار: بطريقة المجموعة بنسبة 25%، وبالقسط الثابت على 10 سنوات. الضريبة 20% والنسبة 10%.</p>
-<p><span class="ee-sol-link"><a href="#sol-5-89">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>B, t, i <span class="op">=</span> <span class="dv">80000</span>, <span class="fl">0.2</span>, <span class="fl">0.1</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>pool <span class="op">=</span> <span class="bu">sum</span>(t <span class="op">*</span> B <span class="op">*</span> <span class="fl">0.25</span> <span class="op">*</span> <span class="fl">0.75</span> <span class="op">**</span> (k <span class="op">-</span> <span class="dv">1</span>) <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> k <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, <span class="dv">11</span>))</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>sl <span class="op">=</span> <span class="bu">sum</span>(t <span class="op">*</span> B <span class="op">/</span> <span class="dv">10</span> <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> k <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, <span class="dv">11</span>))</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(pool, <span class="dv">2</span>), <span class="bu">round</span>(sl, <span class="dv">2</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>المجموعة 11,180.44 دينار، والقسط الثابت 9,831.31 دينار.</p>
+</details>
 </div>
 <div id="prob-5-90" class="ee-item" data-id="c05-h-10" data-kind="problem" data-label="5.90">
 <p><strong>5.90</strong> ما الصيغة في Excel التي تعطي استهلاك السنة الثالثة بمجموع أرقام السنوات لأصل أساسه 40,000 دينار، وقيمته المقدرة 4,000 دينار، وعمره 5 سنوات؟ وما نتيجتها؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-90">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<pre class="excel"><code>=SYD(40000, 4000, 5, 3)</code></pre>
+<p>النتيجة 7,200.00 دينار.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ط-اختيار-من-متعدد" class="level3 unnumbered">
@@ -1440,7 +2200,9 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) 46,500 دينار<br>
 ج) 45,000 دينار<br>
 د) 43,000 دينار</p>
-<p><span class="ee-sol-link"><a href="#sol-5-91">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). الأساس يشمل كل ما يجعل الآلة جاهزة للعمل: السعر والنقل والتركيب. التدريب مصروف مستقل.</p>
+</details>
 </div>
 <div id="prob-5-92" class="ee-item" data-id="c05-i-02" data-kind="problem" data-label="5.92">
 <p><strong>5.92</strong> ما استهلاك السنة الأولى بالمتناقص المضاعف لأصل أساسه 50,000 دينار وعمره 5 سنوات؟</p>
@@ -1448,7 +2210,13 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) 20,000.00 دينار<br>
 ج) 12,000.00 دينار<br>
 د) 16,000.00 دينار</p>
-<p><span class="ee-sol-link"><a href="#sol-5-92">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>×</mo><mn>50</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>20</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+D_1 = \frac{2}{5} \times 50\mathord{,}000 = 20\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>الخيار (ج) استهلاك السنة الثانية.</p>
+</details>
 </div>
 <div id="prob-5-93" class="ee-item" data-id="c05-i-03" data-kind="problem" data-label="5.93">
 <p><strong>5.93</strong> أي الطرق التالية تصل إلى القيمة المقدرة بالضبط في نهاية العمر بدون تعديل؟</p>
@@ -1456,7 +2224,9 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) مجموع أرقام السنوات<br>
 ج) القسط المتناقص بنسبة 25%<br>
 د) طريقة المجموعة</p>
-<p><span class="ee-sol-link"><a href="#sol-5-93">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب). مجموع الكسور في طريقة مجموع أرقام السنوات يساوي 1، فيستهلك الأساس ناقص القيمة المقدرة بالضبط. الطرق المتناقصة لا تصل وحدها.</p>
+</details>
 </div>
 <div id="prob-5-94" class="ee-item" data-id="c05-i-04" data-kind="problem" data-label="5.94">
 <p><strong>5.94</strong> إيراد 80,000 وتكاليف 30,000 واستهلاك 10,000 دينار، والضريبة 20%. ما التدفق النقدي بعد الضريبة؟</p>
@@ -1464,7 +2234,13 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) 32,000.00 دينار<br>
 ج) 42,000.00 دينار<br>
 د) 40,000.00 دينار</p>
-<p><span class="ee-sol-link"><a href="#sol-5-94">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>F</mi><mo>=</mo><mn>80</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>0.2</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>80</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>10</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>42</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+CF = 80\mathord{,}000 - 30\mathord{,}000 - 0.2\,(80\mathord{,}000 - 30\mathord{,}000 - 10\mathord{,}000) = 42\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>الخيار (أ) تجاهل الوفر الضريبي. الخيار (ب) صافي الربح، ونسي إضافة الاستهلاك.</p>
+</details>
 </div>
 <div id="prob-5-95" class="ee-item" data-id="c05-i-05" data-kind="problem" data-label="5.95">
 <p><strong>5.95</strong> أصل قيمته الدفترية 12,000 دينار بيع بمبلغ 20,000 دينار، والضريبة 20%. ما صافي البيع؟</p>
@@ -1472,7 +2248,12 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) 20,000.00 دينار<br>
 ج) 17,600.00 دينار<br>
 د) 18,400.00 دينار</p>
-<p><span class="ee-sol-link"><a href="#sol-5-95">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (د). الضريبة على الربح فقط، أي الفرق بين الثمن والقيمة الدفترية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>0.2</mn><mo>×</mo><mn>8</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>18</mn><mi>,</mi><mn>400.00</mn></mrow><annotation encoding="application/x-tex">
+20\mathord{,}000 - 0.2 \times 8\mathord{,}000 = 18\mathord{,}400.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-96" class="ee-item" data-id="c05-i-06" data-kind="problem" data-label="5.96">
 <p><strong>5.96</strong> شركتان متطابقتان، الأولى تستهلك بالقسط الثابت والثانية بالمتناقص المضاعف. أي العبارات صحيحة على كامل عمر الأصل؟</p>
@@ -1480,7 +2261,9 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) الأولى تدفع ضريبة أقل في المجموع<br>
 ج) المجموع واحد، لكن الثانية تدفع لاحقا<br>
 د) المجموع واحد والتوقيت واحد</p>
-<p><span class="ee-sol-link"><a href="#sol-5-96">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). مجموع الاستهلاك واحد، فمجموع الضريبة واحد بنفس النسبة. الطريقة السريعة تؤجل الضريبة، فقيمتها الحالية أقل.</p>
+</details>
 </div>
 <div id="prob-5-97" class="ee-item" data-id="c05-i-07" data-kind="problem" data-label="5.97">
 <p><strong>5.97</strong> ضريبة محلية 5% تطرح قبل حساب ضريبة الدخل 20%. ما النسبة الفعلية؟</p>
@@ -1488,7 +2271,13 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) 24.00%<br>
 ج) 1.00%<br>
 د) 19.00%</p>
-<p><span class="ee-sol-link"><a href="#sol-5-97">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.2</mn><mo>+</mo><mn>0.05</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>24.00</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+t = 0.2 + 0.05\,(1 - 0.2) = 24.00\%
+</annotation></semantics></math></p>
+<p>الخيار (أ) يصح فقط إذا حسبت الضريبتان على نفس الأساس.</p>
+</details>
 </div>
 <div id="prob-5-98" class="ee-item" data-id="c05-i-08" data-kind="problem" data-label="5.98">
 <p><strong>5.98</strong> لماذا نستخدم استهلاك القانون الضريبي، وليس الاستهلاك المحاسبي، في التحليل الاقتصادي؟</p>
@@ -1496,7 +2285,9 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) لأنه الذي يحدد الضريبة المدفوعة فعلا<br>
 ج) لأنه أسرع دائما<br>
 د) لأن المحاسبة لا تستخدم الاستهلاك</p>
-<p><span class="ee-sol-link"><a href="#sol-5-98">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب). التحليل الاقتصادي يتابع النقد. الضريبة المدفوعة تحسب بقواعد القانون الضريبي، فهو الذي يؤثر في التدفقات.</p>
+</details>
 </div>
 <div id="prob-5-99" class="ee-item" data-id="c05-i-09" data-kind="problem" data-label="5.99">
 <p><strong>5.99</strong> بالقسط الثابت مع قاعدة نصف السنة، ما استهلاك السنة الأولى لأصل أساسه 60,000 دينار وعمره 6 سنوات بدون قيمة مقدرة؟</p>
@@ -1504,7 +2295,12 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) 8,571.43 دينار<br>
 ج) 5,000.00 دينار<br>
 د) 10,000.00 دينار</p>
-<p><span class="ee-sol-link"><a href="#sol-5-99">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). نصف القسط الكامل:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>60</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>2</mn><mo>×</mo><mn>6</mn></mrow></mfrac><mo>=</mo><mn>5</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+\frac{60\mathord{,}000}{2 \times 6} = 5\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-5-100" class="ee-item" data-id="c05-i-10" data-kind="problem" data-label="5.100">
 <p><strong>5.100</strong> شركة خسرت هذه السنة، والقانون يسمح بترحيل الخسارة خمس سنوات. ما أثر زيادة الاستهلاك هذه السنة؟</p>
@@ -1512,7 +2308,9 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 ب) يزيد الخسارة المرحلة فيخفض ضريبة السنوات القادمة<br>
 ج) يرد الضريبة نقدا هذه السنة<br>
 د) يزيد الضريبة</p>
-<p><span class="ee-sol-link"><a href="#sol-5-100">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب). الاستهلاك يزيد الخسارة، والخسارة ترحل. الوفر يأتي لاحقا عندما تربح الشركة، بشرط أن تربح قبل انتهاء مدة الترحيل.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ي-حالات-مصغرة" class="level3 unnumbered">
@@ -1522,13 +2320,63 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 <p><strong>5.101</strong> <strong>حالة 5.1: خط إنتاج جديد في مصنع أدوية</strong></p>
 <p>مصنع أدوية اشترى خط تعبئة بسعر 150,000 دينار، ونقله 6,000 وتركيبه 9,000 دينار. عمره 6 سنوات بدون قيمة مقدرة. نسبة الضريبة 15%، والحد الأدنى للعائد 10%.</p>
 <p>(أ) ما أساس الاستهلاك؟ (ب) ابن جدول الاستهلاك بالقسط الثابت، ثم بالمتناقص المضاعف مع التحول. (ج) ما القيمة الحالية للوفر الضريبي بكل طريقة؟ (د) المحاسب يقول إن الطريقتين تعطيان نفس الوفر لأن المجموع واحد. هل هذا صحيح؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-101">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>150</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>6</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>9</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>165</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+I = 150{,}000 + 6{,}000 + 9{,}000 = 165\mathord{,}000
+</annotation></semantics></math></p>
+<p>(ب) القسط الثابت 27,500.00 دينار كل سنة. المتناقص المضاعف بنسبة الثلث مع التحول:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الاستهلاك</td>
+<td>55,000</td>
+<td>36,667</td>
+<td>24,444</td>
+<td>16,296</td>
+<td>16,296</td>
+<td>16,296</td>
+</tr>
+</tbody>
+</table>
+<p>(ج) القسط الثابت 17,965.45 دينار، والمتناقص المضاعف 19,367.50 دينار.</p>
+<p>(د) المجموع واحد، 24,750.00 دينار، لكن القيمة الحالية تختلف بمقدار 1,402.05 دينار. التوقيت له قيمة.</p>
+</details>
 </div>
 <div id="prob-5-102" class="ee-item" data-id="c05-j-02" data-kind="problem" data-label="5.102">
 <p><strong>5.102</strong> <strong>حالة 5.2: استبدال رافعة شوكية</strong></p>
 <p>شركة لوجستية اشترت رافعة شوكية قبل 4 سنوات بمبلغ 90,000 دينار، وتستهلكها بالقسط الثابت على 8 سنوات بدون قيمة مقدرة. عرض عليها وكيل رافعة كهربائية جديدة بسعر 130,000 دينار، ويشتري القديمة بمبلغ 52,000 دينار. نسبة الضريبة 20%.</p>
 <p>(أ) ما القيمة الدفترية للرافعة القديمة؟ (ب) ما الربح الضريبي من بيعها؟ (ج) كم يبقى للشركة من ثمن البيع بعد الضريبة؟ (د) إذا استهلكت الجديدة بالقسط الثابت على 8 سنوات، ما الوفر الضريبي السنوي منها؟ (هـ) لماذا يجب أن يدخل صافي البيع، وليس ثمنه، في قرار الاستبدال؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-102">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>V</mi><mo>=</mo><mn>90</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>4</mn><mo>×</mo><mn>11</mn><mo>,</mo><mn>250</mn><mo>=</mo><mn>45</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+BV = 90{,}000 - 4 \times 11{,}250 = 45\mathord{,}000
+</annotation></semantics></math></p>
+<p>(ب)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mn>52</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>45</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>7</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+G = 52{,}000 - 45\mathord{,}000 = 7\mathord{,}000
+</annotation></semantics></math></p>
+<p>(ج)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>52</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>0.20</mn><mo>×</mo><mn>7</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>50</mn><mi>,</mi><mn>600</mn></mrow><annotation encoding="application/x-tex">
+52{,}000 - 0.20 \times 7\mathord{,}000 = 50\mathord{,}600
+</annotation></semantics></math></p>
+<p>(د)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.20</mn><mo>×</mo><mfrac><mrow><mn>130</mn><mo>,</mo><mn>000</mn></mrow><mn>8</mn></mfrac><mo>=</mo><mn>3</mn><mi>,</mi><mn>250.00</mn></mrow><annotation encoding="application/x-tex">
+0.20 \times \frac{130{,}000}{8} = 3\mathord{,}250.00
+</annotation></semantics></math></p>
+<p>(هـ) لأن الشركة لا تحتفظ بكامل ثمن البيع: جزء منه يذهب ضريبة على الربح. المال المتاح فعلا لتمويل الجديدة هو صافي البيع. الفصل التالي يبني على هذا لتحليل قرار الاستبدال كاملا بعد الضريبة.</p>
+</details>
 </div>
 <div id="prob-5-103" class="ee-item" data-id="c05-j-03" data-kind="problem" data-label="5.103">
 <p><strong>5.103</strong> <strong>حالة 5.3: مشروع جديد وقواعد ترحيل مختلفة</strong></p>
@@ -1538,7 +2386,40 @@ DDB  [40000, 24000, 14400, 10800, 10800] 81099.78</code></pre>
 <li>القانون الثاني يرحل بدون حد زمني، لكن لا يطرح في أي سنة أكثر من 25% من ربحها.</li>
 </ul>
 <p>(أ) ابن جدول الضريبة لكل قانون. (ب) أي القانونين أفضل لهذا المصنع؟ (ج) متى يكون القانون الثاني أفضل؟</p>
-<p><span class="ee-sol-link"><a href="#sol-5-103">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ) مجموع الخسارة 80,000 دينار.</p>
+<p>القانون الأول: في السنة 3 تستخدم 30,000، ويبقى 50,000. في السنة 4 تستخدم 50,000، فالدخل الخاضع 20,000 والضريبة 3,000.00. في السنتين 5 و6 الضريبة 13,500.00 دينار في كل منهما.</p>
+<p>القانون الثاني: في السنة 3 تستخدم 25% من 30,000، أي 7,500، ويبقى 72,500، والضريبة على 22,500 هي 3,375 دينار. في السنة 4 تستخدم 17,500، والضريبة 7,875.00. في السنتين 5 و6 تستخدم 22,500 في كل منهما، والضريبة 10,125.00 دينار في كل منهما، ويبقى 10,000 دينار بعد السنة 6.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>القانون الأول</td>
+<td>0</td>
+<td>3,000</td>
+<td>13,500</td>
+<td>13,500</td>
+</tr>
+<tr class="even">
+<td>القانون الثاني</td>
+<td>3,375</td>
+<td>7,875</td>
+<td>10,125</td>
+<td>10,125</td>
+</tr>
+</tbody>
+</table>
+<p>(ب) القانون الأول أفضل لهذا المصنع، لأنه يستخدم الخسارة أسرع، والأرباح تأتي قبل انتهاء السنوات الخمس.</p>
+<p>(ج) القانون الثاني أفضل لمشروع تطول خسائره، أو تأتي أرباحه بعد أكثر من خمس سنوات، لأن الخسارة لا تضيع.</p>
+</details>
 </div>
 </section>
 </section>

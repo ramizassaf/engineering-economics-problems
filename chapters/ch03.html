@@ -1173,7 +1173,7 @@ PW = -90\mathord{,}000 + 36\mathord{,}062.64 + 42\mathord{,}241.08 = -11\mathord
 <section id="sec-3-python" class="level2" data-number="3.9">
 <h2 data-number="3.9" class="anchored" data-anchor-id="sec-3-python"><span class="header-section-number">3.9</span> Python: مقارنة البدائل</h2>
 <p>هذا البرنامج يقارن آلتين بأعمار مختلفة بالقيمة السنوية. الدالة pmt تحسب تكلفة استرداد رأس المال، والإشارات فيها تتبع قاعدة Excel:</p>
-<div id="12830419" class="cell" data-execution_count="1">
+<div id="7a7ca869" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.12</span></span>
@@ -1191,7 +1191,7 @@ B: CR =   6803.87   AW =   9803.87</code></pre>
 </div>
 </div>
 <p>والبرنامج التالي يحول نسبة اسمية إلى فعلية لعدة نسب، ويبين أن الفرق يكبر مع ارتفاع النسبة:</p>
-<div id="3512b94f" class="cell" data-execution_count="2">
+<div id="f5d3e750" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> r <span class="kw">in</span> [<span class="fl">0.06</span>, <span class="fl">0.09</span>, <span class="fl">0.12</span>, <span class="fl">0.15</span>, <span class="fl">0.18</span>]:</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    ia <span class="op">=</span> (<span class="dv">1</span> <span class="op">+</span> r <span class="op">/</span> <span class="dv">12</span>) <span class="op">**</span> <span class="dv">12</span> <span class="op">-</span> <span class="dv">1</span></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"nominal </span><span class="sc">{</span>r<span class="sc">:5.1%}</span><span class="ss">   effective </span><span class="sc">{</span>ia<span class="sc">:6.2%}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1211,43 +1211,63 @@ nominal 18.0%   effective 19.56%</code></pre>
 <p>أجب بجملة أو جملتين، بدون حساب.</p>
 <div id="prob-3-1" class="ee-item" data-id="c03-a-01" data-kind="problem" data-label="3.1">
 <p><strong>3.1</strong> ما الفرق بين النسبة الاسمية والنسبة الفعلية؟ ومتى تتساويان؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-1">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>النسبة الاسمية هي النسبة المعلنة في السنة بدون أثر تراكم الفائدة داخل السنة. النسبة الفعلية هي الزيادة الحقيقية في سنة. تتساويان عندما تحسب الفائدة مرة واحدة في السنة.</p>
+</details>
 </div>
 <div id="prob-3-2" class="ee-item" data-id="c03-a-02" data-kind="problem" data-label="3.2">
 <p><strong>3.2</strong> قرض بأقساط شهرية ونسبة سنوية معلنة. ما النسبة وعدد الفترات اللذان تستخدمهما في المعامل A/P؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-2">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>نسبة الشهر، وهي النسبة الاسمية مقسومة على 12، وعدد الأشهر. النسبة يجب أن تطابق فترة الدفعات دائما.</p>
+</details>
 </div>
 <div id="prob-3-3" class="ee-item" data-id="c03-a-03" data-kind="problem" data-label="3.3">
 <p><strong>3.3</strong> ماذا يعني الحد الأدنى للعائد؟ ولماذا لا تقبل شركة مشروعا عائده أقل منه؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-3">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>هو أقل عائد تقبله الشركة على استثمار جديد، لأنها تستطيع تحقيقه في مكان آخر، أو لأنه تكلفة المال الذي تقترضه. المشروع الذي يعطي أقل منه يخسر مقارنة بالبديل المتاح.</p>
+</details>
 </div>
 <div id="prob-3-4" class="ee-item" data-id="c03-a-04" data-kind="problem" data-label="3.4">
 <p><strong>3.4</strong> مشروع قيمته الحالية صفر. هل هو مشروع خاسر؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-4">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لا. القيمة الحالية صفر تعني أن المشروع يسترد تكلفته ويعطي الحد الأدنى للعائد بالضبط. الشركة لا تربح ولا تخسر مقارنة باستثمار المال بالحد الأدنى.</p>
+</details>
 </div>
 <div id="prob-3-5" class="ee-item" data-id="c03-a-05" data-kind="problem" data-label="3.5">
 <p><strong>3.5</strong> ما الفرق بين بدائل التكاليف وبدائل الإيرادات؟ وكيف تختار في كل حالة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-5">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>بدائل التكاليف تؤدي نفس الخدمة، فالإيراد واحد ولا يدخل الحساب. نختار الأقل قيمة حالية للتكاليف. بدائل الإيرادات لكل منها دخل مختلف. نختار الأكبر قيمة حالية، بشرط أن تكون موجبة.</p>
+</details>
 </div>
 <div id="prob-3-6" class="ee-item" data-id="c03-a-06" data-kind="problem" data-label="3.6">
 <p><strong>3.6</strong> لماذا لا نقارن القيمة الحالية لآلة عمرها 3 سنوات مع آلة عمرها 5 سنوات مباشرة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-6">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لأن الثانية تقدم خدمة أطول، فتكاليفها تغطي مدة أطول. المقارنة العادلة تحتاج مدة خدمة واحدة: مضاعف مشترك، أو فترة دراسة، أو قيمة سنوية.</p>
+</details>
 </div>
 <div id="prob-3-7" class="ee-item" data-id="c03-a-07" data-kind="problem" data-label="3.7">
 <p><strong>3.7</strong> ما الافتراض الذي تبنى عليه طريقة المضاعف المشترك؟ اذكر حالة لا يصح فيها.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-7">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>أن كل بديل يتكرر بنفس التكاليف والإيرادات حتى نهاية المدة. لا يصح عندما تتغير التقنية أو الأسعار كثيرا، أو عندما تحتاج الخدمة مدة محددة أقصر من المضاعف المشترك.</p>
+</details>
 </div>
 <div id="prob-3-8" class="ee-item" data-id="c03-a-08" data-kind="problem" data-label="3.8">
 <p><strong>3.8</strong> لماذا تعطي القيمة الحالية والقيمة السنوية نفس القرار دائما؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-8">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>القيمة السنوية تساوي القيمة الحالية مضروبة في المعامل A/P، وهو رقم موجب. الضرب في رقم موجب لا يغير الإشارة ولا ترتيب البدائل التي لها نفس المدة.</p>
+</details>
 </div>
 <div id="prob-3-9" class="ee-item" data-id="c03-a-09" data-kind="problem" data-label="3.9">
 <p><strong>3.9</strong> ما عيوب فترة الاسترداد معيارا وحيدا لقبول المشاريع؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-9">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الفترة البسيطة تتجاهل قيمة المال مع الزمن. والفترتان تتجاهلان كل ما يحدث بعد الاسترداد، فمشروع يسترد بسرعة ثم يتوقف قد يفضل على مشروع أبطأ يعطي ربحا أكبر بكثير.</p>
+</details>
 </div>
 <div id="prob-3-10" class="ee-item" data-id="c03-a-10" data-kind="problem" data-label="3.10">
 <p><strong>3.10</strong> لماذا تستخدم التكلفة المرسملة لمشاريع مثل الطرق وشبكات المياه؟ وما معنى رقمها؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-10">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لأن هذه المشاريع تخدم مدة طويلة جدا، فنعاملها كأن عمرها بلا نهاية. رقمها هو المبلغ الذي يكفي اليوم لبناء المشروع وتمويل تكاليفه المتكررة إلى الأبد من فائدته.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ب-الفائدة-الاسمية-والفعلية" class="level3 unnumbered">
@@ -1255,102 +1275,303 @@ nominal 18.0%   effective 19.56%</code></pre>
 <p>حول النسبة إلى نفس فترة الدفعات قبل أي حساب.</p>
 <div id="prob-3-11" class="ee-item" data-id="c03-b-01" data-kind="problem" data-label="3.11">
 <p><strong>3.11</strong> بنك يعلن 12% سنويا تحسب شهريا. ما نسبة الشهر؟ وما النسبة الفعلية السنوية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-11">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>m</mi></msub><mo>=</mo><mfrac><mrow><mn>12</mn><mi>%</mi></mrow><mn>12</mn></mfrac><mo>=</mo><mn>1.00</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_m = \frac{12\%}{12} = 1.00\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>a</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.01</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>12</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>12.68</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_a = (1 + 0.01)^{12} - 1 = 12.68\%
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-12" class="ee-item" data-id="c03-b-02" data-kind="problem" data-label="3.12">
 <p><strong>3.12</strong> النسبة الفعلية السنوية 10%. ما نسبة الشهر التي تكافئها؟ وما النسبة الاسمية السنوية التي يعلنها البنك؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-12">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>m</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.1</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.80</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_m = (1 + 0.1)^{1/12} - 1 = 0.80\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>12</mn><mo>×</mo><mn>0.80</mn><mi>%</mi><mo>=</mo><mn>9.57</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+r = 12 \times 0.80\% = 9.57\%
+</annotation></semantics></math></p>
+<p>في Excel:</p>
+<pre class="excel"><code>=NOMINAL(10%, 12)</code></pre>
+</details>
 </div>
 <div id="prob-3-13" class="ee-item" data-id="c03-b-03" data-kind="problem" data-label="3.13">
 <p><strong>3.13</strong> قرض 25,000 دينار بفائدة 8% سنويا تحسب شهريا، يسدد بأقساط شهرية لمدة 5 سنوات. ما القسط الشهري؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-13">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>25</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.67</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>60</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>506.91</mn></mrow><annotation encoding="application/x-tex">
+A = 25\mathord{,}000\,(A/P,\ 0.67\%,\ 60) = 506.91
+</annotation></semantics></math></p>
+<pre class="excel"><code>=PMT(8%/12, 60, -25000)</code></pre>
+</details>
 </div>
 <div id="prob-3-14" class="ee-item" data-id="c03-b-04" data-kind="problem" data-label="3.14">
 <p><strong>3.14</strong> يودع شخص 300 دينار في نهاية كل شهر لمدة 10 سنوات بفائدة 6% سنويا تحسب شهريا. كم يصبح رصيده؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-14">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>300</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.50</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>120</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>49</mn><mi>,</mi><mn>163.80</mn></mrow><annotation encoding="application/x-tex">
+F = 300\,(F/A,\ 0.50\%,\ 120) = 49\mathord{,}163.80
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-15" class="ee-item" data-id="c03-b-05" data-kind="problem" data-label="3.15">
 <p><strong>3.15</strong> يستطيع موظف دفع 650 دينار شهريا قسطا لسيارة. ما أكبر قرض يأخذه بفائدة 9% سنويا تحسب شهريا لمدة 4 سنوات؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-15">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>650</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.75</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>48</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>26</mn><mi>,</mi><mn>120.11</mn></mrow><annotation encoding="application/x-tex">
+P = 650\,(P/A,\ 0.75\%,\ 48) = 26\mathord{,}120.11
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-16" class="ee-item" data-id="c03-b-06" data-kind="problem" data-label="3.16">
 <p><strong>3.16</strong> قرض بأحد عرضين: 10.00% سنويا تحسب شهريا، أو 10.40% سنويا تحسب مرة في السنة. أي العرضين أرخص للمقترض؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-16">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>a</mi></msub><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>0.1</mn><mn>12</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>12</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>10.47</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_a = \left(1 + \frac{0.1}{12}\right)^{12} - 1 = 10.47\%
+</annotation></semantics></math></p>
+<p>النسبة الفعلية للعرض الثاني 10.40%. العرض الأرخص هو الثاني.</p>
+</details>
 </div>
 <div id="prob-3-17" class="ee-item" data-id="c03-b-07" data-kind="problem" data-label="3.17">
 <p><strong>3.17</strong> طالبة تريد جمع 15,000 دينار بعد 3 سنوات لدراسة الماجستير. البنك يعطي 8% نسبة فعلية سنوية. كم تودع في نهاية كل شهر؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-17">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>m</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.08</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.64</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_m = (1 + 0.08)^{1/12} - 1 = 0.64\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>15</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.64</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>36</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>371.61</mn></mrow><annotation encoding="application/x-tex">
+A = 15\mathord{,}000\,(A/F,\ 0.64\%,\ 36) = 371.61
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-18" class="ee-item" data-id="c03-b-08" data-kind="problem" data-label="3.18">
 <p><strong>3.18</strong> أودع 10,000 دينار لمدة 3 سنوات بنسبة 9% سنويا. كم يصبح الرصيد إذا حسبت الفائدة شهريا؟ وكم إذا حسبت سنويا؟ وما الفرق؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-18">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>m</mi></msub><mo>=</mo><mn>10</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.75</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>36</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>13</mn><mi>,</mi><mn>086.45</mn></mrow><annotation encoding="application/x-tex">
+F_m = 10\mathord{,}000\,(F/P,\ 0.75\%,\ 36) = 13\mathord{,}086.45
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>a</mi></msub><mo>=</mo><mn>10</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>9</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12</mn><mi>,</mi><mn>950.29</mn></mrow><annotation encoding="application/x-tex">
+F_a = 10\mathord{,}000\,(F/P,\ 9\%,\ 3) = 12\mathord{,}950.29
+</annotation></semantics></math></p>
+<p>الحساب الشهري يعطي 136.16 دينار زيادة.</p>
+</details>
 </div>
 <div id="prob-3-19" class="ee-item" data-id="c03-b-09" data-kind="problem" data-label="3.19">
 <p><strong>3.19</strong> قرض سكني 120,000 دينار بفائدة 7.00% سنويا تحسب شهريا لمدة 20 سنة. ما القسط الشهري؟ وما مجموع الفوائد؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-19">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>120</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.58</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>240</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>930.36</mn></mrow><annotation encoding="application/x-tex">
+A = 120\mathord{,}000\,(A/P,\ 0.58\%,\ 240) = 930.36
+</annotation></semantics></math></p>
+<p>مجموع الفوائد 103,286.09 دينار.</p>
+</details>
 </div>
 <div id="prob-3-20" class="ee-item" data-id="c03-b-10" data-kind="problem" data-label="3.20">
 <p><strong>3.20</strong> للقرض السكني 120,000 دينار بفائدة 7.00% سنويا تحسب شهريا لمدة 20 سنة: كم يبقى على المقترض بعد 5 سنوات من السداد؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-20">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>القسط الشهري:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>120</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.58</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>240</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>930.36</mn></mrow><annotation encoding="application/x-tex">
+A = 120\mathord{,}000\,(A/P,\ 0.58\%,\ 240) = 930.36
+</annotation></semantics></math></p>
+<p>الرصيد هو القيمة الحالية للأقساط الباقية، وعددها 180 قسطا:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>930.36</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.58</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>180</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>103</mn><mi>,</mi><mn>507.95</mn></mrow><annotation encoding="application/x-tex">
+B = 930.36\,(P/A,\ 0.58\%,\ 180) = 103\mathord{,}507.95
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-21" class="ee-item" data-id="c03-b-11" data-kind="problem" data-label="3.21">
 <p><strong>3.21</strong> محل أجهزة يبيع جهازا بسعر 8,000 دينار نقدا، أو بأقساط 260 دينار شهريا لمدة 3 سنوات. ما النسبة الفعلية السنوية التي يدفعها المشتري بالتقسيط؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-21">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>نبحث عن نسبة الشهر التي تجعل القيمة الحالية للأقساط تساوي السعر النقدي:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>260</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>i</mi><mi>m</mi></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>36</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>8</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+260\,(P/A,\ i_m,\ 36) = 8\mathord{,}000
+</annotation></semantics></math></p>
+<pre class="excel"><code>=RATE(36, 260, -8000)</code></pre>
+<p>نسبة الشهر 0.87%، والنسبة الاسمية 10.49%، والنسبة الفعلية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>a</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.0087</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>12</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>11.01</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_a = (1 + 0.0087)^{12} - 1 = 11.01\%
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-22" class="ee-item" data-id="c03-b-12" data-kind="problem" data-label="3.22">
 <p><strong>3.22</strong> صندوق ادخار يعطي 6% نسبة فعلية سنوية. يودع موظف 400 دينار شهريا لمدة 15 سنة. كم يصبح رصيده؟ وكم يكون الخطأ لو قسم النسبة على 12؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-22">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>m</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.06</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.49</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_m = (1 + 0.06)^{1/12} - 1 = 0.49\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>400</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.49</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>180</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>114</mn><mi>,</mi><mn>764.76</mn></mrow><annotation encoding="application/x-tex">
+F = 400\,(F/A,\ 0.49\%,\ 180) = 114\mathord{,}764.76
+</annotation></semantics></math></p>
+<p>قسمة النسبة على 12 تعطي 116,327.48 دينار، أي زيادة غير حقيقية قدرها 1,562.72 دينار.</p>
+</details>
 </div>
 <div id="prob-3-23" class="ee-item" data-id="c03-b-13" data-kind="problem" data-label="3.23">
 <p><strong>3.23</strong> قرض 30,000 دينار بنسبة 10% لمدة 4 سنوات. قارن بين السداد بأقساط شهرية بفائدة تحسب شهريا، والسداد بأقساط سنوية بفائدة تحسب سنويا. ما مجموع ما يدفع في كل حالة؟ ولماذا يختلف؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-23">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>m</mi></msub><mo>=</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.83</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>48</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>760.88</mn></mrow><annotation encoding="application/x-tex">
+A_m = 30\mathord{,}000\,(A/P,\ 0.83\%,\ 48) = 760.88
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>y</mi></msub><mo>=</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>9</mn><mi>,</mi><mn>464.12</mn></mrow><annotation encoding="application/x-tex">
+A_y = 30\mathord{,}000\,(A/P,\ 10\%,\ 4) = 9\mathord{,}464.12
+</annotation></semantics></math></p>
+<p>مجموع الأقساط الشهرية 36,522.12 دينار، ومجموع الأقساط السنوية 37,856.50 دينار. الأقساط الشهرية تسدد الأصل أبكر، فيبقى الرصيد أقل خلال السنة وتقل الفوائد، مع أن النسبة الفعلية أعلى.</p>
+</details>
 </div>
 <div id="prob-3-24" class="ee-item" data-id="c03-b-14" data-kind="problem" data-label="3.24">
 <p><strong>3.24</strong> قرض 50,000 دينار بفائدة 8% سنويا تحسب شهريا. يستطيع المقترض دفع 800 دينار شهريا. كم شهرا يحتاج للسداد؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-24">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>800</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.67</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>50</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+800\,(P/A,\ 0.67\%,\ m) = 50\mathord{,}000
+</annotation></semantics></math></p>
+<pre class="excel"><code>=NPER(8%/12, 800, -50000)</code></pre>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mfrac><mrow><mi>−</mi><mrow><mi mathvariant="normal">ln</mi><mo>⁡</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mn>50</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.0067</mn></mrow><mn>800</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mrow><mi mathvariant="normal">ln</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.0067</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mn>81.12</mn></mrow><annotation encoding="application/x-tex">
+m = \frac{-\ln\left(1 - \frac{50\mathord{,}000 \times 0.0067}{800}\right)}{\ln(1 + 0.0067)} = 81.12
+</annotation></semantics></math></p>
+<p>يحتاج 82 شهرا، والقسط الأخير أصغر من القسط العادي.</p>
+</details>
 </div>
 <div id="prob-3-25" class="ee-item" data-id="c03-b-15" data-kind="problem" data-label="3.25">
 <p><strong>3.25</strong> احسب النسبة الفعلية السنوية لنسبة اسمية 12% إذا حسبت الفائدة كل نصف سنة، وكل ربع سنة، وكل شهر، وكل يوم. ماذا تلاحظ؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-25">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>عدد مرات الحساب في السنة</th>
+<th>النسبة الفعلية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2</td>
+<td>12.36%</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>12.55%</td>
+</tr>
+<tr class="odd">
+<td>12</td>
+<td>12.68%</td>
+</tr>
+<tr class="even">
+<td>365</td>
+<td>12.75%</td>
+</tr>
+</tbody>
+</table>
+<p>النسبة الفعلية تزيد مع عدد مرات الحساب، لكن الزيادة تصغر بسرعة. الفرق بين الحساب الشهري واليومي صغير جدا في الواقع العملي.</p>
+</details>
 </div>
 <div id="prob-3-26" class="ee-item" data-id="c03-b-16" data-kind="problem" data-label="3.26">
 <p><strong>3.26</strong> نسبة اسمية 10% تحسب كل ثلاثة أشهر. ما نسبة الربع؟ وما النسبة الفعلية السنوية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-26">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>q</mi></msub><mo>=</mo><mfrac><mrow><mn>10</mn><mi>%</mi></mrow><mn>4</mn></mfrac><mo>=</mo><mn>2.50</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_q = \frac{10\%}{4} = 2.50\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>a</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.0250</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>4</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>10.38</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_a = (1 + 0.0250)^4 - 1 = 10.38\%
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-27" class="ee-item" data-id="c03-b-17" data-kind="problem" data-label="3.27">
 <p><strong>3.27</strong> إيداع 1,500 دينار في نهاية كل ثلاثة أشهر، بنسبة 8% سنويا تحسب شهريا. كم يصبح الرصيد بعد 4 سنوات؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-27">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>النسبة الفعلية للربع:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>q</mi></msub><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>0.08</mn><mn>12</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>2.01</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_q = \left(1 + \frac{0.08}{12}\right)^3 - 1 = 2.01\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1</mn><mi>,</mi><mn>500</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>2.01</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>16</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>27</mn><mi>,</mi><mn>987.96</mn></mrow><annotation encoding="application/x-tex">
+F = 1\mathord{,}500\,(F/A,\ 2.01\%,\ 16) = 27\mathord{,}987.96
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-28" class="ee-item" data-id="c03-b-18" data-kind="problem" data-label="3.28">
 <p><strong>3.28</strong> قرض 20,000 دينار يسدد كل ستة أشهر لمدة 5 سنوات، بنسبة 9% سنويا تحسب شهريا. ما القسط؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-28">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>h</mi></msub><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>0.09</mn><mn>12</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>6</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>4.59</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_h = \left(1 + \frac{0.09}{12}\right)^6 - 1 = 4.59\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4.59</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>,</mi><mn>538.18</mn></mrow><annotation encoding="application/x-tex">
+A = 20\mathord{,}000\,(A/P,\ 4.59\%,\ 10) = 2\mathord{,}538.18
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-29" class="ee-item" data-id="c03-b-19" data-kind="problem" data-label="3.29">
 <p><strong>3.29</strong> النسبة الفعلية السنوية 10%. ما النسبة الفعلية لثلاثة أشهر؟ ولشهر؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-29">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>q</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.1</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>2.41</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_q = (1 + 0.1)^{1/4} - 1 = 2.41\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>m</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.1</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.80</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_m = (1 + 0.1)^{1/12} - 1 = 0.80\%
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-30" class="ee-item" data-id="c03-b-20" data-kind="problem" data-label="3.30">
 <p><strong>3.30</strong> ما النسبة الفعلية لنسبة اسمية 8% تحسب بشكل مستمر؟ وكم تزيد عن الحساب الشهري؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-30">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>a</mi></msub><mo>=</mo><msup><mi>e</mi><mn>0.08</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>8.33</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_a = e^{0.08} - 1 = 8.33\%
+</annotation></semantics></math></p>
+<p>الحساب الشهري يعطي 8.30%. الفرق 0.03% نقطة مئوية فقط.</p>
+</details>
 </div>
 <div id="prob-3-31" class="ee-item" data-id="c03-b-21" data-kind="problem" data-label="3.31">
 <p><strong>3.31</strong> بنك يريد أن يعطي المودعين نسبة فعلية سنوية 12% بفائدة تحسب شهريا. ما النسبة الاسمية التي يعلنها؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-31">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>12</mn><mrow><mo stretchy="true" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.12</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>11.39</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+r = 12\left[(1 + 0.12)^{1/12} - 1\right] = 11.39\%
+</annotation></semantics></math></p>
+<pre class="excel"><code>=NOMINAL(12%, 12)</code></pre>
+</details>
 </div>
 <div id="prob-3-32" class="ee-item" data-id="c03-b-22" data-kind="problem" data-label="3.32">
 <p><strong>3.32</strong> ثلاثة بنوك تعرض قرضا: الأول 9.60% تحسب شهريا، والثاني 9.80% تحسب كل ثلاثة أشهر، والثالث 10.00% تحسب سنويا. أيها أرخص؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-32">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>البنك</th>
+<th>النسبة الفعلية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الأول</td>
+<td>10.03%</td>
+</tr>
+<tr class="even">
+<td>الثاني</td>
+<td>10.17%</td>
+</tr>
+<tr class="odd">
+<td>الثالث</td>
+<td>10.00%</td>
+</tr>
+</tbody>
+</table>
+<p>الأرخص البنك الثالث.</p>
+</details>
 </div>
 <div id="prob-3-33" class="ee-item" data-id="c03-b-23" data-kind="problem" data-label="3.33">
 <p><strong>3.33</strong> ما القيمة الحالية لدفعة 6,000 دينار في نهاية كل سنة لمدة 8 سنوات، بنسبة 10% سنويا تحسب كل ثلاثة أشهر؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-33">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>a</mi></msub><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>0.1</mn><mn>4</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>4</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>10.38</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_a = \left(1 + \frac{0.1}{4}\right)^4 - 1 = 10.38\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>6</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10.38</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>31</mn><mi>,</mi><mn>570.04</mn></mrow><annotation encoding="application/x-tex">
+P = 6\mathord{,}000\,(P/A,\ 10.38\%,\ 8) = 31\mathord{,}570.04
+</annotation></semantics></math></p>
+</details>
 </div>
 </section>
 <section id="الجزء-ج-القيمة-الحالية-لمشروع-واحد" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-ج-القيمة-الحالية-لمشروع-واحد">الجزء ج: القيمة الحالية لمشروع واحد</h3>
 <div id="prob-3-34" class="ee-item" data-id="c03-c-01" data-kind="problem" data-label="3.34">
 <p><strong>3.34</strong> مشروع يكلف 50,000 دينار، ويعطي 14,000 دينار سنويا لمدة 5 سنوات بدون قيمة بيع. احسب القيمة الحالية بنسبة 10%. هل يقبل؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-34">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>50</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>14</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3</mn><mi>,</mi><mn>071.01</mn></mrow><annotation encoding="application/x-tex">
+PW = -50\mathord{,}000 + 14\mathord{,}000\,(P/A,\ 10\%,\ 5) = 3\mathord{,}071.01
+</annotation></semantics></math></p>
+<p>المشروع مقبول.</p>
+</details>
 </div>
 <div id="prob-3-35" class="ee-item" data-id="c03-c-02" data-kind="problem" data-label="3.35">
 <p><strong>3.35</strong> آلة تكلف 75,000 دينار، وتوفر 16,000 دينار سنويا لمدة 7 سنوات، ثم تباع بقيمة 10,000 دينار. هل شراؤها مقبول بنسبة 12%؟</p>
@@ -1360,51 +1581,145 @@ nominal 18.0%   effective 19.56%</code></pre>
 <figcaption>مخطط التدفق النقدي</figcaption>
 </figure>
 </div>
-<p><span class="ee-sol-link"><a href="#sol-3-35">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>75</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>16</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>10</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>,</mi><mn>543.60</mn></mrow><annotation encoding="application/x-tex">
+PW = -75\mathord{,}000 + 16\mathord{,}000\,(P/A,\ 12\%,\ 7) + 10\mathord{,}000\,(P/F,\ 12\%,\ 7) = 2\mathord{,}543.60
+</annotation></semantics></math></p>
+<p>الشراء مقبول.</p>
+</details>
 </div>
 <div id="prob-3-36" class="ee-item" data-id="c03-c-03" data-kind="problem" data-label="3.36">
 <p><strong>3.36</strong> مصنع صغير للتعبئة يكلف 200,000 دينار. إيراده السنوي 70,000 دينار، وتكاليف تشغيله 25,000 دينار سنويا. عمره 10 سنوات، وقيمة بيعه 30,000 دينار. احسب القيمة الحالية بنسبة 15%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-36">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>صافي التدفق السنوي يساوي الإيراد ناقص التشغيل، أي 45,000 دينار:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>200</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>45</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>15</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>15</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>33</mn><mi>,</mi><mn>260.13</mn></mrow><annotation encoding="application/x-tex">
+PW = -200\mathord{,}000 + 45\mathord{,}000\,(P/A,\ 15\%,\ 10) + 30\mathord{,}000\,(P/F,\ 15\%,\ 10) = 33\mathord{,}260.13
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-37" class="ee-item" data-id="c03-c-04" data-kind="problem" data-label="3.37">
 <p><strong>3.37</strong> متجر إلكتروني جديد يكلف 40,000 دينار. صافي دخله 8,000 دينار في السنة الأولى، ويزيد 1,500 دينار كل سنة لمدة 6 سنوات. هل المشروع مقبول بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-37">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>40</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>8</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1</mn><mi>,</mi><mn>500</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>G</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>9</mn><mi>,</mi><mn>368.34</mn></mrow><annotation encoding="application/x-tex">
+PW = -40\mathord{,}000 + 8\mathord{,}000\,(P/A,\ 10\%,\ 6) + 1\mathord{,}500\,(P/G,\ 10\%,\ 6) = 9\mathord{,}368.34
+</annotation></semantics></math></p>
+<p>المشروع مقبول.</p>
+</details>
 </div>
 <div id="prob-3-38" class="ee-item" data-id="c03-c-05" data-kind="problem" data-label="3.38">
 <p><strong>3.38</strong> نظام طاقة شمسية يكلف 100,000 دينار، ويوفر 20,000 دينار في السنة الأولى. التوفير يزيد 5% سنويا مع ارتفاع سعر الكهرباء، لمدة 8 سنوات. احسب القيمة الحالية بنسبة 12%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-38">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>S</mi></msub><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mo>×</mo><mfrac><mrow><mn>1</mn><mo>−</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1.05</mn><mn>1.12</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>8</mn></msup></mrow><mrow><mn>0.12</mn><mo>−</mo><mn>0.05</mn></mrow></mfrac><mo>=</mo><mn>115</mn><mi>,</mi><mn>223.01</mn></mrow><annotation encoding="application/x-tex">
+P_S = 20\mathord{,}000 \times \frac{1 - \left(\frac{1.05}{1.12}\right)^{8}}{0.12 - 0.05} = 115\mathord{,}223.01
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>100</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>115</mn><mi>,</mi><mn>223.01</mn><mo>=</mo><mn>15</mn><mi>,</mi><mn>223.01</mn></mrow><annotation encoding="application/x-tex">
+PW = -100\mathord{,}000 + 115\mathord{,}223.01 = 15\mathord{,}223.01
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-39" class="ee-item" data-id="c03-c-06" data-kind="problem" data-label="3.39">
 <p><strong>3.39</strong> مشروع يكلف 60,000 دينار ويعطي 15,000 دينار سنويا لمدة 6 سنوات. ما أقل قيمة بيع في نهاية المدة تجعل المشروع مقبولا بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-39">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>نضع القيمة الحالية صفرا ونحل لقيمة البيع:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>60</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>15</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>S</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">
+-60\mathord{,}000 + 15\mathord{,}000\,(P/A,\ 10\%,\ 6) + S\,(P/F,\ 10\%,\ 6) = 0
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>−</mi><mn>9</mn><mi>,</mi><mn>440.49</mn></mrow><annotation encoding="application/x-tex">
+S = -9\mathord{,}440.49
+</annotation></semantics></math></p>
+<p>القيمة سالبة، فالمشروع مقبول حتى بدون قيمة بيع.</p>
+</details>
 </div>
 <div id="prob-3-40" class="ee-item" data-id="c03-c-07" data-kind="problem" data-label="3.40">
 <p><strong>3.40</strong> آلة توفر 12,000 دينار سنويا لمدة 6 سنوات، وتباع بعدها بقيمة 8,000 دينار. ما أعلى سعر تدفعه شركة حدها الأدنى للعائد 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-40">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>أعلى سعر يجعل القيمة الحالية صفرا:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>=</mo><mn>12</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>8</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>56</mn><mi>,</mi><mn>778.92</mn></mrow><annotation encoding="application/x-tex">
+C_{max} = 12\mathord{,}000\,(P/A,\ 10\%,\ 6) + 8\mathord{,}000\,(P/F,\ 10\%,\ 6) = 56\mathord{,}778.92
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-41" class="ee-item" data-id="c03-c-08" data-kind="problem" data-label="3.41">
 <p><strong>3.41</strong> مشروع يكلف 90,000 دينار ويعطي 22,000 دينار سنويا لمدة 8 سنوات. احسب القيمة الحالية عند النسب 6% و10% و14% و18%. ماذا يحدث للقيمة الحالية كلما زادت النسبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-41">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>النسبة</th>
+<th>القيمة الحالية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>6%</td>
+<td>46,615.46</td>
+</tr>
+<tr class="even">
+<td>10%</td>
+<td>27,368.38</td>
+</tr>
+<tr class="odd">
+<td>14%</td>
+<td>12,055.01</td>
+</tr>
+<tr class="even">
+<td>18%</td>
+<td>‎-293.55</td>
+</tr>
+</tbody>
+</table>
+<p>القيمة الحالية تقل كلما زادت النسبة، لأن الدخل يأتي في المستقبل ويخصم أكثر. النسبة التي تجعلها صفرا هي معدل العائد الداخلي، وهو موضوع الفصل التالي.</p>
+</details>
 </div>
 <div id="prob-3-42" class="ee-item" data-id="c03-c-09" data-kind="problem" data-label="3.42">
 <p><strong>3.42</strong> معدات تكلف 35,000 دينار، وتعطي 9,000 دينار سنويا، وصيانتها 1,500 دينار سنويا، لمدة 6 سنوات. تحتاج تجديدا في السنة 3 بتكلفة 6,000 دينار. احسب القيمة الحالية بنسبة 9%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-42">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>35</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>7</mn><mi>,</mi><mn>500</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>9</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>6</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>9</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>5</mn><mi>,</mi><mn>988.71</mn></mrow><annotation encoding="application/x-tex">
+PW = -35\mathord{,}000 + 7\mathord{,}500\,(P/A,\ 9\%,\ 6) - 6\mathord{,}000\,(P/F,\ 9\%,\ 3) = -5\mathord{,}988.71
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-43" class="ee-item" data-id="c03-c-10" data-kind="problem" data-label="3.43">
 <p><strong>3.43</strong> مشروع يكلف 30,000 دينار اليوم، لكن الدخل لا يبدأ إلا بعد فترة إنشاء مدتها سنتين. بعدها يعطي 8,000 دينار سنويا لمدة 6 سنوات. احسب القيمة الحالية بنسبة 12%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-43">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الدفعة الأولى في السنة 3. المعامل P/A يضع قيمة السلسلة في السنة 2، ثم ننقلها إلى السنة 0:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>30</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>8</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>3</mn><mi>,</mi><mn>779.29</mn></mrow><annotation encoding="application/x-tex">
+PW = -30\mathord{,}000 + 8\mathord{,}000\,(P/A,\ 12\%,\ 6)\,(P/F,\ 12\%,\ 2) = -3\mathord{,}779.29
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-44" class="ee-item" data-id="c03-c-11" data-kind="problem" data-label="3.44">
 <p><strong>3.44</strong> احسب القيمة المستقبلية في السنة 7 لمشروع يكلف 45,000 دينار ويعطي 11,000 دينار سنويا لمدة 7 سنوات بنسبة 10%. هل تعطي نفس قرار القيمة الحالية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-44">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>45</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>11</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>16</mn><mi>,</mi><mn>666.61</mn></mrow><annotation encoding="application/x-tex">
+FW = -45\mathord{,}000\,(F/P,\ 10\%,\ 7) + 11\mathord{,}000\,(F/A,\ 10\%,\ 7) = 16\mathord{,}666.61
+</annotation></semantics></math></p>
+<p>القيمة الحالية 8,552.61 دينار. القيمة المستقبلية تساوي القيمة الحالية مضروبة في المعامل F/P، فلهما نفس الإشارة ونفس القرار دائما.</p>
+</details>
 </div>
 <div id="prob-3-45" class="ee-item" data-id="c03-c-12" data-kind="problem" data-label="3.45">
 <p><strong>3.45</strong> مطعم يشتري آلة قهوة بسعر 25,000 دينار، فيزيد ربحه 600 دينار شهريا لمدة 5 سنوات. الحد الأدنى للعائد 10% نسبة فعلية سنوية. هل الشراء مقبول؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-45">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>m</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.1</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.80</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_m = (1 + 0.1)^{1/12} - 1 = 0.80\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>25</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>600</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.80</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>60</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3</mn><mi>,</mi><mn>523.10</mn></mrow><annotation encoding="application/x-tex">
+PW = -25\mathord{,}000 + 600\,(P/A,\ 0.80\%,\ 60) = 3\mathord{,}523.10
+</annotation></semantics></math></p>
+<p>الشراء مقبول.</p>
+</details>
 </div>
 <div id="prob-3-46" class="ee-item" data-id="c03-c-13" data-kind="problem" data-label="3.46">
 <p><strong>3.46</strong> شركتان تدرسان نفس المشروع: يكلف 150,000 دينار ويعطي 30,000 دينار سنويا لمدة 10 سنوات. الحد الأدنى للعائد في الشركة الأولى 8%، وفي الثانية 14%. هل تتخذان نفس القرار؟ لماذا؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-46">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mn>1</mn></msub><mo>=</mo><mi>−</mi><mn>150</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>51</mn><mi>,</mi><mn>302.44</mn></mrow><annotation encoding="application/x-tex">
+PW_1 = -150\mathord{,}000 + 30\mathord{,}000\,(P/A,\ 8\%,\ 10) = 51\mathord{,}302.44
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>150</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>14</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6</mn><mi>,</mi><mn>483.47</mn></mrow><annotation encoding="application/x-tex">
+PW_2 = -150\mathord{,}000 + 30\mathord{,}000\,(P/A,\ 14\%,\ 10) = 6\mathord{,}483.47
+</annotation></semantics></math></p>
+<p>الشركة الأولى تقبل، والثانية تقبل. نفس المشروع قد يقبل في شركة ويرفض في أخرى، لأن الحد الأدنى للعائد يعكس فرص كل شركة وتكلفة تمويلها.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-د-مقارنة-بدائل-بأعمار-متساوية" class="level3 unnumbered">
@@ -1412,39 +1727,139 @@ nominal 18.0%   effective 19.56%</code></pre>
 <p>حدد أولا هل البدائل إيرادات أم تكاليف، ثم اختر الأكبر قيمة أو الأقل تكلفة.</p>
 <div id="prob-3-47" class="ee-item" data-id="c03-d-01" data-kind="problem" data-label="3.47">
 <p><strong>3.47</strong> آلتان لنفس العمل، عمر كل منهما 5 سنوات بدون قيمة بيع. الآلة أ تكلف 25,000 دينار وتشغيلها 6,000 دينار سنويا. الآلة ب تكلف 32,000 دينار وتشغيلها 4,500 دينار سنويا. أيهما تختار بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-47">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>25</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>6</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>47</mn><mi>,</mi><mn>744.72</mn></mrow><annotation encoding="application/x-tex">
+PW_a = 25\mathord{,}000 + 6\mathord{,}000\,(P/A,\ 10\%,\ 5) = 47\mathord{,}744.72
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>32</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>4</mn><mi>,</mi><mn>500</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>49</mn><mi>,</mi><mn>058.54</mn></mrow><annotation encoding="application/x-tex">
+PW_b = 32\mathord{,}000 + 4\mathord{,}500\,(P/A,\ 10\%,\ 5) = 49\mathord{,}058.54
+</annotation></semantics></math></p>
+<p>الأقل تكلفة الآلة أ.</p>
+</details>
 </div>
 <div id="prob-3-48" class="ee-item" data-id="c03-d-02" data-kind="problem" data-label="3.48">
 <p><strong>3.48</strong> نظاما تكييف لمبنى، عمر كل منهما 8 سنوات. النظام أ يكلف 40,000 دينار، وكهرباؤه 9,000 دينار سنويا، وقيمة بيعه 5,000 دينار. النظام ب يكلف 52,000 دينار، وكهرباؤه 7,000 دينار سنويا، وقيمة بيعه 9,000 دينار. أيهما أفضل بنسبة 8%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-48">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>9</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>5</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>89</mn><mi>,</mi><mn>018.41</mn></mrow><annotation encoding="application/x-tex">
+PW_a = 40\mathord{,}000 + 9\mathord{,}000\,(P/A,\ 8\%,\ 8) - 5\mathord{,}000\,(P/F,\ 8\%,\ 8) = 89\mathord{,}018.41
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>52</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>7</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>9</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>87</mn><mi>,</mi><mn>364.05</mn></mrow><annotation encoding="application/x-tex">
+PW_b = 52\mathord{,}000 + 7\mathord{,}000\,(P/A,\ 8\%,\ 8) - 9\mathord{,}000\,(P/F,\ 8\%,\ 8) = 87\mathord{,}364.05
+</annotation></semantics></math></p>
+<p>الأفضل النظام ب.</p>
+</details>
 </div>
 <div id="prob-3-49" class="ee-item" data-id="c03-d-03" data-kind="problem" data-label="3.49">
 <p><strong>3.49</strong> مشروعان متنافيان، عمر كل منهما 6 سنوات. الأول يكلف 60,000 دينار ويعطي 17,000 دينار سنويا. الثاني يكلف 90,000 دينار ويعطي 24,000 دينار سنويا. ماذا تختار بنسبة 12%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-49">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mn>1</mn></msub><mo>=</mo><mi>−</mi><mn>60</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>17</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>9</mn><mi>,</mi><mn>893.92</mn></mrow><annotation encoding="application/x-tex">
+PW_1 = -60\mathord{,}000 + 17\mathord{,}000\,(P/A,\ 12\%,\ 6) = 9\mathord{,}893.92
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>90</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>24</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>8</mn><mi>,</mi><mn>673.78</mn></mrow><annotation encoding="application/x-tex">
+PW_2 = -90\mathord{,}000 + 24\mathord{,}000\,(P/A,\ 12\%,\ 6) = 8\mathord{,}673.78
+</annotation></semantics></math></p>
+<p>القرار: المشروع الأول.</p>
+</details>
 </div>
 <div id="prob-3-50" class="ee-item" data-id="c03-d-04" data-kind="problem" data-label="3.50">
 <p><strong>3.50</strong> للمشروعين في المسألة السابقة، احسب القيمة الحالية للفرق بينهما: الاستثمار الإضافي في المشروع الثاني مقابل الدخل الإضافي. ما علاقة النتيجة بالفرق بين القيمتين الحاليتين؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-50">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الاستثمار الإضافي 30,000 دينار، والدخل الإضافي 7,000 دينار سنويا:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mn>2</mn><mo>−</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>−</mi><mn>30</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>7</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>1</mn><mi>,</mi><mn>220.15</mn></mrow><annotation encoding="application/x-tex">
+PW_{2-1} = -30\mathord{,}000 + 7\mathord{,}000\,(P/A,\ 12\%,\ 6) = -1\mathord{,}220.15
+</annotation></semantics></math></p>
+<p>هذا يساوي الفرق بين القيمتين الحاليتين:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>,</mi><mn>673.78</mn><mo>−</mo><mn>9</mn><mi>,</mi><mn>893.92</mn><mo>=</mo><mi>−</mi><mn>1</mn><mi>,</mi><mn>220.15</mn></mrow><annotation encoding="application/x-tex">
+8\mathord{,}673.78 - 9\mathord{,}893.92 = -1\mathord{,}220.15
+</annotation></semantics></math></p>
+<p>إذا كانت موجبة فالاستثمار الإضافي يستحق. هذه فكرة التحليل التزايدي في الفصل التالي.</p>
+</details>
 </div>
 <div id="prob-3-51" class="ee-item" data-id="c03-d-05" data-kind="problem" data-label="3.51">
 <p><strong>3.51</strong> شركة تحتاج سيارة لمدة 8 سنوات. شراؤها يكلف 12,000 دينار، وصيانتها 900 دينار سنويا، ولا قيمة لها في النهاية. ما أعلى إيجار سنوي يدفع في بداية كل سنة، ويشمل الصيانة، يجعل الإيجار أفضل من الشراء بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-51">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>القيمة الحالية لتكلفة الشراء:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mi>b</mi><mi>u</mi><mi>y</mi></mrow></msub><mo>=</mo><mn>12</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>900</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>16</mn><mi>,</mi><mn>801.43</mn></mrow><annotation encoding="application/x-tex">
+PW_{buy} = 12\mathord{,}000 + 900\,(P/A,\ 10\%,\ 8) = 16\mathord{,}801.43
+</annotation></semantics></math></p>
+<p>الإيجار في بداية كل سنة، فهو سلسلة من السنة 0 إلى السنة 7. القيمة الحالية لإيجار سنوي X:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mi>l</mi><mi>e</mi><mi>a</mi><mi>s</mi><mi>e</mi></mrow></msub><mo>=</mo><mi>X</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+PW_{lease} = X\,(P/A,\ 10\%,\ 8)\,(1 + 0.1)
+</annotation></semantics></math></p>
+<p>نساوي القيمتين ونحل:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mfrac><mrow><mn>16</mn><mi>,</mi><mn>801.43</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>1.1</mn></mfrac><mo>=</mo><mn>2</mn><mi>,</mi><mn>863.03</mn></mrow><annotation encoding="application/x-tex">
+X = \frac{16\mathord{,}801.43\,(A/P,\ 10\%,\ 8)}{1.1} = 2\mathord{,}863.03
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-52" class="ee-item" data-id="c03-d-06" data-kind="problem" data-label="3.52">
 <p><strong>3.52</strong> مصنع يحتاج محركا بقدرة 30 كيلوواط يعمل 4,000 ساعة سنويا لمدة 10 سنوات. سعر الكيلوواط ساعة 0.15 دينار. المحرك أ يكلف 8,000 دينار وكفاءته 85%. المحرك ب يكلف 11,000 دينار وكفاءته 93%. أيهما تختار بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-52">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>تكلفة الكهرباء السنوية تساوي القدرة مضروبة في الساعات والسعر، مقسومة على الكفاءة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>O</mi><mi>a</mi></msub><mo>=</mo><mfrac><mrow><mn>30</mn><mo>×</mo><mn>4</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.15</mn></mrow><mn>0.85</mn></mfrac><mo>=</mo><mn>21</mn><mi>,</mi><mn>176.47</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>O</mi><mi>b</mi></msub><mo>=</mo><mfrac><mrow><mn>30</mn><mo>×</mo><mn>4</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.15</mn></mrow><mn>0.93</mn></mfrac><mo>=</mo><mn>19</mn><mi>,</mi><mn>354.84</mn></mrow><annotation encoding="application/x-tex">
+O_a = \frac{30 \times 4\mathord{,}000 \times 0.15}{0.85} = 21\mathord{,}176.47, \qquad O_b = \frac{30 \times 4\mathord{,}000 \times 0.15}{0.93} = 19\mathord{,}354.84
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>8</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>21</mn><mi>,</mi><mn>176.47</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>138</mn><mi>,</mi><mn>120.24</mn></mrow><annotation encoding="application/x-tex">
+PW_a = 8\mathord{,}000 + 21\mathord{,}176.47\,(P/A,\ 10\%,\ 10) = 138\mathord{,}120.24
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>11</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>19</mn><mi>,</mi><mn>354.84</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>129</mn><mi>,</mi><mn>927.11</mn></mrow><annotation encoding="application/x-tex">
+PW_b = 11\mathord{,}000 + 19\mathord{,}354.84\,(P/A,\ 10\%,\ 10) = 129\mathord{,}927.11
+</annotation></semantics></math></p>
+<p>الأقل تكلفة: المحرك ب. فرق صغير في الكفاءة يصنع فرقا كبيرا في تكلفة الكهرباء على 10 سنوات.</p>
+</details>
 </div>
 <div id="prob-3-53" class="ee-item" data-id="c03-d-07" data-kind="problem" data-label="3.53">
 <p><strong>3.53</strong> الآلة أ تكلف 30,000 دينار وتشغيلها 7,000 دينار سنويا. الآلة ب تكلف 42,000 دينار. عمر كل منهما 6 سنوات. ما أعلى تكلفة تشغيل سنوية للآلة ب تجعلها مساوية للآلة أ بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-53">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>نساوي القيمتين الحاليتين:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>7</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>42</mn><mi>,</mi><mn>000</mn><mo>+</mo><msub><mi>O</mi><mi>b</mi></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+30\mathord{,}000 + 7\mathord{,}000\,(P/A,\ 10\%,\ 6) = 42\mathord{,}000 + O_b\,(P/A,\ 10\%,\ 6)
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>O</mi><mi>b</mi></msub><mo>=</mo><mn>7</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>12</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><mi>,</mi><mn>244.71</mn></mrow><annotation encoding="application/x-tex">
+O_b = 7\mathord{,}000 - 12\mathord{,}000\,(A/P,\ 10\%,\ 6) = 4\mathord{,}244.71
+</annotation></semantics></math></p>
+<p>إذا كان تشغيل الآلة ب أقل من هذا المبلغ فهي الأفضل.</p>
+</details>
 </div>
 <div id="prob-3-54" class="ee-item" data-id="c03-d-08" data-kind="problem" data-label="3.54">
 <p><strong>3.54</strong> الخيار أ يكلف 70,000 دينار، ويعطي 30,000 دينار في السنة الأولى، ثم يقل 3,000 دينار كل سنة. الخيار ب يكلف 70,000 دينار، ويعطي 24,000 دينار ثابتة كل سنة. المدة 5 سنوات. أيهما تختار بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-54">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mi>−</mi><mn>70</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>3</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>G</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>23</mn><mi>,</mi><mn>138.20</mn></mrow><annotation encoding="application/x-tex">
+PW_a = -70\mathord{,}000 + 30\mathord{,}000\,(P/A,\ 10\%,\ 5) - 3\mathord{,}000\,(P/G,\ 10\%,\ 5) = 23\mathord{,}138.20
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mi>−</mi><mn>70</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>24</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>20</mn><mi>,</mi><mn>978.88</mn></mrow><annotation encoding="application/x-tex">
+PW_b = -70\mathord{,}000 + 24\mathord{,}000\,(P/A,\ 10\%,\ 5) = 20\mathord{,}978.88
+</annotation></semantics></math></p>
+<p>القرار: الخيار أ.</p>
+</details>
 </div>
 <div id="prob-3-55" class="ee-item" data-id="c03-d-09" data-kind="problem" data-label="3.55">
 <p><strong>3.55</strong> استثمار في عزل مبنى يكلف 20,000 دينار ويوفر 4,500 دينار سنويا لمدة 6 سنوات. هل يتغير القرار إذا كان الحد الأدنى للعائد 5% أو 10% أو 15%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-55">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>النسبة</th>
+<th>القيمة الحالية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5%</td>
+<td>2,840.61</td>
+</tr>
+<tr class="even">
+<td>10%</td>
+<td>‎-401.33</td>
+</tr>
+<tr class="odd">
+<td>15%</td>
+<td>‎-2,969.83</td>
+</tr>
+</tbody>
+</table>
+<p>القرار يتغير عندما تتغير إشارة القيمة الحالية. لذلك يجب تحديد الحد الأدنى للعائد بعناية قبل المقارنة.</p>
+</details>
 </div>
 <div id="prob-3-56" class="ee-item" data-id="c03-d-10" data-kind="problem" data-label="3.56">
 <p><strong>3.56</strong> أربعة مشاريع متنافية عمر كل منها 6 سنوات. أيها تختار بنسبة 10%؟</p>
@@ -1479,19 +1894,69 @@ nominal 18.0%   effective 19.56%</code></pre>
 </tr>
 </tbody>
 </table>
-<p><span class="ee-sol-link"><a href="#sol-3-56">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4.3553</mn></mrow><annotation encoding="application/x-tex">
+(P/A,\ 10\%,\ 6) = 4.3553
+</annotation></semantics></math></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>المشروع</th>
+<th>القيمة الحالية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>10,973.65</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>11,460.47</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>4,842.09</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>8,881.52</td>
+</tr>
+</tbody>
+</table>
+<p>الخيار الأفضل: المشروع 2.</p>
+</details>
 </div>
 <div id="prob-3-57" class="ee-item" data-id="c03-d-11" data-kind="problem" data-label="3.57">
 <p><strong>3.57</strong> في المسألة السابقة، إذا كانت المشاريع مستقلة وليست متنافية، والميزانية 80,000 دينار، فأي مجموعة تنفذ الشركة؟ قارن مجموعة المشروعين 1 و3 مع المشروع 2 وحده.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-57">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المشاريع المستقلة يمكن تنفيذ أكثر من واحد منها. المجموعتان تكلفان 80,000 دينار. القيمة الحالية لمجموعة تساوي مجموع قيم مشاريعها:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mn>1</mn><mo>+</mo><mn>3</mn></mrow></msub><mo>=</mo><mn>10</mn><mi>,</mi><mn>973.65</mn><mo>+</mo><mn>4</mn><mi>,</mi><mn>842.09</mn><mo>=</mo><mn>15</mn><mi>,</mi><mn>815.74</mn></mrow><annotation encoding="application/x-tex">
+PW_{1+3} = 10\mathord{,}973.65 + 4\mathord{,}842.09 = 15\mathord{,}815.74
+</annotation></semantics></math></p>
+<p>القيمة الحالية للمشروع 2 وحده 11,460.47 دينار. تختار الشركة المجموعة صاحبة القيمة الأكبر، بشرط أن تكون موجبة.</p>
+</details>
 </div>
 <div id="prob-3-58" class="ee-item" data-id="c03-d-12" data-kind="problem" data-label="3.58">
 <p><strong>3.58</strong> مقاول يختار بين حفارة جديدة بسعر 45,000 دينار، وصيانتها 3,000 دينار سنويا، وتباع بعد 5 سنوات بقيمة 15,000 دينار، وحفارة مستعملة بسعر 20,000 دينار، وصيانتها 7,000 دينار سنويا، وتباع بعد 5 سنوات بقيمة 4,000 دينار. أيهما أفضل بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-58">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mi>n</mi><mi>e</mi><mi>w</mi></mrow></msub><mo>=</mo><mn>45</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>3</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>15</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>47</mn><mi>,</mi><mn>058.54</mn></mrow><annotation encoding="application/x-tex">
+PW_{new} = 45\mathord{,}000 + 3\mathord{,}000\,(P/A,\ 10\%,\ 5) - 15\mathord{,}000\,(P/F,\ 10\%,\ 5) = 47\mathord{,}058.54
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mi>u</mi><mi>s</mi><mi>e</mi><mi>d</mi></mrow></msub><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>7</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>4</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>44</mn><mi>,</mi><mn>051.82</mn></mrow><annotation encoding="application/x-tex">
+PW_{used} = 20\mathord{,}000 + 7\mathord{,}000\,(P/A,\ 10\%,\ 5) - 4\mathord{,}000\,(P/F,\ 10\%,\ 5) = 44\mathord{,}051.82
+</annotation></semantics></math></p>
+<p>الأفضل الحفارة المستعملة.</p>
+</details>
 </div>
 <div id="prob-3-59" class="ee-item" data-id="c03-d-13" data-kind="problem" data-label="3.59">
 <p><strong>3.59</strong> شركة تشتري معدات بسعر 100,000 دينار. البائع يعرض الدفع نقدا، أو بأقساط سنوية 15,582.01 دينار لمدة 10 سنوات. الحد الأدنى للعائد في الشركة 9%. أيهما أفضل؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-59">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mi>i</mi><mi>n</mi><mi>s</mi><mi>t</mi></mrow></msub><mo>=</mo><mn>15</mn><mi>,</mi><mn>582.01</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>9</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>100</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+PW_{inst} = 15\mathord{,}582.01\,(P/A,\ 9\%,\ 10) = 100\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>القيمة الحالية للأقساط تساوي السعر النقدي، لأن البائع يحسب الأقساط بنفس نسبة الشركة. الخياران متكافئان. لو كان الحد الأدنى للعائد أعلى من نسبة البائع، لكانت الأقساط أفضل، لأن الشركة تستثمر المال المؤجل بعائد أعلى.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-هـ-بدائل-بأعمار-مختلفة" class="level3 unnumbered">
@@ -1499,180 +1964,583 @@ nominal 18.0%   effective 19.56%</code></pre>
 <p>لا تقارن قيما حالية لأعمار مختلفة مباشرة. استخدم المضاعف المشترك أو فترة الدراسة أو القيمة السنوية.</p>
 <div id="prob-3-60" class="ee-item" data-id="c03-e-01" data-kind="problem" data-label="3.60">
 <p><strong>3.60</strong> الآلة أ تكلف 10,000 دينار، وتشغيلها 2,500 دينار سنويا، وعمرها سنتان. الآلة ب تكلف 16,000 دينار، وتشغيلها 2,000 دينار سنويا، وعمرها 3 سنوات. لا قيمة بيع لأي منهما. قارن بالقيمة الحالية على المضاعف المشترك بنسبة 10%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-60">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المضاعف المشترك 6 سنوات. الآلة أ تشترى في السنوات 0 و2 و4، والآلة ب في السنتين 0 و3:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>10</mn><mi>,</mi><mn>000</mn><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow><mo>+</mo><mn>2</mn><mi>,</mi><mn>500</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>35</mn><mi>,</mi><mn>982.75</mn></mrow><annotation encoding="application/x-tex">
+PW_a = 10\mathord{,}000\left[1 + (P/F,\ 10\%,\ 2) + (P/F,\ 10\%,\ 4)\right] + 2\mathord{,}500\,(P/A,\ 10\%,\ 6) = 35\mathord{,}982.75
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>16</mn><mi>,</mi><mn>000</mn><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow><mo>+</mo><mn>2</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>36</mn><mi>,</mi><mn>731.56</mn></mrow><annotation encoding="application/x-tex">
+PW_b = 16\mathord{,}000\left[1 + (P/F,\ 10\%,\ 3)\right] + 2\mathord{,}000\,(P/A,\ 10\%,\ 6) = 36\mathord{,}731.56
+</annotation></semantics></math></p>
+<p>الأقل تكلفة الآلة أ.</p>
+</details>
 </div>
 <div id="prob-3-61" class="ee-item" data-id="c03-e-02" data-kind="problem" data-label="3.61">
 <p><strong>3.61</strong> حل المسألة السابقة بالقيمة السنوية، وتأكد أن القيمة السنوية مضروبة في المعامل P/A لست سنوات تعطي القيمة الحالية على المضاعف المشترك.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-61">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>10</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>2</mn><mi>,</mi><mn>500</mn><mo>=</mo><mn>8</mn><mi>,</mi><mn>261.90</mn></mrow><annotation encoding="application/x-tex">
+AW_a = 10\mathord{,}000\,(A/P,\ 10\%,\ 2) + 2\mathord{,}500 = 8\mathord{,}261.90
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>16</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>2</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>8</mn><mi>,</mi><mn>433.84</mn></mrow><annotation encoding="application/x-tex">
+AW_b = 16\mathord{,}000\,(A/P,\ 10\%,\ 3) + 2\mathord{,}000 = 8\mathord{,}433.84
+</annotation></semantics></math></p>
+<p>التحويل إلى القيمة الحالية على 6 سنوات:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>,</mi><mn>261.90</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>35</mn><mi>,</mi><mn>982.75</mn><mo>,</mo><mspace width="2.0em"></mspace><mn>8</mn><mi>,</mi><mn>433.84</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>36</mn><mi>,</mi><mn>731.56</mn></mrow><annotation encoding="application/x-tex">
+8\mathord{,}261.90\,(P/A,\ 10\%,\ 6) = 35\mathord{,}982.75, \qquad 8\mathord{,}433.84\,(P/A,\ 10\%,\ 6) = 36\mathord{,}731.56
+</annotation></semantics></math></p>
+<p>نفس نتائج المسألة السابقة، بحساب أقصر.</p>
+</details>
 </div>
 <div id="prob-3-62" class="ee-item" data-id="c03-e-03" data-kind="problem" data-label="3.62">
 <p><strong>3.62</strong> البديل أ يكلف 24,000 دينار، وتشغيله 5,000 دينار سنويا، وعمره 4 سنوات، وقيمة بيعه 3,000 دينار. البديل ب يكلف 38,000 دينار، وتشغيله 3,500 دينار سنويا، وعمره 6 سنوات، وقيمة بيعه 6,000 دينار. ما المضاعف المشترك؟ قارن بالقيمة الحالية عليه، ثم بالقيمة السنوية، بنسبة 12%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-62">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المضاعف المشترك 12 سنة. البديل أ يتكرر 6 مرات، والبديل ب 4 مرات:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>95</mn><mi>,</mi><mn>544.09</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>P</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>93</mn><mi>,</mi><mn>436.88</mn></mrow><annotation encoding="application/x-tex">
+PW_a = 95\mathord{,}544.09, \qquad PW_b = 93\mathord{,}436.88
+</annotation></semantics></math></p>
+<p>بالقيمة السنوية لعمر واحد:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>24</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>3</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>5</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>12</mn><mi>,</mi><mn>273.92</mn></mrow><annotation encoding="application/x-tex">
+AW_a = 24\mathord{,}000\,(A/P,\ 12\%,\ 4) - 3\mathord{,}000\,(A/F,\ 12\%,\ 4) + 5\mathord{,}000 = 12\mathord{,}273.92
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>38</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>6</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>3</mn><mi>,</mi><mn>500</mn><mo>=</mo><mn>12</mn><mi>,</mi><mn>003.22</mn></mrow><annotation encoding="application/x-tex">
+AW_b = 38\mathord{,}000\,(A/P,\ 12\%,\ 6) - 6\mathord{,}000\,(A/F,\ 12\%,\ 6) + 3\mathord{,}500 = 12\mathord{,}003.22
+</annotation></semantics></math></p>
+<p>الطريقتان تختاران البديل ب.</p>
+</details>
 </div>
 <div id="prob-3-63" class="ee-item" data-id="c03-e-04" data-kind="problem" data-label="3.63">
 <p><strong>3.63</strong> مشروع إنشائي مدته 4 سنوات. الرافعة أ تكلف 18,000 دينار، وتشغيلها 3,000 دينار سنويا، وعمرها 8 سنوات، وقيمتها السوقية بعد 4 سنوات 7,000 دينار. الرافعة ب تكلف 12,000 دينار، وتشغيلها 4,200 دينار سنويا، وعمرها 4 سنوات، وقيمة بيعها 1,000 دينار. أيهما تختار بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-63">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>فترة الدراسة مدة المشروع، 4 سنوات:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>18</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>3</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>7</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>22</mn><mi>,</mi><mn>728.50</mn></mrow><annotation encoding="application/x-tex">
+PW_a = 18\mathord{,}000 + 3\mathord{,}000\,(P/A,\ 10\%,\ 4) - 7\mathord{,}000\,(P/F,\ 10\%,\ 4) = 22\mathord{,}728.50
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>12</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>4</mn><mi>,</mi><mn>200</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>24</mn><mi>,</mi><mn>630.42</mn></mrow><annotation encoding="application/x-tex">
+PW_b = 12\mathord{,}000 + 4\mathord{,}200\,(P/A,\ 10\%,\ 4) - 1\mathord{,}000\,(P/F,\ 10\%,\ 4) = 24\mathord{,}630.42
+</annotation></semantics></math></p>
+<p>الأقل تكلفة الرافعة أ.</p>
+</details>
 </div>
 <div id="prob-3-64" class="ee-item" data-id="c03-e-05" data-kind="problem" data-label="3.64">
 <p><strong>3.64</strong> في المسألة السابقة، ما أقل قيمة سوقية للرافعة أ بعد 4 سنوات تجعلها مساوية للرافعة ب؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-64">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>نساوي القيمتين الحاليتين ونحل للقيمة السوقية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>3</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>M</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>24</mn><mi>,</mi><mn>630.42</mn></mrow><annotation encoding="application/x-tex">
+18\mathord{,}000 + 3\mathord{,}000\,(P/A,\ 10\%,\ 4) - M\,(P/F,\ 10\%,\ 4) = 24\mathord{,}630.42
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>4</mn><mi>,</mi><mn>215.40</mn></mrow><annotation encoding="application/x-tex">
+M = 4\mathord{,}215.40
+</annotation></semantics></math></p>
+<p>إذا كانت القيمة السوقية المتوقعة أعلى من هذا الرقم، فالرافعة أ أفضل.</p>
+</details>
 </div>
 <div id="prob-3-65" class="ee-item" data-id="c03-e-06" data-kind="problem" data-label="3.65">
 <p><strong>3.65</strong> حاسوب من النوع أ يكلف 5,000 دينار وصيانته 1,200 دينار سنويا ويستبدل كل 3 سنوات. النوع ب يكلف 9,000 دينار وصيانته 800 دينار سنويا ويستبدل كل 5 سنوات. أيهما أرخص بنسبة 8%؟ لماذا الأفضل هنا القيمة السنوية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-65">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المضاعف المشترك 15 سنة، والحساب عليه طويل. القيمة السنوية أسرع:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>5</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1</mn><mi>,</mi><mn>200</mn><mo>=</mo><mn>3</mn><mi>,</mi><mn>140.17</mn></mrow><annotation encoding="application/x-tex">
+AW_a = 5\mathord{,}000\,(A/P,\ 8\%,\ 3) + 1\mathord{,}200 = 3\mathord{,}140.17
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>9</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>800</mn><mo>=</mo><mn>3</mn><mi>,</mi><mn>054.11</mn></mrow><annotation encoding="application/x-tex">
+AW_b = 9\mathord{,}000\,(A/P,\ 8\%,\ 5) + 800 = 3\mathord{,}054.11
+</annotation></semantics></math></p>
+<p>الأرخص النوع ب.</p>
+</details>
 </div>
 <div id="prob-3-66" class="ee-item" data-id="c03-e-07" data-kind="problem" data-label="3.66">
 <p><strong>3.66</strong> البديل أ عمره 5 سنوات: يكلف 40,000 دينار، وتشغيله 6,000 دينار سنويا، وقيمة بيعه 5,000 دينار. البديل ب عمره 10 سنوات: يكلف 65,000 دينار، وتشغيله 4,000 دينار سنويا، وقيمة بيعه في النهاية 10,000 دينار، وقيمته السوقية بعد 5 سنوات 30,000 دينار. قارن بفترة دراسة 5 سنوات، ثم بالقيمة السنوية لكل عمر. هل يتفق القراران؟ بنسبة 10%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-66">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>فترة الدراسة 5 سنوات:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>59</mn><mi>,</mi><mn>640.11</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>P</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>65</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>4</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>61</mn><mi>,</mi><mn>535.51</mn></mrow><annotation encoding="application/x-tex">
+PW_a = 59\mathord{,}640.11, \qquad PW_b = 65\mathord{,}000 + 4\mathord{,}000\,(P/A,\ 10\%,\ 5) - 30\mathord{,}000\,(P/F,\ 10\%,\ 5) = 61\mathord{,}535.51
+</annotation></semantics></math></p>
+<p>القيمة السنوية لكل عمر:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>15</mn><mi>,</mi><mn>732.91</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>A</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>13</mn><mi>,</mi><mn>951.00</mn></mrow><annotation encoding="application/x-tex">
+AW_a = 15\mathord{,}732.91, \qquad AW_b = 13\mathord{,}951.00
+</annotation></semantics></math></p>
+<p>فترة الدراسة تختار أ، والقيمة السنوية تختار ب. القراران مختلفان. الطريقتان مبنيتان على افتراضين مختلفين: الأولى تفترض أن الحاجة تنتهي بعد 5 سنوات، والثانية تفترض أن الحاجة مستمرة.</p>
+</details>
 </div>
 <div id="prob-3-67" class="ee-item" data-id="c03-e-08" data-kind="problem" data-label="3.67">
 <p><strong>3.67</strong> عيادة تختار جهاز تعقيم. الأول يكلف 3,000 دينار، وصيانته 400 دينار سنويا، ويستبدل كل سنتين. الثاني يكلف 4,500 دينار، وصيانته 300 دينار سنويا، ويستبدل كل 3 سنوات. أيهما أرخص بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-67">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>400</mn><mo>=</mo><mn>2</mn><mi>,</mi><mn>128.57</mn></mrow><annotation encoding="application/x-tex">
+AW_1 = 3\mathord{,}000\,(A/P,\ 10\%,\ 2) + 400 = 2\mathord{,}128.57
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mn>2</mn></msub><mo>=</mo><mn>4</mn><mi>,</mi><mn>500</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>300</mn><mo>=</mo><mn>2</mn><mi>,</mi><mn>109.52</mn></mrow><annotation encoding="application/x-tex">
+AW_2 = 4\mathord{,}500\,(A/P,\ 10\%,\ 3) + 300 = 2\mathord{,}109.52
+</annotation></semantics></math></p>
+<p>الأرخص الجهاز الثاني.</p>
+</details>
 </div>
 <div id="prob-3-68" class="ee-item" data-id="c03-e-09" data-kind="problem" data-label="3.68">
 <p><strong>3.68</strong> مشروع أول يكلف 50,000 دينار ويعطي 16,000 دينار سنويا لمدة 5 سنوات. مشروع ثان يكلف 80,000 دينار ويعطي 18,000 دينار سنويا لمدة 10 سنوات. بافتراض إمكان تكرار المشروع الأول، ماذا تختار بنسبة 12%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-68">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mn>1</mn></msub><mo>=</mo><mn>16</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>50</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>,</mi><mn>129.51</mn></mrow><annotation encoding="application/x-tex">
+AW_1 = 16\mathord{,}000 - 50\mathord{,}000\,(A/P,\ 12\%,\ 5) = 2\mathord{,}129.51
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mn>2</mn></msub><mo>=</mo><mn>18</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>80</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3</mn><mi>,</mi><mn>841.27</mn></mrow><annotation encoding="application/x-tex">
+AW_2 = 18\mathord{,}000 - 80\mathord{,}000\,(A/P,\ 12\%,\ 10) = 3\mathord{,}841.27
+</annotation></semantics></math></p>
+<p>القرار: المشروع الثاني.</p>
+</details>
 </div>
 <div id="prob-3-69" class="ee-item" data-id="c03-e-10" data-kind="problem" data-label="3.69">
 <p><strong>3.69</strong> طالب قارن المشروعين في المسألة السابقة بالقيمة الحالية لعمر كل منهما مباشرة. ما الخطأ في ذلك؟ صحح الحل.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-69">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المقارنة المباشرة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mn>1</mn></msub><mo>=</mo><mn>7</mn><mi>,</mi><mn>676.42</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>P</mi><msub><mi>W</mi><mn>2</mn></msub><mo>=</mo><mn>21</mn><mi>,</mi><mn>704.01</mn></mrow><annotation encoding="application/x-tex">
+PW_1 = 7\mathord{,}676.42, \qquad PW_2 = 21\mathord{,}704.01
+</annotation></semantics></math></p>
+<p>الخطأ أن المشروع الأول يغطي 5 سنوات فقط. على 10 سنوات يتكرر مرة ثانية في السنة 5:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mn>1</mn></msub><mo>=</mo><mn>7</mn><mi>,</mi><mn>676.42</mn><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>12</mn><mi>,</mi><mn>032.23</mn></mrow><annotation encoding="application/x-tex">
+PW_1 = 7\mathord{,}676.42\left[1 + (P/F,\ 12\%,\ 5)\right] = 12\mathord{,}032.23
+</annotation></semantics></math></p>
+<p>الآن تصح المقارنة مع 21,704.01 دينار للمشروع الثاني.</p>
+</details>
 </div>
 <div id="prob-3-70" class="ee-item" data-id="c03-e-11" data-kind="problem" data-label="3.70">
 <p><strong>3.70</strong> خزان مياه معدني يكلف 3,500 دينار، وصيانته 150 دينار سنويا، وعمره 12 سنة. خزان بلاستيكي يكلف 900 دينار، وصيانته 120 دينار سنويا، وعمره 3 سنوات. أيهما أرخص بنسبة 8%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-70">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mrow><mi>m</mi><mi>e</mi><mi>t</mi><mi>a</mi><mi>l</mi></mrow></msub><mo>=</mo><mn>3</mn><mi>,</mi><mn>500</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>150</mn><mo>=</mo><mn>614.43</mn></mrow><annotation encoding="application/x-tex">
+AW_{metal} = 3\mathord{,}500\,(A/P,\ 8\%,\ 12) + 150 = 614.43
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mrow><mi>p</mi><mi>l</mi><mi>a</mi><mi>s</mi><mi>t</mi><mi>i</mi><mi>c</mi></mrow></msub><mo>=</mo><mn>900</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>120</mn><mo>=</mo><mn>469.23</mn></mrow><annotation encoding="application/x-tex">
+AW_{plastic} = 900\,(A/P,\ 8\%,\ 3) + 120 = 469.23
+</annotation></semantics></math></p>
+<p>الأرخص الخزان البلاستيكي.</p>
+</details>
 </div>
 <div id="prob-3-71" class="ee-item" data-id="c03-e-12" data-kind="problem" data-label="3.71">
 <p><strong>3.71</strong> البديل أ يكلف 20,000 دينار، وتشغيله 2,000 دينار سنويا، وعمره 4 سنوات. البديل ب يكلف 30,000 دينار، وتشغيله 1,500 دينار سنويا، وعمره 6 سنوات. قارن بالقيمة السنوية بنسبة 10%. ثم افترض أن سعر البديل أ يرتفع 25% عند كل استبدال، وأعد المقارنة على 12 سنة.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-71">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>بافتراض تكرار الأسعار:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>2</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>8</mn><mi>,</mi><mn>309.42</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>A</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1</mn><mi>,</mi><mn>500</mn><mo>=</mo><mn>8</mn><mi>,</mi><mn>388.22</mn></mrow><annotation encoding="application/x-tex">
+AW_a = 20\mathord{,}000\,(A/P,\ 10\%,\ 4) + 2\mathord{,}000 = 8\mathord{,}309.42, \qquad AW_b = 30\mathord{,}000\,(A/P,\ 10\%,\ 6) + 1\mathord{,}500 = 8\mathord{,}388.22
+</annotation></semantics></math></p>
+<p>إذا ارتفع السعر 25% عند كل استبدال، فشراء السنة 4 يكلف 25,000 دينار، وشراء السنة 8 يكلف 31,250 دينار. لم يعد التكرار متطابقا، فنحسب على 12 سنة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mn>1.25</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1.5625</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>2</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>9</mn><mi>,</mi><mn>580.87</mn></mrow><annotation encoding="application/x-tex">
+AW_a = 20\mathord{,}000\left[1 + 1.25\,(P/F,\ 10\%,\ 4) + 1.5625\,(P/F,\ 10\%,\ 8)\right](A/P,\ 10\%,\ 12) + 2\mathord{,}000 = 9\mathord{,}580.87
+</annotation></semantics></math></p>
+<p>القيمة السنوية لعمر واحد لا تصح عندما تتغير التكاليف بين الدورات. في هذه الحالة البديل الأفضل ب.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-و-القيمة-السنوية-وتكلفة-استرداد-رأس-المال" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-و-القيمة-السنوية-وتكلفة-استرداد-رأس-المال">الجزء و: القيمة السنوية وتكلفة استرداد رأس المال</h3>
 <div id="prob-3-72" class="ee-item" data-id="c03-f-01" data-kind="problem" data-label="3.72">
 <p><strong>3.72</strong> احسب تكلفة استرداد رأس المال لأصل يكلف 40,000 دينار ويباع بعد 6 سنوات بقيمة 6,000 دينار، بنسبة 10%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-72">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>R</mi><mo>=</mo><mn>40</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>6</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>8</mn><mi>,</mi><mn>406.65</mn></mrow><annotation encoding="application/x-tex">
+CR = 40\mathord{,}000\,(A/P,\ 10\%,\ 6) - 6\mathord{,}000\,(A/F,\ 10\%,\ 6) = 8\mathord{,}406.65
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-73" class="ee-item" data-id="c03-f-02" data-kind="problem" data-label="3.73">
 <p><strong>3.73</strong> حل المسألة السابقة بالصيغة الثانية لتكلفة استرداد رأس المال، واشرح معنى كل حد.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-73">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>R</mi><mo>=</mo><mn>34</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>6</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.1</mn><mo>=</mo><mn>8</mn><mi>,</mi><mn>406.65</mn></mrow><annotation encoding="application/x-tex">
+CR = 34\mathord{,}000\,(A/P,\ 10\%,\ 6) + 6\mathord{,}000 \times 0.1 = 8\mathord{,}406.65
+</annotation></semantics></math></p>
+<p>الحد الأول يسترد الجزء الذي يضيع من قيمة الأصل. الحد الثاني فائدة سنوية على قيمة البيع، لأن هذا المبلغ محبوس في الأصل حتى يباع.</p>
+</details>
 </div>
 <div id="prob-3-74" class="ee-item" data-id="c03-f-03" data-kind="problem" data-label="3.74">
 <p><strong>3.74</strong> مشروع يكلف 70,000 دينار، وإيراده 20,000 دينار سنويا، وتشغيله 4,000 دينار سنويا، وعمره 8 سنوات، وقيمة بيعه 10,000 دينار. احسب القيمة السنوية بنسبة 12%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-74">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>R</mi><mo>=</mo><mn>70</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>10</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>13</mn><mi>,</mi><mn>278.17</mn></mrow><annotation encoding="application/x-tex">
+CR = 70\mathord{,}000\,(A/P,\ 12\%,\ 8) - 10\mathord{,}000\,(A/F,\ 12\%,\ 8) = 13\mathord{,}278.17
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>W</mi><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>4</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>13</mn><mi>,</mi><mn>278.17</mn><mo>=</mo><mn>2</mn><mi>,</mi><mn>721.83</mn></mrow><annotation encoding="application/x-tex">
+AW = 20\mathord{,}000 - 4\mathord{,}000 - 13\mathord{,}278.17 = 2\mathord{,}721.83
+</annotation></semantics></math></p>
+<p>المشروع مقبول.</p>
+</details>
 </div>
 <div id="prob-3-75" class="ee-item" data-id="c03-f-04" data-kind="problem" data-label="3.75">
 <p><strong>3.75</strong> آلة تكلف 55,000 دينار بدون قيمة بيع. تكلفة صيانتها 3,000 دينار في السنة الأولى، وتزيد 400 دينار كل سنة، لمدة 7 سنوات. ما التكلفة السنوية المكافئة بنسبة 9%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-75">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>W</mi><mo>=</mo><mn>55</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>9</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>3</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>400</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>G</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>9</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>14</mn><mi>,</mi><mn>990.94</mn></mrow><annotation encoding="application/x-tex">
+AW = 55\mathord{,}000\,(A/P,\ 9\%,\ 7) + 3\mathord{,}000 + 400\,(A/G,\ 9\%,\ 7) = 14\mathord{,}990.94
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-76" class="ee-item" data-id="c03-f-05" data-kind="problem" data-label="3.76">
 <p><strong>3.76</strong> سيارة توصيل تكلف 25,000 دينار وتباع بعد 5 سنوات بقيمة 4,000 دينار. صاحب المطعم يريد أن يعرف كم يجب أن يكسب منها شهريا ليسترد ثمنها مع عائد 10%. احسب الرقم السنوي، ثم قسمه على 12 تقريبيا.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-76">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>R</mi><mo>=</mo><mn>25</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>4</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5</mn><mi>,</mi><mn>939.75</mn></mrow><annotation encoding="application/x-tex">
+CR = 25\mathord{,}000\,(A/P,\ 10\%,\ 5) - 4\mathord{,}000\,(A/F,\ 10\%,\ 5) = 5\mathord{,}939.75
+</annotation></semantics></math></p>
+<p>حوالي 494.98 دينار شهريا. هذا تقريب، لأن الدخل الشهري يأتي قبل نهاية السنة. للحساب الدقيق استخدم نسبة شهرية كما في قسم الفائدة الشهرية.</p>
+</details>
 </div>
 <div id="prob-3-77" class="ee-item" data-id="c03-f-06" data-kind="problem" data-label="3.77">
 <p><strong>3.77</strong> معدات تكلف 150,000 دينار وتعطي 40,000 دينار سنويا لمدة 10 سنوات. ما أقل قيمة بيع تجعل القيمة السنوية صفرا بنسبة 12%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-77">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>150</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>S</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">
+40\mathord{,}000 - 150\mathord{,}000\,(A/P,\ 12\%,\ 10) + S\,(A/F,\ 12\%,\ 10) = 0
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>−</mi><mn>236</mn><mi>,</mi><mn>072.17</mn></mrow><annotation encoding="application/x-tex">
+S = -236\mathord{,}072.17
+</annotation></semantics></math></p>
+<p>الناتج سالب، فالمشروع مقبول حتى بدون قيمة بيع.</p>
+</details>
 </div>
 <div id="prob-3-78" class="ee-item" data-id="c03-f-07" data-kind="problem" data-label="3.78">
 <p><strong>3.78</strong> مشروع يكلف 20,000 دينار، ويعطي في السنوات من 1 إلى 4 المبالغ 5,000 و8,000 و9,000 و6,000 دينار. ما قيمته السنوية بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-78">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mn>2</mn><mi>,</mi><mn>016.94</mn></mrow><annotation encoding="application/x-tex">
+PW = 2\mathord{,}016.94
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>W</mi><mo>=</mo><mn>2</mn><mi>,</mi><mn>016.94</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>636.29</mn></mrow><annotation encoding="application/x-tex">
+AW = 2\mathord{,}016.94\,(A/P,\ 10\%,\ 4) = 636.29
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-79" class="ee-item" data-id="c03-f-08" data-kind="problem" data-label="3.79">
 <p><strong>3.79</strong> حافلة تكلف 80,000 دينار، وتشغيلها 12,000 دينار سنويا لمدة 8 سنوات. تحتاج تجديد محرك في السنة 4 بتكلفة 15,000 دينار، وتباع بقيمة 10,000 دينار. ما التكلفة السنوية المكافئة بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-79">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>تكلفة التجديد مبلغ واحد في السنة 4. ننقله إلى السنة 0، ثم نوزعه على 8 سنوات:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>W</mi><mo>=</mo><mn>80</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>12</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>15</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>10</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+AW = 80\mathord{,}000\,(A/P,\ 10\%,\ 8) + 12\mathord{,}000 + 15\mathord{,}000\,(P/F,\ 10\%,\ 4)\,(A/P,\ 10\%,\ 8) - 10\mathord{,}000\,(A/F,\ 10\%,\ 8)
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>W</mi><mo>=</mo><mn>28</mn><mi>,</mi><mn>041.48</mn></mrow><annotation encoding="application/x-tex">
+AW = 28\mathord{,}041.48
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-80" class="ee-item" data-id="c03-f-09" data-kind="problem" data-label="3.80">
 <p><strong>3.80</strong> معدات تكلف 30,000 دينار، وصيانتها 5,000 دينار سنويا، وعمرها 6 سنوات. الحد الأدنى للعائد 10% نسبة فعلية سنوية. ما التكلفة السنوية المكافئة؟ وما المبلغ الشهري الذي يكافئها، لو وزعت على أشهر السنة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-80">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>W</mi><mo>=</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>5</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>11</mn><mi>,</mi><mn>888.22</mn></mrow><annotation encoding="application/x-tex">
+AW = 30\mathord{,}000\,(A/P,\ 10\%,\ 6) + 5\mathord{,}000 = 11\mathord{,}888.22
+</annotation></semantics></math></p>
+<p>المبلغ السنوي في نهاية السنة، والمبالغ الشهرية في نهاية كل شهر، فالمبلغ السنوي قيمة مستقبلية لاثني عشر مبلغا شهريا:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>m</mi></msub><mo>=</mo><mn>0.80</mn><mi>%</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>A</mi><mi>m</mi></msub><mo>=</mo><mn>11</mn><mi>,</mi><mn>888.22</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.80</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>947.98</mn></mrow><annotation encoding="application/x-tex">
+i_m = 0.80\%, \qquad A_m = 11\mathord{,}888.22\,(A/F,\ 0.80\%,\ 12) = 947.98
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-81" class="ee-item" data-id="c03-f-10" data-kind="problem" data-label="3.81">
 <p><strong>3.81</strong> أصل يكلف 12,000 دينار، وعمره 5 سنوات بدون قيمة بيع. احسب تكلفة استرداد رأس المال عند 5% و10% و15%. قارنها بالمبلغ الذي تحصل عليه بقسمة السعر على العمر.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-81">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>النسبة</th>
+<th>تكلفة استرداد رأس المال</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5%</td>
+<td>2,771.70</td>
+</tr>
+<tr class="even">
+<td>10%</td>
+<td>3,165.57</td>
+</tr>
+<tr class="odd">
+<td>15%</td>
+<td>3,579.79</td>
+</tr>
+</tbody>
+</table>
+<p>قسمة السعر على العمر تعطي 2,400.00 دينار، وهي تكلفة استرداد بنسبة صفر. الفرق بينها وبين كل رقم في الجدول هو العائد على المال المستثمر في الأصل.</p>
+</details>
 </div>
 <div id="prob-3-82" class="ee-item" data-id="c03-f-11" data-kind="problem" data-label="3.82">
 <p><strong>3.82</strong> مشروع يكلف 45,000 دينار، ويعطي 9,000 دينار سنويا لمدة 8 سنوات، وقيمة بيعه 5,000 دينار. احسب القيمة السنوية عند 6% و10% و14%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-82">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>النسبة</th>
+<th>القيمة السنوية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>6%</td>
+<td>2,258.56</td>
+</tr>
+<tr class="even">
+<td>10%</td>
+<td>1,002.24</td>
+</tr>
+<tr class="odd">
+<td>14%</td>
+<td>‎-322.80</td>
+</tr>
+</tbody>
+</table>
+<p>المشروع مقبول عند كل نسبة تعطي قيمة سنوية موجبة.</p>
+</details>
 </div>
 <div id="prob-3-83" class="ee-item" data-id="c03-f-12" data-kind="problem" data-label="3.83">
 <p><strong>3.83</strong> بلدية تقترض 300,000 دينار لمشروع صرف صحي بنسبة 7% لمدة 15 سنة. احسب القسط السنوي، ثم قسمه إلى فائدة سنوية على كامل القرض، وادخار سنوي يجمع أصل القرض في النهاية.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-83">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>300</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>15</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>32</mn><mi>,</mi><mn>938.39</mn></mrow><annotation encoding="application/x-tex">
+A = 300\mathord{,}000\,(A/P,\ 7\%,\ 15) = 32\mathord{,}938.39
+</annotation></semantics></math></p>
+<p>الفائدة على كامل القرض:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>300</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.07</mn><mo>=</mo><mn>21</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+300\mathord{,}000 \times 0.07 = 21\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>الادخار السنوي الذي يجمع 300,000 دينار بعد 15 سنة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>300</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>15</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>11</mn><mi>,</mi><mn>938.39</mn></mrow><annotation encoding="application/x-tex">
+300\mathord{,}000\,(A/F,\ 7\%,\ 15) = 11\mathord{,}938.39
+</annotation></semantics></math></p>
+<p>المجموع يساوي القسط، وهذا معنى العلاقة بين المعاملين A/P وA/F.</p>
+</details>
 </div>
 <div id="prob-3-84" class="ee-item" data-id="c03-f-13" data-kind="problem" data-label="3.84">
 <p><strong>3.84</strong> خياران لإضاءة مستودع لمدة 6 سنوات. الأول يكلف 9,000 دينار وكهرباؤه 1,800 دينار سنويا. الثاني يكلف 14,000 دينار وكهرباؤه 1,100 دينار سنويا. احسب الفرق في التكلفة السنوية بنسبة 10%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-84">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mn>1</mn></msub><mo>=</mo><mn>9</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1</mn><mi>,</mi><mn>800</mn><mo>=</mo><mn>3</mn><mi>,</mi><mn>866.47</mn></mrow><annotation encoding="application/x-tex">
+AW_1 = 9\mathord{,}000\,(A/P,\ 10\%,\ 6) + 1\mathord{,}800 = 3\mathord{,}866.47
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mn>2</mn></msub><mo>=</mo><mn>14</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1</mn><mi>,</mi><mn>100</mn><mo>=</mo><mn>4</mn><mi>,</mi><mn>314.50</mn></mrow><annotation encoding="application/x-tex">
+AW_2 = 14\mathord{,}000\,(A/P,\ 10\%,\ 6) + 1\mathord{,}100 = 4\mathord{,}314.50
+</annotation></semantics></math></p>
+<p>الخيار الأول أرخص بمقدار 448.04 دينار سنويا.</p>
+</details>
 </div>
 <div id="prob-3-85" class="ee-item" data-id="c03-f-14" data-kind="problem" data-label="3.85">
 <p><strong>3.85</strong> مشروع يكلف 60,000 دينار، ودخله 15,000 دينار في السنة الأولى، ويزيد 4% سنويا لمدة 8 سنوات. ما قيمته السنوية بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-85">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لا يوجد معامل جاهز يحول السلسلة النسبية إلى سلسلة متساوية. نحسب القيمة الحالية أولا:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>60</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>15</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>6.0259</mn><mo>=</mo><mn>30</mn><mi>,</mi><mn>388.11</mn></mrow><annotation encoding="application/x-tex">
+PW = -60\mathord{,}000 + 15\mathord{,}000 \times 6.0259 = 30\mathord{,}388.11
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>W</mi><mo>=</mo><mn>30</mn><mi>,</mi><mn>388.11</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5</mn><mi>,</mi><mn>696.07</mn></mrow><annotation encoding="application/x-tex">
+AW = 30\mathord{,}388.11\,(A/P,\ 10\%,\ 8) = 5\mathord{,}696.07
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-86" class="ee-item" data-id="c03-f-15" data-kind="problem" data-label="3.86">
 <p><strong>3.86</strong> ورشة تشتري آلة قص بسعر 50,000 دينار، وتبيعها بعد 6 سنوات بقيمة 8,000 دينار. تعمل الآلة 1,500 ساعة في السنة. كم يجب أن تحمل الورشة على كل ساعة عمل لتسترد ثمن الآلة بنسبة 10%، قبل تكاليف التشغيل؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-86">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>R</mi><mo>=</mo><mn>50</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>8</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>10</mn><mi>,</mi><mn>443.51</mn></mrow><annotation encoding="application/x-tex">
+CR = 50\mathord{,}000\,(A/P,\ 10\%,\ 6) - 8\mathord{,}000\,(A/F,\ 10\%,\ 6) = 10\mathord{,}443.51
+</annotation></semantics></math></p>
+<p>تكلفة الساعة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>10</mn><mi>,</mi><mn>443.51</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>500</mn></mrow></mfrac><mo>=</mo><mn>6.96</mn></mrow><annotation encoding="application/x-tex">
+\frac{10\mathord{,}443.51}{1\mathord{,}500} = 6.96
+</annotation></semantics></math></p>
+<p>هذا الرقم يدخل في تسعير الطلبيات، وهو ما يسمى معدل تحميل الآلة.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ز-التكلفة-المرسملة" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-ز-التكلفة-المرسملة">الجزء ز: التكلفة المرسملة</h3>
 <div id="prob-3-87" class="ee-item" data-id="c03-g-01" data-kind="problem" data-label="3.87">
 <p><strong>3.87</strong> كم يجب أن تودع جامعة اليوم لتمول منحة دراسية قيمتها 20,000 دينار كل سنة إلى الأبد، إذا كان العائد 8%؟ الدفعة الأولى بعد سنة.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-87">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mrow><mn>20</mn><mi>,</mi><mn>000</mn></mrow><mn>0.08</mn></mfrac><mo>=</mo><mn>250</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+P = \frac{20\mathord{,}000}{0.08} = 250\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-88" class="ee-item" data-id="c03-g-02" data-kind="problem" data-label="3.88">
 <p><strong>3.88</strong> في المسألة السابقة، إذا أرادت الجامعة صرف المنحة الأولى اليوم، كم تودع؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-88">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المنحة الأولى تدفع اليوم من المبلغ نفسه، والباقي سلسلة دائمة تبدأ بعد سنة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mo>+</mo><mfrac><mrow><mn>20</mn><mi>,</mi><mn>000</mn></mrow><mn>0.08</mn></mfrac><mo>=</mo><mn>270</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+P = 20\mathord{,}000 + \frac{20\mathord{,}000}{0.08} = 270\mathord{,}000.00
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-89" class="ee-item" data-id="c03-g-03" data-kind="problem" data-label="3.89">
 <p><strong>3.89</strong> سد صغير يكلف 1,500,000 دينار، وصيانته 40,000 دينار سنويا إلى الأبد. ما التكلفة المرسملة بنسبة 6%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-89">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>C</mi><mo>=</mo><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>+</mo><mfrac><mrow><mn>40</mn><mi>,</mi><mn>000</mn></mrow><mn>0.06</mn></mfrac><mo>=</mo><mn>2</mn><mi>,</mi><mn>166</mn><mi>,</mi><mn>666.67</mn></mrow><annotation encoding="application/x-tex">
+CC = 1\mathord{,}500\mathord{,}000 + \frac{40\mathord{,}000}{0.06} = 2\mathord{,}166\mathord{,}666.67
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-90" class="ee-item" data-id="c03-g-04" data-kind="problem" data-label="3.90">
 <p><strong>3.90</strong> جسر مشاة يكلف 600,000 دينار، وصيانته 15,000 دينار سنويا، ويحتاج دهانا كل 8 سنوات بتكلفة 80,000 دينار. ما التكلفة المرسملة بنسبة 7%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-90">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>R</mi></msub><mo>=</mo><mn>80</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>7</mn><mi>,</mi><mn>797.42</mn></mrow><annotation encoding="application/x-tex">
+A_R = 80\mathord{,}000\,(A/F,\ 7\%,\ 8) = 7\mathord{,}797.42
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>C</mi><mo>=</mo><mn>600</mn><mi>,</mi><mn>000</mn><mo>+</mo><mfrac><mrow><mn>15</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>7</mn><mi>,</mi><mn>797.42</mn></mrow><mn>0.07</mn></mfrac><mo>=</mo><mn>925</mn><mi>,</mi><mn>677.44</mn></mrow><annotation encoding="application/x-tex">
+CC = 600\mathord{,}000 + \frac{15\mathord{,}000 + 7\mathord{,}797.42}{0.07} = 925\mathord{,}677.44
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-91" class="ee-item" data-id="c03-g-05" data-kind="problem" data-label="3.91">
 <p><strong>3.91</strong> خياران لخط مياه رئيسي. الأول أنابيب حديد تكلف 900,000 دينار وصيانتها 30,000 دينار سنويا. الثاني أنابيب بلاستيك عالي الكثافة تكلف 1,200,000 دينار وصيانتها 12,000 دينار سنويا. بافتراض عمر بلا نهاية، أيهما أرخص بنسبة 6%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-91">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mi>C</mi><mn>1</mn></msub><mo>=</mo><mn>900</mn><mi>,</mi><mn>000</mn><mo>+</mo><mfrac><mrow><mn>30</mn><mi>,</mi><mn>000</mn></mrow><mn>0.06</mn></mfrac><mo>=</mo><mn>1</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+CC_1 = 900\mathord{,}000 + \frac{30\mathord{,}000}{0.06} = 1\mathord{,}400\mathord{,}000.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mi>C</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn><mo>+</mo><mfrac><mrow><mn>12</mn><mi>,</mi><mn>000</mn></mrow><mn>0.06</mn></mfrac><mo>=</mo><mn>1</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+CC_2 = 1\mathord{,}200\mathord{,}000 + \frac{12\mathord{,}000}{0.06} = 1\mathord{,}400\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>الأرخص الخيار الأول.</p>
+</details>
 </div>
 <div id="prob-3-92" class="ee-item" data-id="c03-g-06" data-kind="problem" data-label="3.92">
 <p><strong>3.92</strong> مبنى مدرسة يكلف 250,000 دينار ويحتاج إعادة بناء كاملة كل 25 سنة بنفس التكلفة، إلى الأبد. ما التكلفة المرسملة بنسبة 6%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-92">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>كل دورة تبدأ ببناء في أولها. نحول تكلفة الدورة إلى دفعة سنوية بالمعامل A/P، لأن البناء في بداية الدورة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>250</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>25</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>19</mn><mi>,</mi><mn>556.68</mn></mrow><annotation encoding="application/x-tex">
+A = 250\mathord{,}000\,(A/P,\ 6\%,\ 25) = 19\mathord{,}556.68
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>C</mi><mo>=</mo><mfrac><mrow><mn>19</mn><mi>,</mi><mn>556.68</mn></mrow><mn>0.06</mn></mfrac><mo>=</mo><mn>325</mn><mi>,</mi><mn>944.66</mn></mrow><annotation encoding="application/x-tex">
+CC = \frac{19\mathord{,}556.68}{0.06} = 325\mathord{,}944.66
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-93" class="ee-item" data-id="c03-g-07" data-kind="problem" data-label="3.93">
 <p><strong>3.93</strong> وقف خيري قيمته 500,000 دينار يستثمر بعائد 7%. ما المبلغ الذي يصرف سنويا إلى الأبد دون أن ينقص أصل الوقف؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-93">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>500</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.07</mn><mo>=</mo><mn>35</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+A = 500\mathord{,}000 \times 0.07 = 35\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>أي مبلغ أكبر يأكل من الأصل، فينقص العائد في السنوات التالية حتى ينتهي الوقف.</p>
+</details>
 </div>
 <div id="prob-3-94" class="ee-item" data-id="c03-g-08" data-kind="problem" data-label="3.94">
 <p><strong>3.94</strong> شبكة صرف صحي جديدة تكلف 700,000 دينار. صيانتها 10,000 دينار سنويا في أول 10 سنوات، ثم 25,000 دينار سنويا إلى الأبد. ما التكلفة المرسملة بنسبة 6%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-94">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>صيانة أول 10 سنوات سلسلة عادية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><mn>10</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>73</mn><mi>,</mi><mn>600.87</mn></mrow><annotation encoding="application/x-tex">
+P_1 = 10\mathord{,}000\,(P/A,\ 6\%,\ 10) = 73\mathord{,}600.87
+</annotation></semantics></math></p>
+<p>الصيانة بعدها سلسلة دائمة تبدأ في السنة 11. قيمتها في السنة 10 تساوي الدفعة مقسومة على النسبة، ثم ننقلها إلى السنة 0:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>25</mn><mi>,</mi><mn>000</mn></mrow><mn>0.06</mn></mfrac><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>232</mn><mi>,</mi><mn>664.49</mn></mrow><annotation encoding="application/x-tex">
+P_2 = \frac{25\mathord{,}000}{0.06}\,(P/F,\ 6\%,\ 10) = 232\mathord{,}664.49
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>C</mi><mo>=</mo><mn>700</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>73</mn><mi>,</mi><mn>600.87</mn><mo>+</mo><mn>232</mn><mi>,</mi><mn>664.49</mn><mo>=</mo><mn>1</mn><mi>,</mi><mn>006</mn><mi>,</mi><mn>265.36</mn></mrow><annotation encoding="application/x-tex">
+CC = 700\mathord{,}000 + 73\mathord{,}600.87 + 232\mathord{,}664.49 = 1\mathord{,}006\mathord{,}265.36
+</annotation></semantics></math></p>
+</details>
 </div>
 </section>
 <section id="الجزء-ح-فترة-الاسترداد-ونقطة-التعادل" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-ح-فترة-الاسترداد-ونقطة-التعادل">الجزء ح: فترة الاسترداد ونقطة التعادل</h3>
 <div id="prob-3-95" class="ee-item" data-id="c03-h-01" data-kind="problem" data-label="3.95">
 <p><strong>3.95</strong> استثمار يكلف 24,000 دينار ويوفر 6,000 دينار سنويا. احسب فترة الاسترداد البسيطة والمخصومة بنسبة 10%.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-95">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><mn>24</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>6</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>4.00</mn></mrow><annotation encoding="application/x-tex">
+n_s = \frac{24\mathord{,}000}{6\mathord{,}000} = 4.00
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mi>d</mi></msub><mo>=</mo><mfrac><mrow><mi>−</mi><mrow><mi mathvariant="normal">ln</mi><mo>⁡</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mn>24</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.1</mn></mrow><mrow><mn>6</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mrow><mi mathvariant="normal">ln</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1.1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mn>5.36</mn></mrow><annotation encoding="application/x-tex">
+n_d = \frac{-\ln\left(1 - \frac{24\mathord{,}000 \times 0.1}{6\mathord{,}000}\right)}{\ln(1.1)} = 5.36
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-96" class="ee-item" data-id="c03-h-02" data-kind="problem" data-label="3.96">
 <p><strong>3.96</strong> المشروع أ يكلف 30,000 دينار ويعطي 10,000 دينار سنويا لمدة 3 سنوات فقط. المشروع ب يكلف 30,000 دينار ويعطي 6,000 و8,000 و10,000 و12,000 و14,000 دينار في السنوات من 1 إلى 5. أي المشروعين أسرع استردادا؟ وأيهما أفضل بالقيمة الحالية بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-96">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المشروع أ يسترد تكلفته في 3 سنوات بالضبط. المشروع ب يجمع 24,000 دينار في 3 سنوات، ويكمل في السنة الرابعة، فاسترداده 3.5 سنة. فترة الاسترداد تفضل المشروع أ.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>a</mi></msub><mo>=</mo><mi>−</mi><mn>30</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>10</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>5</mn><mi>,</mi><mn>131.48</mn></mrow><annotation encoding="application/x-tex">
+PW_a = -30{,}000 + 10{,}000\,(P/A,\ 10\%,\ 3) = -5\mathord{,}131.48
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>b</mi></msub><mo>=</mo><mn>6</mn><mi>,</mi><mn>468.32</mn></mrow><annotation encoding="application/x-tex">
+PW_b = 6\mathord{,}468.32
+</annotation></semantics></math></p>
+<p>القيمة الحالية تفضل المشروع ب بوضوح. فترة الاسترداد تجاهلت السنتين الأخيرتين من المشروع ب، وتجاهلت أن المشروع أ لا يعطي إلا عائدا صغيرا.</p>
+</details>
 </div>
 <div id="prob-3-97" class="ee-item" data-id="c03-h-03" data-kind="problem" data-label="3.97">
 <p><strong>3.97</strong> برنامج إدارة مخازن يكلف 35,000 دينار، وعمره 6 سنوات، وقيمته في النهاية 0 دينار. ما أقل توفير سنوي يبرر شراءه بنسبة 12%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-97">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>35</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>0</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>8</mn><mi>,</mi><mn>512.90</mn></mrow><annotation encoding="application/x-tex">
+R = 35\mathord{,}000\,(A/P,\ 12\%,\ 6) - 0\,(A/F,\ 12\%,\ 6) = 8\mathord{,}512.90
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-98" class="ee-item" data-id="c03-h-04" data-kind="problem" data-label="3.98">
 <p><strong>3.98</strong> مشروع يكلف 40,000 دينار ويعطي 9,000 دينار سنويا. ما أقل عمر يجعل المشروع مقبولا بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-98">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>أقل عمر هو فترة الاسترداد المخصومة: عدد السنوات الذي يجعل القيمة الحالية صفرا.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>40</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+9\mathord{,}000\,(P/A,\ 10\%,\ n) = 40\mathord{,}000
+</annotation></semantics></math></p>
+<pre class="excel"><code>=NPER(10%, 9000, -40000)</code></pre>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>6.17</mn></mrow><annotation encoding="application/x-tex">
+n = 6.17
+</annotation></semantics></math></p>
+<p>إذا كان عمر المشروع أقل من 7 سنة فهو مرفوض.</p>
+</details>
 </div>
 <div id="prob-3-99" class="ee-item" data-id="c03-h-05" data-kind="problem" data-label="3.99">
 <p><strong>3.99</strong> طريقتان لإنتاج قطعة. الطريقة أ تحتاج قالبا بتكلفة 2,000 دينار، وتكلفة القطعة 12 دينار. الطريقة ب تحتاج قالبا بتكلفة 6,000 دينار، وتكلفة القطعة 8 دينار. عمر القالب 5 سنوات. ما عدد القطع السنوي الذي تتساوى عنده الطريقتان بنسبة 10%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-99">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>التكلفة السنوية لكل طريقة تساوي تكلفة استرداد القالب، زائد تكلفة القطعة مضروبة في عدد القطع x:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>12</mn><mspace width="0.167em"></mspace><mi>x</mi><mo>=</mo><mn>6</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>8</mn><mspace width="0.167em"></mspace><mi>x</mi></mrow><annotation encoding="application/x-tex">
+2\mathord{,}000\,(A/P,\ 10\%,\ 5) + 12\,x = 6\mathord{,}000\,(A/P,\ 10\%,\ 5) + 8\,x
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>527.59</mn><mo>+</mo><mn>12</mn><mspace width="0.167em"></mspace><mi>x</mi><mo>=</mo><mn>1</mn><mi>,</mi><mn>582.78</mn><mo>+</mo><mn>8</mn><mspace width="0.167em"></mspace><mi>x</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>x</mi><mo>=</mo><mn>263.80</mn></mrow><annotation encoding="application/x-tex">
+527.59 + 12\,x = 1\mathord{,}582.78 + 8\,x \quad\Rightarrow\quad x = 263.80
+</annotation></semantics></math></p>
+<p>إذا زاد الإنتاج عن 264 قطعة سنويا فالطريقة ب أرخص، لأن تكلفة قطعتها أقل.</p>
+</details>
 </div>
 <div id="prob-3-100" class="ee-item" data-id="c03-h-06" data-kind="problem" data-label="3.100">
 <p><strong>3.100</strong> سائق تاكسي يفكر في تحويل سيارته إلى الغاز بتكلفة 8,000 دينار، وعمر التحويل 8 سنوات. تكلفة الوقود تنخفض من 0.12 إلى 0.06 دينار لكل كيلومتر. يقطع السائق 15,000 كيلومتر سنويا. ما أقل مسافة سنوية تبرر التحويل بنسبة 10%؟ وهل يحول؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-100">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>التحويل يستحق عندما يساوي التوفير السنوي تكلفة استرداد رأس المال:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>,</mi><mn>499.55</mn></mrow><annotation encoding="application/x-tex">
+8\mathord{,}000\,(A/P,\ 10\%,\ 8) = 1\mathord{,}499.55
+</annotation></semantics></math></p>
+<p>التوفير لكل كيلومتر 0.06 دينار، فالمسافة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mi>,</mi><mn>499.55</mn></mrow><mn>0.06</mn></mfrac><mo>=</mo><mn>24</mn><mi>,</mi><mn>993</mn></mrow><annotation encoding="application/x-tex">
+x = \frac{1\mathord{,}499.55}{0.06} = 24\mathord{,}993
+</annotation></semantics></math></p>
+<p>السائق يقطع 15,000 كيلومتر، فالتحويل لا يستحق.</p>
+</details>
 </div>
 <div id="prob-3-101" class="ee-item" data-id="c03-h-07" data-kind="problem" data-label="3.101">
 <p><strong>3.101</strong> مشروع يكلف 20,000 دينار، ودخله 3,000 دينار في السنة الأولى، ويزيد 1,000 دينار كل سنة. ابن جدول القيمة الحالية التراكمية لست سنوات بنسبة 10%. في أي سنة يسترد المشروع تكلفته؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-101">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>الدخل</th>
+<th>التراكمي المخصوم</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>3,000</td>
+<td>‎-17,272.73</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>4,000</td>
+<td>‎-13,966.94</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>5,000</td>
+<td>‎-10,210.37</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>6,000</td>
+<td>‎-6,112.29</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>7,000</td>
+<td>‎-1,765.84</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>8,000</td>
+<td>2,749.95</td>
+</tr>
+</tbody>
+</table>
+<p>يسترد تكلفته خلال السنة السادسة.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ط-مسائل-excel-وpython" class="level3 unnumbered">
@@ -1680,43 +2548,240 @@ nominal 18.0%   effective 19.56%</code></pre>
 <p>حل هذه المسائل بجدول في Excel أو ببرنامج Python، وليس باليد.</p>
 <div id="prob-3-102" class="ee-item" data-id="c03-i-01" data-kind="problem" data-label="3.102">
 <p><strong>3.102</strong> اكتب التدفقات ‎-50000 و12000 و15000 و18000 و15000 و10000 للسنوات من 0 إلى 5 في عمود Excel، واحسب القيمة الحالية بنسبة 10% بالصيغة الصحيحة. ما الرقم الخاطئ الذي يظهر لو أدخلت السنة 0 داخل الدالة NPV؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-102">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>التدفقات في الخلايا من B1 إلى B6:</p>
+<pre class="excel"><code>=B1 + NPV(10%, B2:B6)</code></pre>
+<p>القيمة الحالية 3,283.87 دينار.</p>
+<p>الصيغة الخاطئة:</p>
+<pre class="excel"><code>=NPV(10%, B1:B6)</code></pre>
+<p>تعطي 2,985.33 دينار، لأن الدالة تخصم كل التدفقات سنة زائدة.</p>
+</details>
 </div>
 <div id="prob-3-103" class="ee-item" data-id="c03-i-02" data-kind="problem" data-label="3.103">
 <p><strong>3.103</strong> مشروع يكلف 60,000 دينار، ويعطي 16,000 دينار سنويا لمدة 6 سنوات، وقيمة بيعه 8,000 دينار. ارسم في Python منحنى القيمة الحالية مقابل النسبة من 0% إلى 25%. ما القيم عند 4% و8% و12% و16% و20%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-103">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>C, R, S, n <span class="op">=</span> <span class="dv">60000</span>, <span class="dv">16000</span>, <span class="dv">8000</span>, <span class="dv">6</span></span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>rates <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="fl">0.25</span>, <span class="dv">51</span>)</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>pw <span class="op">=</span> [<span class="op">-</span>C <span class="op">+</span> npf.pv(r, n, <span class="op">-</span>R, <span class="op">-</span>S) <span class="cf">for</span> r <span class="kw">in</span> rates]</span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>plt.plot(rates <span class="op">*</span> <span class="dv">100</span>, pw)</span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>plt.axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">"gray"</span>)</span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">"rate %"</span>)</span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">"PW"</span>)</span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>النسبة</th>
+<th>القيمة الحالية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4%</td>
+<td>30,196.71</td>
+</tr>
+<tr class="even">
+<td>8%</td>
+<td>19,007.43</td>
+</tr>
+<tr class="odd">
+<td>12%</td>
+<td>9,835.57</td>
+</tr>
+<tr class="even">
+<td>16%</td>
+<td>2,239.31</td>
+</tr>
+<tr class="odd">
+<td>20%</td>
+<td>‎-4,112.65</td>
+</tr>
+</tbody>
+</table>
+<p>النقطة التي يقطع فيها المنحنى المحور الأفقي هي معدل العائد الداخلي.</p>
+</details>
 </div>
 <div id="prob-3-104" class="ee-item" data-id="c03-i-03" data-kind="problem" data-label="3.104">
 <p><strong>3.104</strong> ابن في Excel جدول إطفاء شهري لقرض 20,000 دينار بفائدة 9% سنويا تحسب شهريا لمدة 3 سنوات. ما القسط؟ وما الرصيد بعد 12 شهرا؟ وكم دفع المقترض فوائد في السنة الأولى؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-104">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>القسط في خلية ثابتة:</p>
+<pre class="excel"><code>=PMT(9%/12, 36, -20000)</code></pre>
+<p>فائدة كل شهر تساوي الرصيد في بداية الشهر مضروبا في نسبة الشهر، والباقي من القسط يسدد الأصل. القسط 635.99 دينار.</p>
+<p>الرصيد بعد 12 شهرا:</p>
+<pre class="excel"><code>=PV(9%/12, 24, -635.99)</code></pre>
+<p>الرصيد 13,921.38 دينار. فوائد السنة الأولى 1,553.32 دينار، ويمكن حسابها مباشرة:</p>
+<pre class="excel"><code>=-CUMIPMT(9%/12, 36, 20000, 1, 12, 0)</code></pre>
+</details>
 </div>
 <div id="prob-3-105" class="ee-item" data-id="c03-i-04" data-kind="problem" data-label="3.105">
 <p><strong>3.105</strong> اكتب دالة Python تأخذ السعر والتشغيل وقيمة البيع والعمر والنسبة، وتعيد القيمة السنوية للتكاليف. استخدمها لمقارنة ثلاث آلات بنسبة 10%: الآلة أ بسعر 18,000 وتشغيل 4,000 وبيع 2,000 وعمر 4 سنوات، والآلة ب بسعر 30,000 وتشغيل 3,000 وبيع 4,000 وعمر 6 سنوات، والآلة ج بسعر 45,000 وتشغيل 2,200 وبيع 6,000 وعمر 9 سنوات.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-105">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> aw_cost(cost, oper, salvage, life, i):</span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> npf.pmt(i, life, <span class="op">-</span>cost, salvage) <span class="op">+</span> oper</span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.1</span></span>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name, m <span class="kw">in</span> [(<span class="st">"A"</span>, (<span class="dv">18000</span>, <span class="dv">4000</span>, <span class="dv">2000</span>, <span class="dv">4</span>)),</span>
+<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>                (<span class="st">"B"</span>, (<span class="dv">30000</span>, <span class="dv">3000</span>, <span class="dv">4000</span>, <span class="dv">6</span>)),</span>
+<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>                (<span class="st">"C"</span>, (<span class="dv">45000</span>, <span class="dv">2200</span>, <span class="dv">6000</span>, <span class="dv">9</span>))]:</span>
+<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(name, <span class="bu">round</span>(aw_cost(<span class="op">*</span>m, i), <span class="dv">2</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الآلة</th>
+<th>القيمة السنوية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>أ</td>
+<td>9,247.53</td>
+</tr>
+<tr class="even">
+<td>ب</td>
+<td>9,369.79</td>
+</tr>
+<tr class="odd">
+<td>ج</td>
+<td>9,571.98</td>
+</tr>
+</tbody>
+</table>
+<p>الأرخص الآلة أ.</p>
+</details>
 </div>
 <div id="prob-3-106" class="ee-item" data-id="c03-i-05" data-kind="problem" data-label="3.106">
 <p><strong>3.106</strong> حول النسبة الاسمية 10% المحسوبة شهريا إلى نسبة فعلية بالدالة EFFECT، ثم أرجعها بالدالة NOMINAL. اكتب نفس الحساب في Python.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-106">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<pre class="excel"><code>=EFFECT(10%, 12)
+=NOMINAL(B1, 12)</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>r <span class="op">=</span> <span class="fl">0.1</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>ia <span class="op">=</span> (<span class="dv">1</span> <span class="op">+</span> r <span class="op">/</span> <span class="dv">12</span>) <span class="op">**</span> <span class="dv">12</span> <span class="op">-</span> <span class="dv">1</span></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>back <span class="op">=</span> <span class="dv">12</span> <span class="op">*</span> ((<span class="dv">1</span> <span class="op">+</span> ia) <span class="op">**</span> (<span class="dv">1</span> <span class="op">/</span> <span class="dv">12</span>) <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(ia, <span class="dv">6</span>), <span class="bu">round</span>(back, <span class="dv">6</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>النسبة الفعلية 10.47%، والرجوع يعطي 10.00% كما بدأنا.</p>
+</details>
 </div>
 <div id="prob-3-107" class="ee-item" data-id="c03-i-06" data-kind="problem" data-label="3.107">
 <p><strong>3.107</strong> ابن في Excel جدولا يبين أقل توفير سنوي يبرر شراء معدات بسعر 45,000 دينار وقيمة بيع 5,000 دينار، لأعمار من 3 إلى 12 سنة ونسب من 6% إلى 14%. ما القيمة عند عمر 7 سنوات ونسبتي 8% و12%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-107">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>ضع النسب في الصف الأول من B1، والأعمار في العمود الأول من A2، ثم اكتب في B2 واسحب:</p>
+<pre class="excel"><code>=PMT(B$1, $A2, -45000, 5000)</code></pre>
+<p>عند عمر 7 سنوات: 8,082.90 دينار بنسبة 8%، و9,364.71 دينار بنسبة 12%.</p>
+</details>
 </div>
 <div id="prob-3-108" class="ee-item" data-id="c03-i-07" data-kind="problem" data-label="3.108">
 <p><strong>3.108</strong> اكتب برنامج Python يحسب فترة الاسترداد المخصومة لمشروع يكلف 30,000 دينار، ودخله 4,000 دينار في السنة الأولى ويزيد 1,500 دينار كل سنة، بنسبة 10%. البرنامج يقف عند أول سنة يصبح فيها التراكمي موجبا، ويحسب الكسر داخل السنة.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-108">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>C, A1, G, i <span class="op">=</span> <span class="dv">30000</span>, <span class="dv">4000</span>, <span class="dv">1500</span>, <span class="fl">0.1</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>cum, year <span class="op">=</span> <span class="op">-</span>C, <span class="dv">0</span></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> cum <span class="op">&lt;</span> <span class="dv">0</span> <span class="kw">and</span> year <span class="op">&lt;</span> <span class="dv">50</span>:</span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>    year <span class="op">+=</span> <span class="dv">1</span></span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>    flow <span class="op">=</span> (A1 <span class="op">+</span> G <span class="op">*</span> (year <span class="op">-</span> <span class="dv">1</span>)) <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> year</span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> cum <span class="op">+</span> flow <span class="op">&gt;=</span> <span class="dv">0</span>:</span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="bu">round</span>(year <span class="op">-</span> <span class="dv">1</span> <span class="op">+</span> (<span class="op">-</span>cum) <span class="op">/</span> flow, <span class="dv">2</span>))</span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>    cum <span class="op">+=</span> flow</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>التراكمي المخصوم في أول 8 سنوات:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>السنة</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>التراكمي</td>
+<td>‎-26,364</td>
+<td>‎-21,818</td>
+<td>‎-16,559</td>
+<td>‎-10,753</td>
+<td>‎-4,544</td>
+<td>1,947</td>
+<td>8,618</td>
+<td>15,383</td>
+</tr>
+</tbody>
+</table>
+</details>
 </div>
 <div id="prob-3-109" class="ee-item" data-id="c03-i-08" data-kind="problem" data-label="3.109">
 <p><strong>3.109</strong> الآلة أ تكلف 20,000 دينار وتشغيلها 5,000 دينار سنويا. الآلة ب تكلف 32,000 دينار وتشغيلها 3,000 دينار سنويا. عمر كل منهما 8 سنوات. استخدم Goal Seek في Excel لإيجاد النسبة التي تتساوى عندها الآلتان.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-109">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>ضع نسبة تجريبية في B1، واكتب في B2 الفرق بين القيمتين الحاليتين:</p>
+<pre class="excel"><code>=(20000 + PV(B1, 8, -5000)) - (32000 + PV(B1, 8, -3000))</code></pre>
+<p>ثم Goal Seek: اجعل B2 صفرا بتغيير B1. النسبة 6.88%. تحتها الآلة ب أرخص، وفوقها الآلة أ أرخص. الدالة RATE تعطي نفس الجواب مباشرة:</p>
+<pre class="excel"><code>=RATE(8, 2000, -12000)</code></pre>
+</details>
 </div>
 <div id="prob-3-110" class="ee-item" data-id="c03-i-09" data-kind="problem" data-label="3.110">
 <p><strong>3.110</strong> اكتب برنامج Python يحسب القيمة الحالية لشقة تشترى بسعر 75,000 دينار، وتؤجر بمبلغ 400 دينار شهريا لمدة 10 سنوات، ثم تباع بسعر 85,000 دينار. الحد الأدنى للعائد 8% نسبة فعلية سنوية. اكتب كل التدفقات في قائمة شهرية واحدة.</p>
-<p><span class="ee-sol-link"><a href="#sol-3-110">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a>C, rent, S, ia <span class="op">=</span> <span class="dv">75000</span>, <span class="dv">400</span>, <span class="dv">85000</span>, <span class="fl">0.08</span></span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>im <span class="op">=</span> (<span class="dv">1</span> <span class="op">+</span> ia) <span class="op">**</span> (<span class="dv">1</span> <span class="op">/</span> <span class="dv">12</span>) <span class="op">-</span> <span class="dv">1</span></span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>flows <span class="op">=</span> [<span class="op">-</span>C] <span class="op">+</span> [rent] <span class="op">*</span> <span class="dv">120</span></span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a>flows[<span class="dv">120</span>] <span class="op">+=</span> S</span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(npf.npv(im, flows), <span class="dv">2</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>القيمة الحالية ‎-2,255.60 دينار. بيع الشقة في الشهر 120، فخصمه بالنسبة الشهرية على 120 شهرا يساوي خصمه بالنسبة السنوية على 10 سنوات.</p>
+</details>
 </div>
 <div id="prob-3-111" class="ee-item" data-id="c03-i-10" data-kind="problem" data-label="3.111">
 <p><strong>3.111</strong> مشروع بنية تحتية يكلف 100,000 دينار، وصيانته 12,000 دينار سنويا، ويحتاج تجديدا كل 10 سنوات بتكلفة 50,000 دينار. احسب في Python التكلفة المرسملة عند 4% و6% و8%. لماذا تتغير كثيرا مع النسبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-111">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb30"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> capitalized(C, M, R, k, i):</span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>    af <span class="op">=</span> i <span class="op">/</span> ((<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> k <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> C <span class="op">+</span> (M <span class="op">+</span> R <span class="op">*</span> af) <span class="op">/</span> i</span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> [<span class="fl">0.04</span>, <span class="fl">0.06</span>, <span class="fl">0.08</span>]:</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(i, <span class="bu">round</span>(capitalized(<span class="dv">100000</span>, <span class="dv">12000</span>, <span class="dv">50000</span>, <span class="dv">10</span>, i), <span class="dv">2</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>النسبة</th>
+<th>التكلفة المرسملة</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4%</td>
+<td>504,113.68</td>
+</tr>
+<tr class="even">
+<td>6%</td>
+<td>363,223.30</td>
+</tr>
+<tr class="odd">
+<td>8%</td>
+<td>293,143.43</td>
+</tr>
+</tbody>
+</table>
+<p>التكاليف المتكررة مقسومة على النسبة، فالنسبة الصغيرة تكبرها كثيرا. لذلك يجب اختيار النسبة بعناية في مشاريع البنية التحتية.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ي-اختيار-من-متعدد" class="level3 unnumbered">
@@ -1728,7 +2793,13 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) 664.29 دينار<br>
 ج) 2,441.28 دينار<br>
 د) 755.56 دينار</p>
-<p><span class="ee-sol-link"><a href="#sol-3-112">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1.00</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>36</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>664.29</mn></mrow><annotation encoding="application/x-tex">
+A = 20\mathord{,}000\,(A/P,\ 1.00\%,\ 36) = 664.29
+</annotation></semantics></math></p>
+<p>الخيار (أ) حسب قسطا سنويا وقسمه على 12. الخيار (ج) استخدم النسبة السنوية مع عدد الأشهر. الخيار (د) استخدم فائدة بسيطة.</p>
+</details>
 </div>
 <div id="prob-3-113" class="ee-item" data-id="c03-j-02" data-kind="problem" data-label="3.113">
 <p><strong>3.113</strong> ما النسبة الفعلية السنوية لنسبة اسمية 12% تحسب شهريا؟</p>
@@ -1736,7 +2807,12 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) 1.00%<br>
 ج) 12.68%<br>
 د) 289.60%</p>
-<p><span class="ee-sol-link"><a href="#sol-3-113">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>a</mi></msub><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>0.12</mn><mn>12</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>12</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>12.68</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_a = \left(1 + \frac{0.12}{12}\right)^{12} - 1 = 12.68\%
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-3-114" class="ee-item" data-id="c03-j-03" data-kind="problem" data-label="3.114">
 <p><strong>3.114</strong> ثلاث آلات لنفس العمل، أعمارها 3 و4 و6 سنوات. أسرع طريقة صحيحة للمقارنة:</p>
@@ -1744,7 +2820,9 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) القيمة الحالية على 6 سنوات<br>
 ج) القيمة السنوية لعمر كل آلة<br>
 د) فترة الاسترداد</p>
-<p><span class="ee-sol-link"><a href="#sol-3-114">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). القيمة السنوية لعمر واحد تكافئ المقارنة على المضاعف المشترك، وهو 12 سنة هنا. الخيار (أ) يقارن مددا مختلفة. الخيار (ب) ليست مضاعفا مشتركا للأعمار الثلاثة. الخيار (د) لا يقيس التكلفة.</p>
+</details>
 </div>
 <div id="prob-3-115" class="ee-item" data-id="c03-j-04" data-kind="problem" data-label="3.115">
 <p><strong>3.115</strong> ما القيمة الحالية لدفعة سنوية 30,000 دينار إلى الأبد بنسبة 6%؟</p>
@@ -1752,7 +2830,13 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) 472,855.82 دينار<br>
 ج) 500,000.00 دينار<br>
 د) 28,301.89 دينار</p>
-<p><span class="ee-sol-link"><a href="#sol-3-115">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mrow><mn>30</mn><mi>,</mi><mn>000</mn></mrow><mn>0.06</mn></mfrac><mo>=</mo><mn>500</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+P = \frac{30\mathord{,}000}{0.06} = 500\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>الخيار (ب) قريب لأن 50 سنة مدة طويلة، لكنه ليس الجواب الدقيق.</p>
+</details>
 </div>
 <div id="prob-3-116" class="ee-item" data-id="c03-j-05" data-kind="problem" data-label="3.116">
 <p><strong>3.116</strong> مشروع قيمته الحالية سالبة بنسبة 12%. ماذا تعرف عن قيمته الحالية بنسبة 8%؟</p>
@@ -1760,7 +2844,9 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) موجبة حتما<br>
 ج) أكبر من قيمتها بنسبة 12% لمشروع تكاليفه في البداية ودخله بعدها<br>
 د) تساوي قيمتها بنسبة 12%</p>
-<p><span class="ee-sol-link"><a href="#sol-3-116">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). في المشروع العادي، التكلفة في البداية والدخل في المستقبل. تخفيض النسبة يقلل خصم الدخل، فتزيد القيمة الحالية. لكنها قد تبقى سالبة أو تصبح موجبة، حسب المشروع.</p>
+</details>
 </div>
 <div id="prob-3-117" class="ee-item" data-id="c03-j-06" data-kind="problem" data-label="3.117">
 <p><strong>3.117</strong> ما تكلفة استرداد رأس المال لأصل بسعر 40,000 دينار وقيمة بيع 5,000 دينار بعد 5 سنوات بنسبة 10%؟</p>
@@ -1768,7 +2854,13 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) 9,232.91 دينار<br>
 ج) 10,551.90 دينار<br>
 د) 9,732.91 دينار</p>
-<p><span class="ee-sol-link"><a href="#sol-3-117">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (د).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>R</mi><mo>=</mo><mn>40</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>5</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>9</mn><mi>,</mi><mn>732.91</mn></mrow><annotation encoding="application/x-tex">
+CR = 40\mathord{,}000\,(A/P,\ 10\%,\ 5) - 5\mathord{,}000\,(A/F,\ 10\%,\ 5) = 9\mathord{,}732.91
+</annotation></semantics></math></p>
+<p>الخيار (أ) يتجاهل الفائدة. الخيار (ب) عامل قيمة البيع كأنها في السنة 0. الخيار (ج) نسي قيمة البيع.</p>
+</details>
 </div>
 <div id="prob-3-118" class="ee-item" data-id="c03-j-07" data-kind="problem" data-label="3.118">
 <p><strong>3.118</strong> بدائل تكاليف لنفس الخدمة. القيم الحالية للتكاليف: 52,000 و48,000 و55,000 دينار. ماذا تختار؟</p>
@@ -1776,7 +2868,9 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) البديل الثاني<br>
 ج) البديل الثالث<br>
 د) عدم التنفيذ لأن كل القيم تكاليف</p>
-<p><span class="ee-sol-link"><a href="#sol-3-118">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب). في بدائل التكاليف نختار الأقل تكلفة. خيار عدم التنفيذ غير متاح، لأن الخدمة مطلوبة على أي حال.</p>
+</details>
 </div>
 <div id="prob-3-119" class="ee-item" data-id="c03-j-08" data-kind="problem" data-label="3.119">
 <p><strong>3.119</strong> النسبة الفعلية السنوية 9%. ما نسبة الشهر التي تكافئها؟</p>
@@ -1784,7 +2878,13 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) 0.72%<br>
 ج) 9.38%<br>
 د) 9.00%</p>
-<p><span class="ee-sol-link"><a href="#sol-3-119">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>m</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.09</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.72</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_m = (1 + 0.09)^{1/12} - 1 = 0.72\%
+</annotation></semantics></math></p>
+<p>الخيار (أ) قسم النسبة الفعلية على 12، فأعطى نسبة أعلى من الصحيحة.</p>
+</details>
 </div>
 <div id="prob-3-120" class="ee-item" data-id="c03-j-09" data-kind="problem" data-label="3.120">
 <p><strong>3.120</strong> مشروع أ يسترد تكلفته في سنتين وقيمته الحالية 5,000 دينار. مشروع ب يسترد تكلفته في 4 سنوات وقيمته الحالية 20,000 دينار. المشروعان متنافيان، والشركة لا تعاني نقصا في السيولة. ماذا تختار؟</p>
@@ -1792,7 +2892,9 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) المشروع ب لأن قيمته الحالية أكبر<br>
 ج) المشروعين معا<br>
 د) لا يمكن الحكم</p>
-<p><span class="ee-sol-link"><a href="#sol-3-120">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب). القيمة الحالية هي معيار القرار. فترة الاسترداد معيار مساعد يهم عندما تكون السيولة قليلة أو الخطر كبيرا.</p>
+</details>
 </div>
 <div id="prob-3-121" class="ee-item" data-id="c03-j-10" data-kind="problem" data-label="3.121">
 <p><strong>3.121</strong> في المقارنة بفترة دراسة أقصر من عمر الآلة، كيف تعامل الآلة في نهاية الفترة؟</p>
@@ -1800,7 +2902,9 @@ nominal 18.0%   effective 19.56%</code></pre>
 ب) نطرح قيمة بيعها في نهاية عمرها<br>
 ج) نطرح قيمتها السوقية المتوقعة في نهاية الفترة<br>
 د) نضيف تكلفة استبدالها</p>
-<p><span class="ee-sol-link"><a href="#sol-3-121">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). الآلة ما زالت صالحة في نهاية الفترة ولها قيمة سوقية. هذه القيمة تطرح من التكاليف في نهاية الفترة.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ك-حالات-مصغرة" class="level3 unnumbered">
@@ -1810,7 +2914,25 @@ nominal 18.0%   effective 19.56%</code></pre>
 <p><strong>3.122</strong> <strong>حالة 3.1: شراء مبنى المصنع أم استئجاره</strong></p>
 <p>مصنع أثاث في نابلس يستأجر مبناه بمبلغ 110,000 دينار سنويا، يدفع في بداية كل سنة. عرض عليه المالك بيع المبنى بسعر 1,200,000 دينار. المصنع يدفع 300,000 دينار نقدا، والباقي قرض بنكي بفائدة 7.5% سنويا تحسب شهريا لمدة 15 سنة. إذا اشترى المبنى، يدفع صيانة وضرائب 28,000 دينار سنويا. يتوقع أن تبلغ قيمة المبنى بعد 15 سنة 600,000 دينار، لأن المنطقة الصناعية تتوسع. الحد الأدنى للعائد في المصنع 10%.</p>
 <p>(أ) ما القسط الشهري للقرض؟ (ب) ما القيمة الحالية لتكلفة الاستئجار على 15 سنة؟ (ج) ما القيمة الحالية لتكلفة الشراء؟ (د) ماذا يختار المصنع؟ (هـ) لماذا لا نحتاج حساب أقساط القرض في الجزء (ج)؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-122">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ) قرض 900,000 دينار على 180 شهرا بنسبة شهرية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>m</mi></msub><mo>=</mo><mfrac><mrow><mn>7.5</mn><mi>%</mi></mrow><mn>12</mn></mfrac><mo>=</mo><mn>0.625</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i_m = \frac{7.5\%}{12} = 0.625\%
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>900</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.625</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>180</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>8</mn><mi>,</mi><mn>343.11</mn></mrow><annotation encoding="application/x-tex">
+A = 900{,}000\,(A/P,\ 0.625\%,\ 180) = 8\mathord{,}343.11
+</annotation></semantics></math></p>
+<p>(ب) الإيجار في بداية كل سنة، فهو سلسلة من السنة 0 إلى السنة 14:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mi>r</mi><mi>e</mi><mi>n</mi><mi>t</mi></mrow></msub><mo>=</mo><mn>110</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>15</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1.10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>920</mn><mi>,</mi><mn>335.62</mn></mrow><annotation encoding="application/x-tex">
+PW_{rent} = 110{,}000\,(P/A,\ 10\%,\ 15)\,(1.10) = 920\mathord{,}335.62
+</annotation></semantics></math></p>
+<p>(ج) نحسب الشراء بسعر المبنى كاملا في السنة 0:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mrow><mi>b</mi><mi>u</mi><mi>y</mi></mrow></msub><mo>=</mo><mn>1</mn><mo>,</mo><mn>200</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>28</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>15</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>600</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>15</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>,</mi><mn>269</mn><mi>,</mi><mn>335.00</mn></mrow><annotation encoding="application/x-tex">
+PW_{buy} = 1{,}200{,}000 + 28{,}000\,(P/A,\ 10\%,\ 15) - 600{,}000\,(P/F,\ 10\%,\ 15) = 1\mathord{,}269\mathord{,}335.00
+</annotation></semantics></math></p>
+<p>(د) المصنع يبقى مستأجرا، لأن تكلفة الاستئجار أقل. الفرق 348,999.38 دينار بالقيمة الحالية.</p>
+<p>(هـ) القرض بنسبة 7.5% أقل من الحد الأدنى للعائد 10%. لكن مقارنة طريقة التمويل قرار منفصل عن قرار الشراء. نقيم الشراء أولا بسعره النقدي. إذا أردنا إدخال القرض، فالقيمة الحالية لأقساطه بنسبة 10% أقل من 900,000 دينار، وهذا يجعل الشراء أفضل قليلا. القاعدة العملية: لا تخلط قرار الاستثمار بقرار التمويل، إلا إذا كان التمويل مرتبطا بالمشروع وحده.</p>
+</details>
 </div>
 <div id="prob-3-123" class="ee-item" data-id="c03-k-02" data-kind="problem" data-label="3.123">
 <p><strong>3.123</strong> <strong>حالة 3.2: حافلة ديزل أم حافلة كهربائية</strong></p>
@@ -1858,7 +2980,36 @@ nominal 18.0%   effective 19.56%</code></pre>
 </table>
 <p>لاحظ أن الديزل يقاس باللتر والكهرباء بالكيلوواط ساعة. الحد الأدنى للعائد 10%. صيانة المحرك متساوية في الخيارين.</p>
 <p>(أ) ما تكلفة الطاقة السنوية لكل حافلة؟ (ب) ما القيمة السنوية لكل خيار؟ (ج) أيهما تختار؟ (د) ما المسافة السنوية التي يتساوى عندها الخياران؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-123">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ) تكلفة الطاقة للديزل:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.35</mn><mo>×</mo><mn>1.2</mn><mo>=</mo><mn>23</mn><mi>,</mi><mn>100.00</mn></mrow><annotation encoding="application/x-tex">
+55{,}000 \times 0.35 \times 1.2 = 23\mathord{,}100.00
+</annotation></semantics></math></p>
+<p>وللكهربائية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>1.2</mn><mo>×</mo><mn>0.12</mn><mo>=</mo><mn>7</mn><mi>,</mi><mn>920.00</mn></mrow><annotation encoding="application/x-tex">
+55{,}000 \times 1.2 \times 0.12 = 7\mathord{,}920.00
+</annotation></semantics></math></p>
+<p>(ب) الأعمار مختلفة، فنقارن بالقيمة السنوية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>d</mi></msub><mo>=</mo><mn>140</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>20</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>23</mn><mi>,</mi><mn>100.00</mn><mo>=</mo><mn>47</mn><mi>,</mi><mn>593.28</mn></mrow><annotation encoding="application/x-tex">
+AW_d = 140{,}000\,(A/P,\ 10\%,\ 8) - 20{,}000\,(A/F,\ 10\%,\ 8) + 23\mathord{,}100.00 = 47\mathord{,}593.28
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>e</mi></msub><mo>=</mo><mn>220</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>30</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>7</mn><mi>,</mi><mn>920.00</mn><mo>+</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>45</mn><mi>,</mi><mn>841.63</mn></mrow><annotation encoding="application/x-tex">
+AW_e = 220{,}000\,(A/P,\ 10\%,\ 10) - 30{,}000\,(A/F,\ 10\%,\ 10) + 7\mathord{,}920.00 + 4{,}000 = 45\mathord{,}841.63
+</annotation></semantics></math></p>
+<p>(ج) تختار الشركة الحافلة الكهربائية، والفرق 1,751.66 دينار سنويا.</p>
+<p>(د) تكلفة الطاقة لكل كيلومتر 0.42 دينار للديزل، و0.144 دينار للكهربائية. تكلفة استرداد رأس المال:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mi>R</mi><mi>d</mi></msub><mo>=</mo><mn>24</mn><mi>,</mi><mn>493.28</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>C</mi><msub><mi>R</mi><mi>e</mi></msub><mo>=</mo><mn>33</mn><mi>,</mi><mn>921.63</mn></mrow><annotation encoding="application/x-tex">
+CR_d = 24\mathord{,}493.28, \qquad CR_e = 33\mathord{,}921.63
+</annotation></semantics></math></p>
+<p>نساوي القيمتين السنويتين مع مسافة مجهولة x:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mi>,</mi><mn>493.28</mn><mo>+</mo><mn>0.42</mn><mspace width="0.167em"></mspace><mi>x</mi><mo>=</mo><mn>33</mn><mi>,</mi><mn>921.63</mn><mo>+</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>0.144</mn><mspace width="0.167em"></mspace><mi>x</mi></mrow><annotation encoding="application/x-tex">
+24\mathord{,}493.28 + 0.42\,x = 33\mathord{,}921.63 + 4{,}000 + 0.144\,x
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mn>33</mn><mi>,</mi><mn>921.63</mn><mo>+</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>24</mn><mi>,</mi><mn>493.28</mn></mrow><mrow><mn>0.42</mn><mo>−</mo><mn>0.144</mn></mrow></mfrac><mo>=</mo><mn>48</mn><mi>,</mi><mn>653</mn></mrow><annotation encoding="application/x-tex">
+x = \frac{33\mathord{,}921.63 + 4{,}000 - 24\mathord{,}493.28}{0.42 - 0.144} = 48\mathord{,}653
+</annotation></semantics></math></p>
+<p>إذا قطعت الحافلة أكثر من 48,653 كيلومتر سنويا فالكهربائية أرخص. الخطوط الطويلة تناسب الحافلة الكهربائية، لأن الاستثمار الإضافي يسترد من كل كيلومتر.</p>
+</details>
 </div>
 <div id="prob-3-124" class="ee-item" data-id="c03-k-03" data-kind="problem" data-label="3.124">
 <p><strong>3.124</strong> <strong>حالة 3.3: محطة معالجة مياه للبلدية</strong></p>
@@ -1869,7 +3020,22 @@ nominal 18.0%   effective 19.56%</code></pre>
 </ul>
 <p>النسبة المستخدمة في المشاريع العامة 6%.</p>
 <p>(أ) ما التكلفة المرسملة لكل تصميم؟ (ب) أيهما تختار البلدية؟ (ج) جهة مانحة تقترح نسبة 4% للمشاريع العامة. هل يتغير القرار؟ (د) لماذا تؤثر النسبة في هذا القرار أكثر من قرارات المصانع؟</p>
-<p><span class="ee-sol-link"><a href="#sol-3-124">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ) نحول التجديد إلى دفعة سنوية بالمعامل A/F، ثم نقسم كل التكاليف السنوية على النسبة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mi>C</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn><mo>,</mo><mn>500</mn><mo>,</mo><mn>000</mn><mo>+</mo><mfrac><mrow><mn>60</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>300</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>0.06</mn></mfrac><mo>=</mo><mn>3</mn><mi>,</mi><mn>635</mn><mi>,</mi><mn>922.78</mn></mrow><annotation encoding="application/x-tex">
+CC_1 = 2{,}500{,}000 + \frac{60{,}000 + 300{,}000\,(A/F,\ 6\%,\ 20)}{0.06} = 3\mathord{,}635\mathord{,}922.78
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mi>C</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn><mo>,</mo><mn>400</mn><mo>,</mo><mn>000</mn><mo>+</mo><mfrac><mrow><mn>25</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>150</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>25</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>0.06</mn></mfrac><mo>=</mo><mn>3</mn><mi>,</mi><mn>862</mn><mi>,</mi><mn>233.46</mn></mrow><annotation encoding="application/x-tex">
+CC_2 = 3{,}400{,}000 + \frac{25{,}000 + 150{,}000\,(A/F,\ 6\%,\ 25)}{0.06} = 3\mathord{,}862\mathord{,}233.46
+</annotation></semantics></math></p>
+<p>(ب) تختار البلدية التصميم الأول.</p>
+<p>(ج) بنسبة 4%، مع إعادة حساب المعامل A/F بالنسبة الجديدة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mi>C</mi><mn>1</mn></msub><mo>=</mo><mn>4</mn><mi>,</mi><mn>251</mn><mi>,</mi><mn>863.13</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>C</mi><msub><mi>C</mi><mn>2</mn></msub><mo>=</mo><mn>4</mn><mi>,</mi><mn>115</mn><mi>,</mi><mn>044.86</mn></mrow><annotation encoding="application/x-tex">
+CC_1 = 4\mathord{,}251\mathord{,}863.13, \qquad CC_2 = 4\mathord{,}115\mathord{,}044.86
+</annotation></semantics></math></p>
+<p>بنسبة 4% يختار التصميم الثاني.</p>
+<p>(د) التكلفة المرسملة تقسم التكاليف المتكررة على النسبة، وتمتد إلى الأبد. النسبة المنخفضة تعطي وزنا كبيرا للتكاليف البعيدة، فتفضل التصميم الأغلى بناء والأرخص تشغيلا. في المصانع المدة أقصر، فأثر النسبة أصغر.</p>
+</details>
 </div>
 </section>
 </section>

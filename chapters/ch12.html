@@ -931,7 +931,7 @@ A = 20\mathord{,}000\mathord{,}000 \times 5\% = 1\mathord{,}000\mathord{,}000
 <section id="sec-12-python" class="level2" data-number="12.8">
 <h2 data-number="12.8" class="anchored" data-anchor-id="sec-12-python"><span class="header-section-number">12.8</span> Python: النسبة التزايدية</h2>
 <p>البرنامج التالي يرتب البدائل حسب تكاليفها، ويطبق النسبة التزايدية خطوة خطوة:</p>
-<div id="4934231e" class="cell" data-execution_count="1">
+<div id="45ffd16a" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.06</span></span>
@@ -969,242 +969,628 @@ choose: B</code></pre>
 <p>أجب بجملة أو جملتين، بدون حساب.</p>
 <div id="prob-12-1" class="ee-item" data-id="c12-a-01" data-kind="problem" data-label="12.1">
 <p><strong>12.1</strong> اذكر ثلاثة فروق بين تقييم مشروع عام وتقييم مشروع لشركة خاصة.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-1">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>في المشروع العام تدفع الحكومة ويستفيد الناس، فلا يوجد إيراد يقاس به الربح. المنافع كثيرا ما تكون بلا سعر في السوق، مثل الوقت والصحة. والأعمار أطول، ونسبة الخصم أقل.</p>
+</details>
 </div>
 <div id="prob-12-2" class="ee-item" data-id="c12-a-02" data-kind="problem" data-label="12.2">
 <p><strong>12.2</strong> ما الفرق بين المنفعة والضرر في المشروع العام؟ أعط مثالا لكل منهما من مشروع مطار.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-2">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المنفعة ما يكسبه الناس من المشروع، مثل وقت السفر الذي يوفرونه. الضرر ما يخسره الناس بسببه، مثل الضجيج على سكان المنطقة القريبة. الاثنان يقعان على الناس، لا على الحكومة.</p>
+</details>
 </div>
 <div id="prob-12-3" class="ee-item" data-id="c12-a-03" data-kind="problem" data-label="12.3">
 <p><strong>12.3</strong> رسوم الدخول إلى حديقة عامة تحصلها البلدية. هل هي منفعة أم تقليل للتكلفة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-3">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>تقليل لتكلفة البلدية. الزائر يدفعها والبلدية تأخذها، فهي انتقال مال داخل المجتمع. المنفعة الحقيقية هي ما يكسبه الزائر من الحديقة، ونحسبها مرة واحدة فقط.</p>
+</details>
 </div>
 <div id="prob-12-4" class="ee-item" data-id="c12-a-04" data-kind="problem" data-label="12.4">
 <p><strong>12.4</strong> لماذا تستخدم الحكومة نسبة خصم أقل من الشركات الخاصة عادة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-4">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الحكومة تقترض بفائدة أقل، ولا تطلب ربحا فوق تكلفة المال. والمجتمع يهتم بالأجيال القادمة أكثر من المستثمر الفرد، فلا يخصم المستقبل بشدة.</p>
+</details>
 </div>
 <div id="prob-12-5" class="ee-item" data-id="c12-a-05" data-kind="problem" data-label="12.5">
 <p><strong>12.5</strong> كيف تؤثر نسبة الخصم المرتفعة على مشروع عام منافعه تمتد 50 سنة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-5">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>تخفض القيمة الحالية للمنافع البعيدة كثيرا، بينما الاستثمار في البداية لا يتأثر. فتنخفض النسبة، وقد يرفض مشروع مجد.</p>
+</details>
 </div>
 <div id="prob-12-6" class="ee-item" data-id="c12-a-06" data-kind="problem" data-label="12.6">
 <p><strong>12.6</strong> النسبة التقليدية لمشروع 1.25، والنسبة المعدلة 1.40. هل يمكن أن تكون إحداهما أكبر من 1 والأخرى أقل؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-6">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>لا. الاثنتان أكبر من 1 إذا وفقط إذا كانت المنافع الصافية أكبر من التكاليف الصافية. قيمتاهما تختلفان، لكن القرار واحد.</p>
+</details>
 </div>
 <div id="prob-12-7" class="ee-item" data-id="c12-a-07" data-kind="problem" data-label="12.7">
 <p><strong>12.7</strong> لماذا لا نختار البديل صاحب أعلى نسبة منفعة إلى تكلفة بين عدة بدائل متنافية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-7">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>النسبة لا تقيس حجم المنفعة الصافية. بديل أغلى بنسبة أقل قد يعطي منفعة صافية أكبر، إذا كانت كل دينار إضافي فيه يعيد أكثر من دينار. لذلك نستخدم النسبة التزايدية.</p>
+</details>
 </div>
 <div id="prob-12-8" class="ee-item" data-id="c12-a-08" data-kind="problem" data-label="12.8">
 <p><strong>12.8</strong> متى نستخدم تحليل الفعالية مقابل التكلفة بدل نسبة المنفعة إلى التكلفة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-8">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>عندما لا يتفق الناس على سعر للمنفعة، مثل حياة تنقذ أو طالب يتخرج. نقيس المنفعة بوحدتها، ونقارن تكلفة كل وحدة.</p>
+</details>
 </div>
 <div id="prob-12-9" class="ee-item" data-id="c12-a-09" data-kind="problem" data-label="12.9">
 <p><strong>12.9</strong> مشروع طريق يقلل الحوادث. لماذا يحتاج تقدير منفعته إلى قيمة تضعها الجهة لحياة الإنسان أو للإصابة، حتى لو كان ذلك صعبا؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-9">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>إذا لم توضع قيمة، فكأن المنفعة صفر، ويرفض مشروع ينقذ أرواحا. وضع قيمة صريحة يجعل الافتراض واضحا ويمكن نقاشه وتغييره.</p>
+</details>
 </div>
 <div id="prob-12-10" class="ee-item" data-id="c12-a-10" data-kind="problem" data-label="12.10">
 <p><strong>12.10</strong> في مشروع عام، لماذا لا نضيف الوظائف التي يوفرها بناء المشروع إلى منافعه دائما؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-10">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>أجور العمال جزء من تكلفة الإنشاء. إذا كان العمال سيعملون في مكان آخر بدون المشروع، فالوظائف لا تضيف للمجتمع شيئا. تعد منفعة فقط إذا كانوا عاطلين، وبقدر الفرق.</p>
+</details>
 </div>
 <div id="prob-12-11" class="ee-item" data-id="c12-a-11" data-kind="problem" data-label="12.11">
 <p><strong>12.11</strong> ما الخطأ في عد زيادة مبيعات محلات قريبة من طريق جديد منفعة، وتجاهل انخفاض مبيعات محلات على الطريق القديم؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-11">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>جزء كبير من المبيعات انتقل من مكان إلى آخر، ولم يزد في المجتمع. عد الزيادة وحدها يضخم المنافع. الانخفاض على الطريق القديم ضرر يجب أن يطرح.</p>
+</details>
 </div>
 <div id="prob-12-12" class="ee-item" data-id="c12-a-12" data-kind="problem" data-label="12.12">
 <p><strong>12.12</strong> مشروعان عامان مستقلان، نسبة كل منهما أكبر من 1، والميزانية تكفي لهما. هل ننفذ الاثنين؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-12">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>نعم. المشاريع المستقلة لا تتنافس، وكل مشروع نسبته 1 أو أكثر يعطي المجتمع أكثر مما يكلف. النسبة التزايدية تلزم فقط للبدائل المتنافية.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ب-المنافع-والأضرار-والتكاليف" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-ب-المنافع-والأضرار-والتكاليف">الجزء ب: المنافع والأضرار والتكاليف</h3>
 <div id="prob-12-13" class="ee-item" data-id="c12-b-01" data-kind="problem" data-label="12.13">
 <p><strong>12.13</strong> جسر جديد يوفر على السائقين 600,000 دينار سنويا من الوقت، و200,000 دينار من الوقود. سكان الحي المجاور يخسرون 90,000 دينار سنويا بسبب الضجيج وانخفاض قيمة بيوتهم. صيانة الجسر 70,000 دينار سنويا. ما المنافع والأضرار والتكاليف السنوية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-13">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>600</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>200</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>800</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+B = 600\mathord{,}000 + 200\mathord{,}000 = 800\mathord{,}000
+</annotation></semantics></math></p>
+<p>الضرر على السكان 90,000 دينار، والتكلفة على الحكومة 70,000 دينار. المنافع ناقص الأضرار:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>800</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>90</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>710</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+800\mathord{,}000 - 90\mathord{,}000 = 710\mathord{,}000
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-14" class="ee-item" data-id="c12-b-02" data-kind="problem" data-label="12.14">
 <p><strong>12.14</strong> طريق التفافي يخدم 50,000 سيارة يوميا، ويوفر على كل منها 12 دقيقة. قيمة ساعة المسافر 4 دينار. الطريق يعمل 250 يوما في السنة. ما منفعة توفير الوقت السنوية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-14">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>ساعات التوفير في السنة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>250</mn><mo>×</mo><mfrac><mn>12</mn><mn>60</mn></mfrac><mo>=</mo><mn>2</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+50\mathord{,}000 \times 250 \times \frac{12}{60} = 2\mathord{,}500\mathord{,}000
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>10</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+2\mathord{,}500\mathord{,}000 \times 4 = 10\mathord{,}000\mathord{,}000
+</annotation></semantics></math></p>
+<p>قيمة ساعة المسافر افتراض يجب أن يذكر صراحة، لأن النتيجة تتناسب معه.</p>
+</details>
 </div>
 <div id="prob-12-15" class="ee-item" data-id="c12-b-03" data-kind="problem" data-label="12.15">
 <p><strong>12.15</strong> عدد الحوادث مع إصابات على تقاطع 45 حادثا سنويا. إشارات ضوئية جديدة تخفضها إلى 28. تقدر الجهة المختصة متوسط كلفة الحادث، من علاج وأيام عمل وأضرار، بمبلغ 60,000 دينار. ما منفعة الإشارات السنوية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-15">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>45</mn><mo>−</mo><mn>28</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>60</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>1</mn><mi>,</mi><mn>020</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+(45 - 28) \times 60\mathord{,}000 = 1\mathord{,}020\mathord{,}000
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-16" class="ee-item" data-id="c12-b-04" data-kind="problem" data-label="12.16">
 <p><strong>12.16</strong> مشروع ري يوصل الماء إلى 3,000 دونم كانت بعلية. يزيد المحصول 0.80 طن للدونم، وسعر الطن 450 دينار. يدفع المزارعون للحكومة رسوم مياه 1,200 دينار سنويا عن المشروع كله. ما المنافع السنوية؟ وأين توضع الرسوم؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-16">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>3</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.80</mn><mo>×</mo><mn>450</mn><mo>=</mo><mn>1</mn><mi>,</mi><mn>080</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+B = 3\mathord{,}000 \times 0.80 \times 450 = 1\mathord{,}080\mathord{,}000
+</annotation></semantics></math></p>
+<p>الرسوم يدفعها المزارعون للحكومة. هي تقلل تكلفة الحكومة، ولا تطرح من المنفعة ولا تضاف إليها. المنفعة كاملة هي زيادة المحصول.</p>
+</details>
 </div>
 <div id="prob-12-17" class="ee-item" data-id="c12-b-05" data-kind="problem" data-label="12.17">
 <p><strong>12.17</strong> القيم السنوية لمشروع عام: منافع 800,000 دينار، وأضرار 100,000 دينار، وتكاليف 500,000 دينار. ما المنفعة الصافية للمجتمع؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-17">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>800</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>100</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>500</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>200</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+800\mathord{,}000 - 100\mathord{,}000 - 500\mathord{,}000 = 200\mathord{,}000
+</annotation></semantics></math></p>
+<p>موجبة: المجتمع يكسب من المشروع.</p>
+</details>
 </div>
 <div id="prob-12-18" class="ee-item" data-id="c12-b-06" data-kind="problem" data-label="12.18">
 <p><strong>12.18</strong> صنف كل بند في مشروع مكب نفايات صحي جديد: (أ) ثمن الأرض الذي دفعته البلدية. (ب) انخفاض أمراض الجهاز التنفسي في المدينة. (ج) الروائح على قرية قريبة. (د) رسوم تدفعها المصانع لرمي نفاياتها. (هـ) توفير تكلفة نقل النفايات إلى المكب القديم البعيد، الذي كانت تدفعه البلدية.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-18">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ) تكلفة. (ب) منفعة. (ج) ضرر. (د) تقلل التكلفة، لأن البلدية تحصلها. (هـ) تقلل التكلفة، لأن البلدية هي التي توفر.</p>
+</details>
 </div>
 <div id="prob-12-19" class="ee-item" data-id="c12-b-07" data-kind="problem" data-label="12.19">
 <p><strong>12.19</strong> خط مجاري جديد يخدم 2,000 بيتا. قيمة البيت المتوسط 15,000 دينار، ويتوقع المقيمون أن ترتفع قيمته 12% بسبب الخط. هل نضيف هذا الارتفاع إلى المنافع، إذا كنا قد حسبنا أيضا انخفاض أمراض السكان وتوفير تكلفة تفريغ الحفر الامتصاصية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-19">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>ارتفاع القيمة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>15</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>12</mn><mi>%</mi><mo>=</mo><mn>3</mn><mi>,</mi><mn>600</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+2\mathord{,}000 \times 15\mathord{,}000 \times 12\% = 3\mathord{,}600\mathord{,}000
+</annotation></semantics></math></p>
+<p>لا نضيفه. سعر البيت ارتفع لأن المشتري يتوقع نفس المنافع التي حسبناها: صحة أفضل وتوفير التفريغ. إضافته تحسب المنافع مرتين.</p>
+</details>
 </div>
 <div id="prob-12-20" class="ee-item" data-id="c12-b-08" data-kind="problem" data-label="12.20">
 <p><strong>12.20</strong> مركز صحي في قرية يغني 250 مريضا شهريا عن السفر إلى المدينة. كل رحلة تكلف المريض 4 دينار مواصلات، وتضيع عليه يوم عمل قيمته 25 دينار. ما المنفعة السنوية من هذا التوفير وحده؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-20">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>250</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>+</mo><mn>25</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>12</mn><mo>=</mo><mn>87</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+250 \times (4 + 25) \times 12 = 87\mathord{,}000
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-21" class="ee-item" data-id="c12-b-09" data-kind="problem" data-label="12.21">
 <p><strong>12.21</strong> خزان سد يغمر 120 دونم أرض زراعية، كان صافي دخل الدونم منها 900 دينار سنويا. الحكومة دفعت تعويضا للمزارعين عن الأرض. هل يبقى دخل الأرض ضررا في تحليل المشروع؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-21">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>نعم. المجتمع فقد إنتاج الأرض:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow><mo>=</mo><mn>120</mn><mo>×</mo><mn>900</mn><mo>=</mo><mn>108</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+\mathrm{Dis} = 120 \times 900 = 108\mathord{,}000
+</annotation></semantics></math></p>
+<p>التعويض نقل مال من الحكومة إلى المزارعين، فهو تكلفة على الحكومة. لكنه لا يعيد الإنتاج المفقود. نحسب واحدا فقط: إما ثمن الأرض تكلفة في السنة 0، إذا كان يعكس قيمة إنتاجها، وإما الدخل الضائع ضررا سنويا. لا الاثنين.</p>
+</details>
 </div>
 <div id="prob-12-22" class="ee-item" data-id="c12-b-10" data-kind="problem" data-label="12.22">
 <p><strong>12.22</strong> مدرسة جديدة في حي تخفض عدد الطلاب الذين يقطعون أكثر من 5 كيلومترات يوميا من 900 إلى 400. دراسة تقدر أن 30% ممن كانوا يقطعون هذه المسافة كانوا سيتركون الدراسة مبكرا. كم طالبا إضافيا يتوقع أن يكمل دراسته سنويا؟ ولماذا لا نحول هذا مباشرة إلى دنانير؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-22">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>900</mn><mo>−</mo><mn>400</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>30</mn><mi>%</mi><mo>=</mo><mn>150.00</mn></mrow><annotation encoding="application/x-tex">
+(900 - 400) \times 30\% = 150.00
+</annotation></semantics></math></p>
+<p>قيمة إكمال الدراسة تشمل دخلا أعلى لاحقا، وأشياء لا سعر لها. تقديرها بالدنانير ممكن لكنه خلافي. الأوضح أن نقارن تكلفة كل طالب إضافي يكمل الدراسة بين البدائل، بتحليل الفعالية مقابل التكلفة.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ج-نسبة-المنفعة-إلى-التكلفة-لمشروع-واحد" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-ج-نسبة-المنفعة-إلى-التكلفة-لمشروع-واحد">الجزء ج: نسبة المنفعة إلى التكلفة لمشروع واحد</h3>
 <div id="prob-12-23" class="ee-item" data-id="c12-c-01" data-kind="problem" data-label="12.23">
 <p><strong>12.23</strong> حديقة عامة تكلف 1,500,000 دينار، وصيانتها 40,000 دينار سنويا، ومنافعها 210,000 دينار سنويا لمدة 20 سنة. احسب نسبة المنفعة إلى التكلفة بنسبة 6%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-23">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>11.4699</mn></mrow><annotation encoding="application/x-tex">
+(P/A,\ 6\%,\ 20) = 11.4699
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>B</mi><mi>C</mi></mfrac><mo>=</mo><mfrac><mrow><mn>210</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>11.4699</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>11.4699</mn></mrow></mfrac><mo>=</mo><mn>1.2297</mn></mrow><annotation encoding="application/x-tex">
+\frac{B}{C} = \frac{210\mathord{,}000 \times 11.4699}{1\mathord{,}500\mathord{,}000 + 40\mathord{,}000 \times 11.4699} = 1.2297
+</annotation></semantics></math></p>
+<p>المشروع مجد.</p>
+</details>
 </div>
 <div id="prob-12-24" class="ee-item" data-id="c12-c-02" data-kind="problem" data-label="12.24">
 <p><strong>12.24</strong> محطة تحلية صغيرة تكلف 6,000,000 دينار، وتشغيلها 150,000 دينار سنويا، وتباع معداتها بمبلغ 1,000,000 دينار بعد 30 سنة. منافعها 700,000 دينار سنويا، وأضرارها على الشاطئ 80,000 دينار سنويا. احسب النسبة التقليدية بنسبة 5%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-24">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>15.3725</mn><mspace width="2.0em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.2314</mn></mrow><annotation encoding="application/x-tex">
+(P/A,\ 5\%,\ 30) = 15.3725 \qquad (P/F,\ 5\%,\ 30) = 0.2314
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>B</mi><mo>−</mo><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow></mrow><mrow><mi>I</mi><mo>+</mo><msup><mi>C</mi><mo>′</mo></msup><mo>−</mo><mi>S</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>700</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>80</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>15.3725</mn></mrow><mrow><mn>6</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>150</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>15.3725</mn><mo>−</mo><mn>1</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.2314</mn></mrow></mfrac><mo>=</mo><mn>1.1804</mn></mrow><annotation encoding="application/x-tex">
+\frac{B - \mathrm{Dis}}{I + C' - S} = \frac{(700\mathord{,}000 - 80\mathord{,}000) \times 15.3725}{6\mathord{,}000\mathord{,}000 + 150\mathord{,}000 \times 15.3725 - 1\mathord{,}000\mathord{,}000 \times 0.2314} = 1.1804
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-25" class="ee-item" data-id="c12-c-03" data-kind="problem" data-label="12.25">
 <p><strong>12.25</strong> طريق إلى منطقة صناعية جديدة يكلف 900,000 دينار، وصيانته 20,000 دينار سنويا. منافعه 60,000 دينار في السنة الأولى، وتزيد 5,000 دينار كل سنة مع نمو المنطقة، لمدة 20 سنة. احسب النسبة بنسبة 6%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-25">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المنافع سلسلة متدرجة خطيا، كما في الفصل الثاني:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>B</mi></msub><mo>=</mo><mn>60</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>5</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>G</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>,</mi><mn>124</mn><mi>,</mi><mn>347.50</mn></mrow><annotation encoding="application/x-tex">
+PW_B = 60\mathord{,}000\,(P/A,\ 6\%,\ 20) + 5\mathord{,}000\,(P/G,\ 6\%,\ 20) = 1\mathord{,}124\mathord{,}347.50
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>C</mi></msub><mo>=</mo><mn>900</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>20</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>,</mi><mn>129</mn><mi>,</mi><mn>398.42</mn></mrow><annotation encoding="application/x-tex">
+PW_C = 900\mathord{,}000 + 20\mathord{,}000\,(P/A,\ 6\%,\ 20) = 1\mathord{,}129\mathord{,}398.42
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>B</mi><mi>C</mi></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mi>,</mi><mn>124</mn><mi>,</mi><mn>347.50</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>129</mn><mi>,</mi><mn>398.42</mn></mrow></mfrac><mo>=</mo><mn>0.9955</mn></mrow><annotation encoding="application/x-tex">
+\frac{B}{C} = \frac{1\mathord{,}124\mathord{,}347.50}{1\mathord{,}129\mathord{,}398.42} = 0.9955
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-26" class="ee-item" data-id="c12-c-04" data-kind="problem" data-label="12.26">
 <p><strong>12.26</strong> خط حافلات عامة يحتاج استثمارا 2,000,000 دينار، وتكاليف إضافية 30,000 دينار سنويا. منافع الركاب 150,000 دينار في السنة الأولى، وتنمو 4% سنويا، لمدة 25 سنة. احسب النسبة بنسبة 6%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-26">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المنافع سلسلة متدرجة نسبيا:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>B</mi></msub><mo>=</mo><mn>150</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><msub><mi>A</mi><mn>1</mn></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>25</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>,</mi><mn>841</mn><mi>,</mi><mn>478.39</mn></mrow><annotation encoding="application/x-tex">
+PW_B = 150\mathord{,}000\,(P/A_1,\ 4\%,\ 6\%,\ 25) = 2\mathord{,}841\mathord{,}478.39
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>C</mi></msub><mo>=</mo><mn>2</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>25</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>,</mi><mn>383</mn><mi>,</mi><mn>500.68</mn></mrow><annotation encoding="application/x-tex">
+PW_C = 2\mathord{,}000\mathord{,}000 + 30\mathord{,}000\,(P/A,\ 6\%,\ 25) = 2\mathord{,}383\mathord{,}500.68
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>B</mi><mi>C</mi></mfrac><mo>=</mo><mn>1.1921</mn></mrow><annotation encoding="application/x-tex">
+\frac{B}{C} = 1.1921
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-27" class="ee-item" data-id="c12-c-05" data-kind="problem" data-label="12.27">
 <p><strong>12.27</strong> محطة ضخ تكلف 3,000,000 دينار، وتشغيلها 80,000 دينار سنويا لمدة 30 سنة. ما أقل منفعة سنوية تجعل المشروع مجديا بنسبة 5%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-27">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المشروع مجد إذا كانت النسبة 1 على الأقل، أي إذا غطت المنافع التكاليف:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>80</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
+B\,(P/A,\ 5\%,\ 30) = 3\mathord{,}000\mathord{,}000 + 80\mathord{,}000\,(P/A,\ 5\%,\ 30)
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>80</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>275</mn><mi>,</mi><mn>154.31</mn></mrow><annotation encoding="application/x-tex">
+B = 3\mathord{,}000\mathord{,}000\,(A/P,\ 5\%,\ 30) + 80\mathord{,}000 = 275\mathord{,}154.31
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-28" class="ee-item" data-id="c12-c-06" data-kind="problem" data-label="12.28">
 <p><strong>12.28</strong> مشروع عام يكلف 5,000,000 دينار، وصيانته 100,000 دينار سنويا، ومنافعه 600,000 دينار سنويا. نسبة الخصم 5%. كم سنة يجب أن يعمل المشروع حتى تصل النسبة إلى 1؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-28">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المنفعة الصافية السنوية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>600</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>100</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>500</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+600\mathord{,}000 - 100\mathord{,}000 = 500\mathord{,}000
+</annotation></semantics></math></p>
+<p>نبحث عن n التي تجعل قيمتها الحالية تساوي الاستثمار:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+500\mathord{,}000\,(P/A,\ 5\%,\ n) = 5\mathord{,}000\mathord{,}000
+</annotation></semantics></math></p>
+<pre class="excel"><code>=NPER(5%, 500000, -5000000)</code></pre>
+<p>n تساوي 14.21 سنة. إذا كان العمر المتوقع أطول، فالمشروع مجد.</p>
+</details>
 </div>
 <div id="prob-12-29" class="ee-item" data-id="c12-c-07" data-kind="problem" data-label="12.29">
 <p><strong>12.29</strong> مشروع عام يكلف 4,000,000 دينار، وصيانته 100,000 دينار سنويا، ومنافعه 390,000 دينار سنويا لمدة 30 سنة. ما أعلى نسبة خصم يبقى المشروع عندها مجديا؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-29">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>النسبة تساوي 1 بالضبط عندما تتساوى القيمة الحالية للمنفعة الصافية مع الاستثمار. هذه هي نسبة الخصم التي تجعل القيمة الحالية الصافية صفرا، أي معدل العائد الداخلي للمشروع:</p>
+<pre class="excel"><code>=RATE(30, 290000, -4000000)</code></pre>
+<p>5.98%. بأي نسبة خصم أقل منها، النسبة أكبر من 1.</p>
+</details>
 </div>
 <div id="prob-12-30" class="ee-item" data-id="c12-c-08" data-kind="problem" data-label="12.30">
 <p><strong>12.30</strong> مشروع عام يكلف 1,200,000 دينار، وصيانته 25,000 دينار سنويا، ومنافعه 140,000 دينار سنويا لمدة 25 سنة. احسب النسبة عند 3% و6% و9%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-30">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>نسبة الخصم</th>
+<th>المنافع الحالية على التكاليف الحالية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3%</td>
+<td>1.4907</td>
+</tr>
+<tr class="even">
+<td>6%</td>
+<td>1.1777</td>
+</tr>
+<tr class="odd">
+<td>9%</td>
+<td>0.9513</td>
+</tr>
+</tbody>
+</table>
+<p>مثال عند 6%:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>140</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>25</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>1</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>25</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>25</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mn>1.1777</mn></mrow><annotation encoding="application/x-tex">
+\frac{140\mathord{,}000\,(P/A,\ 6\%,\ 25)}{1\mathord{,}200\mathord{,}000 + 25\mathord{,}000\,(P/A,\ 6\%,\ 25)} = 1.1777
+</annotation></semantics></math></p>
+<p>النسبة تنخفض كلما ارتفعت نسبة الخصم، لأن المنافع موزعة على السنين والاستثمار في البداية.</p>
+</details>
 </div>
 <div id="prob-12-31" class="ee-item" data-id="c12-c-09" data-kind="problem" data-label="12.31">
 <p><strong>12.31</strong> مبنى مدرسة يبنى على سنتين: 800,000 دينار الآن، و600,000 دينار بعد سنة. تبدأ المدرسة العمل في نهاية السنة الثانية، فتعطي منافع 230,000 دينار سنويا وتكلف تشغيلا 30,000 دينار سنويا، من السنة 2 إلى السنة 21. احسب النسبة بنسبة 6%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-31">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المنافع والتشغيل سلسلة تبدأ في السنة 2، فننقلها إلى السنة 1 بالمعامل P/A، ثم إلى السنة 0:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>B</mi></msub><mo>=</mo><mn>230</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>,</mi><mn>488</mn><mi>,</mi><mn>756.49</mn></mrow><annotation encoding="application/x-tex">
+PW_B = 230\mathord{,}000\,(P/A,\ 6\%,\ 20)\,(P/F,\ 6\%,\ 1) = 2\mathord{,}488\mathord{,}756.49
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>C</mi></msub><mo>=</mo><mn>800</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>600</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>30</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>,</mi><mn>690</mn><mi>,</mi><mn>658.15</mn></mrow><annotation encoding="application/x-tex">
+PW_C = 800\mathord{,}000 + 600\mathord{,}000\,(P/F,\ 6\%,\ 1) + 30\mathord{,}000\,(P/A,\ 6\%,\ 20)\,(P/F,\ 6\%,\ 1) = 1\mathord{,}690\mathord{,}658.15
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>B</mi><mi>C</mi></mfrac><mo>=</mo><mn>1.4721</mn></mrow><annotation encoding="application/x-tex">
+\frac{B}{C} = 1.4721
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-32" class="ee-item" data-id="c12-c-10" data-kind="problem" data-label="12.32">
 <p><strong>12.32</strong> مشروع عام قدرت تكلفته 2,500,000 دينار، وصيانته 60,000 دينار سنويا، ومنافعه 300,000 دينار سنويا لمدة 25 سنة، بنسبة خصم 5%. المشاريع العامة المشابهة تجاوزت تقديرها بمتوسط 20%. احسب النسبة بالتقدير، ثم بعد التجاوز.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-32">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>25</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>14.0939</mn></mrow><annotation encoding="application/x-tex">
+(P/A,\ 5\%,\ 25) = 14.0939
+</annotation></semantics></math></p>
+<p>بالتقدير:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>300</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>14.0939</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>60</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>14.0939</mn></mrow></mfrac><mo>=</mo><mn>1.2638</mn></mrow><annotation encoding="application/x-tex">
+\frac{300\mathord{,}000 \times 14.0939}{2\mathord{,}500\mathord{,}000 + 60\mathord{,}000 \times 14.0939} = 1.2638
+</annotation></semantics></math></p>
+<p>بعد التجاوز:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>300</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>14.0939</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>20</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>60</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>14.0939</mn></mrow></mfrac><mo>=</mo><mn>1.0995</mn></mrow><annotation encoding="application/x-tex">
+\frac{300\mathord{,}000 \times 14.0939}{2\mathord{,}500\mathord{,}000 \times (1 + 20\%) + 60\mathord{,}000 \times 14.0939} = 1.0995
+</annotation></semantics></math></p>
+<p>المشروع يبقى مجديا حتى مع التجاوز.</p>
+</details>
 </div>
 <div id="prob-12-33" class="ee-item" data-id="c12-c-11" data-kind="problem" data-label="12.33">
 <p><strong>12.33</strong> القيمة الحالية لمنافع مشروع 4,200,000 دينار، ولتكاليفه 3,500,000 دينار. احسب النسبة والقيمة الحالية الصافية للمجتمع. هل تتفقان على القرار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-33">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>4</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>3</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.2000</mn><mspace width="2.0em"></mspace><mn>4</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>700</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+\frac{4\mathord{,}200\mathord{,}000}{3\mathord{,}500\mathord{,}000} = 1.2000 \qquad 4\mathord{,}200\mathord{,}000 - 3\mathord{,}500\mathord{,}000 = 700\mathord{,}000
+</annotation></semantics></math></p>
+<p>نعم، دائما: النسبة أكبر من 1 إذا وفقط إذا كانت القيمة الصافية موجبة. المشروع مجد.</p>
+</details>
 </div>
 <div id="prob-12-34" class="ee-item" data-id="c12-c-12" data-kind="problem" data-label="12.34">
 <p><strong>12.34</strong> مشروع يكلف 1,800,000 دينار، وصيانته 50,000 دينار سنويا، ومنافعه 260,000 دينار سنويا لمدة 25 سنة. احسب النسبة بالقيمة الحالية، ثم بالقيمة السنوية، بنسبة 6%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-34">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>بالقيمة الحالية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>260</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>12.7834</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>800</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>50</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>12.7834</mn></mrow></mfrac><mo>=</mo><mn>1.3626</mn></mrow><annotation encoding="application/x-tex">
+\frac{260\mathord{,}000 \times 12.7834}{1\mathord{,}800\mathord{,}000 + 50\mathord{,}000 \times 12.7834} = 1.3626
+</annotation></semantics></math></p>
+<p>بالقيمة السنوية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>260</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>800</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>25</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>50</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.3626</mn></mrow><annotation encoding="application/x-tex">
+\frac{260\mathord{,}000}{1\mathord{,}800\mathord{,}000\,(A/P,\ 6\%,\ 25) + 50\mathord{,}000} = 1.3626
+</annotation></semantics></math></p>
+<p>النتيجة واحدة: القسمة على نفس المعامل في البسط والمقام لا تغير النسبة.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-د-النسبة-التقليدية-والمعدلة-والأضرار" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-د-النسبة-التقليدية-والمعدلة-والأضرار">الجزء د: النسبة التقليدية والمعدلة والأضرار</h3>
 <div id="prob-12-35" class="ee-item" data-id="c12-d-01" data-kind="problem" data-label="12.35">
 <p><strong>12.35</strong> القيم الحالية لمشروع: منافع 6,000,000، وأضرار 500,000، واستثمار 3,000,000، وتشغيل وصيانة 1,200,000، وقيمة بيع 200,000 دينار. احسب النسبة التقليدية والنسبة المعدلة.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-35">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>B</mi><mo>−</mo><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow></mrow><mrow><mi>I</mi><mo>+</mo><msup><mi>C</mi><mo>′</mo></msup><mo>−</mo><mi>S</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>6</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>500</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>1</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>200</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.3750</mn></mrow><annotation encoding="application/x-tex">
+\frac{B - \mathrm{Dis}}{I + C' - S} = \frac{6\mathord{,}000\mathord{,}000 - 500\mathord{,}000}{3\mathord{,}000\mathord{,}000 + 1\mathord{,}200\mathord{,}000 - 200\mathord{,}000} = 1.3750
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>B</mi><mo>−</mo><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow><mo>−</mo><msup><mi>C</mi><mo>′</mo></msup></mrow><mrow><mi>I</mi><mo>−</mo><mi>S</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>6</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>500</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>1</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>200</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.5357</mn></mrow><annotation encoding="application/x-tex">
+\frac{B - \mathrm{Dis} - C'}{I - S} = \frac{6\mathord{,}000\mathord{,}000 - 500\mathord{,}000 - 1\mathord{,}200\mathord{,}000}{3\mathord{,}000\mathord{,}000 - 200\mathord{,}000} = 1.5357
+</annotation></semantics></math></p>
+<p>القرار واحد: مجد.</p>
+</details>
 </div>
 <div id="prob-12-36" class="ee-item" data-id="c12-d-02" data-kind="problem" data-label="12.36">
 <p><strong>12.36</strong> مركز شباب يكلف 2,500,000 دينار، وتشغيله 70,000 دينار سنويا لمدة 30 سنة. منافعه 330,000 دينار سنويا، وأضراره على الجيران 40,000 دينار سنويا. احسب النسبتين بنسبة 5%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-36">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>15.3725</mn></mrow><annotation encoding="application/x-tex">
+(P/A,\ 5\%,\ 30) = 15.3725
+</annotation></semantics></math></p>
+<p>التقليدية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>330</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>15.3725</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>70</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>15.3725</mn></mrow></mfrac><mo>=</mo><mn>1.2466</mn></mrow><annotation encoding="application/x-tex">
+\frac{(330\mathord{,}000 - 40\mathord{,}000) \times 15.3725}{2\mathord{,}500\mathord{,}000 + 70\mathord{,}000 \times 15.3725} = 1.2466
+</annotation></semantics></math></p>
+<p>المعدلة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>330</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>70</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>15.3725</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.3528</mn></mrow><annotation encoding="application/x-tex">
+\frac{(330\mathord{,}000 - 40\mathord{,}000 - 70\mathord{,}000) \times 15.3725}{2\mathord{,}500\mathord{,}000} = 1.3528
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-37" class="ee-item" data-id="c12-d-03" data-kind="problem" data-label="12.37">
 <p><strong>12.37</strong> القيمة الحالية لمنافع مشروع 3,000,000 دينار، ولأضراره 400,000، ولتكاليفه 2,400,000. احسب النسبة مرة بطرح الأضرار من المنافع، ومرة بإضافتها إلى التكاليف.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-37">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>400</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.0833</mn></mrow><annotation encoding="application/x-tex">
+\frac{3\mathord{,}000\mathord{,}000 - 400\mathord{,}000}{2\mathord{,}400\mathord{,}000} = 1.0833
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>400</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.0714</mn></mrow><annotation encoding="application/x-tex">
+\frac{3\mathord{,}000\mathord{,}000}{2\mathord{,}400\mathord{,}000 + 400\mathord{,}000} = 1.0714
+</annotation></semantics></math></p>
+<p>القيمتان مختلفتان، والقرار واحد: مجد. لذلك لا يقارن رقما نسبة من جهتين مختلفتين إلا إذا عرفنا كيف وضعت الأضرار.</p>
+</details>
 </div>
 <div id="prob-12-38" class="ee-item" data-id="c12-d-04" data-kind="problem" data-label="12.38">
 <p><strong>12.38</strong> القيمة الحالية لمنافع مشروع 5,000,000 دينار، ولتكاليفه 4,000,000 دينار. أهالي منطقة مجاورة يعترضون بسبب الضجيج. ما أكبر قيمة حالية للأضرار يبقى المشروع معها مجديا؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-38">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المشروع مجد ما دامت المنافع ناقص الأضرار لا تقل عن التكاليف:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>−</mo><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow><mo>≥</mo><mn>4</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+5\mathord{,}000\mathord{,}000 - \mathrm{Dis} \ge 4\mathord{,}000\mathord{,}000
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow><mo>≤</mo><mn>1</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+\mathrm{Dis} \le 1\mathord{,}000\mathord{,}000
+</annotation></semantics></math></p>
+<p>إذا قدرت الأضرار بأكثر من 1,000,000 دينار، يصبح المشروع غير مجد. هذا الرقم يحدد كم يستحق أن تنفق الجهة على عزل الضجيج.</p>
+</details>
 </div>
 <div id="prob-12-39" class="ee-item" data-id="c12-d-05" data-kind="problem" data-label="12.39">
 <p><strong>12.39</strong> نسبة تقليدية ونسبة معدلة لمشروع يكلف 1,000,000 دينار، وتشغيله 50,000 دينار سنويا، ومنافعه 160,000 دينار سنويا لمدة 20 سنة، بنسبة 6%. أيهما أبعد عن 1؟ ولماذا؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-39">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>160</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>11.4699</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>50</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>11.4699</mn></mrow></mfrac><mo>=</mo><mn>1.1663</mn><mspace width="2.0em"></mspace><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>160</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>50</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>11.4699</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.2617</mn></mrow><annotation encoding="application/x-tex">
+\frac{160\mathord{,}000 \times 11.4699}{1\mathord{,}000\mathord{,}000 + 50\mathord{,}000 \times 11.4699} = 1.1663 \qquad \frac{(160\mathord{,}000 - 50\mathord{,}000) \times 11.4699}{1\mathord{,}000\mathord{,}000} = 1.2617
+</annotation></semantics></math></p>
+<p>المعدلة أبعد عن 1 دائما. نقل نفس المبلغ من المقام إلى البسط، بإشارة سالبة، يكبر النسبة إذا كانت فوق 1، ويصغرها إذا كانت تحت 1.</p>
+</details>
 </div>
 <div id="prob-12-40" class="ee-item" data-id="c12-d-06" data-kind="problem" data-label="12.40">
 <p><strong>12.40</strong> جهة مانحة تقبل المشاريع ذات النسبة الأعلى من 1.5 فقط. لماذا يجب أن تحدد الجهة أي نسبة تقصد، التقليدية أم المعدلة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-40">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>عتبة 1 لا تتأثر بنوع النسبة، لكن أي عتبة أخرى تتأثر. مشروع قد تكون نسبته المعدلة 1.6 والتقليدية 1.3، فيقبل بواحدة ويرفض بالأخرى.</p>
+</details>
 </div>
 <div id="prob-12-41" class="ee-item" data-id="c12-d-07" data-kind="problem" data-label="12.41">
 <p><strong>12.41</strong> مسبح بلدي يكلف 3,000,000 دينار، وتشغيله 90,000 دينار سنويا. البلدية تحصل رسوم دخول 60,000 دينار سنويا. منافع السكان من المسبح، بعد ما يدفعونه من رسوم، 380,000 دينار سنويا. العمر 25 سنة، والنسبة 5%. احسب النسبة الصحيحة. ثم احسبها بالخطأ الشائع: إضافة الرسوم إلى المنافع.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-41">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الرسوم تقلل تكلفة البلدية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>380</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>14.0939</mn></mrow><mrow><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>90</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>60</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>14.0939</mn></mrow></mfrac><mo>=</mo><mn>1.5647</mn></mrow><annotation encoding="application/x-tex">
+\frac{380\mathord{,}000 \times 14.0939}{3\mathord{,}000\mathord{,}000 + (90\mathord{,}000 - 60\mathord{,}000) \times 14.0939} = 1.5647
+</annotation></semantics></math></p>
+<p>الخطأ الشائع:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>380</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>60</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>14.0939</mn></mrow><mrow><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>90</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>14.0939</mn></mrow></mfrac><mo>=</mo><mn>1.4528</mn></mrow><annotation encoding="application/x-tex">
+\frac{(380\mathord{,}000 + 60\mathord{,}000) \times 14.0939}{3\mathord{,}000\mathord{,}000 + 90\mathord{,}000 \times 14.0939} = 1.4528
+</annotation></semantics></math></p>
+<p>الرقمان قريبان، لكن الثاني يخلط ما يكسبه الناس بما تجمعه البلدية منهم.</p>
+</details>
 </div>
 <div id="prob-12-42" class="ee-item" data-id="c12-d-08" data-kind="problem" data-label="12.42">
 <p><strong>12.42</strong> محلل حسب نسبة مشروع بدون الأضرار. القيم الحالية: منافع 7,000,000، وأضرار 900,000، واستثمار 4,000,000، وتشغيل 1,500,000 دينار. كم كانت نسبته؟ وكم النسبة الصحيحة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-42">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>حساب المحلل:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>7</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>4</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.2727</mn></mrow><annotation encoding="application/x-tex">
+\frac{7\mathord{,}000\mathord{,}000}{4\mathord{,}000\mathord{,}000 + 1\mathord{,}500\mathord{,}000} = 1.2727
+</annotation></semantics></math></p>
+<p>الصحيح:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>7</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>900</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>4</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.1091</mn></mrow><annotation encoding="application/x-tex">
+\frac{7\mathord{,}000\mathord{,}000 - 900\mathord{,}000}{4\mathord{,}000\mathord{,}000 + 1\mathord{,}500\mathord{,}000} = 1.1091
+</annotation></semantics></math></p>
+<p>القرار لم يتغير، لكن المشروع أقل جدوى مما بدا.</p>
+</details>
 </div>
 <div id="prob-12-43" class="ee-item" data-id="c12-d-09" data-kind="problem" data-label="12.43">
 <p><strong>12.43</strong> احسب القيمة الحالية الصافية للمجتمع لمشروع يكلف 1,500,000 دينار، وتشغيله 40,000 دينار سنويا، ومنافعه 220,000 وأضراره 30,000 دينار سنويا لمدة 20 سنة، بنسبة 6%. هل تحتاج النسبة بعدها؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-43">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>220</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>30</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>40</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>220</mn><mi>,</mi><mn>488.18</mn></mrow><annotation encoding="application/x-tex">
+PW = (220\mathord{,}000 - 30\mathord{,}000 - 40\mathord{,}000)\,(P/A,\ 6\%,\ 20) - 1\mathord{,}500\mathord{,}000 = 220\mathord{,}488.18
+</annotation></semantics></math></p>
+<p>لمشروع واحد لا: القيمة الصافية الموجبة تعني نسبة أكبر من 1، وتعطي نفس القرار. كثير من الدول تطلب النسبة في التقارير لأنها مألوفة للمسؤولين.</p>
+</details>
 </div>
 <div id="prob-12-44" class="ee-item" data-id="c12-d-10" data-kind="problem" data-label="12.44">
 <p><strong>12.44</strong> لماذا تفضل بعض الجهات النسبة المعدلة لترتيب المشاريع؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-44">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المقام فيها الاستثمار فقط، وهو المورد المحدود في الميزانية الرأسمالية. فالنسبة تقيس المنفعة الصافية لكل دينار استثمار، مثل مؤشر الربحية في <a href="ch11.html#sec-budget" class="quarto-xref"><span>القسم 11.7</span></a>.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-هـ-القيمة-السنوية-والمشاريع-الدائمة" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-هـ-القيمة-السنوية-والمشاريع-الدائمة">الجزء هـ: القيمة السنوية والمشاريع الدائمة</h3>
 <div id="prob-12-45" class="ee-item" data-id="c12-e-01" data-kind="problem" data-label="12.45">
 <p><strong>12.45</strong> سد يخدم بلا نهاية يكلف 15,000,000 دينار، وصيانته 200,000 دينار سنويا، ومنافعه 1,400,000 دينار سنويا. احسب النسبة بنسبة 5%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-45">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>15</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>5</mn><mi>%</mi><mo>+</mo><mn>200</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.4737</mn></mrow><annotation encoding="application/x-tex">
+\frac{1\mathord{,}400\mathord{,}000}{15\mathord{,}000\mathord{,}000 \times 5\% + 200\mathord{,}000} = 1.4737
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-46" class="ee-item" data-id="c12-e-02" data-kind="problem" data-label="12.46">
 <p><strong>12.46</strong> جسر حجري يخدم بلا نهاية. يكلف 8,000,000 دينار، وصيانته 150,000 دينار سنويا، ويحتاج تجديد سطحه كل 10 سنوات بتكلفة 500,000 دينار. منافعه 900,000 دينار سنويا. احسب النسبة بنسبة 4%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-46">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>التجديد الدوري يتحول إلى مبلغ سنوي بمعامل صندوق الادخار:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>41</mn><mi>,</mi><mn>645.47</mn></mrow><annotation encoding="application/x-tex">
+500\mathord{,}000\,(A/F,\ 4\%,\ 10) = 41\mathord{,}645.47
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>B</mi><mi>C</mi></mfrac><mo>=</mo><mfrac><mrow><mn>900</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>8</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>4</mn><mi>%</mi><mo>+</mo><mn>150</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>41</mn><mi>,</mi><mn>645.47</mn></mrow></mfrac><mo>=</mo><mn>1.7590</mn></mrow><annotation encoding="application/x-tex">
+\frac{B}{C} = \frac{900\mathord{,}000}{8\mathord{,}000\mathord{,}000 \times 4\% + 150\mathord{,}000 + 41\mathord{,}645.47} = 1.7590
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-47" class="ee-item" data-id="c12-e-03" data-kind="problem" data-label="12.47">
 <p><strong>12.47</strong> حافلات نقل مدرسي تكلف 2,000,000 دينار، وتشغيلها 60,000 دينار سنويا، وتباع بمبلغ 300,000 دينار بعد 20 سنة. منافعها 320,000 دينار سنويا. احسب النسبة بالقيمة السنوية، بنسبة 6%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-47">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>تكلفة استرداد رأس المال، كما في الفصل الثالث:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>R</mi><mo>=</mo><mn>2</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>300</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>166</mn><mi>,</mi><mn>213.75</mn></mrow><annotation encoding="application/x-tex">
+CR = 2\mathord{,}000\mathord{,}000\,(A/P,\ 6\%,\ 20) - 300\mathord{,}000\,(A/F,\ 6\%,\ 20) = 166\mathord{,}213.75
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>B</mi><mi>C</mi></mfrac><mo>=</mo><mfrac><mrow><mn>320</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>166</mn><mi>,</mi><mn>213.75</mn><mo>+</mo><mn>60</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.4146</mn></mrow><annotation encoding="application/x-tex">
+\frac{B}{C} = \frac{320\mathord{,}000}{166\mathord{,}213.75 + 60\mathord{,}000} = 1.4146
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-48" class="ee-item" data-id="c12-e-04" data-kind="problem" data-label="12.48">
 <p><strong>12.48</strong> ميناء صيد يكلف 20,000,000 دينار، وصيانته 300,000 دينار سنويا، ويخدم بلا نهاية. ما أقل منفعة سنوية تجعله مجديا بنسبة 5%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-48">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>20</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>5</mn><mi>%</mi><mo>+</mo><mn>300</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>1</mn><mi>,</mi><mn>300</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+B = 20\mathord{,}000\mathord{,}000 \times 5\% + 300\mathord{,}000 = 1\mathord{,}300\mathord{,}000
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-49" class="ee-item" data-id="c12-e-05" data-kind="problem" data-label="12.49">
 <p><strong>12.49</strong> مشروع دائم يكلف 10,000,000 دينار، وصيانته 200,000 دينار سنويا، ومنافعه 900,000 دينار سنويا. ما أعلى نسبة خصم يبقى عندها مجديا؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-49">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المشروع مجد ما دام:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>×</mo><mi>i</mi><mo>+</mo><mn>200</mn><mi>,</mi><mn>000</mn><mo>≤</mo><mn>900</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+10\mathord{,}000\mathord{,}000 \times i + 200\mathord{,}000 \le 900\mathord{,}000
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>≤</mo><mfrac><mrow><mn>900</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>200</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>10</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>7.00</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
+i \le \frac{900\mathord{,}000 - 200\mathord{,}000}{10\mathord{,}000\mathord{,}000} = 7.00\%
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-50" class="ee-item" data-id="c12-e-06" data-kind="problem" data-label="12.50">
 <p><strong>12.50</strong> مشروع يكلف 12,000,000 دينار، وصيانته 250,000 دينار سنويا، ومنافعه 1,100,000 دينار سنويا. احسب النسبة إذا كان عمره 50 سنة، ثم إذا كان بلا نهاية، بنسبة 5%. ماذا تلاحظ؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-50">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>بعمر 50 سنة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1</mn><mi>,</mi><mn>100</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>12</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>50</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>250</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.2124</mn></mrow><annotation encoding="application/x-tex">
+\frac{1\mathord{,}100\mathord{,}000}{12\mathord{,}000\mathord{,}000\,(A/P,\ 5\%,\ 50) + 250\mathord{,}000} = 1.2124
+</annotation></semantics></math></p>
+<p>بلا نهاية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1</mn><mi>,</mi><mn>100</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>12</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>5</mn><mi>%</mi><mo>+</mo><mn>250</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.2941</mn></mrow><annotation encoding="application/x-tex">
+\frac{1\mathord{,}100\mathord{,}000}{12\mathord{,}000\mathord{,}000 \times 5\% + 250\mathord{,}000} = 1.2941
+</annotation></semantics></math></p>
+<p>الفرق صغير. بعد خمسين سنة تقريبا، القيمة الحالية للسنوات الإضافية قليلة، فافتراض العمر الدائم تقريب مقبول للمنشآت الطويلة.</p>
+</details>
 </div>
 <div id="prob-12-51" class="ee-item" data-id="c12-e-07" data-kind="problem" data-label="12.51">
 <p><strong>12.51</strong> القيمة الحالية للتكاليف المرسملة لنظام صرف صحي دائم 30,000,000 دينار. ما القيمة السنوية المكافئة بنسبة 4%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-51">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>30</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>4</mn><mi>%</mi><mo>=</mo><mn>1</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
+</annotation></semantics></math></p>
+<p>إذا كانت المنافع السنوية أكبر من هذا المبلغ، فالمشروع مجد.</p>
+</details>
 </div>
 <div id="prob-12-52" class="ee-item" data-id="c12-e-08" data-kind="problem" data-label="12.52">
 <p><strong>12.52</strong> طريق يكلف 6,000,000 دينار. صيانته 100,000 دينار في السنة الأولى، وتزيد 5,000 دينار كل سنة مع تقادمه، لمدة 40 سنة. منافعه 700,000 دينار سنويا. احسب النسبة بالقيمة السنوية، بنسبة 5%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-52">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الصيانة المتدرجة إلى مبلغ سنوي متساو:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>5</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>G</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>40</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>166</mn><mi>,</mi><mn>887.36</mn></mrow><annotation encoding="application/x-tex">
+100\mathord{,}000 + 5\mathord{,}000\,(A/G,\ 5\%,\ 40) = 166\mathord{,}887.36
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>B</mi><mi>C</mi></mfrac><mo>=</mo><mfrac><mrow><mn>700</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>6</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>40</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>166</mn><mi>,</mi><mn>887.36</mn></mrow></mfrac><mo>=</mo><mn>1.3551</mn></mrow><annotation encoding="application/x-tex">
+\frac{B}{C} = \frac{700\mathord{,}000}{6\mathord{,}000\mathord{,}000\,(A/P,\ 5\%,\ 40) + 166\mathord{,}887.36} = 1.3551
+</annotation></semantics></math></p>
+</details>
 </div>
 <div id="prob-12-53" class="ee-item" data-id="c12-e-09" data-kind="problem" data-label="12.53">
 <p><strong>12.53</strong> مشروع يكلف 5,000,000 دينار اليوم. منافعه 600,000 دينار سنويا، وتشغيله 100,000 دينار سنويا، لمدة 30 سنة. التحليل الأول افترض أن المنافع تبدأ في السنة الأولى. الواقع أن البناء يأخذ 3 سنوات، فتبدأ المنافع في السنة 4. احسب النسبة المعدلة في الحالتين، بنسبة 5%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-53">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>منافع تبدأ في السنة الأولى:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>600</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>100</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>5</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.5372</mn></mrow><annotation encoding="application/x-tex">
+\frac{(600\mathord{,}000 - 100\mathord{,}000)\,(P/A,\ 5\%,\ 30)}{5\mathord{,}000\mathord{,}000} = 1.5372
+</annotation></semantics></math></p>
+<p>منافع مؤجلة 3 سنوات:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>600</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>100</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>5</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.3279</mn></mrow><annotation encoding="application/x-tex">
+\frac{(600\mathord{,}000 - 100\mathord{,}000)\,(P/A,\ 5\%,\ 30)\,(P/F,\ 5\%,\ 3)}{5\mathord{,}000\mathord{,}000} = 1.3279
+</annotation></semantics></math></p>
+<p>تأخير المنافع يخفض النسبة بنفس معامل الخصم. في المشاريع العامة، تأخير التنفيذ له ثمن.</p>
+</details>
 </div>
 <div id="prob-12-54" class="ee-item" data-id="c12-e-10" data-kind="problem" data-label="12.54">
 <p><strong>12.54</strong> لماذا يكفي أن نضرب الاستثمار في نسبة الخصم لنحصل على قيمته السنوية في مشروع دائم؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-54">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>إذا وضع المبلغ في حساب بهذه النسبة، فإن الفائدة السنوية عليه هي ما يمكن سحبه كل سنة بلا نهاية مع بقاء المبلغ. فهي القيمة السنوية المكافئة له.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-و-النسبة-التزايدية-للبدائل-المتنافية" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="الجزء-و-النسبة-التزايدية-للبدائل-المتنافية">الجزء و: النسبة التزايدية للبدائل المتنافية</h3>
 <div id="prob-12-55" class="ee-item" data-id="c12-f-01" data-kind="problem" data-label="12.55">
 <p><strong>12.55</strong> بديلان متنافيان لمحطة إطفاء. القيم الحالية: الأول تكاليفه 2,000,000 ومنافعه 2,600,000، والثاني تكاليفه 3,200,000 ومنافعه 3,900,000 دينار. أيهما تختار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-55">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الأول مجد منفردا:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>2</mn><mi>,</mi><mn>600</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.3000</mn></mrow><annotation encoding="application/x-tex">
+\frac{2\mathord{,}600\mathord{,}000}{2\mathord{,}000\mathord{,}000} = 1.3000
+</annotation></semantics></math></p>
+<p>الإضافة إلى الثاني:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi></mrow><mrow><mi mathvariant="normal">Δ</mi><mi>C</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mi>,</mi><mn>900</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>2</mn><mi>,</mi><mn>600</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>3</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>2</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.0833</mn></mrow><annotation encoding="application/x-tex">
+\frac{\Delta B}{\Delta C} = \frac{3\mathord{,}900\mathord{,}000 - 2\mathord{,}600\mathord{,}000}{3\mathord{,}200\mathord{,}000 - 2\mathord{,}000\mathord{,}000} = 1.0833
+</annotation></semantics></math></p>
+<p>الإضافة تبرر تكلفتها: نختار الثاني.</p>
+</details>
 </div>
 <div id="prob-12-56" class="ee-item" data-id="c12-f-02" data-kind="problem" data-label="12.56">
 <p><strong>12.56</strong> تصميمان لمركز رعاية مسنين، والعمر 25 سنة. التصميم س يكلف 1,500,000 دينار، وتشغيله 40,000 سنويا، ومنافعه 170,000 سنويا. التصميم ص يكلف 2,300,000 دينار، وتشغيله 50,000، ومنافعه 240,000. أيهما تختار بنسبة 6%؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-56">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>25</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12.7834</mn></mrow><annotation encoding="application/x-tex">
+(P/A,\ 6\%,\ 25) = 12.7834
+</annotation></semantics></math></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>التصميم</th>
+<th>التكاليف</th>
+<th>المنافع</th>
+<th>النسبة</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>س</td>
+<td>2,011,334</td>
+<td>2,173,171</td>
+<td>1.0805</td>
+</tr>
+<tr class="even">
+<td>ص</td>
+<td>2,939,168</td>
+<td>3,068,005</td>
+<td>1.0438</td>
+</tr>
+</tbody>
+</table>
+<p>س مجد مقابل عدم البناء. نقارن ص بـ س:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi></mrow><mrow><mi mathvariant="normal">Δ</mi><mi>C</mi></mrow></mfrac><mo>=</mo><mn>0.9644</mn></mrow><annotation encoding="application/x-tex">
+\frac{\Delta B}{\Delta C} = 0.9644
+</annotation></semantics></math></p>
+<p>الاختيار: س.</p>
+</details>
 </div>
 <div id="prob-12-57" class="ee-item" data-id="c12-f-03" data-kind="problem" data-label="12.57">
 <p><strong>12.57</strong> أربعة بدائل متنافية لشبكة مياه في بلدة، بالقيمة الحالية بآلاف الدنانير:</p>
@@ -1240,19 +1626,84 @@ choose: B</code></pre>
 </tbody>
 </table>
 <p>طبق النسبة التزايدية.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-57">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>البدائل مرتبة حسب التكاليف.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>المقارنة</th>
+<th>الفرق في المنافع</th>
+<th>الفرق في التكاليف</th>
+<th>النسبة</th>
+<th>الأفضل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>أ مقابل لا شيء</td>
+<td>1,500</td>
+<td>1,200</td>
+<td>1.250</td>
+<td>أ</td>
+</tr>
+<tr class="even">
+<td>ب مقابل أ</td>
+<td>800</td>
+<td>600</td>
+<td>1.333</td>
+<td>ب</td>
+</tr>
+<tr class="odd">
+<td>ج مقابل ب</td>
+<td>650</td>
+<td>700</td>
+<td>0.929</td>
+<td>ب</td>
+</tr>
+<tr class="even">
+<td>د مقابل ب</td>
+<td>1,500</td>
+<td>1,300</td>
+<td>1.154</td>
+<td>د</td>
+</tr>
+</tbody>
+</table>
+<p>الاختيار د. لاحظ أن ج رفض، لكن د قورن بـ ب وليس بـ ج، لأن ب كان الأفضل حتى تلك الخطوة. المنفعة الصافية لـ د 700، وهي الأكبر.</p>
+</details>
 </div>
 <div id="prob-12-58" class="ee-item" data-id="c12-f-04" data-kind="problem" data-label="12.58">
 <p><strong>12.58</strong> في المسألة السابقة، طالب قارن د بـ ج بدل ب، فحصل على نسبة تزايدية 1.40. ما الخطأ؟ وهل تغير القرار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-58">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>ج رفض في خطوته، فلا يصلح أساسا للمقارنة. المقارنة تكون دائما مع أفضل بديل حتى الآن، وهو ب. القرار لم يتغير هنا، لأن د أفضل من ب أيضا. لكن نفس الخطأ قد يقبل بديلا أفضل من ج المرفوض وأسوأ من ب.</p>
+</details>
 </div>
 <div id="prob-12-59" class="ee-item" data-id="c12-f-05" data-kind="problem" data-label="12.59">
 <p><strong>12.59</strong> موقعان لمكب نفايات. الأول: تكاليف 3,000,000، ومنافع 3,600,000، وأضرار 200,000 دينار. الثاني، أقرب إلى المدينة: تكاليف 4,200,000، ومنافع 5,100,000، وأضرار 500,000 دينار. كلها قيم حالية. أيهما تختار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-59">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المنافع الصافية من الأضرار:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>,</mi><mn>600</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>200</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>3</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn><mspace width="2.0em"></mspace><mn>5</mn><mi>,</mi><mn>100</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>500</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>4</mn><mi>,</mi><mn>600</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+3\mathord{,}600\mathord{,}000 - 200\mathord{,}000 = 3\mathord{,}400\mathord{,}000 \qquad 5\mathord{,}100\mathord{,}000 - 500\mathord{,}000 = 4\mathord{,}600\mathord{,}000
+</annotation></semantics></math></p>
+<p>الأول مجد منفردا. الإضافة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>−</mo><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi mathvariant="normal">Δ</mi><mi>C</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mi>,</mi><mn>600</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>4</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.0000</mn></mrow><annotation encoding="application/x-tex">
+\frac{\Delta (B - \mathrm{Dis})}{\Delta C} = \frac{4\mathord{,}600\mathord{,}000 - 3\mathord{,}400\mathord{,}000}{4\mathord{,}200\mathord{,}000 - 3\mathord{,}000\mathord{,}000} = 1.0000
+</annotation></semantics></math></p>
+<p>الثاني يبرر الإضافة. الأضرار الأكبر قرب المدينة تؤثر في الفرق، لا في كل بديل وحده فقط.</p>
+</details>
 </div>
 <div id="prob-12-60" class="ee-item" data-id="c12-f-06" data-kind="problem" data-label="12.60">
 <p><strong>12.60</strong> بديلان متنافيان، بالقيم الحالية: الأول تكاليفه 900,000 ومنافعه 1,400,000، والثاني تكاليفه 1,500,000 ومنافعه 1,950,000 دينار. اختر بالنسبة التزايدية، ثم تأكد بالمنفعة الصافية.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-60">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi></mrow><mrow><mi mathvariant="normal">Δ</mi><mi>C</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mi>,</mi><mn>950</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>1</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>900</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>0.9167</mn></mrow><annotation encoding="application/x-tex">
+\frac{\Delta B}{\Delta C} = \frac{1\mathord{,}950\mathord{,}000 - 1\mathord{,}400\mathord{,}000}{1\mathord{,}500\mathord{,}000 - 900\mathord{,}000} = 0.9167
+</annotation></semantics></math></p>
+<p>المنفعة الصافية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>900</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>500</mn><mi>,</mi><mn>000</mn><mspace width="2.0em"></mspace><mn>1</mn><mi>,</mi><mn>950</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>450</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+1\mathord{,}400\mathord{,}000 - 900\mathord{,}000 = 500\mathord{,}000 \qquad 1\mathord{,}950\mathord{,}000 - 1\mathord{,}500\mathord{,}000 = 450\mathord{,}000
+</annotation></semantics></math></p>
+<p>الطريقتان تختاران الأول.</p>
+</details>
 </div>
 <div id="prob-12-61" class="ee-item" data-id="c12-f-07" data-kind="problem" data-label="12.61">
 <p><strong>12.61</strong> ثلاثة تصاميم لجسر ضروري، يجب بناء أحدها. بالقيم الحالية بآلاف الدنانير:</p>
@@ -1283,27 +1734,131 @@ choose: B</code></pre>
 </tbody>
 </table>
 <p>أي تصميم تختار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-61">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>كل التصاميم نسبتها أقل من 1، لكن الجسر ضروري. نبدأ بالأرخص بدل عدم البناء:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>المقارنة</th>
+<th>الفرق في المنافع</th>
+<th>الفرق في التكاليف</th>
+<th>النسبة</th>
+<th>الأفضل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>معدني مقابل خرساني</td>
+<td>1,400</td>
+<td>1,200</td>
+<td>1.167</td>
+<td>معدني</td>
+</tr>
+<tr class="even">
+<td>معلق مقابل معدني</td>
+<td>1,400</td>
+<td>1,800</td>
+<td>0.778</td>
+<td>معدني</td>
+</tr>
+</tbody>
+</table>
+<p>نختار المعدني. عندما يكون المشروع إلزاميا، السؤال هو: هل يستحق الدينار الإضافي فوق الحد الأدنى؟</p>
+</details>
 </div>
 <div id="prob-12-62" class="ee-item" data-id="c12-f-08" data-kind="problem" data-label="12.62">
 <p><strong>12.62</strong> موقعان لمحطة حافلات مركزية. الأول يكلف 2,400,000 دينار ومنافعه الصافية من التشغيل 280,000 دينار سنويا. الثاني يكلف 3,300,000 دينار ومنافعه الصافية 360,000 دينار سنويا. العمر 30 سنة، والنسبة 5%. اختر بالقيمة السنوية.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-62">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الأول منفردا:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>280</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mn>1.7935</mn></mrow><annotation encoding="application/x-tex">
+\frac{280\mathord{,}000}{2\mathord{,}400\mathord{,}000\,(A/P,\ 5\%,\ 30)} = 1.7935
+</annotation></semantics></math></p>
+<p>الإضافة:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>360</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>280</mn><mi>,</mi><mn>000</mn></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mi>,</mi><mn>300</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>2</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mn>1.3664</mn></mrow><annotation encoding="application/x-tex">
+\frac{360\mathord{,}000 - 280\mathord{,}000}{(3\mathord{,}300\mathord{,}000 - 2\mathord{,}400\mathord{,}000)\,(A/P,\ 5\%,\ 30)} = 1.3664
+</annotation></semantics></math></p>
+<p>الاختيار: الثاني.</p>
+</details>
 </div>
 <div id="prob-12-63" class="ee-item" data-id="c12-f-09" data-kind="problem" data-label="12.63">
 <p><strong>12.63</strong> لماذا نرتب البدائل حسب تكاليفها، وليس حسب منافعها، قبل النسبة التزايدية؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-63">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>النسبة التزايدية تسأل: هل الدينار الإضافي في التكلفة يعيد دينارا أو أكثر؟ لذلك يجب أن يكون المقام، الفرق في التكاليف، موجبا. الترتيب حسب التكاليف يضمن ذلك.</p>
+</details>
 </div>
 <div id="prob-12-64" class="ee-item" data-id="c12-f-10" data-kind="problem" data-label="12.64">
 <p><strong>12.64</strong> بديلان لهما نفس القيمة الحالية للتكاليف، 2,000,000 دينار. منافع الأول 2,600,000، والثاني 2,900,000. كيف تختار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-64">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الفرق في التكاليف صفر، فلا تحسب نسبة تزايدية. البديل صاحب المنافع الأكبر أفضل بوضوح: الثاني يعطي 300,000 دينار أكثر بنفس التكلفة.</p>
+</details>
 </div>
 <div id="prob-12-65" class="ee-item" data-id="c12-f-11" data-kind="problem" data-label="12.65">
 <p><strong>12.65</strong> ثلاثة بدائل متنافية، بالقيم الحالية: الأول تكاليفه 1,000,000 ومنافعه 1,300,000، والثاني 1,600,000 و1,900,000، والثالث 2,500,000 و2,700,000 دينار. اختر بأكبر منفعة صافية.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-65">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>البديل</th>
+<th>المنفعة الصافية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>لا شيء</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>الأول</td>
+<td>300,000</td>
+</tr>
+<tr class="odd">
+<td>الثاني</td>
+<td>300,000</td>
+</tr>
+<tr class="even">
+<td>الثالث</td>
+<td>200,000</td>
+</tr>
+</tbody>
+</table>
+<p>الاختيار: الأول. النسبة التزايدية الصحيحة تصل إلى نفس الجواب، بخطوات أكثر.</p>
+</details>
 </div>
 <div id="prob-12-66" class="ee-item" data-id="c12-f-12" data-kind="problem" data-label="12.66">
 <p><strong>12.66</strong> إنارة شارع رئيسي: أعمدة عادية تكلف 600,000 دينار، وكهرباؤها وصيانتها 30,000 سنويا، ومنافعها في الأمان والحركة 95,000 سنويا. أعمدة بألواح شمسية تكلف 900,000، وتشغيلها 25,000، ومنافعها 125,000 سنويا لأنها لا تنطفئ مع انقطاع الكهرباء. العمر 20 سنة، والنسبة 5%. أيهما تختار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-66">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12.4622</mn></mrow><annotation encoding="application/x-tex">
+(P/A,\ 5\%,\ 20) = 12.4622
+</annotation></semantics></math></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>البديل</th>
+<th>التكاليف</th>
+<th>المنافع</th>
+<th>النسبة</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>عادية</td>
+<td>973,866</td>
+<td>1,183,910</td>
+<td>1.2157</td>
+</tr>
+<tr class="even">
+<td>شمسية</td>
+<td>1,211,555</td>
+<td>1,557,776</td>
+<td>1.2858</td>
+</tr>
+</tbody>
+</table>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi></mrow><mrow><mi mathvariant="normal">Δ</mi><mi>C</mi></mrow></mfrac><mo>=</mo><mn>1.5729</mn></mrow><annotation encoding="application/x-tex">
+\frac{\Delta B}{\Delta C} = 1.5729
+</annotation></semantics></math></p>
+<p>الاختيار: الشمسية.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ز-المشاريع-المستقلة-والفعالية-مقابل-التكلفة" class="level3 unnumbered">
@@ -1347,19 +1902,105 @@ choose: B</code></pre>
 </tbody>
 </table>
 <p>أيها يقبل إذا كانت الميزانية تكفي؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-67">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>المشروع</th>
+<th>النسبة</th>
+<th>القرار</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ممرات مشاة</td>
+<td>1.40</td>
+<td>يقبل</td>
+</tr>
+<tr class="even">
+<td>سوق خضار</td>
+<td>1.20</td>
+<td>يقبل</td>
+</tr>
+<tr class="odd">
+<td>ملعب</td>
+<td>0.94</td>
+<td>يرفض</td>
+</tr>
+<tr class="even">
+<td>موقف سيارات</td>
+<td>1.50</td>
+<td>يقبل</td>
+</tr>
+<tr class="odd">
+<td>مكتبة</td>
+<td>1.30</td>
+<td>يقبل</td>
+</tr>
+</tbody>
+</table>
+<p>أربعة مشاريع مقبولة، بتكلفة 2,300 ألف دينار، ومنفعة صافية 1,370 ألف دينار.</p>
+</details>
 </div>
 <div id="prob-12-68" class="ee-item" data-id="c12-g-02" data-kind="problem" data-label="12.68">
 <p><strong>12.68</strong> في المسألة السابقة، الميزانية 1,500 ألف دينار. أي مجموعة تختار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-68">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>المشاريع المقبولة الأربعة، ومنافعها الصافية: الممرات 120، والسوق 180، والموقف 350، والمكتبة 120. أفضل المجموعات داخل 1,500:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>المجموعة</th>
+<th>التكاليف</th>
+<th>المنفعة الصافية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الموقف والممرات والمكتبة</td>
+<td>1,400</td>
+<td>590</td>
+</tr>
+<tr class="even">
+<td>الموقف والسوق</td>
+<td>1,600</td>
+<td>لا تتسع</td>
+</tr>
+<tr class="odd">
+<td>السوق والممرات</td>
+<td>1,200</td>
+<td>300</td>
+</tr>
+<tr class="even">
+<td>السوق والمكتبة</td>
+<td>1,300</td>
+<td>300</td>
+</tr>
+</tbody>
+</table>
+<p>نختار الموقف والممرات والمكتبة، بمنفعة صافية 590 ألف دينار.</p>
+</details>
 </div>
 <div id="prob-12-69" class="ee-item" data-id="c12-g-03" data-kind="problem" data-label="12.69">
 <p><strong>12.69</strong> برنامج فحص مبكر لسرطان الثدي يكلف بالقيمة الحالية 3,000,000 دينار، ويتوقع أن ينقذ 12 حياة. ما تكلفة كل حياة تنقذ؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-69">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow><mn>12</mn></mfrac><mo>=</mo><mn>250</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
+\frac{3\mathord{,}000\mathord{,}000}{12} = 250\mathord{,}000.00
+</annotation></semantics></math></p>
+<p>هذا الرقم لا يقول إن البرنامج مجد أو غير مجد. يقارن ببرامج صحية أخرى تتنافس على نفس الميزانية.</p>
+</details>
 </div>
 <div id="prob-12-70" class="ee-item" data-id="c12-g-04" data-kind="problem" data-label="12.70">
 <p><strong>12.70</strong> برنامجان لمحو أمية الكبار. الأول يكلف 400,000 دينار ويخرج 1,200 متعلما، والثاني يكلف 700,000 دينار ويخرج 1,800 متعلما. قارن بينهما.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-70">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>400</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>200</mn></mrow></mfrac><mo>=</mo><mn>333.33</mn><mspace width="2.0em"></mspace><mfrac><mrow><mn>700</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>800</mn></mrow></mfrac><mo>=</mo><mn>388.89</mn></mrow><annotation encoding="application/x-tex">
+\frac{400\mathord{,}000}{1\mathord{,}200} = 333.33 \qquad \frac{700\mathord{,}000}{1\mathord{,}800} = 388.89
+</annotation></semantics></math></p>
+<p>التكلفة الإضافية لكل متعلم إضافي في البرنامج الثاني:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>700</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>400</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>800</mn><mo>−</mo><mn>1</mn><mi>,</mi><mn>200</mn></mrow></mfrac><mo>=</mo><mn>500.00</mn></mrow><annotation encoding="application/x-tex">
+\frac{700\mathord{,}000 - 400\mathord{,}000}{1\mathord{,}800 - 1\mathord{,}200} = 500.00
+</annotation></semantics></math></p>
+<p>إذا رأت الجهة أن متعلما إضافيا يستحق 500 دينار، تختار الثاني.</p>
+</details>
 </div>
 <div id="prob-12-71" class="ee-item" data-id="c12-g-05" data-kind="problem" data-label="12.71">
 <p><strong>12.71</strong> ثلاثة برامج للحد من التسرب المدرسي، بالقيم الحالية:</p>
@@ -1390,27 +2031,81 @@ choose: B</code></pre>
 </tbody>
 </table>
 <p>احسب تكلفة الطالب في كل برنامج، والتكلفة الإضافية لكل طالب إضافي.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-71">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>البرنامج</th>
+<th>تكلفة الطالب</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>وجبة مدرسية</td>
+<td>4,000</td>
+</tr>
+<tr class="even">
+<td>منح نقل</td>
+<td>4,500</td>
+</tr>
+<tr class="odd">
+<td>معلمون مساندون</td>
+<td>5,000</td>
+</tr>
+</tbody>
+</table>
+<p>الإضافة من الوجبة إلى منح النقل:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>900000</mn><mo>−</mo><mn>600000</mn></mrow><mrow><mn>200</mn><mo>−</mo><mn>150</mn></mrow></mfrac><mo>=</mo><mn>6000</mn></mrow><annotation encoding="application/x-tex">
+\frac{900000 - 600000}{200 - 150} = 6000
+</annotation></semantics></math></p>
+<p>الإضافة من منح النقل إلى المعلمين:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1500000</mn><mo>−</mo><mn>900000</mn></mrow><mrow><mn>300</mn><mo>−</mo><mn>200</mn></mrow></mfrac><mo>=</mo><mn>6000</mn></mrow><annotation encoding="application/x-tex">
+\frac{1500000 - 900000}{300 - 200} = 6000
+</annotation></semantics></math></p>
+<p>كل طالب إضافي يكلف 6,000 دينار في الحالتين. إذا قبلت الجهة هذا الثمن، تختار المعلمين المساندين. وإلا تبقى عند الوجبة.</p>
+</details>
 </div>
 <div id="prob-12-72" class="ee-item" data-id="c12-g-06" data-kind="problem" data-label="12.72">
 <p><strong>12.72</strong> حاجز وسطي على طريق سريع يكلف بالقيمة الحالية 2,000,000 دينار، ويخفض الحوادث القاتلة خلال عمره من 30 إلى 18. ما تكلفة كل حادث قاتل يمنع؟ وهل البرنامج مقبول إذا كانت الجهة تستخدم قيمة 120,000 دينار لكل حادث قاتل يمنع؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-72">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>2</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>30</mn><mo>−</mo><mn>18</mn></mrow></mfrac><mo>=</mo><mn>166</mn><mi>,</mi><mn>666.67</mn></mrow><annotation encoding="application/x-tex">
+\frac{2\mathord{,}000\mathord{,}000}{30 - 18} = 166\mathord{,}666.67
+</annotation></semantics></math></p>
+<p>التكلفة أعلى من القيمة التي تضعها الجهة، فالبرنامج غير مقبول بهذا المعيار.</p>
+</details>
 </div>
 <div id="prob-12-73" class="ee-item" data-id="c12-g-07" data-kind="problem" data-label="12.73">
 <p><strong>12.73</strong> برنامج صحي تكلفة الحياة التي ينقذها أقل من برنامج آخر. لماذا قد تختار الوزارة الثاني رغم ذلك؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-73">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الثاني قد ينقذ أرواحا أكثر، والميزانية تكفيه. السؤال هو التكلفة الإضافية لكل حياة إضافية، لا متوسط التكلفة. وقد يخدم الثاني فئة أكثر حاجة، وهذا معيار لا تقيسه الأرقام.</p>
+</details>
 </div>
 <div id="prob-12-74" class="ee-item" data-id="c12-g-08" data-kind="problem" data-label="12.74">
 <p><strong>12.74</strong> القيمة الحالية لمنافع مشروع 1,800,000 دينار، ولتكاليفه 1,500,000. تقديرات المنافع في مشاريع مشابهة كانت متفائلة بمتوسط 20%. احسب النسبة بالتقدير، ثم بعد تصحيح التفاؤل.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-74">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1</mn><mi>,</mi><mn>800</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.2000</mn></mrow><annotation encoding="application/x-tex">
+\frac{1\mathord{,}800\mathord{,}000}{1\mathord{,}500\mathord{,}000} = 1.2000
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1</mn><mi>,</mi><mn>800</mn><mi>,</mi><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>20</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>0.9600</mn></mrow><annotation encoding="application/x-tex">
+\frac{1\mathord{,}800\mathord{,}000 \times (1 - 20\%)}{1\mathord{,}500\mathord{,}000} = 0.9600
+</annotation></semantics></math></p>
+<p>التصحيح يجعل المشروع غير مجد.</p>
+</details>
 </div>
 <div id="prob-12-75" class="ee-item" data-id="c12-g-09" data-kind="problem" data-label="12.75">
 <p><strong>12.75</strong> مشروع لتحسين جودة الهواء في مدينة يكلف بالقيمة الحالية 5,000,000 دينار، ويستفيد منه 40,000 ساكن لمدة 10 سنوات. ما تكلفة كل سنة استفادة لكل ساكن؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-75">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>5</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>40</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>10</mn></mrow></mfrac><mo>=</mo><mn>12.50</mn></mrow><annotation encoding="application/x-tex">
+\frac{5\mathord{,}000\mathord{,}000}{40\mathord{,}000 \times 10} = 12.50
+</annotation></semantics></math></p>
+<p>هذه وحدة فعالية بسيطة: سنة استفادة لشخص. الوزارات الصحية تستخدم وحدات أدق، مثل سنوات الحياة المعدلة بالجودة.</p>
+</details>
 </div>
 <div id="prob-12-76" class="ee-item" data-id="c12-g-10" data-kind="problem" data-label="12.76">
 <p><strong>12.76</strong> لماذا لا يكفي ترتيب المشاريع المستقلة حسب النسبة واختيارها من الأعلى، عندما تكون الميزانية محدودة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-76">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>مثل مؤشر الربحية في <a href="ch11.html#sec-budget" class="quarto-xref"><span>القسم 11.7</span></a>: الترتيب قد يترك جزءا من الميزانية بلا استخدام، فتختار مجموعة بمنفعة صافية أقل من الممكن. الصحيح أن نختار المجموعة بأكبر منفعة صافية داخل الميزانية.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ح-مسائل-excel-وpython" class="level3 unnumbered">
@@ -1418,35 +2113,106 @@ choose: B</code></pre>
 <p>حل هذه المسائل بجدول في Excel أو ببرنامج Python، وليس باليد.</p>
 <div id="prob-12-77" class="ee-item" data-id="c12-h-01" data-kind="problem" data-label="12.77">
 <p><strong>12.77</strong> ابن في Excel جدولا يحسب النسبة التقليدية لمشروع يكلف 3,000,000 دينار، وصيانته 80,000 سنويا، ومنافعه 330,000 سنويا لمدة 30 سنة، لنسب خصم من 2% إلى 10%. عند أي نسبة تصبح النسبة 1؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-77">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>في العمود A نسب الخصم، وفي B:</p>
+<pre class="excel"><code>=330000*PV(A2,30,-1)/(3000000+80000*PV(A2,30,-1))</code></pre>
+<p>عند 4% النسبة 1.3018، وعند 8% 0.9524. النسبة تساوي 1 عند معدل عائد المشروع:</p>
+<pre class="excel"><code>=RATE(30, 330000-80000, -3000000)</code></pre>
+<p>7.34%.</p>
+</details>
 </div>
 <div id="prob-12-78" class="ee-item" data-id="c12-h-02" data-kind="problem" data-label="12.78">
 <p><strong>12.78</strong> عدل برنامج Python في <a href="#sec-ch12" class="quarto-xref"><span>الفصل 12</span></a> ليطبع، مع كل مقارنة، المنفعة الصافية لكل بديل. ثم تأكد أن البديل المختار له أكبر منفعة صافية.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-78">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>أضف بعد حساب rows:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> cost, ben, name <span class="kw">in</span> rows:</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(name, <span class="st">"net benefit"</span>, <span class="bu">round</span>(ben <span class="op">-</span> cost))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>المنافع الصافية بنسبة 6%: أ 955,339، وب 1,107,119، وج 483,602. البرنامج يختار ب، وهو صاحب أكبر منفعة صافية، مع أن أ له أعلى نسبة منفردة.</p>
+</details>
 </div>
 <div id="prob-12-79" class="ee-item" data-id="c12-h-03" data-kind="problem" data-label="12.79">
 <p><strong>12.79</strong> اكتب دالة Python تأخذ قائمة بدائل، لكل منها القيمة الحالية للتكاليف وللمنافع، وتعيد البديل المختار بالنسبة التزايدية. اختبرها على البدائل أ وب وج ود في الجزء و، المسألة الثالثة.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-79">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> incremental_bc(alts):</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""alts: list of (name, cost, benefit), present worth."""</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    best <span class="op">=</span> (<span class="st">"do nothing"</span>, <span class="fl">0.0</span>, <span class="fl">0.0</span>)</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> name, cost, ben <span class="kw">in</span> <span class="bu">sorted</span>(alts, key<span class="op">=</span><span class="kw">lambda</span> a: a[<span class="dv">1</span>]):</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>        ratio <span class="op">=</span> (ben <span class="op">-</span> best[<span class="dv">2</span>]) <span class="op">/</span> (cost <span class="op">-</span> best[<span class="dv">1</span>])</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> ratio <span class="op">&gt;=</span> <span class="dv">1</span>:</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>            best <span class="op">=</span> (name, cost, ben)</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> best[<span class="dv">0</span>]</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(incremental_bc([(<span class="st">"A"</span>, <span class="dv">1200</span>, <span class="dv">1500</span>), (<span class="st">"B"</span>, <span class="dv">1800</span>, <span class="dv">2300</span>),</span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>                      (<span class="st">"C"</span>, <span class="dv">2500</span>, <span class="dv">2950</span>), (<span class="st">"D"</span>, <span class="dv">3100</span>, <span class="dv">3800</span>)]))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>النتيجة D، كما في الحل باليد.</p>
+</details>
 </div>
 <div id="prob-12-80" class="ee-item" data-id="c12-h-04" data-kind="problem" data-label="12.80">
 <p><strong>12.80</strong> اكتب برنامج Python يحسب منفعة توفير الوقت لطريق جديد، لقيم ساعة المسافر من 2 إلى 8 دنانير، ثم النسبة لكل قيمة. الطريق يخدم 40,000 سيارة يوميا، ويوفر 10 دقائق لكل منها، 300 يوم سنويا. التكلفة 25,000,000 دينار، والصيانة 400,000 سنويا، والعمر 30 سنة، والنسبة 5%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-80">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>pa <span class="op">=</span> <span class="op">-</span>npf.pv(<span class="fl">0.05</span>, <span class="dv">30</span>, <span class="dv">1</span>)</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>hours <span class="op">=</span> <span class="dv">40000</span> <span class="op">*</span> <span class="dv">300</span> <span class="op">*</span> <span class="dv">10</span> <span class="op">/</span> <span class="dv">60</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>cost <span class="op">=</span> <span class="dv">25000000</span> <span class="op">+</span> <span class="dv">400000</span> <span class="op">*</span> pa</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> w <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">2</span>, <span class="dv">9</span>):</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(w, <span class="bu">round</span>(hours <span class="op">*</span> w <span class="op">*</span> pa <span class="op">/</span> cost, <span class="dv">3</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>ساعات التوفير السنوية 2,000,000. النسبة من 1.9741 عند 2 دينار إلى 7.8962 عند 8 دنانير. المشروع مجد إذا كانت قيمة الساعة 1.01 دينار أو أكثر. القرار كله يتوقف على هذا الافتراض.</p>
+</details>
 </div>
 <div id="prob-12-81" class="ee-item" data-id="c12-h-05" data-kind="problem" data-label="12.81">
 <p><strong>12.81</strong> في Excel، احسب النسبة لمشروع منافعه تبدأ 200,000 دينار وتنمو 3% سنويا لمدة 25 سنة، وتكلفته 2,500,000 دينار، وصيانته 50,000 سنويا، بنسبة 6%.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-81">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>اكتب السنوات في A2:A26، والمنافع في B2:</p>
+<pre class="excel"><code>=200000*1.03^(A2-1)</code></pre>
+<p>ثم:</p>
+<pre class="excel"><code>=NPV(6%, B2:B26) / (2500000 + PV(6%, 25, -50000))</code></pre>
+<p>القيمة الحالية للمنافع 3,414,350.73، وللتكاليف 3,139,167.81، والنسبة 1.0877.</p>
+</details>
 </div>
 <div id="prob-12-82" class="ee-item" data-id="c12-h-06" data-kind="problem" data-label="12.82">
 <p><strong>12.82</strong> اكتب برنامج Python يختار بين المشاريع المستقلة في الجزء ز، المسألة الأولى، بميزانية 1,500 ألف دينار، بالحصر الكامل.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-82">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> itertools <span class="im">import</span> combinations</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>projects <span class="op">=</span> {<span class="st">"walkways"</span>: (<span class="dv">300</span>, <span class="dv">420</span>), <span class="st">"market"</span>: (<span class="dv">900</span>, <span class="dv">1080</span>), <span class="st">"field"</span>: (<span class="dv">500</span>, <span class="dv">470</span>),</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>            <span class="st">"parking"</span>: (<span class="dv">700</span>, <span class="dv">1050</span>), <span class="st">"library"</span>: (<span class="dv">400</span>, <span class="dv">520</span>)}</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>best <span class="op">=</span> (<span class="dv">0</span>, ())</span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="bu">len</span>(projects) <span class="op">+</span> <span class="dv">1</span>):</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> combo <span class="kw">in</span> combinations(projects, k):</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>        cost <span class="op">=</span> <span class="bu">sum</span>(projects[p][<span class="dv">0</span>] <span class="cf">for</span> p <span class="kw">in</span> combo)</span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>        net <span class="op">=</span> <span class="bu">sum</span>(projects[p][<span class="dv">1</span>] <span class="op">-</span> projects[p][<span class="dv">0</span>] <span class="cf">for</span> p <span class="kw">in</span> combo)</span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> cost <span class="op">&lt;=</span> <span class="dv">1500</span> <span class="kw">and</span> net <span class="op">&gt;</span> best[<span class="dv">0</span>]:</span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>            best <span class="op">=</span> (net, combo)</span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(best)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>النتيجة: الموقف والممرات والمكتبة، بمنفعة صافية 590 ألف دينار. البرنامج لا يحتاج أن يستبعد الملعب يدويا: منفعته الصافية سالبة، فلا يدخل أفضل مجموعة.</p>
+</details>
 </div>
 <div id="prob-12-83" class="ee-item" data-id="c12-h-07" data-kind="problem" data-label="12.83">
 <p><strong>12.83</strong> ابن في Excel جدول تكلفة الفعالية لثلاثة برامج تسرب مدرسي في الجزء ز، مع عمود للتكلفة الإضافية لكل طالب إضافي.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-83">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>التكاليف في B2:B4، والطلاب في C2:C4، مرتبة حسب التكلفة. تكلفة الطالب في D2:</p>
+<pre class="excel"><code>=B2/C2</code></pre>
+<p>التكلفة الإضافية في E3:</p>
+<pre class="excel"><code>=(B3-B2)/(C3-C2)</code></pre>
+<p>انسخ الصيغتين للأسفل. النتائج: 4,000 و4,500 و5,000 لكل طالب، و6,000 لكل طالب إضافي في الخطوتين.</p>
+</details>
 </div>
 <div id="prob-12-84" class="ee-item" data-id="c12-h-08" data-kind="problem" data-label="12.84">
 <p><strong>12.84</strong> اكتب برنامج Python يرسم النسبة لمشروع مقابل نسبة الخصم من 1% إلى 12%، لمشروع يكلف 8,000,000 دينار، وصيانته 100,000 سنويا، ومنافعه 650,000 سنويا لمدة 40 سنة.</p>
-<p><span class="ee-sol-link"><a href="#sol-12-84">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>rates <span class="op">=</span> [k <span class="op">/</span> <span class="dv">1000</span> <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">10</span>, <span class="dv">121</span>)]</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>ratios <span class="op">=</span> [<span class="dv">650000</span> <span class="op">*</span> <span class="op">-</span>npf.pv(r, <span class="dv">40</span>, <span class="dv">1</span>) <span class="op">/</span> (<span class="dv">8000000</span> <span class="op">+</span> <span class="dv">100000</span> <span class="op">*</span> <span class="op">-</span>npf.pv(r, <span class="dv">40</span>, <span class="dv">1</span>)) <span class="cf">for</span> r <span class="kw">in</span> rates]</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>plt.plot([<span class="dv">100</span> <span class="op">*</span> r <span class="cf">for</span> r <span class="kw">in</span> rates], ratios)</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>plt.axhline(<span class="dv">1</span>, color<span class="op">=</span><span class="st">"gray"</span>)</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">"discount rate (%)"</span>)</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">"B/C"</span>)</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>المنحنى يقطع 1 عند 6.27%. فوقها المشروع غير مجد. الرسم يوضح للمسؤول كم القرار حساس لنسبة الخصم.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ط-اختيار-من-متعدد" class="level3 unnumbered">
@@ -1458,7 +2224,13 @@ choose: B</code></pre>
 ب) 1.2500<br>
 ج) 1.7500<br>
 د) 1.0000</p>
-<p><span class="ee-sol-link"><a href="#sol-12-85">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>500</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>2</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.2500</mn></mrow><annotation encoding="application/x-tex">
+\frac{3\mathord{,}000\mathord{,}000 - 500\mathord{,}000}{2\mathord{,}000\mathord{,}000} = 1.2500
+</annotation></semantics></math></p>
+<p>الخيار (أ) نسي الأضرار. الخيار (ج) أضافها إلى المنافع. الخيار (د) حسب الأضرار مرتين: طرحها من المنافع وأضافها إلى التكاليف.</p>
+</details>
 </div>
 <div id="prob-12-86" class="ee-item" data-id="c12-i-02" data-kind="problem" data-label="12.86">
 <p><strong>12.86</strong> رسوم عبور تحصلها الحكومة من طريق جديد توضع في التحليل:</p>
@@ -1466,7 +2238,9 @@ choose: B</code></pre>
 ب) ضرر يطرح من البسط<br>
 ج) تقليل لتكلفة الحكومة<br>
 د) لا تدخل التحليل أبدا</p>
-<p><span class="ee-sol-link"><a href="#sol-12-86">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). الرسوم يأخذها طرف من المجتمع من طرف آخر. للحكومة هي دخل يقلل تكلفتها. عدها منفعة أيضا يحسب نفس المال مرتين.</p>
+</details>
 </div>
 <div id="prob-12-87" class="ee-item" data-id="c12-i-03" data-kind="problem" data-label="12.87">
 <p><strong>12.87</strong> النسبة التقليدية لمشروع 0.92. النسبة المعدلة لنفس المشروع:</p>
@@ -1474,7 +2248,9 @@ choose: B</code></pre>
 ب) تساوي 0.92<br>
 ج) أقل من 1<br>
 د) لا يمكن معرفة شيء عنها</p>
-<p><span class="ee-sol-link"><a href="#sol-12-87">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). النسبتان تتفقان دائما على المقارنة مع 1. إذا كانت التقليدية أقل من 1، فالمعدلة أقل من 1 أيضا، وقيمتها أبعد عن 1.</p>
+</details>
 </div>
 <div id="prob-12-88" class="ee-item" data-id="c12-i-04" data-kind="problem" data-label="12.88">
 <p><strong>12.88</strong> ثلاثة بدائل متنافية، نسبها المنفردة 1.6 و1.4 و1.2، مرتبة حسب التكاليف من الأقل. أيها نختار؟</p>
@@ -1482,7 +2258,9 @@ choose: B</code></pre>
 ب) الثالث، لأنه الأكبر<br>
 ج) لا نعرف بدون النسب التزايدية<br>
 د) أي واحد منها، لأنها كلها أكبر من 1</p>
-<p><span class="ee-sol-link"><a href="#sol-12-88">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). النسب المنفردة تقول إن كل بديل أفضل من عدم البناء، ولا تقول أيها أفضل من الآخر. نحتاج نسبة الفرق بين كل بديلين.</p>
+</details>
 </div>
 <div id="prob-12-89" class="ee-item" data-id="c12-i-05" data-kind="problem" data-label="12.89">
 <p><strong>12.89</strong> مشروع دائم يكلف 10,000,000 دينار، وصيانته 200,000 دينار سنويا. ما التكلفة السنوية المكافئة بنسبة 5%؟</p>
@@ -1490,7 +2268,13 @@ choose: B</code></pre>
 ب) 510,000<br>
 ج) 700,000<br>
 د) 10,700,000</p>
-<p><span class="ee-sol-link"><a href="#sol-12-89">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>5</mn><mi>%</mi><mo>+</mo><mn>200</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>700</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+10\mathord{,}000\mathord{,}000 \times 5\% + 200\mathord{,}000 = 700\mathord{,}000
+</annotation></semantics></math></p>
+<p>الخيار (أ) نسي الصيانة. الخيار (ب) ضرب الصيانة أيضا في النسبة، والصيانة مبلغ سنوي أصلا.</p>
+</details>
 </div>
 <div id="prob-12-90" class="ee-item" data-id="c12-i-06" data-kind="problem" data-label="12.90">
 <p><strong>12.90</strong> لماذا قد يرفض مشروع عام مجد إذا استخدمت الحكومة نسبة خصم عالية؟</p>
@@ -1498,7 +2282,9 @@ choose: B</code></pre>
 ب) لأن المنافع البعيدة تخصم أكثر من التكاليف الأولى<br>
 ج) لأن الأضرار تزيد<br>
 د) لأن النسبة لا تتأثر بالخصم</p>
-<p><span class="ee-sol-link"><a href="#sol-12-90">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب). الاستثمار في السنة 0 لا يخصم. المنافع موزعة على سنين طويلة، فتنخفض قيمتها الحالية كثيرا بالنسبة العالية.</p>
+</details>
 </div>
 <div id="prob-12-91" class="ee-item" data-id="c12-i-07" data-kind="problem" data-label="12.91">
 <p><strong>12.91</strong> مزارعون يخسرون دخلا سنويا لأن مشروع سد غمر أرضهم. هذا البند:</p>
@@ -1506,7 +2292,9 @@ choose: B</code></pre>
 ب) ضرر على الناس<br>
 ج) منفعة سالبة لا تدخل<br>
 د) يلغيه التعويض الذي دفعته الحكومة</p>
-<p><span class="ee-sol-link"><a href="#sol-12-91">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب). الخسارة تقع على الناس، فهي ضرر. التعويض نقل مال، لا يعيد الإنتاج الضائع. نحسب الخسارة مرة واحدة فقط.</p>
+</details>
 </div>
 <div id="prob-12-92" class="ee-item" data-id="c12-i-08" data-kind="problem" data-label="12.92">
 <p><strong>12.92</strong> بديلان: الأول تكاليفه 1,000,000 ومنافعه 1,500,000، والثاني 1,600,000 و2,200,000 دينار. ما النسبة التزايدية للثاني مقابل الأول؟</p>
@@ -1514,7 +2302,13 @@ choose: B</code></pre>
 ب) 0.4375<br>
 ج) 1.1667<br>
 د) 1.4231</p>
-<p><span class="ee-sol-link"><a href="#sol-12-92">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>2</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>1</mn><mi>,</mi><mn>500</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>600</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>1</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.1667</mn></mrow><annotation encoding="application/x-tex">
+\frac{2\mathord{,}200\mathord{,}000 - 1\mathord{,}500\mathord{,}000}{1\mathord{,}600\mathord{,}000 - 1\mathord{,}000\mathord{,}000} = 1.1667
+</annotation></semantics></math></p>
+<p>الخيار (أ) النسبة المنفردة للثاني. الخيار (ب) قسم فرق المنافع على تكاليف الثاني كلها. الخيار (د) جمع البديلين بدل أن يطرحهما.</p>
+</details>
 </div>
 <div id="prob-12-93" class="ee-item" data-id="c12-i-09" data-kind="problem" data-label="12.93">
 <p><strong>12.93</strong> متى نستخدم تحليل الفعالية مقابل التكلفة؟</p>
@@ -1522,7 +2316,9 @@ choose: B</code></pre>
 ب) عندما لا نستطيع أو لا نريد تسعير المنفعة بالدنانير<br>
 ج) عندما تكون النسبة أقل من 1<br>
 د) عندما يكون المشروع دائما</p>
-<p><span class="ee-sol-link"><a href="#sol-12-93">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب). مثل الأرواح التي تنقذ، أو الطلاب الذين يتخرجون. نقيس المنفعة بوحدتها ونقارن تكلفة الوحدة.</p>
+</details>
 </div>
 <div id="prob-12-94" class="ee-item" data-id="c12-i-10" data-kind="problem" data-label="12.94">
 <p><strong>12.94</strong> مشاريع مستقلة، والميزانية تكفي الجميع. أيها يقبل؟</p>
@@ -1530,7 +2326,9 @@ choose: B</code></pre>
 ب) كل مشروع نسبته 1 أو أكثر<br>
 ج) المشاريع التي تتجاوز نسبتها 1.5<br>
 د) نحتاج نسبا تزايدية بينها</p>
-<p><span class="ee-sol-link"><a href="#sol-12-94">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ب). المشاريع المستقلة لا تتنافس. كل مشروع يعطي المجتمع أكثر مما يكلف يقبل.</p>
+</details>
 </div>
 <div id="prob-12-95" class="ee-item" data-id="c12-i-11" data-kind="problem" data-label="12.95">
 <p><strong>12.95</strong> طريق جديد يزيد مبيعات محلات قريبة منه، ويخفض مبيعات محلات على الطريق القديم بنفس المقدار تقريبا. في التحليل:</p>
@@ -1538,7 +2336,9 @@ choose: B</code></pre>
 ب) نطرح الانخفاض ضررا ونهمل الزيادة<br>
 ج) الأثران يلغي أحدهما الآخر تقريبا<br>
 د) نضيف الزيادة ونطرح ضعف الانخفاض</p>
-<p><span class="ee-sol-link"><a href="#sol-12-95">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (ج). المبيعات انتقلت ولم تزد في المجتمع. حساب الزيادة وحدها يضخم المنافع.</p>
+</details>
 </div>
 <div id="prob-12-96" class="ee-item" data-id="c12-i-12" data-kind="problem" data-label="12.96">
 <p><strong>12.96</strong> مشروع يكلف 2,000,000 دينار، وصيانته 50,000 دينار سنويا، وعمره 20 سنة. ما أقل منفعة سنوية تجعل النسبة 1 بنسبة 5%؟</p>
@@ -1546,7 +2346,13 @@ choose: B</code></pre>
 ب) 160,485<br>
 ج) 150,000<br>
 د) 210,485</p>
-<p><span class="ee-sol-link"><a href="#sol-12-96">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>الجواب (د).</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>50</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>210</mn><mi>,</mi><mn>485</mn></mrow><annotation encoding="application/x-tex">
+2\mathord{,}000\mathord{,}000\,(A/P,\ 5\%,\ 20) + 50\mathord{,}000 = 210\mathord{,}485
+</annotation></semantics></math></p>
+<p>الخيار (أ) نقل الاستثمار إلى نهاية العمر ثم قسمه على السنوات بدون خصم. الخيار (ب) نسي الصيانة. الخيار (ج) عامل المشروع كأنه دائم.</p>
+</details>
 </div>
 </section>
 <section id="الجزء-ي-حالات-مصغرة" class="level3 unnumbered">
@@ -1563,7 +2369,55 @@ choose: B</code></pre>
 <li>محلات وسط المدينة تقدر خسارتها من تحول الحركة بمبلغ 150,000 دينار سنويا.</li>
 </ul>
 <p>(أ) صنف البنود. (ب) احسب النسبة التقليدية. (ج) ما الافتراض الذي يقرر النتيجة أكثر من غيره؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-97">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ) المنافع: الوقت، والحوادث، والوقود. الأضرار: الأرض الزراعية، وخسارة المحلات. التكاليف: الإنشاء، والصيانة، ناقص رسوم العبور.</p>
+<p>(ب) ساعات التوفير السنوية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12000</mn><mo>×</mo><mn>300</mn><mo>×</mo><mfrac><mn>8</mn><mn>60</mn></mfrac><mo>=</mo><mn>480</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+12000 \times 300 \times \frac{8}{60} = 480\mathord{,}000
+</annotation></semantics></math></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>البند</th>
+<th>المبلغ السنوي</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الوقت</td>
+<td>1,200,000</td>
+</tr>
+<tr class="even">
+<td>الحوادث</td>
+<td>1,000,000</td>
+</tr>
+<tr class="odd">
+<td>الوقود</td>
+<td>400,000</td>
+</tr>
+<tr class="even">
+<td>الأرض الزراعية</td>
+<td>‎-240,000</td>
+</tr>
+<tr class="odd">
+<td>المحلات</td>
+<td>‎-150,000</td>
+</tr>
+<tr class="even">
+<td>المنافع ناقص الأضرار</td>
+<td>2,210,000</td>
+</tr>
+</tbody>
+</table>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>15.3725</mn></mrow><annotation encoding="application/x-tex">
+(P/A,\ 5\%,\ 30) = 15.3725
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>B</mi><mo>−</mo><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow></mrow><mi>C</mi></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn><mi>,</mi><mn>210</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>15.3725</mn></mrow><mrow><mn>30000000</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>350000</mn><mo>−</mo><mn>120000</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>15.3725</mn></mrow></mfrac><mo>=</mo><mn>1.0130</mn></mrow><annotation encoding="application/x-tex">
+\frac{B - \mathrm{Dis}}{C} = \frac{2\mathord{,}210\mathord{,}000 \times 15.3725}{30000000 + (350000 - 120000) \times 15.3725} = 1.0130
+</annotation></semantics></math></p>
+<p>المشروع مجد، لكن النسبة قريبة جدا من 1.</p>
+<p>(ج) منفعة الوقت 46.15% من كل المنافع، وهي تتناسب مع قيمة ساعة المسافر. إذا كانت الساعة تساوي 2 دينار بدل 2.5، تنخفض النسبة تحت 1. هذا الرقم يحتاج دراسة قبل القرار، أكثر من أي رقم آخر.</p>
+</details>
 </div>
 <div id="prob-12-98" class="ee-item" data-id="c12-j-02" data-kind="problem" data-label="12.98">
 <p><strong>12.98</strong> <strong>حالة 12.2: محطة معالجة مياه عادمة لثلاث بلديات</strong></p>
@@ -1610,7 +2464,44 @@ choose: B</code></pre>
 </tbody>
 </table>
 <p>المنافع تشمل صحة السكان، ومياه الري المعالجة، وحماية المياه الجوفية. (أ) أي تصميم تختار؟ (ب) ممول دولي يدفع 3,000,000 دينار من تكلفة التصميم ج فقط. هل يتغير القرار من وجهة نظر البلديات؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-98">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>40</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>19.7928</mn></mrow><annotation encoding="application/x-tex">
+(P/A,\ 4\%,\ 40) = 19.7928
+</annotation></semantics></math></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>التصميم</th>
+<th>التكاليف</th>
+<th>المنافع ناقص الأضرار</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>أ</td>
+<td>14,146,121</td>
+<td>16,230,075</td>
+</tr>
+<tr class="even">
+<td>ب</td>
+<td>18,437,832</td>
+<td>21,376,196</td>
+</tr>
+<tr class="odd">
+<td>ج</td>
+<td>22,531,615</td>
+<td>24,345,112</td>
+</tr>
+</tbody>
+</table>
+<p>أ مقابل لا شيء: 1.1473. ب مقابل أ: 1.1991. ب أفضل. ج مقابل ب: 0.7252. الاختيار: ب.</p>
+<p>(ب) المنحة تخفض تكاليف ج على البلديات إلى 19,531,615. الفرق بين ج وب:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi></mrow><mrow><mi mathvariant="normal">Δ</mi><mi>C</mi></mrow></mfrac><mo>=</mo><mn>2.7144</mn></mrow><annotation encoding="application/x-tex">
+\frac{\Delta B}{\Delta C} = 2.7144
+</annotation></semantics></math></p>
+<p>من وجهة نظر البلديات يصبح ج الأفضل. لكن من وجهة نظر المجتمع كله، المنحة مال حقيقي له تكلفة على الممول. التحليل الوطني يحسب التكلفة كاملة.</p>
+</details>
 </div>
 <div id="prob-12-99" class="ee-item" data-id="c12-j-03" data-kind="problem" data-label="12.99">
 <p><strong>12.99</strong> <strong>حالة 12.3: ميزانية وزارة التربية</strong></p>
@@ -1652,7 +2543,38 @@ choose: B</code></pre>
 </tbody>
 </table>
 <p>(أ) أي المشاريع مقبولة منفردة؟ (ب) أي مجموعة تختار داخل الميزانية؟ (ج) ما خطأ اختيار المشاريع بترتيب النسبة؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-99">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ) النسب: الألواح 1.50، والمختبرات 1.28، والحافلات 1.25، والصيانة 1.55، والتدريب 1.39. كلها مقبولة. المنافع الصافية: 900، و700، و300، و1,100، و350.</p>
+<p>(ب) التكلفة الكلية 8,400، أكثر من الميزانية. أفضل المجموعات داخل 6,000:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>المجموعة</th>
+<th>التكاليف</th>
+<th>المنفعة الصافية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الصيانة والألواح والتدريب والحافلات</td>
+<td>5,900</td>
+<td>2,650</td>
+</tr>
+<tr class="even">
+<td>الصيانة والألواح والمختبرات</td>
+<td>6,300</td>
+<td>لا تتسع</td>
+</tr>
+<tr class="odd">
+<td>الصيانة والمختبرات والتدريب</td>
+<td>5,400</td>
+<td>2,150</td>
+</tr>
+</tbody>
+</table>
+<p>نختار الصيانة والألواح والتدريب والحافلات، بمنفعة صافية 2,650.</p>
+<p>(ج) هنا الترتيب بالنسبة يعطي نفس المجموعة: الصيانة، ثم الألواح، ثم التدريب، ثم المختبرات لا تتسع، ثم الحافلات. لكنه لا يضمن ذلك دائما، كما في <a href="ch11.html#sec-budget" class="quarto-xref"><span>القسم 11.7</span></a>.</p>
+</details>
 </div>
 <div id="prob-12-100" class="ee-item" data-id="c12-j-04" data-kind="problem" data-label="12.100">
 <p><strong>12.100</strong> <strong>حالة 12.4: الإسعاف في المناطق الريفية</strong></p>
@@ -1684,7 +2606,40 @@ choose: B</code></pre>
 </tbody>
 </table>
 <p>(أ) احسب تكلفة كل وفاة تمنع. (ب) احسب التكلفة الإضافية لكل وفاة إضافية. (ج) إذا كانت الوزارة تعتمد 60,000 دينار لكل وفاة تمنع، أي برنامج تختار؟</p>
-<p><span class="ee-sol-link"><a href="#sol-12-100">الحل</a></span></p>
+<details class="ee-sol"><summary>إظهار الحل</summary>
+<p>(أ)</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>البرنامج</th>
+<th>تكلفة الوفاة التي تمنع</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>المتطوعون</td>
+<td>40,000</td>
+</tr>
+<tr class="even">
+<td>الإسعاف</td>
+<td>42,857</td>
+</tr>
+<tr class="odd">
+<td>المراكز</td>
+<td>52,941</td>
+</tr>
+</tbody>
+</table>
+<p>(ب) من المتطوعين إلى الإسعاف:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3000000</mn><mo>−</mo><mn>1800000</mn></mrow><mrow><mn>70</mn><mo>−</mo><mn>45</mn></mrow></mfrac><mo>=</mo><mn>48</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+\frac{3000000 - 1800000}{70 - 45} = 48\mathord{,}000
+</annotation></semantics></math></p>
+<p>من الإسعاف إلى المراكز:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>4500000</mn><mo>−</mo><mn>3000000</mn></mrow><mrow><mn>85</mn><mo>−</mo><mn>70</mn></mrow></mfrac><mo>=</mo><mn>100</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+\frac{4500000 - 3000000}{85 - 70} = 100\mathord{,}000
+</annotation></semantics></math></p>
+<p>(ج) كل البرامج تكلف أقل من 60,000 لكل وفاة تمنع. الانتقال إلى الإسعاف يكلف 48,000 لكل وفاة إضافية، أقل من 60,000، فيستحق. الانتقال إلى المراكز يكلف 100,000، أكثر من 60,000، فلا يستحق. تختار الوزارة سيارات الإسعاف.</p>
+</details>
 </div>
 </section>
 </section>
