@@ -41,6 +41,20 @@
 % a plain framed box: tcolorbox boxes on a line misplace their frame in right-to-left text
 \newcommand{\eqbox}[1]{{\setlength\fboxsep{5pt}\setlength\fboxrule{0.6pt}\fcolorbox{eeGold}{eeEq}{\hspace{4pt}#1\hspace{4pt}}}}
 
+% ---------------------------------------------------------------- chapter opening pages
+% Each chapter opens on a page of its own: the chapter title, then its sections
+% with their page numbers, over a faded drawing of the chapter's idea
+% (tools/openers.py, placed by tex/openers.lua).
+\usepackage{eso-pic}
+% a plain block between two gold rules: tcolorbox misplaces its frame in right-to-left text
+\newenvironment{eeopener}{\par\vspace*{1.6\baselineskip}\noindent{\color{eeGold}\rule{\linewidth}{1.2pt}}\par\vspace{6pt}}%
+  {\par\vspace{2pt}\noindent{\color{eeGold}\rule{\linewidth}{0.6pt}}\par}
+\newcommand{\eeopenhead}{{\large\bfseries\color{eeNavy}في هذا الفصل}\par\vspace{6pt}}
+\newcommand{\eeopenitem}[2]{\noindent\hyperref[#1]{\makebox[2.6em][r]{\color{eeGold}\bfseries\babelsublr{\ref*{#1}}}\hspace{0.9em}{\color{eeNavy}#2}}%
+  \nobreak\leaders\hbox to 0.7em{\hss{\color{eeNavy!40}.}\hss}\hfill\nobreak
+  \makebox[1.8em][l]{\color{eeNavy}\babelsublr{\pageref*{#1}}}\par\vspace{5pt}}
+\newcommand{\eeopenbg}[1]{\AddToShipoutPictureBG*{\AtPageLowerLeft{\includegraphics[width=\paperwidth,height=\paperheight]{#1}}}}
+
 % ---------------------------------------------------------------- title page and chapter headings
 \usepackage{lastpage}
 % Title page: repeats the cover title, after the cover and before the cataloging page.

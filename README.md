@@ -60,6 +60,7 @@ tools/check_all.sh              # every check below
 | `check_equations.py` | every printed step `... = number` in every solution is recomputed from the numbers shown, with factors from `numpy_financial`, not from the engine |
 | `verify_answers.py` | answers recomputed by separate code (`numpy_financial`, `scipy`, or the item's own relation restated); catches arithmetic and template errors, not a wrong model; prints coverage of both checks and writes the unchecked list to `tools/coverage.txt` |
 | `figures.py` | the 52 chapter illustrations, four per chapter, computed with the book's engine; writes `_generated/figs/chNN-k.pdf` and `.svg` (needs matplotlib 3.11 or later, which shapes Arabic itself) |
+| `openers.py` | faded background drawings for the 13 chapter opening pages (`_generated/figs/opener-chNN.pdf` and `.svg`); `tex/openers.lua` places them with the list of sections |
 | `check_ties.py` | finds answers that name one best alternative when two tie, in the printed numbers and in random draws |
 | `problem_index.py` | writes `tools/problem_index.csv`: each bank id with its printed number and its PDF and printed pages, for the problem and its solution |
 | `scan_ranges.py` | solved rates and year counts stay realistic over many random draws |
