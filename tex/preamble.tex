@@ -80,3 +80,6 @@
 % Running head: "12. title", not the babel chapter name.
 \renewcommand*{\chaptermarkformat}{\thechapter.\enskip}
 \addto\captionsarabic{\renewcommand{\chaptername}{الفصل}}
+% Page numbers always left to right. A page that breaks inside a code block
+% (English, left to right) otherwise printed 165 as 561.
+\renewcommand*{\pagemark}{{\usekomafont{pagenumber}\babelsublr{\thepage}}}

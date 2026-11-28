@@ -5,7 +5,7 @@ c04: 102 of 102 items with a calculation are checked independently (a recomputed
 c05: 103 of 103 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
 c06: 110 of 112 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
 c07: 115 of 115 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
-c08: 85 of 101 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
+c08: 101 of 101 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
 c09: 87 of 92 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
 c10: 101 of 104 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
 c11: 87 of 96 items with a calculation are checked independently (a recomputed answer, or printed steps that recompute)
@@ -79,22 +79,6 @@ c03-i-09
 c03-i-10
 c06-ex-average-cost
 c06-ex-sunk
-c08-b-06
-c08-b-12
-c08-c-09
-c08-e-03
-c08-e-07
-c08-f-09
-c08-f-10
-c08-f-12
-c08-g-10
-c08-h-01
-c08-h-03
-c08-h-04
-c08-h-05
-c08-h-06
-c08-h-07
-c08-i-04
 c09-b-01
 c09-g-10
 c09-h-05

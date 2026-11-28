@@ -1041,6 +1041,50 @@ CHECKS.update({
 })
 
 
+# ---------------------------------------------------------------- chapter 8: remaining items, year by year
+def actual(base, g, k):
+    """Amount in year k at today's prices base, rising by g a year, one year at a time."""
+    x = base
+    for _ in range(int(k)):
+        x *= 1 + g
+    return x
+
+
+def deflate(a, f, k):
+    x = a
+    for _ in range(int(k)):
+        x /= 1 + f
+    return x
+
+
+CHECKS.update({
+    "c08-b-06": {"R": lambda v: deflate(v["A"], v["f"], v["k"] - v["b"])},
+    "c08-b-12": {**{"S%d" % k: (lambda k: lambda v: v["S"] * np.prod([1 + v["s%d" % j] for j in range(1, k + 1)]))(k) for k in (1, 2, 3)},
+                 **{"R%d" % k: (lambda k: lambda v: deflate(v["S"] * np.prod([1 + v["s%d" % j] for j in range(1, k + 1)]), v["f"], k))(k) for k in (1, 2, 3)}},
+    "c08-c-09": {"m1": lambda v: brentq(lambda m: (1 + m) / (1 + v["f1"]) - 1 - v["ir"], -0.5, 2),
+                 "m2": lambda v: brentq(lambda m: (1 + m) / (1 + v["f2"]) - 1 - v["ir"], -0.5, 2)},
+    "c08-e-03": {"e%d" % k: (lambda k: lambda v: actual(v["E"], v["g"], k))(k) for k in range(1, 5)},
+    "c08-e-07": {"T": lambda v: sum(v["M"] * s * actual(1, v["g"], k) for k, s in ((1, 0.3), (2, 0.5), (3, 0.2)))},
+    "c08-f-09": {"W%d" % k: (lambda k: lambda v: actual(v["W"], v["f"], k))(k) for k in (1, 2)},
+    "c08-f-10": {"R": lambda v: deflate(v["A"], v["f"], v["n"]), "x": lambda v: 1 - deflate(1, v["f"], v["n"])},
+    "c08-f-12": {"s0": lambda v: v["t"] * npv_(v["ir"], [0] + [v["C"] / 4] * 4),
+                 "s1": lambda v: v["t"] * npv_((1 + v["ir"]) * (1 + v["f"]) - 1, [0] + [v["C"] / 4] * 4),
+                 "d0": lambda v: v["t"] * npv_(v["ir"], [0] + ddb_switch(v["C"], 0, 4)),
+                 "d1": lambda v: v["t"] * npv_((1 + v["ir"]) * (1 + v["f"]) - 1, [0] + ddb_switch(v["C"], 0, 4))},
+    "c08-g-10": {"P%s" % nm: (lambda r: lambda v: npv_(v["idn"], [-v["C"]] + [v["U"] * actual(v["e0"], r, k) - v["O"] for k in (1, 2, 3)]))(r)
+                 for nm, r in (("m", -0.02), ("0", 0.0), ("p", 0.02))},
+    "c08-h-01": {"Pr": lambda v: npv_(v["ir"], [-v["C"]] + [deflate(a, v["f"], k + 1) for k, a in enumerate([12000, 13000, 14500, 15000, 16500])]),
+                 "Pm": lambda v: npv_((1 + v["ir"]) * (1 + v["f"]) - 1, [-v["C"], 12000, 13000, 14500, 15000, 16500])},
+    "c08-h-03": {"fa": lambda v: float(np.prod([b / a for a, b in zip([100, 103.2, 108.9, 112.0, 118.5], [103.2, 108.9, 112.0, 118.5, 121.3])]) ** 0.2 - 1)},
+    "c08-h-04": {"fa": lambda v: brentq(lambda r: 100 * (1 + r) ** 5 - 121.3, 0, 1)},
+    "c08-h-05": {"a%d" % k: (lambda k: lambda v: actual(10000, 0.06, k))(k) for k in (1, 2, 3)},
+    "c08-h-06": {"P": lambda v: npv_(0.13, [-70000] + [actual(60000, 0.05, k) - actual(18000, 0.10, k) - actual(12000, 0.04, k) for k in range(1, 5)])},
+    "c08-h-07": {"q%d" % j: (lambda r: lambda v: npv_(0.12, [-70000 * 0.71] + [40000 * actual(0.71, r, k) - 9000 for k in (1, 2, 3)]))(r)
+                 for j, r in enumerate((-0.04, -0.02, 0.0, 0.02, 0.04), 1)},
+    "c08-i-04": {"R": lambda v: deflate(v["A"], v["f"], v["k"])},
+})
+
+
 def main():
     items = {}
     for f in sorted((ROOT / "bank").glob("ch*/*.yaml")):
