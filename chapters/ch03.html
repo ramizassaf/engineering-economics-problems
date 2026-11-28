@@ -553,10 +553,10 @@ i_a = \left(1 + \frac{0.096}{12}\right)^{12} - 1 = 10.03\%
 <p>البنك الثاني يحسب الفائدة مرة واحدة، فنسبته الفعلية هي المعلنة: 9.80%.</p>
 <p>العرض الأرخص: البنك الثاني. النسبة المعلنة الأقل لا تعني دائما التكلفة الأقل.</p>
 </div>
-<p><strong>الحالة الثالثة: فترة الدفعات أطول من فترة حساب الفائدة.</strong> دفعات كل ثلاثة أشهر أو كل سنة، والفائدة شهرية. نحسب النسبة الفعلية لفترة الدفعات، بنفس فكرة النسبة الفعلية السنوية. إذا كانت كل فترة دفع تحتوي k فترة حساب:</p>
+<p><strong>الحالة الثالثة: فترة الدفعات أطول من فترة حساب الفائدة.</strong> دفعات كل ثلاثة أشهر أو كل سنة، والفائدة شهرية. نحسب النسبة الفعلية لفترة الدفعات، بنفس فكرة النسبة الفعلية السنوية. إذا كانت كل فترة دفع تحتوي q فترة حساب:</p>
 <div class="ee-eqbox">
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mi>r</mi><mi>m</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>k</mi></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">
-i = \left(1 + \frac{r}{m}\right)^k - 1
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mi>r</mi><mi>m</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>q</mi></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">
+i = \left(1 + \frac{r}{m}\right)^q - 1
 </annotation></semantics></math></p>
 </div>
 <div id="ex-3-4" class="ee-item" data-id="c03-ex-period-mismatch" data-kind="example" data-label="3.4">
@@ -1173,7 +1173,7 @@ PW = -90\mathord{,}000 + 36\mathord{,}062.64 + 42\mathord{,}241.08 = -11\mathord
 <section id="sec-3-python" class="level2" data-number="3.9">
 <h2 data-number="3.9" class="anchored" data-anchor-id="sec-3-python"><span class="header-section-number">3.9</span> Python: مقارنة البدائل</h2>
 <p>هذا البرنامج يقارن آلتين بأعمار مختلفة بالقيمة السنوية. الدالة pmt تحسب تكلفة استرداد رأس المال، والإشارات فيها تتبع قاعدة Excel:</p>
-<div id="7a7ca869" class="cell" data-execution_count="1">
+<div id="a6fb817e" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.12</span></span>
@@ -1191,7 +1191,7 @@ B: CR =   6803.87   AW =   9803.87</code></pre>
 </div>
 </div>
 <p>والبرنامج التالي يحول نسبة اسمية إلى فعلية لعدة نسب، ويبين أن الفرق يكبر مع ارتفاع النسبة:</p>
-<div id="f5d3e750" class="cell" data-execution_count="2">
+<div id="b6b24a42" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> r <span class="kw">in</span> [<span class="fl">0.06</span>, <span class="fl">0.09</span>, <span class="fl">0.12</span>, <span class="fl">0.15</span>, <span class="fl">0.18</span>]:</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    ia <span class="op">=</span> (<span class="dv">1</span> <span class="op">+</span> r <span class="op">/</span> <span class="dv">12</span>) <span class="op">**</span> <span class="dv">12</span> <span class="op">-</span> <span class="dv">1</span></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"nominal </span><span class="sc">{</span>r<span class="sc">:5.1%}</span><span class="ss">   effective </span><span class="sc">{</span>ia<span class="sc">:6.2%}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
