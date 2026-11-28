@@ -937,7 +937,7 @@ V_d = 20\mathord{,}000 \times 1000 = 20\mathord{,}000\mathord{,}000 \qquad V_e =
 </table>
 <p>الحل الأمثل: المشاريع A وD وE، بقيمة حالية 31,500 دينار.</p>
 <p>الحصر الكامل يضمن الحل الأمثل، لكنه لا يصلح للمشاريع الكثيرة: 20 مشروعا تعطي أكثر من مليون مجموعة. في Python يبقى الحصر سهلا حتى نحو 20 مشروعا:</p>
-<div id="eaf6df9c" class="cell" data-execution_count="1">
+<div id="46d96a86" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> itertools <span class="im">import</span> combinations</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>projects <span class="op">=</span> {<span class="st">"A"</span>: (<span class="dv">30000</span>, <span class="dv">9000</span>), <span class="st">"B"</span>: (<span class="dv">40000</span>, <span class="dv">14000</span>), <span class="st">"C"</span>: (<span class="dv">25000</span>, <span class="dv">6500</span>),</span>
@@ -1058,7 +1058,7 @@ x_j \in \{0, 1\}
 </section>
 <section id="الحل-في-python-بمكتبة-pulp" class="level4">
 <h4 class="anchored" data-anchor-id="الحل-في-python-بمكتبة-pulp">الحل في Python بمكتبة PuLP</h4>
-<div id="98f2b054" class="cell" data-execution_count="2">
+<div id="23a766dc" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pulp</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>model <span class="op">=</span> pulp.LpProblem(<span class="st">"capital_budgeting"</span>, pulp.LpMaximize)</span>
@@ -1216,7 +1216,7 @@ A = 300\mathord{,}000\,(A/P,\ 8\%,\ 5) = 75\mathord{,}136.94
 <section id="sec-11-python" class="level2" data-number="11.9">
 <h2 data-number="11.9" class="anchored" data-anchor-id="sec-11-python"><span class="header-section-number">11.9</span> Python: تكلفة رأس المال</h2>
 <p>البرنامج التالي يحسب تكلفة الدين من سعر السند، وتكلفة حقوق الملكية بالطريقتين، ثم المتوسط المرجح لعدة نسب دين:</p>
-<div id="af77f610" class="cell" data-execution_count="3">
+<div id="6cb91bd0" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co"># bond: 10 years, coupon 70 a year, face 1000, net price 940</span></span>
@@ -4056,43 +4056,13 @@ V = \frac{1500000}{10.80\%} = 13\mathord{,}888\mathord{,}889
 </section>
 <section id="refs-ch11" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="refs-ch11">المراجع</h2>
-<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في <a href="../appendices/references.html" class="quarto-xref"><span>الملحق H</span></a>.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>الكتاب</th>
-<th>الفصل</th>
-<th>عنوان الفصل</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><span class="en" dir="ltr">Park</span></td>
-<td><span class="en" dir="ltr">15</span></td>
-<td><span class="en" dir="ltr">Capital-Budgeting Decisions</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">10</span></td>
-<td><span class="en" dir="ltr">Project Financing and Noneconomic Attributes</span></td>
-</tr>
-<tr class="odd">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">12</span></td>
-<td><span class="en" dir="ltr">Independent Projects with Budget Limitation</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Sullivan et al.</span></td>
-<td><span class="en" dir="ltr">13</span></td>
-<td><span class="en" dir="ltr">The Capital Budgeting Process</span></td>
-</tr>
-</tbody>
-</table>
+<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:</p>
+<div class="apa-refs">
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Project financing and noneconomic attributes. In <em>Engineering economy</em> (9th ed., Chapter 10). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Independent projects with budget limitation. In <em>Engineering economy</em> (9th ed., Chapter 12). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Park, C. S. (2023). Capital-budgeting decisions. In <em>Contemporary engineering economics</em> (7th ed., Chapter 15). Pearson.</span></p>
+<p><span class="en" dir="ltr">Sullivan, W. G., Wicks, E. M., &amp; Wilck, J. H. (2025). The capital budgeting process. In <em>Engineering economy</em> (18th ed., Chapter 13). Pearson.</span></p>
+</div>
 
 
 </section>

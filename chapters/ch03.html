@@ -1173,7 +1173,7 @@ PW = -90\mathord{,}000 + 36\mathord{,}062.64 + 42\mathord{,}241.08 = -11\mathord
 <section id="sec-3-python" class="level2" data-number="3.9">
 <h2 data-number="3.9" class="anchored" data-anchor-id="sec-3-python"><span class="header-section-number">3.9</span> Python: مقارنة البدائل</h2>
 <p>هذا البرنامج يقارن آلتين بأعمار مختلفة بالقيمة السنوية. الدالة pmt تحسب تكلفة استرداد رأس المال، والإشارات فيها تتبع قاعدة Excel:</p>
-<div id="489e6256" class="cell" data-execution_count="1">
+<div id="c226de34" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.12</span></span>
@@ -1191,7 +1191,7 @@ B: CR =   6803.87   AW =   9803.87</code></pre>
 </div>
 </div>
 <p>والبرنامج التالي يحول نسبة اسمية إلى فعلية لعدة نسب، ويبين أن الفرق يكبر مع ارتفاع النسبة:</p>
-<div id="03a3c029" class="cell" data-execution_count="2">
+<div id="905233c8" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> r <span class="kw">in</span> [<span class="fl">0.06</span>, <span class="fl">0.09</span>, <span class="fl">0.12</span>, <span class="fl">0.15</span>, <span class="fl">0.18</span>]:</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    ia <span class="op">=</span> (<span class="dv">1</span> <span class="op">+</span> r <span class="op">/</span> <span class="dv">12</span>) <span class="op">**</span> <span class="dv">12</span> <span class="op">-</span> <span class="dv">1</span></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"nominal </span><span class="sc">{</span>r<span class="sc">:5.1%}</span><span class="ss">   effective </span><span class="sc">{</span>ia<span class="sc">:6.2%}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -3041,73 +3041,19 @@ CC_1 = 4\mathord{,}251\mathord{,}863.13, \qquad CC_2 = 4\mathord{,}115\mathord{,
 </section>
 <section id="refs-ch03" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="refs-ch03">المراجع</h2>
-<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في <a href="../appendices/references.html" class="quarto-xref"><span>الملحق H</span></a>.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>الكتاب</th>
-<th>الفصل</th>
-<th>عنوان الفصل</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><span class="en" dir="ltr">Park</span></td>
-<td><span class="en" dir="ltr">4</span></td>
-<td><span class="en" dir="ltr">Understanding Money and Its Management</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Park</span></td>
-<td><span class="en" dir="ltr">5</span></td>
-<td><span class="en" dir="ltr">Present-Worth Analysis</span></td>
-</tr>
-<tr class="odd">
-<td><span class="en" dir="ltr">Park</span></td>
-<td><span class="en" dir="ltr">6</span></td>
-<td><span class="en" dir="ltr">Annual Equivalent-Worth Analysis</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">4</span></td>
-<td><span class="en" dir="ltr">Nominal and Effective Interest Rates</span></td>
-</tr>
-<tr class="odd">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">5</span></td>
-<td><span class="en" dir="ltr">Analysis Using Present Worth and Future Worth Values</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">6</span></td>
-<td><span class="en" dir="ltr">Annual Worth Analysis</span></td>
-</tr>
-<tr class="odd">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">13</span></td>
-<td><span class="en" dir="ltr">Breakeven and Payback Analysis</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Sullivan et al.</span></td>
-<td><span class="en" dir="ltr">4</span></td>
-<td><span class="en" dir="ltr">The Time Value of Money</span></td>
-</tr>
-<tr class="odd">
-<td><span class="en" dir="ltr">Sullivan et al.</span></td>
-<td><span class="en" dir="ltr">5</span></td>
-<td><span class="en" dir="ltr">Evaluating a Single Project</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Sullivan et al.</span></td>
-<td><span class="en" dir="ltr">6</span></td>
-<td><span class="en" dir="ltr">Comparison and Selection among Alternatives</span></td>
-</tr>
-</tbody>
-</table>
+<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:</p>
+<div class="apa-refs">
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Nominal and effective interest rates. In <em>Engineering economy</em> (9th ed., Chapter 4). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Analysis using present worth and future worth values. In <em>Engineering economy</em> (9th ed., Chapter 5). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Annual worth analysis. In <em>Engineering economy</em> (9th ed., Chapter 6). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Breakeven and payback analysis. In <em>Engineering economy</em> (9th ed., Chapter 13). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Park, C. S. (2023). Understanding money and its management. In <em>Contemporary engineering economics</em> (7th ed., Chapter 4). Pearson.</span></p>
+<p><span class="en" dir="ltr">Park, C. S. (2023). Present-worth analysis. In <em>Contemporary engineering economics</em> (7th ed., Chapter 5). Pearson.</span></p>
+<p><span class="en" dir="ltr">Park, C. S. (2023). Annual equivalent-worth analysis. In <em>Contemporary engineering economics</em> (7th ed., Chapter 6). Pearson.</span></p>
+<p><span class="en" dir="ltr">Sullivan, W. G., Wicks, E. M., &amp; Wilck, J. H. (2025). The time value of money. In <em>Engineering economy</em> (18th ed., Chapter 4). Pearson.</span></p>
+<p><span class="en" dir="ltr">Sullivan, W. G., Wicks, E. M., &amp; Wilck, J. H. (2025). Evaluating a single project. In <em>Engineering economy</em> (18th ed., Chapter 5). Pearson.</span></p>
+<p><span class="en" dir="ltr">Sullivan, W. G., Wicks, E. M., &amp; Wilck, J. H. (2025). Comparison and selection among alternatives. In <em>Engineering economy</em> (18th ed., Chapter 6). Pearson.</span></p>
+</div>
 
 
 </section>

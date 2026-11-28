@@ -1027,7 +1027,7 @@ P = -50\mathord{,}000 + 10\mathord{,}909.09 + 33\mathord{,}911.62 + 12\mathord{,
 <section id="sec-2-python" class="level2" data-number="2.10">
 <h2 data-number="2.10" class="anchored" data-anchor-id="sec-2-python"><span class="header-section-number">2.10</span> Python: جدول إطفاء قرض</h2>
 <p>حلقة تكرار تبني جدول الإطفاء سنة بسنة. غير المدخلات في أول سطرين لأي قرض:</p>
-<div id="40c8ec7c" class="cell" data-execution_count="1">
+<div id="6e2696b1" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>P, i, n <span class="op">=</span> <span class="dv">30000</span>, <span class="fl">0.08</span>, <span class="dv">5</span></span>
@@ -1049,7 +1049,7 @@ P = -50\mathord{,}000 + 10\mathord{,}909.09 + 33\mathord{,}911.62 + 12\mathord{,
 </div>
 </div>
 <p>والقيمة الحالية لتكاليف متدرجة بدون جداول:</p>
-<div id="ec5c9240" class="cell" data-execution_count="2">
+<div id="a35d1f2a" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>A1, G, n, i <span class="op">=</span> <span class="dv">1500</span>, <span class="dv">300</span>, <span class="dv">8</span>, <span class="fl">0.10</span></span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>costs <span class="op">=</span> [A1 <span class="op">+</span> G <span class="op">*</span> (t <span class="op">-</span> <span class="dv">1</span>) <span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n <span class="op">+</span> <span class="dv">1</span>)]</span>
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(costs)</span>
@@ -2563,43 +2563,13 @@ F' = 1200\,(F/A,\ 6\%,\ 25) = 65\mathord{,}837.41, \qquad W'' = 65\mathord{,}837
 </section>
 <section id="refs-ch02" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="refs-ch02">المراجع</h2>
-<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في <a href="../appendices/references.html" class="quarto-xref"><span>الملحق H</span></a>.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>الكتاب</th>
-<th>الفصل</th>
-<th>عنوان الفصل</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><span class="en" dir="ltr">Park</span></td>
-<td><span class="en" dir="ltr">3</span></td>
-<td><span class="en" dir="ltr">Interest Rate and Economic Equivalence</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">2</span></td>
-<td><span class="en" dir="ltr">Factors: How Time and Interest Affect Money</span></td>
-</tr>
-<tr class="odd">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">3</span></td>
-<td><span class="en" dir="ltr">Combining Factors and Spreadsheet Functions</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Sullivan et al.</span></td>
-<td><span class="en" dir="ltr">4</span></td>
-<td><span class="en" dir="ltr">The Time Value of Money</span></td>
-</tr>
-</tbody>
-</table>
+<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:</p>
+<div class="apa-refs">
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Factors: How time and interest affect money. In <em>Engineering economy</em> (9th ed., Chapter 2). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Combining factors and spreadsheet functions. In <em>Engineering economy</em> (9th ed., Chapter 3). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Park, C. S. (2023). Interest rate and economic equivalence. In <em>Contemporary engineering economics</em> (7th ed., Chapter 3). Pearson.</span></p>
+<p><span class="en" dir="ltr">Sullivan, W. G., Wicks, E. M., &amp; Wilck, J. H. (2025). The time value of money. In <em>Engineering economy</em> (18th ed., Chapter 4). Pearson.</span></p>
+</div>
 
 
 </section>

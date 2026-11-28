@@ -985,7 +985,7 @@ A = 20\mathord{,}000\,(A/P,\ 8\%,\ 5) = 5\mathord{,}009.13
 <section id="sec-4-python" class="level2" data-number="4.8">
 <h2 data-number="4.8" class="anchored" data-anchor-id="sec-4-python"><span class="header-section-number">4.8</span> Python: حساب المعدل بالتنصيف</h2>
 <p>الدالة irr في numpy_financial تحسب المعدل مباشرة. لكن فهم طريقة الحساب يساعدك عندما تفشل الدالة، كما في المشاريع التي لها أكثر من معدل. أبسط طريقة هي التنصيف: نبدأ بنسبتين قيمتاهما الحاليتان بإشارتين مختلفتين، ثم نقسم المسافة بينهما إلى نصفين مرة بعد مرة:</p>
-<div id="b4b4cc1d" class="cell" data-execution_count="1">
+<div id="106bc066" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> npv(i, flows):</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">sum</span>(cf <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> t <span class="cf">for</span> t, cf <span class="kw">in</span> <span class="bu">enumerate</span>(flows))</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1012,7 +1012,7 @@ A = 20\mathord{,}000\,(A/P,\ 8\%,\ 5) = 5\mathord{,}009.13
 </div>
 <p>البرنامج يجد المعدلين في المشروع الثاني، لأننا حددنا له مجالين منفصلين. هذا يبين لماذا تعطي الدالة IRR في Excel معدلا واحدا فقط: هي تبدأ من تخمين واحد، وتقف عند أول جذر تصل إليه.</p>
 <p>ورسم منحنى القيمة الحالية أفضل طريقة لرؤية كل المعدلات معا:</p>
-<div id="669fbece" class="cell" data-execution_count="2">
+<div id="11bb8baa" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>rates <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="fl">0.3</span>, <span class="dv">7</span>)</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> r <span class="kw">in</span> rates:</span>
@@ -2550,58 +2550,16 @@ A = 4{,}500\,(A/P,\ 0.708\%,\ 36) = 142.05
 </section>
 <section id="refs-ch04" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="refs-ch04">المراجع</h2>
-<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في <a href="../appendices/references.html" class="quarto-xref"><span>الملحق H</span></a>.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>الكتاب</th>
-<th>الفصل</th>
-<th>عنوان الفصل</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><span class="en" dir="ltr">Park</span></td>
-<td><span class="en" dir="ltr">7</span></td>
-<td><span class="en" dir="ltr">Rate-of-Return Analysis</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">7</span></td>
-<td><span class="en" dir="ltr">Rate of Return Analysis: One Project</span></td>
-</tr>
-<tr class="odd">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">8</span></td>
-<td><span class="en" dir="ltr">Rate of Return Analysis: Multiple Alternatives</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Blank &amp; Tarquin</span></td>
-<td><span class="en" dir="ltr">9</span></td>
-<td><span class="en" dir="ltr">Benefit/Cost Analysis and Public Sector Economics</span></td>
-</tr>
-<tr class="odd">
-<td><span class="en" dir="ltr">Sullivan et al.</span></td>
-<td><span class="en" dir="ltr">5</span></td>
-<td><span class="en" dir="ltr">Evaluating a Single Project</span></td>
-</tr>
-<tr class="even">
-<td><span class="en" dir="ltr">Sullivan et al.</span></td>
-<td><span class="en" dir="ltr">6</span></td>
-<td><span class="en" dir="ltr">Comparison and Selection among Alternatives</span></td>
-</tr>
-<tr class="odd">
-<td><span class="en" dir="ltr">Sullivan et al.</span></td>
-<td><span class="en" dir="ltr">10</span></td>
-<td><span class="en" dir="ltr">Evaluating Projects with the Benefit-Cost Ratio Method</span></td>
-</tr>
-</tbody>
-</table>
+<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:</p>
+<div class="apa-refs">
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Rate of return analysis: One project. In <em>Engineering economy</em> (9th ed., Chapter 7). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Rate of return analysis: Multiple alternatives. In <em>Engineering economy</em> (9th ed., Chapter 8). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Benefit/cost analysis and public sector economics. In <em>Engineering economy</em> (9th ed., Chapter 9). McGraw Hill.</span></p>
+<p><span class="en" dir="ltr">Park, C. S. (2023). Rate-of-return analysis. In <em>Contemporary engineering economics</em> (7th ed., Chapter 7). Pearson.</span></p>
+<p><span class="en" dir="ltr">Sullivan, W. G., Wicks, E. M., &amp; Wilck, J. H. (2025). Evaluating a single project. In <em>Engineering economy</em> (18th ed., Chapter 5). Pearson.</span></p>
+<p><span class="en" dir="ltr">Sullivan, W. G., Wicks, E. M., &amp; Wilck, J. H. (2025). Comparison and selection among alternatives. In <em>Engineering economy</em> (18th ed., Chapter 6). Pearson.</span></p>
+<p><span class="en" dir="ltr">Sullivan, W. G., Wicks, E. M., &amp; Wilck, J. H. (2025). Evaluating projects with the benefit-cost ratio method. In <em>Engineering economy</em> (18th ed., Chapter 10). Pearson.</span></p>
+</div>
 
 
 </section>
