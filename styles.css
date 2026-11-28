@@ -63,3 +63,6 @@ details.ee-sol[open] summary { background: #1f4e8c; color: #fff; margin-bottom: 
    and the next chapter's arrow points left */
 [dir="rtl"] .page-navigation .bi-arrow-left-short::before,
 [dir="rtl"] .page-navigation .bi-arrow-right-short::before { display: inline-block; transform: scaleX(-1); }
+
+/* Chapter prefix above the title, set by tex/load-scripts.html */
+.ee-chapter-prefix { font-weight: 700; font-size: 1.15rem; color: #12324E; margin-bottom: 0.2rem; }

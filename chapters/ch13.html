@@ -71,7 +71,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../appendices/symbols.html" rel="next">
+<link href="../chapters/conclusion.html" rel="next">
 <link href="../chapters/ch12.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -235,6 +235,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">القرارات متعددة المعايير</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/conclusion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">خاتمة</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
@@ -2458,6 +2464,24 @@ cost weight 1.0: best B</code></pre>
   })(0);
 })();
 </script>
+<script>
+/* "الفصل الأول" in bold above each chapter title, and "الملحق" above each appendix, as in the PDF. */
+(function () {
+  var words = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن',
+               'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر'];
+  var h = document.querySelector('#title-block-header h1.title, header h1.title');
+  var num = h && h.querySelector('.chapter-number');
+  if (!num) return;
+  var n = num.textContent.trim(), label;
+  if (/^\d+$/.test(n) && words[+n]) label = 'الفصل ' + words[+n];
+  else if (/^[A-Z]$/.test(n)) label = 'الملحق ' + n;
+  if (!label) return;
+  var p = document.createElement('div');
+  p.className = 'ee-chapter-prefix';
+  p.textContent = label;
+  h.parentNode.insertBefore(p, h);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -2941,8 +2965,8 @@ cost weight 1.0: best B</code></pre>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../appendices/symbols.html" class="pagination-link" aria-label="الرموز ودليل اختيار المعامل">
-        <span class="nav-page-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">الرموز ودليل اختيار المعامل</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/conclusion.html" class="pagination-link" aria-label="خاتمة">
+        <span class="nav-page-text">خاتمة</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

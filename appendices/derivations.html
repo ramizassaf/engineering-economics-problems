@@ -237,6 +237,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">القرارات متعددة المعايير</span></span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/conclusion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">خاتمة</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
@@ -662,6 +668,24 @@ geometric  8.183554 8.183554</code></pre>
     s.onload = function () { next(k + 1); };
     document.body.appendChild(s);
   })(0);
+})();
+</script>
+<script>
+/* "الفصل الأول" in bold above each chapter title, and "الملحق" above each appendix, as in the PDF. */
+(function () {
+  var words = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن',
+               'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر'];
+  var h = document.querySelector('#title-block-header h1.title, header h1.title');
+  var num = h && h.querySelector('.chapter-number');
+  if (!num) return;
+  var n = num.textContent.trim(), label;
+  if (/^\d+$/.test(n) && words[+n]) label = 'الفصل ' + words[+n];
+  else if (/^[A-Z]$/.test(n)) label = 'الملحق ' + n;
+  if (!label) return;
+  var p = document.createElement('div');
+  p.className = 'ee-chapter-prefix';
+  p.textContent = label;
+  h.parentNode.insertBefore(p, h);
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
