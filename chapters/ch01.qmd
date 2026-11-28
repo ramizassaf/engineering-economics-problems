@@ -3518,6 +3518,10 @@ $$
 :::
 :::
 
+```{=latex}
+\needspace{9\baselineskip}
+```
+
 ## المراجع {.unnumbered #refs-ch01}
 
 هذا الفصل يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في @sec-references.

@@ -1085,6 +1085,175 @@ CHECKS.update({
 })
 
 
+# ---------------------------------------------------------------- chapters 9, 10, 11: remaining items
+def keep_cost_after_tax(M, B, O, n, i, t):
+    """Annual cost of keeping a defender after tax: the sale given up (net of the tax
+    on the gain or loss), its operating cost after tax, less the depreciation shield."""
+    sale_given_up = M - t * (M - B)
+    return float(npf.pmt(i, n, -sale_given_up)) + O * (1 - t) - t * B / n
+
+
+def buy_cost_after_tax(C, O, n, i, t):
+    return float(npf.pmt(i, n, -C)) + O * (1 - t) - t * C / n
+
+
+def bond_price(coupon, face, n, y):
+    return npv_(y, [0] + [coupon] * (n - 1) + [coupon + face])
+
+
+def ytm(n, coupon, face, price):
+    return brentq(lambda y: bond_price(coupon, face, n, y) - price, -0.5, 1)
+
+
+def evpi_two(p, G, L):
+    return p * max(G, 0) + (1 - p) * max(L, 0) - max(p * G + (1 - p) * L, 0)
+
+
+def capm(rf, beta, rm):
+    return rf + beta * (rm - rf)
+
+
+def wacc_mm(wd, kd, ku, t):
+    ke = ku + (ku - kd) * wd / (1 - wd) * (1 - t)
+    return ke, wd * kd * (1 - t) + (1 - wd) * ke
+
+
+CHECKS.update({
+    "c09-g-10": {"d0": lambda v: keep_cost_after_tax(v["M"], v["B"], v["Od"], v["n"], v["i"], 0) - buy_cost_after_tax(v["C"], v["Oc"], v["n"], v["i"], 0) + 0 * v["B"] / v["n"],
+                 "d1": lambda v: keep_cost_after_tax(v["M"], v["B"], v["Od"], v["n"], v["i"], 0.25) - buy_cost_after_tax(v["C"], v["Oc"], v["n"], v["i"], 0.25)},
+    "c09-h-05": {"Ad": lambda v: keep_cost_after_tax(9000, 15000, 12000, 5, 0.1, 0.2), "Ac": lambda v: buy_cost_after_tax(40000, 5000, 5, 0.1, 0.2)},
+    "c09-h-06": {"n%d" % k: (lambda k: lambda v: 9000 * 0.88 ** (k - 1) - (2500 + 600 * (k - 1)) + 20000 * 0.8 ** k - 20000 * 0.8 ** (k - 1) * 1.1)(k) for k in (1, 2, 3)},
+    "c10-f-03": {"z": lambda v: v["V"] - v["S"]},
+    "c10-i-09": {"V": lambda v: evpi_two(v["p"], v["G"], v["L"])},
+    "c11-ex-risk-class": {"m%d" % k: (lambda r: lambda v: v["W"] + r)(r) for k, r in ((1, 0), (2, 0.03), (3, 0.06))},
+    "c11-h-01": {"y%d" % k: (lambda pr: lambda v: ytm(10, 70, 1000, pr))(pr) for k, pr in enumerate((900, 950, 1000, 1050, 1100), 1)},
+    "c11-h-02": {**{"e%d" % k: (lambda k: lambda v: wacc_mm(k / 10, 0.06 + 0.1 * (k / 10) ** 2, 0.12, 0.2)[0])(k) for k in (3, 4, 5)},
+                 **{"w%d" % k: (lambda k: lambda v: wacc_mm(k / 10, 0.06 + 0.1 * (k / 10) ** 2, 0.12, 0.2)[1])(k) for k in (3, 4, 5)}},
+    "c11-h-03": {"kr": lambda v: 1.40 * 1.05 / 28 + 0.05, "kn": lambda v: 1.40 * 1.05 / (28 * (1 - 0.06)) + 0.05,
+                 "kc": lambda v: capm(0.04, 1.15, 0.105)},
+    "c11-h-05": {"A": lambda v: float(npf.pmt(0.08, 5, -300000)),
+                 "E1": lambda v: 148800 - float(npf.pmt(0.08, 5, -300000)) + 0.2 * float(-npf.ipmt(0.08, 1, 5, 300000))},
+    "c11-h-06": {"w1": lambda v: 0.3 * 0.07 * 0.8 + 0.7 * capm(0.04, 1.0, 0.10), "w2": lambda v: 0.3 * 0.07 * 0.8 + 0.7 * capm(0.04, 2.0, 0.10)},
+    "c11-h-07": {"a6": lambda v: bond_price(80, 1000, 15, 0.06), "a12": lambda v: bond_price(80, 1000, 15, 0.12),
+                 "b6": lambda v: bond_price(80, 1000, 3, 0.06), "b12": lambda v: bond_price(80, 1000, 3, 0.12)},
+})
+
+
+# ---------------------------------------------------------------- chapters 1, 2, 3: remaining items, with numpy_financial and loops
+def fv1(P, i, n):
+    return float(npf.fv(i, n, 0, -P))
+
+
+def pv1(F, i, n):
+    return float(npf.pv(i, n, 0, -F))
+
+
+def pmt(P, i, n):
+    return float(npf.pmt(i, n, -P))
+
+
+def nper(i, A, P):
+    return float(npf.nper(i, A, -P))
+
+
+def eff(r, m):
+    return (1 + r / m) ** m - 1
+
+
+def balance_after(P, i, A, k):
+    b = P
+    for _ in range(int(k)):
+        b = b * (1 + i) - A
+    return b
+
+
+def disc_cum(C, flows, i):
+    out, s = [], -C
+    for k, x in enumerate(flows, 1):
+        s += x / (1 + i) ** k
+        out.append(s)
+    return out
+
+
+CHECKS.update({
+    "c01-ex-excel-sign": {"F": lambda v: -float(npf.fv(v["i"], v["n"], 0, v["P"]))},
+    "c01-ex-any-year": {"PB": lambda v: pv1(v["B"], v["i"], v["n"]), "FA_": lambda v: fv1(v["A"], v["i"], v["n"])},
+    "c01-b-14": {**{"S%d" % n: (lambda n: lambda v: v["P"] + v["P"] * v["i"] * n)(n) for n in (2, 5, 10)},
+                 **{"C%d" % n: (lambda n: lambda v: fv1(v["P"], v["i"], n))(n) for n in (2, 5, 10)}},
+    "c01-c-15": {"F%d" % n: (lambda n: lambda v: fv1(v["P"], v["i"], n))(n) for n in (5, 10, 20)},
+    "c01-d-09": {"a": lambda v: sum(c * 1.07 ** (3 - y) for y, c in ((0, v["c0"]), (1, v["c1"]), (2, v["c2"]), (5, v["c5"]), (6, v["c6"]), (7, v["c7"]), (9, v["c9"]))),
+                 "b": lambda v: sum(c * 1.09 ** (3 - y) for y, c in ((0, v["c0"]), (1, v["c1"]), (2, v["c2"]), (5, v["c5"]), (6, v["c6"]), (7, v["c7"]), (9, v["c9"])))},
+    "c01-d-10": {"X": lambda v: brentq(lambda x: pv1(x, v["i"], v["a"]) + pv1(x, v["i"], v["b"]) - v["L"], 0, 10 * v["L"])},
+    "c01-d-24": {"P0": lambda v: pv1(v["B"], v["i"], v["n"]), "Fn": lambda v: fv1(v["A"], v["i"], v["n"])},
+    "c01-e-03": {"n": lambda v: float(npf.nper(v["i"], 0, -v["P"], v["F"])), "k": lambda v: next(k for k in range(1, 500) if fv1(v["P"], v["i"], k) >= v["F"] - 1e-9)},
+    "c01-e-10": {"n%d" % m: (lambda m: lambda v: float(npf.nper(v["i"], 0, -1, m)))(m) for m in (2, 4, 8)},
+    "c01-e-12": {"d": lambda v: float(npf.nper(v["i1"], 0, -1, 2)) - float(npf.nper(v["i2"], 0, -1, 2))},
+    "c01-e-14": {"n": lambda v: float(npf.nper(v["i"], 0, -v["P"], v["F"])), "m": lambda v: float(npf.nper(2 * v["i"], 0, -v["P"], v["F"]))},
+    "c01-f-01": {"F%d" % n: (lambda n: lambda v: balance_after(v["P"], v["i"], 0, n))(n) for n in (10, 20, 30)},
+    "c01-f-02": {"a": lambda v: fv1(v["P"], 0.04, 10), "b": lambda v: fv1(v["P"], 0.08, 10), "c": lambda v: fv1(v["P"], 0.12, 10)},
+    "c01-f-03": {"F": lambda v: balance_after(v["P"], v["i"], 0, 10)},
+    "c01-f-04": {"n%d" % r: (lambda r: lambda v: float(npf.nper(r / 100, 0, -1, 2)))(r) for r in (5, 10, 15)},
+    "c01-f-06": {"i%d" % n: (lambda n: lambda v: float(npf.rate(n, 0, -v["P"], v["F"])))(n) for n in (5, 8, 12)},
+    "c01-f-07": {"a": lambda v: pv1(v["F"], 0.05, 5), "b": lambda v: pv1(v["F"], 0.10, 5), "c": lambda v: pv1(v["F"], 0.05, 10), "d": lambda v: pv1(v["F"], 0.10, 10)},
+    "c01-f-09": {"s30": lambda v: v["P"] + v["P"] * 0.08 * 30, "c30": lambda v: balance_after(v["P"], 0.08, 0, 30)},
+    "c01-g-04": {"n": lambda v: float(npf.nper(v["i"], 0, -1, 2))},
+    "c02-b-04": {"I1": lambda v: float(-npf.ipmt(v["i"], 1, v["n"], v["P"])), "Q1": lambda v: float(-npf.ppmt(v["i"], 1, v["n"], v["P"])),
+                 "I2": lambda v: float(-npf.ipmt(v["i"], 2, v["n"], v["P"])), "Q2": lambda v: float(-npf.ppmt(v["i"], 2, v["n"], v["P"]))},
+    "c02-b-07": {"I1": lambda v: sum(-npf.ipmt(v["i"], k, v["a"], v["P"]) for k in range(1, int(v["a"]) + 1)),
+                 "I2": lambda v: sum(-npf.ipmt(v["i"], k, v["b"], v["P"]) for k in range(1, int(v["b"]) + 1))},
+    "c02-c-04": {"F%d" % n: (lambda n: lambda v: float(npf.fv(v["i"], n, -v["A"], 0)))(n) for n in (10, 20, 30)},
+    "c02-e-10": {"Pu": lambda v: npv_(v["i"], [0] + [v["A1"] + k * v["G"] for k in range(int(v["n"]))]),
+                 "Pd": lambda v: npv_(v["i"], [0] + [v["A1"] - k * v["G"] for k in range(int(v["n"]))])},
+    "c02-e-14": {"P": lambda v: npv_(v["i"], [0] + [v["A1"] + k * v["G"] for k in range(int(v["n"]))])},
+    "c02-f-05": {"P": lambda v: npv_(v["i"], [0] + [v["A1"] * (1 + v["g"]) ** k for k in range(int(v["n"]))])},
+    "c02-g-01": {"B%d" % k: (lambda k: lambda v: balance_after(v["P"], v["i"], pmt(v["P"], v["i"], 5), k))(k) for k in range(1, 5)},
+    "c02-g-02": {"I3": lambda v: float(-npf.ipmt(v["i"], 3, 5, v["P"])), "Q3": lambda v: float(-npf.ppmt(v["i"], 3, 5, v["P"]))},
+    "c02-g-03": {"a": lambda v: pmt(v["P"], 0.06, 5), "b": lambda v: pmt(v["P"], 0.06, 10), "c": lambda v: pmt(v["P"], 0.10, 5), "d": lambda v: pmt(v["P"], 0.10, 10)},
+    "c02-g-04": {"F": lambda v: -balance_after(0, v["i"], v["A"], 20)},
+    "c02-g-05": {"P": lambda v: npv_(v["i"], [0] + [v["A1"] + k * v["G"] for k in range(int(v["n"]))])},
+    "c02-g-06": {"n": lambda v: nper(v["i"], v["A"], v["P"])},
+    "c02-g-08": {"P": lambda v: npv_(v["i"], [0] + [v["A1"] * (1 + v["g"]) ** k for k in range(int(v["n"]))])},
+    "c02-g-09": {k: (lambda n: lambda v: pmt(v["P"], v["i"], n) * n - v["P"])(n) for k, n in (("a", 10), ("b", 15), ("c", 20), ("d", 25))},
+    "c02-g-10": {"Aext": lambda v: brentq(lambda a: balance_after(balance_after(v["L"], v["i"], pmt(v["L"], v["i"], v["n"]) / 2, 2), v["i"], a, v["n"] - 2), 0, v["L"])},
+    "c03-ex-nominal-concept": {"e%d" % m: (lambda m: lambda v: eff(v["r"], m))(m) for m in (2, 4, 12, 365)},
+    "c03-ex-continuous": {"ec": lambda v: math.exp(v["r"]) - 1},
+    "c03-ex-three-projects": {"N%d" % k: (lambda k, c: lambda v: npv_(v["i"], [-c] + [v["R%d" % k]] * 10))(k, c) for k, c in ((1, 100000), (2, 150000), (3, 200000))},
+    "c03-b-14": {"m": lambda v: nper(v["r"] / 12, v["A"], v["P"])},
+    "c03-b-15": {"e%d" % m: (lambda m: lambda v: eff(v["r"], m))(m) for m in (2, 4, 12, 365)},
+    "c03-b-20": {"ec": lambda v: math.exp(v["r"]) - 1, "e12": lambda v: eff(v["r"], 12)},
+    "c03-b-21": {"r": lambda v: brentq(lambda r: eff(r, 12) - v["ia"], 0, 1)},
+    "c03-b-22": {"e1": lambda v: eff(v["r1"], 12), "e2": lambda v: eff(v["r2"], 4)},
+    "c03-c-06": {"S": lambda v: brentq(lambda S: npv_(v["i"], [-v["C"]] + [v["R"]] * (int(v["n"]) - 1) + [v["R"] + S]), -1e7, 1e7)},
+    "c03-c-08": {"p%d" % r: (lambda r: lambda v: npv_(r / 100, [-v["C"]] + [v["R"]] * int(v["n"])))(r) for r in (6, 10, 14, 18)},
+    "c03-d-09": {"p%d" % r: (lambda r: lambda v: npv_(r / 100, [-v["C"]] + [v["k"]] * int(v["n"])))(r) for r in (5, 10, 15)},
+    "c03-d-10": {"N%d" % k: (lambda c, a: lambda v: npv_(v["i"], [-c] + [a] * 6))(c, a) for k, c, a in ((1, 50000, 14000), (2, 80000, 21000), (3, 30000, 8000), (4, 100000, 25000))},
+    "c03-e-01": {"Pa": lambda v: -npv_(v["i"], [-v["Ca"], -v["Oa"], -v["Oa"] - v["Ca"], -v["Oa"], -v["Oa"] - v["Ca"], -v["Oa"], -v["Oa"]]),
+                 "Pb": lambda v: -npv_(v["i"], [-v["Cb"], -v["Ob"], -v["Ob"], -v["Ob"] - v["Cb"], -v["Ob"], -v["Ob"], -v["Ob"]])},
+    "c03-e-05": {"M": lambda v: brentq(lambda M: -npv_(v["i"], [-v["Ca"]] + [-v["Oa"]] * (int(v["T"]) - 1) + [-v["Oa"] + M])
+                                        - (-npv_(v["i"], [-v["Cb"]] + [-v["Ob"]] * (int(v["T"]) - 1) + [-v["Ob"] + v["Sb"]])), -1e7, 1e7)},
+    "c03-e-10": {"P1x": lambda v: npv_(v["i"], [-v["C1"]] + [v["R1"]] * 4 + [v["R1"] - v["C1"]] + [v["R1"]] * 5)},
+    "c03-f-06": {"S": lambda v: brentq(lambda S: npv_(v["i"], [-v["C"]] + [v["R"]] * (int(v["n"]) - 1) + [v["R"] + S]), -1e7, 1e7)},
+    "c03-f-10": {"a%d" % r: (lambda r: lambda v: pmt(v["C"], r / 100, v["n"]))(r) for r in (5, 10, 15)},
+    "c03-f-11": {"a%d" % r: (lambda r: lambda v: -float(npf.pmt(r / 100, v["n"], npv_(r / 100, [-v["C"]] + [v["R"]] * (int(v["n"]) - 1) + [v["R"] + v["S"]]))))(r) for r in (6, 10, 14)},
+    "c03-h-04": {"n": lambda v: nper(v["i"], v["R"], v["C"])},
+    "c03-h-07": {"k%d" % k: (lambda k: lambda v: disc_cum(v["C"], [v["A1"] + j * v["G"] for j in range(6)], v["i"])[k - 1])(k) for k in range(1, 7)},
+    "c03-i-01": {"PW": lambda v: npv_(v["i"], [-v["c0"], v["c1"], v["c2"], v["c3"], v["c4"], v["c5"]]),
+                 "wrong": lambda v: npv_(v["i"], [0, -v["c0"], v["c1"], v["c2"], v["c3"], v["c4"], v["c5"]])},
+    "c03-i-02": {"p%d" % r: (lambda r: lambda v: npv_(r / 100, [-v["C"]] + [v["R"]] * (int(v["n"]) - 1) + [v["R"] + v["S"]]))(r) for r in (4, 8, 12, 16, 20)},
+    "c03-i-03": {"A": lambda v: pmt(v["P"], v["r"] / 12, 12 * v["y"]), "B12": lambda v: balance_after(v["P"], v["r"] / 12, pmt(v["P"], v["r"] / 12, 12 * v["y"]), 12),
+                 "I1": lambda v: sum(-npf.ipmt(v["r"] / 12, k, 12 * v["y"], v["P"]) for k in range(1, 13))},
+    "c03-i-04": {"Aa": lambda v: float(npf.pmt(v["i"], 4, npv_(v["i"], [-18000] + [-4000] * 3 + [-4000 + 2000]))),
+                 "Ab": lambda v: float(npf.pmt(v["i"], 6, npv_(v["i"], [-30000] + [-3000] * 5 + [-3000 + 4000]))),
+                 "Ac": lambda v: float(npf.pmt(v["i"], 9, npv_(v["i"], [-45000] + [-2200] * 8 + [-2200 + 6000])))},
+    "c03-i-05": {"e": lambda v: eff(v["r"], 12), "back": lambda v: brentq(lambda r: eff(r, 12) - eff(v["r"], 12), 0, 1)},
+    "c03-i-06": {"r8": lambda v: float(npf.pmt(0.08, v["n"], npv_(0.08, [-v["C"]] + [0] * (int(v["n"]) - 1) + [v["S"]]))),
+                 "r12": lambda v: float(npf.pmt(0.12, v["n"], npv_(0.12, [-v["C"]] + [0] * (int(v["n"]) - 1) + [v["S"]])))},
+    "c03-i-07": {"k%d" % k: (lambda k: lambda v: disc_cum(v["C"], [v["A1"] + j * v["G"] for j in range(8)], v["i"])[k - 1])(k) for k in range(1, 9)},
+    "c03-i-09": {"PW": lambda v: -v["C"] + sum(v["rent"] / (1 + v["ia"]) ** (m / 12) for m in range(1, 121)) + v["S"] / (1 + v["ia"]) ** 10},
+    "c03-i-10": {"c%d" % r: (lambda r: lambda v: v["C"] + v["M"] / (r / 100) + v["R"] / ((1 + r / 100) ** v["k"] - 1))(r) for r in (4, 6, 8)},
+})
+
+
 def main():
     items = {}
     for f in sorted((ROOT / "bank").glob("ch*/*.yaml")):

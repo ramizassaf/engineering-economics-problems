@@ -411,7 +411,7 @@ $$
 [**11.41**]{#sol-11-41}
 
 $$
-D = 8\mathord{,}000 \times 1\mathord{,}040 = 8\mathord{,}320\mathord{,}000 \qquad E = 600\mathord{,}000 \times 22 = 13\mathord{,}200\mathord{,}000
+V_d = 8\mathord{,}000 \times 1\mathord{,}040 = 8\mathord{,}320\mathord{,}000 \qquad V_e = 600\mathord{,}000 \times 22 = 13\mathord{,}200\mathord{,}000
 $$
 
 $$
@@ -1553,7 +1553,7 @@ $$
 (ج) القيم السوقية:
 
 $$
-D = 5000 \times 1020 = 5\mathord{,}100\mathord{,}000 \qquad E = 400000 \times 25 = 10\mathord{,}000\mathord{,}000
+V_d = 5000 \times 1020 = 5\mathord{,}100\mathord{,}000 \qquad V_e = 400000 \times 25 = 10\mathord{,}000\mathord{,}000
 $$
 
 $$

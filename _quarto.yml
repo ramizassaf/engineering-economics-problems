@@ -60,6 +60,8 @@ lang: ar
 dir: rtl
 toc-title: "المحتويات"
 language:
+  crossref-fig-title: "شكل"
+  crossref-tbl-title: "جدول"
   toc-title-document: "المحتويات"
   section-title-appendices: "الملاحق"
   search-text-placeholder: "بحث"

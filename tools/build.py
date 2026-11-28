@@ -166,7 +166,9 @@ def build_chapter(ch: str):
     # of the problem pages in the PDF.
     refs = ROOT / "_generated" / "refs" / f"{ch}.md"
     if refs.exists():
-        out = out.rstrip() + "\n\n" + refs.read_text(encoding="utf-8")
+        # PDF: keep the heading with its table instead of alone at the foot of a page
+        keep = '```{=latex}\n\\needspace{9\\baselineskip}\n```\n\n'
+        out = out.rstrip() + "\n\n" + keep + refs.read_text(encoding="utf-8")
 
     (ROOT / "chapters" / f"{ch}.qmd").write_text(out, encoding="utf-8")
     (ROOT / "appendices").mkdir(exist_ok=True)
