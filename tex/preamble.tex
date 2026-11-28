@@ -40,3 +40,36 @@
   overlay middle and last={\fill[eeNavy] ([xshift=-3pt]frame.north east) rectangle (frame.south east);}}
 % a plain framed box: tcolorbox boxes on a line misplace their frame in right-to-left text
 \newcommand{\eqbox}[1]{{\setlength\fboxsep{5pt}\setlength\fboxrule{0.6pt}\fcolorbox{eeGold}{eeEq}{\hspace{4pt}#1\hspace{4pt}}}}
+
+% ---------------------------------------------------------------- title page and chapter headings
+\usepackage{lastpage}
+% Title page: repeats the cover title, after the cover and before the cataloging page.
+\renewcommand{\maketitle}{%
+  \begin{titlepage}
+  \centering
+  {\color{eeGold}\rule{0.6\textwidth}{1.2pt}}\par
+  \vspace*{0.16\textheight}
+  {\fontsize{34}{44}\selectfont\bfseries\color{eeNavy} مسائل في الاقتصاد الهندسي\par}
+  \vspace{1.2em}
+  {\Large أمثلة محلولة ومسائل بحلول كاملة\par}
+  \vspace{0.4em}
+  {\large بالمعادلة وExcel وPython\par}
+  \vspace{0.12\textheight}
+  {\Large\bfseries رامز عساف\quad{\color{eeGold}\rule[-0.2em]{1pt}{1.2em}}\quad سليمان الضعيفي\par}
+  \vfill
+  {\large الطبعة الأولى\par}
+  \vspace{0.3em}
+  {\large \babelsublr{\foreignlanguage{english}{2026}}\par}
+  \vspace{1em}
+  {\color{eeGold}\rule{0.6\textwidth}{1.2pt}}\par
+  \end{titlepage}}
+
+% Chapter headings: "الفصل الأول" in bold on its own line above the title;
+% appendices: "الملحق" and the letter.
+\newcommand{\eeordinal}[1]{\ifcase#1\or الأول\or الثاني\or الثالث\or الرابع\or الخامس\or السادس\or السابع\or الثامن\or التاسع\or العاشر\or الحادي عشر\or الثاني عشر\or الثالث عشر\or الرابع عشر\or الخامس عشر\fi}
+\newif\ifeeappendix
+\AtBeginDocument{\appto\appendix{\eeappendixtrue}}
+\KOMAoptions{chapterprefix=true}
+\renewcommand*{\chapterformat}{\ifeeappendix الملحق \thechapter\else الفصل \eeordinal{\value{chapter}}\fi}
+\setkomafont{chapterprefix}{\normalfont\Large\bfseries\color{eeNavy}}
+\RedeclareSectionCommand[afterindent=false, beforeskip=0pt, afterskip=1.6\baselineskip, innerskip=0.4\baselineskip]{chapter}

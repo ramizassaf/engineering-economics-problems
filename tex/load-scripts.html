@@ -13,3 +13,21 @@
   })(0);
 })();
 </script>
+<script>
+/* "الفصل الأول" in bold above each chapter title, and "الملحق" above each appendix, as in the PDF. */
+(function () {
+  var words = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن',
+               'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر'];
+  var h = document.querySelector('#title-block-header h1.title, header h1.title');
+  var num = h && h.querySelector('.chapter-number');
+  if (!num) return;
+  var n = num.textContent.trim(), label;
+  if (/^\d+$/.test(n) && words[+n]) label = 'الفصل ' + words[+n];
+  else if (/^[A-Z]$/.test(n)) label = 'الملحق ' + n;
+  if (!label) return;
+  var p = document.createElement('div');
+  p.className = 'ee-chapter-prefix';
+  p.textContent = label;
+  h.parentNode.insertBefore(p, h);
+})();
+</script>

@@ -32,6 +32,7 @@ book:
     - chapters/ch11.qmd
     - chapters/ch12.qmd
     - chapters/ch13.qmd
+    - chapters/conclusion.qmd
   appendices:
     - appendices/symbols.qmd
     - appendices/tables.qmd
@@ -97,4 +98,5 @@ format:
     default-image-extension: pdf
     number-depth: 2
     include-in-header: tex/preamble.tex
+    include-before-body: tex/frontmatter.tex
     filters: [tex/percent-ltr.lua, tex/en-ltr.lua, tex/boxes.lua]
