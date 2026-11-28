@@ -46,7 +46,7 @@ def check_text(text: str, where: str):
             continue
         plain = TOKEN.sub("0", s)
         plain = re.sub(r"\{[#.][^}]*\}", "", plain)                # heading ids and classes
-        plain = re.sub(r"\]\(#[^)]*\)", "]", plain)                # link targets such as (#sec-ch1)
+        plain = re.sub(r"\]\((#|https?://)[^)]*\)", "]", plain)     # link targets: (#sec-ch1), (https://...)
         plain = re.sub(r"\*\*([^*]+)\*\*", r"\1", plain)          # bold markers
         if plain.startswith("|"):                                  # table: check cells one by one
             cells = [c.strip() for c in plain.strip("|").split("|")]

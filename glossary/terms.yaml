@@ -2,7 +2,7 @@
 # for the English text of the problems (text_en). One entry per term.
 #   ar:  the Arabic term as the book writes it
 #   en:  the English term used in Park, Blank & Tarquin and Sullivan
-#   ch:  chapter of first use (1..11), or an appendix: acc, est, cb
+#   ch:  chapter of first use (1..13), or the accounting appendix: acc
 #   def: one-line definition in Arabic
 # tools/glossary.py builds appendices/glossary.qmd from this file.
 terms:
@@ -69,7 +69,7 @@ terms:
 - {ar: التحليل التزايدي, en: incremental analysis, ch: 4, def: تقييم الفرق في التدفقات بين بديلين، بدل كل بديل وحده.}
 - {ar: الاستثمار الإضافي, en: incremental investment, ch: 4, def: الفرق في الاستثمار بين البديل الأغلى والأرخص.}
 - {ar: تعدد المعدلات, en: multiple rates of return, ch: 4, def: أكثر من معدل يجعل القيمة الحالية صفرا، عندما تتغير إشارة التدفقات أكثر من مرة.}
-- {ar: قاعدة الإشارات, en: Descartes' rule of signs, ch: 4, def: عدد المعدلات الموجبة لا يزيد على عدد مرات تغير إشارة التدفقات.}
+- {ar: قاعدة الإشارات, en: Descartes' rule of signs, ch: 4, def: عدد المعدلات التي تجعل القيمة الحالية صفرا لا يزيد على عدد مرات تغير إشارة التدفقات.}
 - {ar: المعدل المعدل, en: modified internal rate of return (MIRR), ch: 4, def: معدل واحد يفترض نسبة محددة لإعادة استثمار الداخل ولتمويل الخارج.}
 - {ar: نسبة إعادة الاستثمار, en: reinvestment rate, ch: 4, def: النسبة التي يفترض أن يستثمر بها المال الداخل من المشروع.}
 - {ar: نسبة التمويل, en: finance rate, ch: 4, def: النسبة التي يفترض أن يقترض بها المال الخارج على المشروع.}
@@ -84,7 +84,7 @@ terms:
 - {ar: القسط الثابت, en: straight-line depreciation (SL), ch: 5, def: استهلاك متساو في كل سنة.}
 - {ar: القسط المتناقص, en: declining-balance depreciation (DB), ch: 5, def: نسبة ثابتة من القيمة الدفترية في بداية كل سنة.}
 - {ar: القسط المتناقص المضاعف, en: double-declining-balance depreciation (DDB), ch: 5, def: قسط متناقص نسبته ضعف نسبة القسط الثابت.}
-- {ar: مجموع أرقام السنوات, en: sum-of-years'-digits depreciation (SOYD), ch: 5, def: استهلاك يتناقص بنسبة رقم السنة المتبقية إلى مجموع أرقام السنوات.}
+- {ar: مجموع أرقام السنوات, en: sum-of-years'-digits depreciation (SOYD), ch: 5, def: استهلاك كل سنة يساوي عدد السنوات المتبقية من العمر مقسوما على مجموع أرقام السنوات، مضروبا في المبلغ القابل للاستهلاك.}
 - {ar: وحدات الإنتاج, en: units-of-production depreciation, ch: 5, def: استهلاك يتناسب مع ما ينتجه الأصل في السنة.}
 - {ar: ضريبة الدخل, en: income tax, ch: 5, def: ضريبة على الربح السنوي للشركة.}
 - {ar: الدخل الخاضع للضريبة, en: taxable income, ch: 5, def: الإيراد ناقص المصاريف المقبولة، ومنها الاستهلاك والفائدة.}
@@ -210,13 +210,13 @@ terms:
 - {ar: نسبة الخصم الاجتماعية, en: social discount rate, ch: 12, def: نسبة الخصم التي تستخدمها الحكومة لتقييم المشاريع العامة.}
 - {ar: النسبة التقليدية, en: conventional B/C ratio, ch: 12, def: المنافع ناقص الأضرار مقسومة على الاستثمار والتشغيل ناقص قيمة البيع.}
 - {ar: النسبة المعدلة, en: modified B/C ratio, ch: 12, def: المنافع ناقص الأضرار والتشغيل مقسومة على الاستثمار ناقص قيمة البيع.}
-- {ar: النسبة التزايدية, en: incremental B/C ratio, ch: 12, def: الفرق في المنافع الصافية بين بديلين مقسوما على الفرق في تكاليفهما.}
+- {ar: النسبة التزايدية, en: incremental B/C ratio, ch: 12, def: الفرق في المنافع ناقص الأضرار بين بديلين، مقسوما على الفرق في تكاليفهما.}
 - {ar: الفعالية مقابل التكلفة, en: cost-effectiveness analysis, ch: 12, def: مقارنة البدائل بتكلفة كل وحدة منفعة مقيسة بوحدتها، بدون تحويلها إلى دنانير.}
 
 # ---------------------------------------------------------------- chapter 13
 - {ar: مصفوفة القرار, en: decision matrix, ch: 13, def: جدول صفوفه البدائل وأعمدته المعايير، وفيه أداء كل بديل في كل معيار.}
 - {ar: المعيار, en: attribute (criterion), ch: 13, def: خاصية تقارن بها البدائل، مثل التكلفة أو الجودة أو السلامة.}
-- {ar: البديل المسيطر عليه, en: dominated alternative, ch: 13, def: بديل لا يزيد على بديل آخر في أي معيار، ويقل عنه في واحد على الأقل.}
+- {ar: البديل المسيطر عليه, en: dominated alternative, ch: 13, def: بديل ليس أفضل من بديل آخر في أي معيار، وأسوأ منه في معيار واحد على الأقل.}
 - {ar: الطرق غير التعويضية, en: noncompensatory models, ch: 13, def: طرق لا يعوض فيها التفوق في معيار الضعف في معيار آخر.}
 - {ar: الطرق التعويضية, en: compensatory models, ch: 13, def: طرق يعوض فيها التفوق في معيار الضعف في معيار آخر.}
 - {ar: الحد الأدنى لكل معيار, en: conjunctive (satisficing) method, ch: 13, def: حذف كل بديل لا يحقق الحد المقبول في أي معيار.}

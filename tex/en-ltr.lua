@@ -15,3 +15,23 @@ function Span(el)
     return out
   end
 end
+
+-- A list of references in APA style: English paragraphs, left to right,
+-- left-aligned, each with a hanging indent. A list gives the hanging indent;
+-- \hangindent alone lands on the wrong side after the switch from Arabic.
+function Div(el)
+  if el.classes:includes("apa-refs") then
+    local out = { pandoc.RawBlock("latex",
+      "\\begin{otherlanguage}{english}\\begin{list}{}{\\setlength{\\leftmargin}{2em}" ..
+      "\\setlength{\\rightmargin}{0pt}\\setlength{\\itemindent}{-2em}\\setlength{\\labelwidth}{0pt}" ..
+      "\\setlength{\\labelsep}{0pt}\\setlength{\\itemsep}{3pt}\\setlength{\\topsep}{3pt}\\raggedright}") }
+    for _, b in ipairs(el.content) do
+      if b.t == "Para" then
+        table.insert(b.content, 1, pandoc.RawInline("latex", "\\item[] "))
+      end
+      table.insert(out, b)
+    end
+    table.insert(out, pandoc.RawBlock("latex", "\\end{list}\\end{otherlanguage}"))
+    return out
+  end
+end

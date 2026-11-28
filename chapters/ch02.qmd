@@ -3473,11 +3473,15 @@ $$
 
 ## المراجع {.unnumbered #refs-ch02}
 
-هذا الفصل يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في @sec-references.
+هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:
 
-| الكتاب | الفصل | عنوان الفصل |
-| --- | --- | --- |
-| [Park]{.en dir="ltr"} | [3]{.en dir="ltr"} | [Interest Rate and Economic Equivalence]{.en dir="ltr"} |
-| [Blank & Tarquin]{.en dir="ltr"} | [2]{.en dir="ltr"} | [Factors: How Time and Interest Affect Money]{.en dir="ltr"} |
-| [Blank & Tarquin]{.en dir="ltr"} | [3]{.en dir="ltr"} | [Combining Factors and Spreadsheet Functions]{.en dir="ltr"} |
-| [Sullivan et al.]{.en dir="ltr"} | [4]{.en dir="ltr"} | [The Time Value of Money]{.en dir="ltr"} |
+::: {.apa-refs}
+[Blank, L. T., & Tarquin, A. J. (2024). Factors: How time and interest affect money. In *Engineering economy* (9th ed., Chapter 2). McGraw Hill.]{.en dir="ltr"}
+
+[Blank, L. T., & Tarquin, A. J. (2024). Combining factors and spreadsheet functions. In *Engineering economy* (9th ed., Chapter 3). McGraw Hill.]{.en dir="ltr"}
+
+[Park, C. S. (2023). Interest rate and economic equivalence. In *Contemporary engineering economics* (7th ed., Chapter 3). Pearson.]{.en dir="ltr"}
+
+[Sullivan, W. G., Wicks, E. M., & Wilck, J. H. (2025). The time value of money. In *Engineering economy* (18th ed., Chapter 4). Pearson.]{.en dir="ltr"}
+
+:::

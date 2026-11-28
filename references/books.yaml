@@ -5,15 +5,29 @@
 books:
   park:
     short: Park
-    cite: "Park, C. S. (2023). Contemporary Engineering Economics (7th ed.). Pearson."
+    authors: "Park, C. S."
+    year: 2023
+    title: Contemporary Engineering Economics
+    edition: 7th ed.
+    publisher: Pearson
   blank:
     short: Blank & Tarquin
-    cite: "Blank, L. T., & Tarquin, A. J. (2024). Engineering Economy (9th ed.). McGraw Hill."
+    authors: "Blank, L. T., & Tarquin, A. J."
+    year: 2024
+    title: Engineering Economy
+    edition: 9th ed.
+    publisher: McGraw Hill
   sullivan:
     short: Sullivan et al.
-    cite: "Sullivan, W. G., Wicks, E. M., & Wilck, J. H. (2025). Engineering Economy (18th ed.). Pearson."
+    authors: "Sullivan, W. G., Wicks, E. M., & Wilck, J. H."
+    year: 2025
+    title: Engineering Economy
+    edition: 18th ed.
+    publisher: Pearson
 
-# chapter titles as printed in each book's table of contents
+# chapter titles as printed in each book's table of contents (checked against the
+# publishers' catalog pages, November 2026). The references are written in APA 7,
+# which puts titles in sentence case; tools/glossary.py converts them.
 titles:
   park:
     1: Engineering Economic Decisions

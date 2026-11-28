@@ -2,9 +2,14 @@
 
 الكتاب يتبع أسلوب ثلاثة كتب منهجية معروفة في الاقتصاد الهندسي. أرقام الفصول في قسم المراجع آخر كل فصل حسب هذه الطبعات:
 
-- [Park, C. S. (2023). Contemporary Engineering Economics (7th ed.). Pearson.]{.en dir="ltr"}
-- [Blank, L. T., & Tarquin, A. J. (2024). Engineering Economy (9th ed.). McGraw Hill.]{.en dir="ltr"}
-- [Sullivan, W. G., Wicks, E. M., & Wilck, J. H. (2025). Engineering Economy (18th ed.). Pearson.]{.en dir="ltr"}
+::: {.apa-refs}
+[Blank, L. T., & Tarquin, A. J. (2024). *Engineering economy* (9th ed.). McGraw Hill.]{.en dir="ltr"}
+
+[Park, C. S. (2023). *Contemporary engineering economics* (7th ed.). Pearson.]{.en dir="ltr"}
+
+[Sullivan, W. G., Wicks, E. M., & Wilck, J. H. (2025). *Engineering economy* (18th ed.). Pearson.]{.en dir="ltr"}
+
+:::
 
 ## الفصول المقابلة في كل كتاب {.unnumbered}
 

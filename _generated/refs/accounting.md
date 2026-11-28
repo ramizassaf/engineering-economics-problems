@@ -1,8 +1,10 @@
 ## المراجع {.unnumbered #refs-accounting}
 
-هذا الملحق يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في @sec-references.
+هذا الملحق يقابل الفصول التالية في الكتب الثلاثة:
 
-| الكتاب | الفصل | عنوان الفصل |
-| --- | --- | --- |
-| [Park]{.en dir="ltr"} | [2]{.en dir="ltr"} | [Accounting Information for Engineering Economic Decisions]{.en dir="ltr"} |
-| [Sullivan et al.]{.en dir="ltr"} | [Appendix A]{.en dir="ltr"} | [Accounting Fundamentals]{.en dir="ltr"} |
+::: {.apa-refs}
+[Park, C. S. (2023). Accounting information for engineering economic decisions. In *Contemporary engineering economics* (7th ed., Chapter 2). Pearson.]{.en dir="ltr"}
+
+[Sullivan, W. G., Wicks, E. M., & Wilck, J. H. (2025). Accounting fundamentals. In *Engineering economy* (18th ed., Appendix A). Pearson.]{.en dir="ltr"}
+
+:::

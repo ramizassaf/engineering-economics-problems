@@ -3522,12 +3522,17 @@ $$
 
 ## المراجع {.unnumbered #refs-ch10}
 
-هذا الفصل يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في @sec-references.
+هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:
 
-| الكتاب | الفصل | عنوان الفصل |
-| --- | --- | --- |
-| [Park]{.en dir="ltr"} | [12]{.en dir="ltr"} | [Project Risk and Uncertainty]{.en dir="ltr"} |
-| [Park]{.en dir="ltr"} | [13]{.en dir="ltr"} | [Real-Options Analysis]{.en dir="ltr"} |
-| [Blank & Tarquin]{.en dir="ltr"} | [18]{.en dir="ltr"} | [Sensitivity Analysis and Staged Decisions]{.en dir="ltr"} |
-| [Blank & Tarquin]{.en dir="ltr"} | [19]{.en dir="ltr"} | [Decision Making under Risk]{.en dir="ltr"} |
-| [Sullivan et al.]{.en dir="ltr"} | [12]{.en dir="ltr"} | [Probabilistic Risk Analysis]{.en dir="ltr"} |
+::: {.apa-refs}
+[Blank, L. T., & Tarquin, A. J. (2024). Sensitivity analysis and staged decisions. In *Engineering economy* (9th ed., Chapter 18). McGraw Hill.]{.en dir="ltr"}
+
+[Blank, L. T., & Tarquin, A. J. (2024). Decision making under risk. In *Engineering economy* (9th ed., Chapter 19). McGraw Hill.]{.en dir="ltr"}
+
+[Park, C. S. (2023). Project risk and uncertainty. In *Contemporary engineering economics* (7th ed., Chapter 12). Pearson.]{.en dir="ltr"}
+
+[Park, C. S. (2023). Real-options analysis. In *Contemporary engineering economics* (7th ed., Chapter 13). Pearson.]{.en dir="ltr"}
+
+[Sullivan, W. G., Wicks, E. M., & Wilck, J. H. (2025). Probabilistic risk analysis. In *Engineering economy* (18th ed., Chapter 12). Pearson.]{.en dir="ltr"}
+
+:::

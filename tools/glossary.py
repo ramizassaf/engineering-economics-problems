@@ -102,31 +102,53 @@ def glossary():
         print(f"  {len(unused)} terms not used in the text yet: " + "، ".join(unused))
 
 
+def sentence_case(t):
+    """APA 7 titles: capital on the first word and on the first word after a colon only."""
+    t = t.lower()
+    t = t[0].upper() + t[1:]
+    return re.sub(r"(:\s+)(\w)", lambda m: m.group(1) + m.group(2).upper(), t)
+
+
+def apa_book(b):
+    """Blank, L. T., & Tarquin, A. J. (2024). *Engineering economy* (9th ed.). McGraw Hill."""
+    return f"{b['authors']} ({b['year']}). *{sentence_case(b['title'])}* ({b['edition']}). {b['publisher']}."
+
+
+def apa_chapter(b, c, title):
+    """A chapter of an authored book: the chapter title, then the book, with the chapter number."""
+    where = f"Appendix {c}" if isinstance(c, str) else f"Chapter {c}"
+    return (f"{b['authors']} ({b['year']}). {sentence_case(title)}. In *{sentence_case(b['title'])}* "
+            f"({b['edition']}, {where}). {b['publisher']}.")
+
+
+def apa_list(entries):
+    """APA list: one left-to-right paragraph per entry, hanging indent (styles.css, tex/en-ltr.lua)."""
+    return ["::: {.apa-refs}", *[f"{en(e)}\n" for e in entries], ":::", ""]
+
+
 def references():
     data = yaml.safe_load((ROOT / "references" / "books.yaml").read_text(encoding="utf-8"))
     books, titles, mapping = data["books"], data["titles"], data["map"]
     rdir = ROOT / "_generated" / "refs"
     rdir.mkdir(parents=True, exist_ok=True)
+    # APA orders the list by the first author's surname
+    alpha = sorted(BOOK_ORDER, key=lambda b: books[b]["authors"])
     for key, m in mapping.items():
-        rows = []
-        for b in BOOK_ORDER:
+        entries = []
+        for b in alpha:
             for c in m.get(b, []):
                 if c not in titles[b]:
                     raise SystemExit(f"references: {key}: {b} has no chapter {c}")
-                label = f"Appendix {c}" if isinstance(c, str) else str(c)
-                rows.append(f"| {en(books[b]['short'])} | {en(label)} | {en(titles[b][c])} |")
+                entries.append(apa_chapter(books[b], c, titles[b][c]))
         what = "هذا الفصل" if key.startswith("ch") else "هذا الملحق"
         md = [f"## المراجع {{.unnumbered #refs-{key}}}", "",
-              f"{what} يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في @sec-references.", "",
-              "| الكتاب | الفصل | عنوان الفصل |",
-              "| --- | --- | --- |", *rows, ""]
+              f"{what} يقابل الفصول التالية في الكتب الثلاثة:", "", *apa_list(entries)]
         (rdir / f"{key}.md").write_text("\n".join(md), encoding="utf-8")
 
     out = ["# المراجع {#sec-references}", "",
-           "الكتاب يتبع أسلوب ثلاثة كتب منهجية معروفة في الاقتصاد الهندسي. أرقام الفصول في قسم المراجع آخر كل فصل حسب هذه الطبعات:", ""]
-    for b in BOOK_ORDER:
-        out.append(f"- {en(books[b]['cite'])}")
-    out += ["", "## الفصول المقابلة في كل كتاب {.unnumbered}", "",
+           "الكتاب يتبع أسلوب ثلاثة كتب منهجية معروفة في الاقتصاد الهندسي. أرقام الفصول في قسم المراجع آخر كل فصل حسب هذه الطبعات:", "",
+           *apa_list([apa_book(books[b]) for b in alpha])]
+    out += ["## الفصول المقابلة في كل كتاب {.unnumbered}", "",
             "| في هذا الكتاب | " + " | ".join(en(books[b]["short"]) for b in BOOK_ORDER) + " |",
             "| --- | --- | --- | --- |"]
     names = {"capital-budgeting": "[ملحق الميزانية المحدودة](#sec-capital-budgeting)",

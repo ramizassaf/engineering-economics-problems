@@ -3008,14 +3008,21 @@ $$
 
 ## المراجع {.unnumbered #refs-ch04}
 
-هذا الفصل يقابل الفصول التالية في الكتب الثلاثة. تفاصيل الطبعات في @sec-references.
+هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:
 
-| الكتاب | الفصل | عنوان الفصل |
-| --- | --- | --- |
-| [Park]{.en dir="ltr"} | [7]{.en dir="ltr"} | [Rate-of-Return Analysis]{.en dir="ltr"} |
-| [Blank & Tarquin]{.en dir="ltr"} | [7]{.en dir="ltr"} | [Rate of Return Analysis: One Project]{.en dir="ltr"} |
-| [Blank & Tarquin]{.en dir="ltr"} | [8]{.en dir="ltr"} | [Rate of Return Analysis: Multiple Alternatives]{.en dir="ltr"} |
-| [Blank & Tarquin]{.en dir="ltr"} | [9]{.en dir="ltr"} | [Benefit/Cost Analysis and Public Sector Economics]{.en dir="ltr"} |
-| [Sullivan et al.]{.en dir="ltr"} | [5]{.en dir="ltr"} | [Evaluating a Single Project]{.en dir="ltr"} |
-| [Sullivan et al.]{.en dir="ltr"} | [6]{.en dir="ltr"} | [Comparison and Selection among Alternatives]{.en dir="ltr"} |
-| [Sullivan et al.]{.en dir="ltr"} | [10]{.en dir="ltr"} | [Evaluating Projects with the Benefit-Cost Ratio Method]{.en dir="ltr"} |
+::: {.apa-refs}
+[Blank, L. T., & Tarquin, A. J. (2024). Rate of return analysis: One project. In *Engineering economy* (9th ed., Chapter 7). McGraw Hill.]{.en dir="ltr"}
+
+[Blank, L. T., & Tarquin, A. J. (2024). Rate of return analysis: Multiple alternatives. In *Engineering economy* (9th ed., Chapter 8). McGraw Hill.]{.en dir="ltr"}
+
+[Blank, L. T., & Tarquin, A. J. (2024). Benefit/cost analysis and public sector economics. In *Engineering economy* (9th ed., Chapter 9). McGraw Hill.]{.en dir="ltr"}
+
+[Park, C. S. (2023). Rate-of-return analysis. In *Contemporary engineering economics* (7th ed., Chapter 7). Pearson.]{.en dir="ltr"}
+
+[Sullivan, W. G., Wicks, E. M., & Wilck, J. H. (2025). Evaluating a single project. In *Engineering economy* (18th ed., Chapter 5). Pearson.]{.en dir="ltr"}
+
+[Sullivan, W. G., Wicks, E. M., & Wilck, J. H. (2025). Comparison and selection among alternatives. In *Engineering economy* (18th ed., Chapter 6). Pearson.]{.en dir="ltr"}
+
+[Sullivan, W. G., Wicks, E. M., & Wilck, J. H. (2025). Evaluating projects with the benefit-cost ratio method. In *Engineering economy* (18th ed., Chapter 10). Pearson.]{.en dir="ltr"}
+
+:::
