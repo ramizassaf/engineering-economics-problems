@@ -999,7 +999,7 @@ P = \frac{n\,A_1}{1+i} = \frac{6 \times 5\mathord{,}000}{1.08} = 27\mathord{,}77
 <p>عندما لا تتبع التدفقات أي نمط، اكتبها في عمود واحسب قيمتها الحالية بالدالة NPV. هذه الطريقة تعمل مع كل الحالات السابقة أيضا، ولذلك هي الطريقة العملية في الشركات.</p>
 <div id="ex-2-20" class="ee-item" data-id="c02-ex-irregular" data-kind="example" data-label="2.20">
 <p><strong>مثال 2.20: تدفقات غير منتظمة بالدالة NPV</strong></p>
-<p>مشروع يكلف 50,000 دينار، وإيراداته 12,000 دينار في السنة 1، و15,000 دينار في كل من السنوات 2 و3 و4، و20,000 دينار في السنة 5. ما صافي القيمة الحالية بنسبة 10%؟</p>
+<p>مشروع يكلف 50,000 دينار، وإيراداته 12,000 دينار في السنة 1، و15,000 دينار في كل من السنوات 2 و3 و4، و20,000 دينار في السنة 5. ما القيمة الحالية الصافية بنسبة 10%؟</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../_generated/fig/ch02-ex20.svg" class="img-fluid figure-img" style="width:70.0%"></p>
@@ -1020,14 +1020,14 @@ P = -50\mathord{,}000 + 10\mathord{,}909.09 + 33\mathord{,}911.62 + 12\mathord{,
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>flows <span class="op">=</span> [ <span class="op">-</span><span class="dv">50000</span>, <span class="dv">12000</span>, <span class="dv">15000</span>, <span class="dv">15000</span>, <span class="dv">15000</span>, <span class="dv">20000</span> ]</span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(npf.npv(<span class="fl">0.1</span>, flows), <span class="dv">2</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>صافي القيمة الحالية 7,239.14 دينار.</p>
+<p>القيمة الحالية الصافية 7,239.14 دينار.</p>
 </div>
 <p>انتبه لفرق مهم: الدالة NPV في Excel تفترض أن أول قيمة في النطاق في السنة 1، أما الدالة npv في numpy_financial فتفترض أن أول قيمة في السنة 0.</p>
 </section>
 <section id="sec-2-python" class="level2" data-number="2.10">
 <h2 data-number="2.10" class="anchored" data-anchor-id="sec-2-python"><span class="header-section-number">2.10</span> Python: جدول إطفاء قرض</h2>
 <p>حلقة تكرار تبني جدول الإطفاء سنة بسنة. غير المدخلات في أول سطرين لأي قرض:</p>
-<div id="6e2696b1" class="cell" data-execution_count="1">
+<div id="b75ea0c3" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>P, i, n <span class="op">=</span> <span class="dv">30000</span>, <span class="fl">0.08</span>, <span class="dv">5</span></span>
@@ -1049,7 +1049,7 @@ P = -50\mathord{,}000 + 10\mathord{,}909.09 + 33\mathord{,}911.62 + 12\mathord{,
 </div>
 </div>
 <p>والقيمة الحالية لتكاليف متدرجة بدون جداول:</p>
-<div id="a35d1f2a" class="cell" data-execution_count="2">
+<div id="5020f822" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>A1, G, n, i <span class="op">=</span> <span class="dv">1500</span>, <span class="dv">300</span>, <span class="dv">8</span>, <span class="fl">0.10</span></span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>costs <span class="op">=</span> [A1 <span class="op">+</span> G <span class="op">*</span> (t <span class="op">-</span> <span class="dv">1</span>) <span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n <span class="op">+</span> <span class="dv">1</span>)]</span>
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(costs)</span>
@@ -1653,7 +1653,7 @@ P = 3\mathord{,}000\,(F/A,\ 9\%,\ 6)\,(P/F,\ 9\%,\ 8) = 11\mathord{,}327.12
 </details>
 </div>
 <div id="prob-2-49" class="ee-item" data-id="c02-d-04" data-kind="problem" data-label="2.49">
-<p><strong>2.49</strong> مشروع يكلف 70,000 دينار، ويعطي 15,000 دينار سنويا لمدة 8 سنوات، وقيمة بيع في النهاية 10,000 دينار. ما صافي القيمة الحالية بنسبة 12%؟</p>
+<p><strong>2.49</strong> مشروع يكلف 70,000 دينار، ويعطي 15,000 دينار سنويا لمدة 8 سنوات، وقيمة بيع في النهاية 10,000 دينار. ما القيمة الحالية الصافية بنسبة 12%؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>−</mi><mn>70</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>15</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>10</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>8</mn><mi>,</mi><mn>553.43</mn></mrow><annotation encoding="application/x-tex">
 P = -70\mathord{,}000 + 15\mathord{,}000\,(P/A,\ 12\%,\ 8) + 10\mathord{,}000\,(P/F,\ 12\%,\ 8) = 8\mathord{,}553.43

@@ -448,7 +448,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="sec-11-sources" class="level2" data-number="11.1">
 <h2 data-number="11.1" class="anchored" data-anchor-id="sec-11-sources"><span class="header-section-number">11.1</span> مصادر المال</h2>
 <ul>
-<li><strong>الدين:</strong> قروض البنوك والسندات. الفائدة ثابتة بعقد، وتدفع قبل أي شيء للمالكين، وتطرح من الدخل الخاضع للضريبة.</li>
+<li><strong>الدين:</strong> قروض البنوك والسندات. العقد يحدد طريقة حساب الفائدة، ثابتة أو متغيرة. دفعها التزام على الشركة قبل أي شيء للمالكين، وتطرح من الدخل الخاضع للضريبة.</li>
 <li><strong>حقوق الملكية:</strong> أسهم جديدة تبيعها الشركة، وأرباح محتجزة لم توزع. لا عائد مضمون للمالك، فهو آخر من يأخذ.</li>
 <li><strong>الأسهم الممتازة:</strong> بين الاثنين. توزيعها ثابت مثل الفائدة، لكنه لا يطرح من الدخل الخاضع للضريبة.</li>
 </ul>
@@ -720,7 +720,7 @@ V_d = 20\mathord{,}000 \times 1000 = 20\mathord{,}000\mathord{,}000 \qquad V_e =
 <li><strong>الميزانية المحدودة:</strong> إذا كانت المشاريع الجيدة أكثر من المال المتاح، فكل دينار في مشروع يأخذ مكانه من مشروع آخر. الحد الأدنى يصبح عائد أفضل مشروع لم نقبله، وهو تكلفة الفرصة البديلة.</li>
 <li><strong>المخاطرة:</strong> مشروع منتج جديد أخطر من مشروع يخفض تكاليف خط قائم. نضيف علاوة مخاطرة حسب صنف المشروع.</li>
 </ol>
-<p>القاعدة: الحد الأدنى للعائد لا يقل عن المتوسط المرجح أبدا.</p>
+<p>المتوسط المرجح يناسب مشروعا بمخاطرة الشركة المعتادة. المشروع الأقل مخاطرة يستحق نظريا حدا أدنى أقل منه، لكن كثيرا من الشركات تمنع ذلك بقرار إداري، فيبقى المتوسط المرجح حدا أدنى لكل مشاريعها. هذا ما نفترضه في مسائل الفصل، إلا إذا ذكرت المسألة غير ذلك.</p>
 <div id="ex-11-7" class="ee-item" data-id="c11-ex-marr-budget" data-kind="example" data-label="11.7">
 <p><strong>مثال 11.7: الحد الأدنى للعائد مع ميزانية محدودة</strong></p>
 <p>المتوسط المرجح لتكلفة رأس المال لشركة 10%. أمامها ستة مشاريع مستقلة، كلها بمخاطرة الشركة المعتادة:</p>
@@ -937,7 +937,7 @@ V_d = 20\mathord{,}000 \times 1000 = 20\mathord{,}000\mathord{,}000 \qquad V_e =
 </table>
 <p>الحل الأمثل: المشاريع A وD وE، بقيمة حالية 31,500 دينار.</p>
 <p>الحصر الكامل يضمن الحل الأمثل، لكنه لا يصلح للمشاريع الكثيرة: 20 مشروعا تعطي أكثر من مليون مجموعة. في Python يبقى الحصر سهلا حتى نحو 20 مشروعا:</p>
-<div id="46d96a86" class="cell" data-execution_count="1">
+<div id="1edfacc8" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> itertools <span class="im">import</span> combinations</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>projects <span class="op">=</span> {<span class="st">"A"</span>: (<span class="dv">30000</span>, <span class="dv">9000</span>), <span class="st">"B"</span>: (<span class="dv">40000</span>, <span class="dv">14000</span>), <span class="st">"C"</span>: (<span class="dv">25000</span>, <span class="dv">6500</span>),</span>
@@ -964,19 +964,19 @@ V_d = 20\mathord{,}000 \times 1000 = 20\mathord{,}000\mathord{,}000 \qquad V_e =
 </section>
 <section id="sec-11-cb-pi" class="level3" data-number="11.7.3">
 <h3 data-number="11.7.3" class="anchored" data-anchor-id="sec-11-cb-pi"><span class="header-section-number">11.7.3</span> الطريقة الثانية: مؤشر الربحية</h3>
-<p>مؤشر الربحية يقيس القيمة الحالية للتدفقات الداخلة لكل دينار مستثمر. إذا كان PW صافي القيمة الحالية للمشروع، و I استثماره في السنة 0:</p>
+<p>مؤشر الربحية يقيس القيمة الحالية للتدفقات الداخلة لكل دينار مستثمر. إذا كان PW القيمة الحالية الصافية للمشروع، و I استثماره في السنة 0:</p>
 <div class="ee-eqbox">
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>I</mi><mo>=</mo><mfrac><mrow><mi>P</mi><mi>W</mi><mo>+</mo><mi>I</mi></mrow><mi>I</mi></mfrac><mo>=</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mi>P</mi><mi>W</mi></mrow><mi>I</mi></mfrac></mrow><annotation encoding="application/x-tex">
 PI = \frac{PW + I}{I} = 1 + \frac{PW}{I}
 </annotation></semantics></math></p>
 </div>
-<p>المشروع مقبول إذا كان المؤشر أكبر من 1. بعض الكتب تستخدم النسبة PW على I مباشرة، وتسميها نسبة صافي القيمة الحالية إلى الاستثمار. الفرق بينهما 1 دائما، فالترتيب واحد، لكن الأفضل ألا نسمي الاثنين بنفس الاسم.</p>
+<p>المشروع مقبول إذا كان المؤشر أكبر من 1. بعض الكتب تستخدم النسبة PW على I مباشرة، وتسميها نسبة القيمة الحالية الصافية إلى الاستثمار. الفرق بينهما 1 دائما، فالترتيب واحد، لكن الأفضل ألا نسمي الاثنين بنفس الاسم.</p>
 <p>الطريقة: نرتب المشاريع تنازليا حسب المؤشر، ثم نختار من الأعلى ما دامت الميزانية تكفي.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
 <th>المشروع</th>
-<th>صافي القيمة الحالية على الاستثمار</th>
+<th>القيمة الحالية الصافية على الاستثمار</th>
 <th>المؤشر</th>
 <th>الترتيب</th>
 </tr>
@@ -1058,7 +1058,7 @@ x_j \in \{0, 1\}
 </section>
 <section id="الحل-في-python-بمكتبة-pulp" class="level4">
 <h4 class="anchored" data-anchor-id="الحل-في-python-بمكتبة-pulp">الحل في Python بمكتبة PuLP</h4>
-<div id="23a766dc" class="cell" data-execution_count="2">
+<div id="b37aa926" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pulp</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>model <span class="op">=</span> pulp.LpProblem(<span class="st">"capital_budgeting"</span>, pulp.LpMaximize)</span>
@@ -1216,7 +1216,7 @@ A = 300\mathord{,}000\,(A/P,\ 8\%,\ 5) = 75\mathord{,}136.94
 <section id="sec-11-python" class="level2" data-number="11.9">
 <h2 data-number="11.9" class="anchored" data-anchor-id="sec-11-python"><span class="header-section-number">11.9</span> Python: تكلفة رأس المال</h2>
 <p>البرنامج التالي يحسب تكلفة الدين من سعر السند، وتكلفة حقوق الملكية بالطريقتين، ثم المتوسط المرجح لعدة نسب دين:</p>
-<div id="6cb91bd0" class="cell" data-execution_count="3">
+<div id="476f88fe" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co"># bond: 10 years, coupon 70 a year, face 1000, net price 940</span></span>

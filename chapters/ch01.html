@@ -751,7 +751,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 <section id="تكتب-القانون-بنفسك" class="level3" data-number="1.5.1">
 <h3 data-number="1.5.1" class="anchored" data-anchor-id="تكتب-القانون-بنفسك"><span class="header-section-number">1.5.1</span> تكتب القانون بنفسك</h3>
 <p>في Python تكتب الأس بنجمتين متتاليتين. قانون القيمة المستقبلية يكتب هكذا:</p>
-<div id="952fe881" class="cell" data-execution_count="1">
+<div id="1d3fe238" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>P <span class="op">=</span> <span class="dv">1400</span>      <span class="co"># present worth</span></span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.04</span>      <span class="co"># interest rate</span></span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">6</span>         <span class="co"># number of years</span></span>
@@ -763,7 +763,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 </div>
 <p>نسبة الفائدة تكتب كسرا عشريا: 4% تكتب 0.04.</p>
 <p>إذا كنت ستستخدم القانون كثيرا، اكتبه مرة واحدة كدالة، ثم استدعها بأرقام مختلفة:</p>
-<div id="e1424405" class="cell" data-execution_count="2">
+<div id="46f3055a" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> FP(i, n):</span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Future worth factor, single payment"""</span></span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> (<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> n</span>
@@ -783,7 +783,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 <section id="جدول-بحلقة-تكرار" class="level3" data-number="1.5.2">
 <h3 data-number="1.5.2" class="anchored" data-anchor-id="جدول-بحلقة-تكرار"><span class="header-section-number">1.5.2</span> جدول بحلقة تكرار</h3>
 <p>الحلقة for تكرر نفس الحساب لكل سنة. هكذا تبني جدول الرصيد سنة بسنة، مثل جدول المثال الأول:</p>
-<div id="da58cdfb" class="cell" data-execution_count="3">
+<div id="2f8e9d1e" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>P, i <span class="op">=</span> <span class="dv">5000</span>, <span class="fl">0.10</span></span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>balance <span class="op">=</span> P</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> year <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, <span class="dv">4</span>):</span>
@@ -800,7 +800,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 <section id="المكتبة-numpy_financial" class="level3" data-number="1.5.3">
 <h3 data-number="1.5.3" class="anchored" data-anchor-id="المكتبة-numpy_financial"><span class="header-section-number">1.5.3</span> المكتبة numpy_financial</h3>
 <p>المكتبة فيها دوال بنفس أسماء دوال Excel ونفس اتفاقية الإشارة:</p>
-<div id="afc7307b" class="cell" data-execution_count="4">
+<div id="069e749b" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(npf.fv(<span class="fl">0.04</span>, <span class="dv">6</span>, <span class="dv">0</span>, <span class="op">-</span><span class="dv">1400</span>), <span class="dv">2</span>))     <span class="co"># same as FV in Excel</span></span>
@@ -2067,7 +2067,7 @@ X = \frac{30\mathord{,}000}{4.2748} = 7\mathord{,}017.80
 </details>
 </div>
 <div id="prob-1-71" class="ee-item" data-id="c01-d-21" data-kind="problem" data-label="1.71">
-<p><strong>1.71</strong> مشروع يكلف 80,000 دينار اليوم، ويعطي 30,000 و40,000 و35,000 دينار في نهاية السنوات 1 و2 و3. بحد أدنى للعائد 12%، ما صافي القيمة الحالية؟ هل المشروع مقبول؟</p>
+<p><strong>1.71</strong> مشروع يكلف 80,000 دينار اليوم، ويعطي 30,000 و40,000 و35,000 دينار في نهاية السنوات 1 و2 و3. بحد أدنى للعائد 12%، ما القيمة الحالية الصافية؟ هل المشروع مقبول؟</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../_generated/fig/ch01-p071.svg" class="img-fluid figure-img" style="width:70.0%"></p>
