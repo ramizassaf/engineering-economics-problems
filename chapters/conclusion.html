@@ -462,7 +462,7 @@ ul.task-list li input[type="checkbox"] {
 <p>هذه الأخطاء تظهر في الامتحانات أكثر من غيرها. كل واحد منها يعطي جوابا خاطئا مع أن الحساب نفسه صحيح:</p>
 <ol type="1">
 <li>جمع مبالغ من سنوات مختلفة قبل نقلها إلى سنة واحدة. الدينار في السنة 5 لا يساوي الدينار اليوم.</li>
-<li>وضع ناتج المعامل P/A في السنة الخطأ. الناتج يقع قبل الدفعة الأولى بسنة، كما في <a href="../appendices/symbols.html#sec-factor-guide" class="quarto-xref"><span>دليل اختيار المعامل</span></a>.</li>
+<li>وضع ناتج المعامل P/A في السنة الخطأ. الناتج يقع قبل الدفعة الأولى بسنة، كما في دليل اختيار المعامل في <a href="../appendices/symbols.html" class="quarto-xref"><span>الملحق A — الرموز ودليل اختيار المعامل</span></a>.</li>
 <li>مقارنة بديلين بعمرين مختلفين بالقيمة الحالية دون مدة مشتركة. استخدم القيمة السنوية، أو مدة تساوي المضاعف المشترك للعمرين.</li>
 <li>اختيار البديل صاحب أعلى معدل عائد داخلي. القرار الصحيح يأتي من التحليل الإضافي على فرق الاستثمار.</li>
 <li>خلط الدينار الفعلي مع النسبة الحقيقية، أو الدينار الثابت مع النسبة السوقية. كل نوع من الأرقام له نسبته.</li>
@@ -496,6 +496,42 @@ ul.task-list li input[type="checkbox"] {
 })();
 </script>
 <script>
+/* Appendices are numbered 1, 2, 3 as in the PDF. Quarto labels them A, B, C on the
+   website, so turn those letters into numbers wherever they show: chapter numbers,
+   section numbers and cross references. */
+(function () {
+  var num = function (L) { return String(L.charCodeAt(0) - 64); };
+  document.querySelectorAll('.chapter-number').forEach(function (el) {
+    var t = el.textContent.trim();
+    if (/^[A-Z]$/.test(t)) { el.textContent = num(t); el.dataset.appendix = '1'; }
+  });
+  document.querySelectorAll('.header-section-number').forEach(function (el) {
+    el.textContent = el.textContent.replace(/^([A-Z])(?=\.|$)/, function (m, L) { return num(L); });
+  });
+  // Appendix page title: "الملحق B — title" becomes the title alone, with
+  // "الملحق 2" shown above it like a chapter's "الفصل الثاني".
+  var id = document.querySelector('h1.title .quarto-section-identifier');
+  if (id) {
+    var m = id.textContent.match(/^\s*الملحق\s+([A-Z])\s*[—-]\s*(.+)$/);
+    if (m) {
+      id.textContent = m[2];
+      var pre = document.createElement('div');
+      pre.className = 'ee-chapter-prefix';
+      pre.textContent = 'الملحق ' + num(m[1]);
+      var h1 = id.closest('h1');
+      h1.parentNode.insertBefore(pre, h1);
+      document.title = document.title.replace(/الملحق\s+[A-Z]\s*[—-]\s*/, '');
+    }
+  }
+  document.querySelectorAll('a.quarto-xref').forEach(function (a) {
+    var w = document.createTreeWalker(a, NodeFilter.SHOW_TEXT);
+    for (var t = w.nextNode(); t; t = w.nextNode()) {
+      t.data = t.data.replace(/(الملحق|القسم)(\s+)([A-Z])(?=\.\d|\b|$)/g, function (m, w1, sp, L) { return w1 + sp + num(L); });
+    }
+  });
+})();
+</script>
+<script>
 /* "الفصل الأول" in bold above each chapter title, and "الملحق" above each appendix, as in the PDF. */
 (function () {
   var words = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن',
@@ -504,8 +540,8 @@ ul.task-list li input[type="checkbox"] {
   var num = h && h.querySelector('.chapter-number');
   if (!num) return;
   var n = num.textContent.trim(), label;
-  if (/^\d+$/.test(n) && words[+n]) label = 'الفصل ' + words[+n];
-  else if (/^[A-Z]$/.test(n)) label = 'الملحق ' + n;
+  if (/^\d+$/.test(n) && words[+n] && !num.dataset.appendix) label = 'الفصل ' + words[+n];
+  else if (num.dataset.appendix) label = 'الملحق ' + n;
   if (!label) return;
   var p = document.createElement('div');
   p.className = 'ee-chapter-prefix';

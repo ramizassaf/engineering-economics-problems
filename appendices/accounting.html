@@ -395,7 +395,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#sec-acc-python" id="toc-sec-acc-python" class="nav-link" data-scroll-target="#sec-acc-python"><span class="header-section-number">D.6</span> Python: النسب المالية</a></li>
   <li><a href="#sec-acc-exercises" id="toc-sec-acc-exercises" class="nav-link" data-scroll-target="#sec-acc-exercises"><span class="header-section-number">D.7</span> تمارين</a>
   <ul class="collapse">
-  <li><a href="#sec-acc-answers" id="toc-sec-acc-answers" class="nav-link" data-scroll-target="#sec-acc-answers">الأجوبة</a></li>
+  <li><a href="#sec-acc-answers" id="toc-sec-acc-answers" class="nav-link" data-scroll-target="#sec-acc-answers"><span class="header-section-number">D.7.1</span> الأجوبة</a></li>
   </ul></li>
   <li><a href="#refs-accounting" id="toc-refs-accounting" class="nav-link" data-scroll-target="#refs-accounting">المراجع</a></li>
   </ul>
@@ -797,8 +797,8 @@ days receivable   36.5000</code></pre>
 <p><strong>ت.4.</strong> أصول متداولة 90,000 دينار، منها مخزون 40,000. خصوم متداولة 50,000 دينار. احسب نسبة التداول والسيولة السريعة.</p>
 <p><strong>ت.5.</strong> لماذا يظهر الاستهلاك في قائمة الدخل، ثم يضاف في قائمة التدفقات النقدية؟</p>
 <p><strong>ت.6.</strong> شركتان لكل منهما أصول 500,000 دينار، وربح تشغيلي 50,000 دينار، وضريبة 20%. الأولى بدون ديون. الثانية مولت نصف أصولها بقرض فائدته 8%. احسب العائد على حقوق الملكية لكل منهما.</p>
-<section id="sec-acc-answers" class="level3">
-<h3 class="anchored" data-anchor-id="sec-acc-answers">الأجوبة</h3>
+<section id="sec-acc-answers" class="level3" data-number="D.7.1">
+<h3 data-number="D.7.1" class="anchored" data-anchor-id="sec-acc-answers"><span class="header-section-number">D.7.1</span> الأجوبة</h3>
 <p><strong>ت.1.</strong></p>
 <div class="ee-eqbox">
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>150</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>250</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">
@@ -922,6 +922,42 @@ days receivable   36.5000</code></pre>
 })();
 </script>
 <script>
+/* Appendices are numbered 1, 2, 3 as in the PDF. Quarto labels them A, B, C on the
+   website, so turn those letters into numbers wherever they show: chapter numbers,
+   section numbers and cross references. */
+(function () {
+  var num = function (L) { return String(L.charCodeAt(0) - 64); };
+  document.querySelectorAll('.chapter-number').forEach(function (el) {
+    var t = el.textContent.trim();
+    if (/^[A-Z]$/.test(t)) { el.textContent = num(t); el.dataset.appendix = '1'; }
+  });
+  document.querySelectorAll('.header-section-number').forEach(function (el) {
+    el.textContent = el.textContent.replace(/^([A-Z])(?=\.|$)/, function (m, L) { return num(L); });
+  });
+  // Appendix page title: "الملحق B — title" becomes the title alone, with
+  // "الملحق 2" shown above it like a chapter's "الفصل الثاني".
+  var id = document.querySelector('h1.title .quarto-section-identifier');
+  if (id) {
+    var m = id.textContent.match(/^\s*الملحق\s+([A-Z])\s*[—-]\s*(.+)$/);
+    if (m) {
+      id.textContent = m[2];
+      var pre = document.createElement('div');
+      pre.className = 'ee-chapter-prefix';
+      pre.textContent = 'الملحق ' + num(m[1]);
+      var h1 = id.closest('h1');
+      h1.parentNode.insertBefore(pre, h1);
+      document.title = document.title.replace(/الملحق\s+[A-Z]\s*[—-]\s*/, '');
+    }
+  }
+  document.querySelectorAll('a.quarto-xref').forEach(function (a) {
+    var w = document.createTreeWalker(a, NodeFilter.SHOW_TEXT);
+    for (var t = w.nextNode(); t; t = w.nextNode()) {
+      t.data = t.data.replace(/(الملحق|القسم)(\s+)([A-Z])(?=\.\d|\b|$)/g, function (m, w1, sp, L) { return w1 + sp + num(L); });
+    }
+  });
+})();
+</script>
+<script>
 /* "الفصل الأول" in bold above each chapter title, and "الملحق" above each appendix, as in the PDF. */
 (function () {
   var words = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن',
@@ -930,8 +966,8 @@ days receivable   36.5000</code></pre>
   var num = h && h.querySelector('.chapter-number');
   if (!num) return;
   var n = num.textContent.trim(), label;
-  if (/^\d+$/.test(n) && words[+n]) label = 'الفصل ' + words[+n];
-  else if (/^[A-Z]$/.test(n)) label = 'الملحق ' + n;
+  if (/^\d+$/.test(n) && words[+n] && !num.dataset.appendix) label = 'الفصل ' + words[+n];
+  else if (num.dataset.appendix) label = 'الملحق ' + n;
   if (!label) return;
   var p = document.createElement('div');
   p.className = 'ee-chapter-prefix';
