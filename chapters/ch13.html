@@ -440,6 +440,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 data-number="13.1" class="anchored" data-anchor-id="sec-13-matrix"><span class="header-section-number">13.1</span> مصفوفة القرار</h2>
 <p>الصفوف هي البدائل، والأعمدة هي المعايير. لكل معيار اتجاه: التكلفة كلما قلت كان أفضل، والجودة كلما زادت كان أفضل. بعض المعايير تقاس بأرقام، مثل الأيام والدنانير. وبعضها بتقدير، مثل ممتاز وجيد ومقبول، فنحوله إلى سلم من 1 إلى 5 أو من 1 إلى 10.</p>
 <p><strong>البديل المسيطر عليه:</strong> إذا كان بديل أسوأ من بديل آخر، أو مساويا له، في كل المعايير، وأسوأ منه في واحد على الأقل، نحذفه قبل أي حساب. لا توجد أوزان تجعله الأفضل.</p>
+<p><a href="#fig-13-1" class="quarto-xref">شكل&nbsp;<span>13.1</span></a> يرسم خمسة موردين بمعيارين: التكلفة، والأقل أفضل، والجودة، والأعلى أفضل. المحور الأفقي معكوس، فالأفضل في اتجاه السهم. المورد E أرخص من C وجودته مثلها، فيسيطر عليه. المورد A يسيطر عليه E، والمورد D يسيطر عليه A. يبقى B وE فقط.</p>
+<div id="fig-13-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-13-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch13-1.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;13.1: البدائل المسيطر عليها بمعيارين: التكلفة والجودة
+</figcaption>
+</figure>
+</div>
 <div id="ex-13-1" class="ee-item" data-id="c13-ex-matrix" data-kind="example" data-label="13.1">
 <p><strong>مثال 13.1: مصفوفة القرار والبديل المسيطر عليه</strong></p>
 <p>شركة توزيع تختار نظام تتبع لشاحناتها. أربعة عروض:</p>
@@ -666,6 +677,17 @@ u = \frac{47\mathord{,}000 - 41\mathord{,}000}{47\mathord{,}000 - 38\mathord{,}0
 </tbody>
 </table>
 </div>
+<p><a href="#fig-13-2" class="quarto-xref">شكل&nbsp;<span>13.2</span></a> يرسم المعادلتين لبيانات برنامج Python في آخر الفصل. في الجودة، الأعلى أفضل، فالخط صاعد. في التكلفة، الأقل أفضل، فالخط نازل. في الحالتين الأسوأ يأخذ 0، والأفضل يأخذ 1.</p>
+<div id="fig-13-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-13-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch13-2.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;13.2: توحيد المقاييس: خط صاعد للمعيار الذي الأعلى فيه أفضل، ونازل للمعيار الذي الأقل فيه أفضل
+</figcaption>
+</figure>
+</div>
 </section>
 <section id="sec-13-additive" class="level2" data-number="13.4">
 <h2 data-number="13.4" class="anchored" data-anchor-id="sec-13-additive"><span class="header-section-number">13.4</span> المجموع المرجح</h2>
@@ -676,6 +698,17 @@ U_k = \sum_j w_j\,u_{kj}
 </annotation></semantics></math></p>
 </div>
 <p>البديل صاحب أعلى درجة هو الأفضل. هذه طريقة تعويضية: التفوق في معيار مهم يعوض الضعف في معيار أقل أهمية.</p>
+<p><a href="#fig-13-3" class="quarto-xref">شكل&nbsp;<span>13.3</span></a> يفصل درجة كل بديل في برنامج Python إلى ما يضيفه كل معيار. البديل B أرخص البدائل، لكن هذا كل ما يقدمه. البديل A ليس الأول في أي معيار، لكنه جيد فيها كلها، فدرجته الأعلى: 0.653.</p>
+<div id="fig-13-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-13-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch13-3.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;13.3: الدرجة المرجحة لكل بديل مقسومة حسب المعايير
+</figcaption>
+</figure>
+</div>
 <div id="ex-13-5" class="ee-item" data-id="c13-ex-additive" data-kind="example" data-label="13.5">
 <p><strong>مثال 13.5: المجموع المرجح</strong></p>
 <p>نفس الموردين الثلاثة في المثال السابق:</p>
@@ -890,6 +923,17 @@ g_3 = (0.2500 \times 0.5000 \times 1)^{1/3} = 0.5000
 <section id="sec-13-sensitivity" class="level2" data-number="13.7">
 <h2 data-number="13.7" class="anchored" data-anchor-id="sec-13-sensitivity"><span class="header-section-number">13.7</span> حساسية القرار للأوزان</h2>
 <p>الأوزان تقدير شخصي، فنسأل: إلى أي حد يجب أن يتغير الوزن حتى يتغير القرار؟ إذا كان القرار يتغير بتغير صغير، فهو هش، ويحتاج نقاشا مع أصحاب القرار. إذا بقي ثابتا في مدى واسع، فهو قوي.</p>
+<p><a href="#fig-13-4" class="quarto-xref">شكل&nbsp;<span>13.4</span></a> يجيب عن السؤال لنفس البيانات. نغير وزن التكلفة من 0 إلى 100%، ونبقي المعيارين الآخرين بنسبة 3 إلى 2. تحت 35% يفوز C، وبين 35% و66% يفوز A، وفوق 66% يفوز B. الوزن المختار 50% يقع في وسط مدى A، فالقرار قوي.</p>
+<div id="fig-13-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-13-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch13-4.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;13.4: الدرجة المرجحة لكل بديل حسب وزن التكلفة
+</figcaption>
+</figure>
+</div>
 <div id="ex-13-8" class="ee-item" data-id="c13-ex-flip" data-kind="example" data-label="13.8">
 <p><strong>مثال 13.8: الوزن الذي يقلب القرار</strong></p>
 <p>بديلان ومعياران، التكلفة والجودة، بالدرجات الموحدة: A يأخذ 0.80 في التكلفة و0.30 في الجودة. B يأخذ 0.20 و0.90. وزن التكلفة 0.60. أي بديل تختار؟ وعند أي وزن للتكلفة يتغير القرار؟</p>
@@ -913,7 +957,7 @@ w^* = \frac{0.90 - 0.30}{(0.80 - 0.20) + (0.90 - 0.30)} = 0.5000
 <section id="sec-13-python" class="level2" data-number="13.8">
 <h2 data-number="13.8" class="anchored" data-anchor-id="sec-13-python"><span class="header-section-number">13.8</span> Python: المجموع المرجح</h2>
 <p>البرنامج التالي يوحد المقاييس، ويحسب الدرجات، ثم يختبر حساسية القرار لوزن التكلفة:</p>
-<div id="e3e2db9d" class="cell" data-execution_count="1">
+<div id="f35ac253" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>alts <span class="op">=</span> {<span class="st">"A"</span>: [<span class="dv">41000</span>, <span class="dv">8</span>, <span class="dv">12</span>], <span class="st">"B"</span>: [<span class="dv">38000</span>, <span class="dv">6</span>, <span class="dv">15</span>], <span class="st">"C"</span>: [<span class="dv">47000</span>, <span class="dv">9</span>, <span class="dv">10</span>]}</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>better <span class="op">=</span> [<span class="st">"low"</span>, <span class="st">"high"</span>, <span class="st">"low"</span>]          <span class="co"># cost, quality score, delivery days</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>w <span class="op">=</span> [<span class="fl">0.5</span>, <span class="fl">0.3</span>, <span class="fl">0.2</span>]</span>

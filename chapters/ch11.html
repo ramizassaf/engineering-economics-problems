@@ -493,6 +493,17 @@ P = A\,(P/A,\ k_d,\ n) + F\,(P/F,\ k_d,\ n)
 </annotation></semantics></math></p>
 </div>
 <p>حيث P سعر السند، و A فائدته السنوية، و F قيمته الاسمية، و n السنوات الباقية حتى الاستحقاق.</p>
+<p><a href="#fig-11-2" class="quarto-xref">شكل&nbsp;<span>11.1</span></a> يبين العلاقة بين سعر السند وعائده لسند قيمته الاسمية 1,000 دينار، وفائدته 8%، وباقي على استحقاقه 10 سنوات. إذا بيع بسعره الاسمي، فعائده 8%. إذا انخفض سعره، ارتفع عائده، والعكس.</p>
+<div id="fig-11-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-11-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch11-2.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-11-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;11.1: سعر سند قيمته الاسمية 1,000 دينار وفائدته 8% حسب العائد حتى الاستحقاق
+</figcaption>
+</figure>
+</div>
 <div id="ex-11-2" class="ee-item" data-id="c11-ex-bond" data-kind="example" data-label="11.2">
 <p><strong>مثال 11.2: تكلفة الدين بالسندات</strong></p>
 <p>شركة تصدر سندات جديدة. القيمة الاسمية للسند 1,000 دينار، تستحق بعد 10 سنوات، ونسبة الكوبون 7% تدفع في نهاية كل سنة. سعر السند في السوق 945 دينار، وتكاليف الإصدار 20 دينار لكل سند. نسبة الضريبة 20%. ما تكلفة الدين بالسندات قبل الضريبة وبعدها؟</p>
@@ -635,6 +646,17 @@ V_d = 20\mathord{,}000 \times 1000 = 20\mathord{,}000\mathord{,}000 \qquad V_e =
 <section id="sec-11-structure" class="level2" data-number="11.5">
 <h2 data-number="11.5" class="anchored" data-anchor-id="sec-11-structure"><span class="header-section-number">11.5</span> نسبة الدين وتكلفة رأس المال</h2>
 <p>نسب الدين وحقوق الملكية في تمويل الشركة تسمى هيكل رأس المال. الدين أرخص من حقوق الملكية. هل الأفضل أن تمول الشركة كل شيء بالدين؟ لا. كلما زاد الدين، زادت مخاطرة المقرض والمالك معا: الفائدة التزام يجب دفعه حتى في سنة سيئة. فيرفع البنك نسبة الفائدة، ويطلب المساهم عائدا أعلى. المتوسط المرجح ينخفض أولا ثم يرتفع، وأفضل نسبة دين هي التي تعطي أقل متوسط.</p>
+<p><a href="#fig-11-1" class="quarto-xref">شكل&nbsp;<span>11.2</span></a> يرسم هذا الشكل بأرقام توضيحية، بنسبة ضريبة 20%. الدين بعد الضريبة أرخص من حقوق الملكية عند كل نسبة. لكن الاثنين يرتفعان مع الدين. المتوسط المرجح أقل ما يكون، 12.52%، عند دين نحو 34%.</p>
+<div id="fig-11-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-11-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch11-1.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-11-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;11.2: تكلفة الدين وتكلفة حقوق الملكية والمتوسط المرجح حسب نسبة الدين
+</figcaption>
+</figure>
+</div>
 <div id="ex-11-6" class="ee-item" data-id="c11-ex-structure" data-kind="example" data-label="11.6">
 <p><strong>مثال 11.6: أفضل نسبة دين</strong></p>
 <p>شركة تدرس أربع نسب للدين في تمويلها. قدر مستشارها المالي تكلفة الدين قبل الضريبة وتكلفة حقوق الملكية لكل نسبة:</p>
@@ -937,7 +959,7 @@ V_d = 20\mathord{,}000 \times 1000 = 20\mathord{,}000\mathord{,}000 \qquad V_e =
 </table>
 <p>الحل الأمثل: المشاريع A وD وE، بقيمة حالية 31,500 دينار.</p>
 <p>الحصر الكامل يضمن الحل الأمثل، لكنه لا يصلح للمشاريع الكثيرة: 20 مشروعا تعطي أكثر من مليون مجموعة. في Python يبقى الحصر سهلا حتى نحو 20 مشروعا:</p>
-<div id="1edfacc8" class="cell" data-execution_count="1">
+<div id="e8c4a450" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> itertools <span class="im">import</span> combinations</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>projects <span class="op">=</span> {<span class="st">"A"</span>: (<span class="dv">30000</span>, <span class="dv">9000</span>), <span class="st">"B"</span>: (<span class="dv">40000</span>, <span class="dv">14000</span>), <span class="st">"C"</span>: (<span class="dv">25000</span>, <span class="dv">6500</span>),</span>
@@ -1016,6 +1038,17 @@ PI = \frac{PW + I}{I} = 1 + \frac{PW}{I}
 </table>
 <p>نختار B ثم E، فتصبح التكلفة 60,000 دينار. المشروع D يرفعها إلى 110,000، فنتخطاه. المشروع A يرفعها إلى 90,000، فنقبله. المشروع C لا يتسع. النتيجة A وB وE، بقيمة حالية 30,000 دينار.</p>
 <p>هذا أقل من الحل الأمثل بمقدار 1,500 دينار. السبب أن المؤشر ترك 10,000 دينار بدون استثمار. الطريقة سريعة ومفيدة للترتيب الأولي، لكنها لا تضمن الحل الأمثل، خاصة عندما تكون المشاريع كبيرة مقارنة بالميزانية.</p>
+<p><a href="#fig-11-3" class="quarto-xref">شكل&nbsp;<span>11.3</span></a> يبين السبب. عرض كل عمود تكلفة المشروع، وارتفاعه مؤشر الربحية. المشروعان B وE يملآن 60,000 دينار. المشروع D التالي في الترتيب لا يدخل الميزانية، فيبقى مكان لمشروع أصغر فقط. الحصر الكامل يختار E وD وA، لأنه يملأ الميزانية كلها.</p>
+<div id="fig-11-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-11-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch11-3.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-11-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;11.3: مشاريع مثال الميزانية مرتبة حسب مؤشر الربحية، والميزانية 100,000 دينار
+</figcaption>
+</figure>
+</div>
 </section>
 <section id="sec-11-cb-ip" class="level3" data-number="11.7.4">
 <h3 data-number="11.7.4" class="anchored" data-anchor-id="sec-11-cb-ip"><span class="header-section-number">11.7.4</span> الطريقة الثالثة: البرمجة الخطية بالأعداد الصحيحة</h3>
@@ -1058,7 +1091,7 @@ x_j \in \{0, 1\}
 </section>
 <section id="الحل-في-python-بمكتبة-pulp" class="level4">
 <h4 class="anchored" data-anchor-id="الحل-في-python-بمكتبة-pulp">الحل في Python بمكتبة PuLP</h4>
-<div id="b37aa926" class="cell" data-execution_count="2">
+<div id="febed97b" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pulp</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>model <span class="op">=</span> pulp.LpProblem(<span class="st">"capital_budgeting"</span>, pulp.LpMaximize)</span>
@@ -1127,6 +1160,17 @@ x_j \in \{0, 1\}
 <section id="sec-11-leverage" class="level2" data-number="11.8">
 <h2 data-number="11.8" class="anchored" data-anchor-id="sec-11-leverage"><span class="header-section-number">11.8</span> التمويل بالدين وعائد المالكين</h2>
 <p>في الفصل السابع قيمنا المشروع كأن الشركة تدفع كل شيء من مالها. الآن ننظر من جهة المالكين: يدفعون جزءا من الاستثمار، والبنك يدفع الباقي. يأخذون التدفق التشغيلي ناقص القسط، زائد الوفر الضريبي على الفائدة.</p>
+<p><a href="#fig-11-4" class="quarto-xref">شكل&nbsp;<span>11.4</span></a> يرسم عائد المالكين حسب عائد المشروع، بقرض فائدته 8% وضريبة 20%، لثلاث نسب دين. الخطوط تلتقي عند 8%. فوق هذه النسبة، كلما زاد الدين زاد عائد المالكين. تحتها، كلما زاد الدين نقص عائدهم، وقد يصبح سالبا.</p>
+<div id="fig-11-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-11-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch11-4.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-11-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;11.4: عائد المالكين بعد الضريبة حسب عائد المشروع لثلاث نسب دين
+</figcaption>
+</figure>
+</div>
 <p>إذا كان عائد المشروع أعلى من تكلفة الدين بعد الضريبة، يرفع القرض عائد المالكين. هذا أثر الرافعة المالية. لكنه يرفع مخاطرتهم أيضا، فالقسط يدفع مهما كانت المبيعات.</p>
 <div id="ex-11-9" class="ee-item" data-id="c11-ex-leverage" data-kind="example" data-label="11.9">
 <p><strong>مثال 11.9: عائد المشروع وعائد المالكين</strong></p>
@@ -1216,7 +1260,7 @@ A = 300\mathord{,}000\,(A/P,\ 8\%,\ 5) = 75\mathord{,}136.94
 <section id="sec-11-python" class="level2" data-number="11.9">
 <h2 data-number="11.9" class="anchored" data-anchor-id="sec-11-python"><span class="header-section-number">11.9</span> Python: تكلفة رأس المال</h2>
 <p>البرنامج التالي يحسب تكلفة الدين من سعر السند، وتكلفة حقوق الملكية بالطريقتين، ثم المتوسط المرجح لعدة نسب دين:</p>
-<div id="476f88fe" class="cell" data-execution_count="3">
+<div id="4a64fc29" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co"># bond: 10 years, coupon 70 a year, face 1000, net price 940</span></span>

@@ -449,6 +449,17 @@ F = P\,(1 + i\,n)
 </annotation></semantics></math></p>
 </div>
 <p>في الفائدة المركبة تحسب الفائدة كل سنة على الرصيد كله، أي على المبلغ الأصلي مع الفوائد المتراكمة. البنوك والمشاريع تعمل بالفائدة المركبة، وكل الكتاب بعد هذا القسم يستخدمها.</p>
+<p><a href="#fig-1-1" class="quarto-xref">شكل&nbsp;<span>1.1</span></a> يقارن الطريقتين لمبلغ 1,000 دينار بنسبة 10% سنويا. الرصيد بالفائدة البسيطة يزيد 100 دينار كل سنة، فخطه مستقيم. الرصيد بالفائدة المركبة يزيد كل سنة أكثر من التي قبلها، لأن الفائدة تحسب على الفوائد أيضا. بعد 20 سنة يصل إلى 6,727 دينار، أي أكثر من ضعف الرصيد بالفائدة البسيطة.</p>
+<div id="fig-1-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-1-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch01-1.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-1-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;1.1: الفائدة البسيطة والفائدة المركبة على 1,000 دينار بنسبة 10%
+</figcaption>
+</figure>
+</div>
 <div id="ex-1-1" class="ee-item" data-id="c01-ex-simple-compound" data-kind="example" data-label="1.1">
 <p><strong>مثال 1.1: الفائدة البسيطة والمركبة على قرض</strong></p>
 <p>اقترض شخص 5,000 دينار من البنك لمدة 3 سنوات بفائدة 10% سنويا. كم يدفع للبنك في نهاية السنة الثالثة إذا كانت الفائدة بسيطة؟ وكم يدفع إذا كانت مركبة؟</p>
@@ -650,6 +661,17 @@ P = \frac{F}{(1+i)^n} = F\,(P/F,\ i,\ n)
 </annotation></semantics></math></p>
 </div>
 <p>نقل المال للأمام في الزمن يكبره، ونقله للخلف يصغره. هذه قاعدة تحقق سريعة: إذا نقلت مبلغا للخلف وظهر جوابك أكبر منه، فهناك خطأ.</p>
+<p><a href="#fig-1-2" class="quarto-xref">شكل&nbsp;<span>1.2</span></a> يبين القاعدة بثلاث نسب. في الرسم الأيمن ينقل 1,000 دينار للأمام، والمحور الرأسي لوغاريتمي، فيظهر النمو المركب خطا مستقيما. في الرسم الأيسر ينقل 1,000 دينار للخلف. كلما زادت النسبة أو طالت المدة، كبر المبلغ للأمام وصغر للخلف.</p>
+<div id="fig-1-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-1-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch01-2.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-1-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;1.2: معامل القيمة المستقبلية F/P يمينا، ومعامل القيمة الحالية P/F يسارا، بنسب 5% و10% و15%
+</figcaption>
+</figure>
+</div>
 <div id="ex-1-7" class="ee-item" data-id="c01-ex-pf-target" data-kind="example" data-label="1.7">
 <p><strong>مثال 1.7: كم تستثمر اليوم لهدف مستقبلي؟</strong></p>
 <p>يحتاج شخص 10,000 دينار بعد 4 سنوات. كم يجب أن يستثمر اليوم إذا كان العائد 7% سنويا؟</p>
@@ -751,7 +773,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 <section id="تكتب-القانون-بنفسك" class="level3" data-number="1.5.1">
 <h3 data-number="1.5.1" class="anchored" data-anchor-id="تكتب-القانون-بنفسك"><span class="header-section-number">1.5.1</span> تكتب القانون بنفسك</h3>
 <p>في Python تكتب الأس بنجمتين متتاليتين. قانون القيمة المستقبلية يكتب هكذا:</p>
-<div id="933afa45" class="cell" data-execution_count="1">
+<div id="d12f2a9d" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>P <span class="op">=</span> <span class="dv">1400</span>      <span class="co"># present worth</span></span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.04</span>      <span class="co"># interest rate</span></span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">6</span>         <span class="co"># number of years</span></span>
@@ -763,7 +785,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 </div>
 <p>نسبة الفائدة تكتب كسرا عشريا: 4% تكتب 0.04.</p>
 <p>إذا كنت ستستخدم القانون كثيرا، اكتبه مرة واحدة كدالة، ثم استدعها بأرقام مختلفة:</p>
-<div id="868439e4" class="cell" data-execution_count="2">
+<div id="9fa35bf9" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> FP(i, n):</span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Future worth factor, single payment"""</span></span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> (<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> n</span>
@@ -783,7 +805,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 <section id="جدول-بحلقة-تكرار" class="level3" data-number="1.5.2">
 <h3 data-number="1.5.2" class="anchored" data-anchor-id="جدول-بحلقة-تكرار"><span class="header-section-number">1.5.2</span> جدول بحلقة تكرار</h3>
 <p>الحلقة for تكرر نفس الحساب لكل سنة. هكذا تبني جدول الرصيد سنة بسنة، مثل جدول المثال الأول:</p>
-<div id="3d905962" class="cell" data-execution_count="3">
+<div id="c548a759" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>P, i <span class="op">=</span> <span class="dv">5000</span>, <span class="fl">0.10</span></span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>balance <span class="op">=</span> P</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> year <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, <span class="dv">4</span>):</span>
@@ -800,7 +822,7 @@ P_B = 15\mathord{,}000\,(P/F,\ 8\%,\ 3) = 15\mathord{,}000 \times 0.7938 = 11\ma
 <section id="المكتبة-numpy_financial" class="level3" data-number="1.5.3">
 <h3 data-number="1.5.3" class="anchored" data-anchor-id="المكتبة-numpy_financial"><span class="header-section-number">1.5.3</span> المكتبة numpy_financial</h3>
 <p>المكتبة فيها دوال بنفس أسماء دوال Excel ونفس اتفاقية الإشارة:</p>
-<div id="79868d78" class="cell" data-execution_count="4">
+<div id="aaec98cf" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(npf.fv(<span class="fl">0.04</span>, <span class="dv">6</span>, <span class="dv">0</span>, <span class="op">-</span><span class="dv">1400</span>), <span class="dv">2</span>))     <span class="co"># same as FV in Excel</span></span>
@@ -887,6 +909,17 @@ P = 3\mathord{,}669.72 + 4\mathord{,}633.10 + 5\mathord{,}849.38 = 14\mathord{,}
 <li>انقل كل مبلغ قبل سنة المقارنة للأمام بالمعامل F/P، وكل مبلغ بعدها للخلف بالمعامل P/F.</li>
 <li>اكتب المعادلة: ما تستلمه يساوي ما تدفعه، ثم حلها.</li>
 </ol>
+<p><a href="#fig-1-3" class="quarto-xref">شكل&nbsp;<span>1.3</span></a> يعرض مبلغا واحدا بعدة أشكال متكافئة. 1,000 دينار اليوم تساوي 1,100 بعد سنة، و1,611 بعد 5 سنوات، و2,144 بعد 8 سنوات، كلها بنسبة 10%. الأعمدة أطوالها مختلفة، لكن قيمتها واحدة. لذلك لا يجوز جمع مبالغ من سنوات مختلفة قبل نقلها إلى سنة واحدة.</p>
+<div id="fig-1-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-1-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch01-3.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-1-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;1.3: 1,000 دينار في السنة 0 منقولة إلى السنوات 0 إلى 8 بنسبة 10%
+</figcaption>
+</figure>
+</div>
 <div id="ex-1-13" class="ee-item" data-id="c01-ex-loan-second" data-kind="example" data-label="1.13">
 <p><strong>مثال 1.13: أكبر قرض إضافي</strong></p>
 <p>اقترض شخص 5,000 دينار بفائدة 3% سنويا. في نهاية السنة 2 احتاج مبلغا إضافيا، فوافق البنك على قرض ثان، بشرط أن يسدد كل الدين بدفعة واحدة قدرها 10,000 دينار في نهاية السنة 5. ما أكبر مبلغ يستطيع اقتراضه في السنة 2؟</p>
@@ -1051,6 +1084,23 @@ n = \frac{\ln(F/P)}{\ln(1+i)}
 </annotation></semantics></math></p>
 </div>
 <p>في Excel الدالة RATE تعطي نسبة الفائدة، والدالة NPER تعطي عدد السنوات.</p>
+<p>من حالات إيجاد عدد السنوات سؤال شائع: متى يتضاعف المبلغ؟ ضع F يساوي ضعف P في القانون السابق، فتصبح المدة:</p>
+<div class="ee-eqbox">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>⁡</mo></mrow><mn>2</mn></mrow><mrow><mrow><mi mathvariant="normal">ln</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">
+n = \frac{\ln 2}{\ln(1+i)}
+</annotation></semantics></math></p>
+</div>
+<p>القاعدة التقريبية المعروفة، قاعدة 72، تقسم 72 على النسبة المئوية. <a href="#fig-1-4" class="quarto-xref">شكل&nbsp;<span>1.4</span></a> يقارن الطريقتين: الفرق أقل من نصف سنة بين 4% و20%.</p>
+<div id="fig-1-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-1-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch01-4.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-1-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;1.4: عدد السنوات حتى يتضاعف المبلغ: الحساب الدقيق وقاعدة 72
+</figcaption>
+</figure>
+</div>
 <div id="ex-1-17" class="ee-item" data-id="c01-ex-find-i" data-kind="example" data-label="1.17">
 <p><strong>مثال 1.17: إيجاد نسبة العائد</strong></p>
 <p>استثمر شخص 1,000 دينار فأصبحت 1,500 دينار بعد 5 سنوات. ما نسبة العائد السنوية؟</p>

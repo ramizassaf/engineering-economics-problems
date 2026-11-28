@@ -451,6 +451,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>التكاليف:</strong> ما تدفعه الحكومة، مثل الإنشاء والتشغيل والصيانة. إيرادات الحكومة من المشروع، مثل الرسوم، تطرح من التكاليف.</li>
 </ul>
 <p>القاعدة: نسأل من يتأثر. إذا كان الناس، فهو منفعة أو ضرر. إذا كانت الحكومة، فهو تكلفة أو وفر.</p>
+<p><a href="#fig-12-1" class="quarto-xref">شكل&nbsp;<span>12.1</span></a> يطبق القاعدة على البدائل الثلاثة في برنامج Python آخر هذا الفصل، بالقيمة السنوية بنسبة 6% لمدة 30 سنة. فوق الخط ما يكسبه الناس، وتحته ما يخسرونه وما تدفعه الحكومة.</p>
+<div id="fig-12-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-12-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch12-1.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-12-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;12.1: منافع البدائل الثلاثة وأضرارها وتكاليفها في السنة
+</figcaption>
+</figure>
+</div>
 <div id="ex-12-1" class="ee-item" data-id="c12-ex-classify" data-kind="example" data-label="12.1">
 <p><strong>مثال 12.1: منفعة أم ضرر أم تكلفة؟</strong></p>
 <p>وزارة الأشغال تدرس طريقا سريعا بين مدينتين، يكلف إنشاؤه 12,000,000 دينار. التقديرات السنوية:</p>
@@ -547,6 +558,17 @@ C_{annual} = 80\mathord{,}000 - 50\mathord{,}000 = 30\mathord{,}000
 <section id="sec-12-rate" class="level2" data-number="12.2">
 <h2 data-number="12.2" class="anchored" data-anchor-id="sec-12-rate"><span class="header-section-number">12.2</span> نسبة الخصم في المشاريع العامة</h2>
 <p>الحكومة لا تبحث عن ربح، لكن المال الذي تنفقه له تكلفة: تقترضه بفائدة، أو تأخذه ضرائب كان الناس سيستثمرونها. لذلك تستخدم نسبة الخصم الاجتماعية، وهي أقل عادة من الحد الأدنى للشركات. منافع المشاريع العامة تأتي متأخرة وطويلة، والتكلفة تأتي في البداية. فاختيار النسبة قد يقرر المشروع وحده.</p>
+<p><a href="#fig-12-3" class="quarto-xref">شكل&nbsp;<span>12.2</span></a> يبين أثر النسبة على سد عمره 50 سنة، يكلف 10 ملايين دينار، ومنافعه 900,000 دينار في السنة. بنسبة 3% النسبة 2.32، وبنسبة 7% النسبة 1.24، وبنسبة 10% تنزل إلى 0.89. المشروع يصبح غير مجد فوق 8.87%.</p>
+<div id="fig-12-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-12-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch12-3.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-12-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;12.2: نسبة المنفعة إلى التكلفة لسد عمره 50 سنة حسب نسبة الخصم
+</figcaption>
+</figure>
+</div>
 <div id="ex-12-2" class="ee-item" data-id="c12-ex-rate" data-kind="example" data-label="12.2">
 <p><strong>مثال 12.2: أثر نسبة الخصم على القرار</strong></p>
 <p>سد صغير يكلف 8,000,000 دينار، وصيانته 100,000 دينار سنويا، ومنافعه للري ومياه الشرب 600,000 دينار سنويا لمدة 40 سنة. احسب نسبة المنفعة إلى التكلفة بنسبة خصم 3%، ثم بنسبة 8%.</p>
@@ -761,6 +783,17 @@ A = 20\mathord{,}000\mathord{,}000 \times 5\% = 1\mathord{,}000\mathord{,}000
 <p>الاختيار: ب. لاحظ أن أعلى نسبة منفردة قد تكون لبديل آخر: النسبة المنفردة لا تختار بين البدائل.</p>
 </div>
 <p>البديل صاحب أعلى نسبة ليس الأفضل بالضرورة. الأفضل هو الذي يعطي أكبر منفعة صافية، وكل دينار إضافي فيه يعيد دينارا أو أكثر.</p>
+<p><a href="#fig-12-2" class="quarto-xref">شكل&nbsp;<span>12.3</span></a> يرسم البدائل الثلاثة من برنامج Python. كل نقطة بديل، والخط المتقطع نسبة 1. ميل كل سهم هو النسبة التزايدية. البديل A أعلى نسبة، 1.17، لكن الانتقال منه إلى B نسبته 1.08، فيقبل. الانتقال من B إلى C نسبته 0.74، فيرفض. الأفضل B.</p>
+<div id="fig-12-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-12-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch12-2.svg" class="img-fluid figure-img" style="width:88.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-12-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;12.3: البدائل الثلاثة بالقيمة الحالية للتكاليف والمنافع الصافية، والنسبة التزايدية على كل سهم
+</figcaption>
+</figure>
+</div>
 <div id="ex-12-7" class="ee-item" data-id="c12-ex-net" data-kind="example" data-label="12.7">
 <p><strong>مثال 12.7: أعلى نسبة ليست أفضل بديل</strong></p>
 <p>بديلان متنافيان لتحسين شبكة طرق داخل مدينة. القيم الحالية بالدينار:</p>
@@ -913,6 +946,17 @@ A = 20\mathord{,}000\mathord{,}000 \times 5\% = 1\mathord{,}000\mathord{,}000
 </annotation></semantics></math></p>
 </div>
 <p>البديل الأقل تكلفة لكل وحدة هو الأكفأ. وللمقارنة بين بديلين نحسب التكلفة الإضافية لكل وحدة إضافية.</p>
+<p><a href="#fig-12-4" class="quarto-xref">شكل&nbsp;<span>12.4</span></a> يقارن ستة برامج سلامة طرق بتكلفتها وعدد الحوادث القاتلة التي تمنعها. البرنامج الرمادي يوجد برنامج آخر أرخص منه يمنع حوادث أكثر، فيستبعد. الباقي على الخط المتقطع، والاختيار بينها بالتكلفة الإضافية لكل حادث إضافي.</p>
+<div id="fig-12-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-12-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../_generated/figs/ch12-4.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-12-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شكل&nbsp;12.4: برامج سلامة بتكلفتها وعدد الحوادث القاتلة التي تمنعها، وتكلفة كل حادث
+</figcaption>
+</figure>
+</div>
 <div id="ex-12-9" class="ee-item" data-id="c12-ex-cea" data-kind="example" data-label="12.9">
 <p><strong>مثال 12.9: تكلفة كل حادث يمنع</strong></p>
 <p>إدارة السير تختار برنامجا واحدا لتقليل الحوادث الخطيرة على طريق جبلي. البرنامج الأول، إشارات وإنارة، قيمته الحالية 1,200,000 دينار، ويمنع 40 حادثا خطيرا خلال عمره. الثاني، توسعة المنعطفات، يكلف 2,600,000 دينار، ويمنع 70 حادثا. قارن بينهما.</p>
@@ -931,7 +975,7 @@ A = 20\mathord{,}000\mathord{,}000 \times 5\% = 1\mathord{,}000\mathord{,}000
 <section id="sec-12-python" class="level2" data-number="12.8">
 <h2 data-number="12.8" class="anchored" data-anchor-id="sec-12-python"><span class="header-section-number">12.8</span> Python: النسبة التزايدية</h2>
 <p>البرنامج التالي يرتب البدائل حسب تكاليفها، ويطبق النسبة التزايدية خطوة خطوة:</p>
-<div id="7d3425af" class="cell" data-execution_count="1">
+<div id="09c50d2e" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.06</span></span>

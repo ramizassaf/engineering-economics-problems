@@ -1,0 +1,2917 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="442.784531pt" height="234pt" viewBox="0 0 442.784531 234" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T23:25:02.860497</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 234 
+L 442.784531 234 
+L 442.784531 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 64.635031 181.444 
+L 439.904531 181.444 
+L 439.904531 2.88 
+L 64.635031 2.88 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 79.409421 181.444 
+L 79.409421 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m1d87e3c137" d="M 0 0 
+L 0 3.5 
+" style="stroke: #1b2a38; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m1d87e3c137" x="79.409421" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 1 -->
+      <g style="fill: #1b2a38" transform="translate(76.483249 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-1843" d="M 1542 723 
+L 1542 3251 
+Q 1542 3386 1513 3437 
+Q 1485 3488 1414 3488 
+Q 1344 3488 1197 3440 
+Q 1050 3392 973 3360 
+Q 915 3405 915 3469 
+Q 915 3469 915 3475 
+Q 915 3501 928 3507 
+Q 1184 3622 1430 3740 
+Q 1677 3859 1840 3936 
+Q 2003 4013 2010 4013 
+L 2022 4013 
+Q 2054 4013 2067 3974 
+Q 2080 3936 2086 3910 
+Q 2086 3910 2060 3753 
+Q 2035 3597 2035 3309 
+L 2035 723 
+Q 2035 582 2038 460 
+Q 2042 339 2067 262 
+Q 2080 230 2163 204 
+Q 2246 179 2339 169 
+Q 2432 160 2470 160 
+Q 2490 134 2493 70 
+Q 2496 6 2470 -19 
+Q 2278 -6 2118 3 
+Q 1958 13 1773 13 
+Q 1594 13 1446 3 
+Q 1299 -6 1107 -19 
+Q 1082 6 1085 70 
+Q 1088 134 1107 160 
+Q 1146 160 1238 169 
+Q 1331 179 1414 204 
+Q 1498 230 1504 262 
+Q 1530 339 1536 460 
+Q 1542 582 1542 723 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-1843"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 108.958201 181.444 
+L 108.958201 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m1d87e3c137" x="108.958201" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 2 -->
+      <g style="fill: #1b2a38" transform="translate(106.032029 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-1844" d="M 2989 934 
+Q 2925 781 2854 585 
+Q 2784 390 2726 224 
+Q 2669 58 2650 0 
+L 486 0 
+Q 467 13 444 41 
+Q 422 70 422 90 
+Q 685 384 960 704 
+Q 1235 1024 1484 1337 
+Q 1734 1651 1914 1914 
+Q 2106 2195 2160 2406 
+Q 2214 2618 2214 2848 
+Q 2214 3168 2019 3385 
+Q 1824 3603 1523 3603 
+Q 1274 3603 1088 3494 
+Q 902 3386 787 3258 
+Q 672 3130 634 3066 
+Q 595 3066 553 3107 
+Q 512 3149 512 3168 
+Q 531 3226 617 3363 
+Q 704 3501 857 3651 
+Q 1011 3802 1212 3907 
+Q 1414 4013 1664 4013 
+Q 1965 4013 2211 3862 
+Q 2458 3712 2602 3475 
+Q 2746 3238 2746 2970 
+Q 2746 2701 2650 2464 
+Q 2554 2227 2387 2022 
+Q 2170 1754 1904 1450 
+Q 1638 1146 1401 880 
+Q 1165 614 1024 454 
+L 2266 454 
+Q 2451 454 2569 572 
+Q 2688 691 2790 934 
+Q 2803 973 2861 973 
+Q 2880 973 2925 960 
+Q 2970 947 2989 934 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-1844"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 138.50698 181.444 
+L 138.50698 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m1d87e3c137" x="138.50698" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- 3 -->
+      <g style="fill: #1b2a38" transform="translate(135.580808 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-1845" d="M 1760 4013 
+Q 1920 4013 2112 3920 
+Q 2304 3827 2441 3648 
+Q 2579 3469 2579 3213 
+Q 2579 3014 2480 2848 
+Q 2381 2682 2243 2560 
+Q 2106 2438 1997 2368 
+Q 2176 2342 2381 2220 
+Q 2586 2099 2730 1884 
+Q 2874 1670 2874 1363 
+Q 2874 1043 2736 784 
+Q 2598 525 2371 342 
+Q 2144 160 1862 64 
+Q 1581 -32 1286 -32 
+Q 1165 -32 982 3 
+Q 800 38 653 115 
+Q 627 134 576 204 
+Q 525 275 525 352 
+Q 525 486 605 569 
+Q 685 653 787 653 
+Q 915 653 988 553 
+Q 1062 454 1139 378 
+Q 1229 288 1353 253 
+Q 1478 218 1600 218 
+Q 1766 218 1936 310 
+Q 2106 403 2221 617 
+Q 2336 832 2336 1190 
+Q 2336 1446 2221 1641 
+Q 2106 1837 1923 1952 
+Q 1741 2067 1536 2067 
+Q 1434 2067 1328 2035 
+Q 1222 2003 1165 1990 
+Q 1126 2042 1126 2112 
+Q 1126 2157 1139 2176 
+Q 1389 2234 1613 2349 
+Q 1837 2464 1974 2646 
+Q 2112 2829 2112 3098 
+Q 2112 3347 1939 3513 
+Q 1766 3680 1498 3680 
+Q 1299 3680 1152 3587 
+Q 1005 3494 918 3395 
+Q 832 3296 800 3270 
+Q 774 3270 748 3315 
+Q 723 3360 723 3405 
+Q 819 3552 969 3689 
+Q 1120 3827 1318 3920 
+Q 1517 4013 1760 4013 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-1845"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 168.05576 181.444 
+L 168.05576 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m1d87e3c137" x="168.05576" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- 4 -->
+      <g style="fill: #1b2a38" transform="translate(165.129588 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-1846" d="M 2534 4026 
+Q 2586 4026 2608 3987 
+Q 2630 3949 2630 3910 
+L 2630 1446 
+L 3002 1446 
+Q 3034 1446 3059 1369 
+Q 3085 1293 3085 1190 
+Q 3085 1120 3066 1088 
+L 2630 1088 
+L 2630 -6 
+Q 2630 -6 2588 -22 
+Q 2547 -38 2362 -38 
+Q 2138 -38 2138 13 
+L 2138 1088 
+L 378 1088 
+Q 346 1107 330 1142 
+Q 314 1178 314 1203 
+L 2349 3866 
+Q 2381 3904 2438 3965 
+Q 2496 4026 2534 4026 
+z
+M 2138 3277 
+L 736 1446 
+L 2138 1446 
+L 2138 3277 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-1846"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 197.604539 181.444 
+L 197.604539 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m1d87e3c137" x="197.604539" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- 5 -->
+      <g style="fill: #1b2a38" transform="translate(194.678367 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-1847" d="M 1702 2470 
+Q 2074 2470 2333 2304 
+Q 2592 2138 2733 1885 
+Q 2874 1632 2874 1363 
+Q 2874 1043 2736 784 
+Q 2598 525 2371 342 
+Q 2144 160 1862 64 
+Q 1581 -32 1286 -32 
+Q 1165 -32 982 3 
+Q 800 38 653 115 
+Q 627 134 576 204 
+Q 525 275 525 352 
+Q 525 486 605 569 
+Q 685 653 787 653 
+Q 915 653 988 553 
+Q 1062 454 1139 378 
+Q 1229 288 1353 253 
+Q 1478 218 1600 218 
+Q 1766 218 1936 310 
+Q 2106 403 2221 617 
+Q 2336 832 2336 1190 
+Q 2336 1389 2237 1603 
+Q 2138 1818 1920 1968 
+Q 1702 2118 1338 2118 
+Q 1235 2118 1062 2089 
+Q 890 2061 813 2022 
+Q 794 2022 778 2051 
+Q 762 2080 762 2112 
+Q 832 2464 902 2816 
+Q 973 3168 1033 3472 
+Q 1094 3776 1126 3968 
+L 2048 3968 
+Q 2176 3968 2310 3981 
+Q 2445 3994 2534 4010 
+Q 2624 4026 2624 4026 
+Q 2656 4006 2678 3993 
+Q 2701 3981 2701 3955 
+Q 2701 3936 2678 3856 
+Q 2656 3776 2614 3680 
+Q 2573 3584 2515 3514 
+Q 2387 3501 2208 3488 
+Q 2029 3475 1786 3475 
+L 1261 3475 
+Q 1203 3194 1148 2902 
+Q 1094 2611 1037 2349 
+Q 1165 2400 1373 2435 
+Q 1581 2470 1702 2470 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-1847"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 227.153319 181.444 
+L 227.153319 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m1d87e3c137" x="227.153319" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 6 -->
+      <g style="fill: #1b2a38" transform="translate(224.227147 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-1848" d="M 1805 2470 
+Q 2131 2470 2352 2348 
+Q 2573 2227 2704 2038 
+Q 2835 1850 2892 1642 
+Q 2950 1434 2950 1267 
+Q 2950 922 2780 624 
+Q 2611 326 2326 144 
+Q 2042 -38 1683 -38 
+Q 1402 -38 1174 86 
+Q 947 211 787 416 
+Q 627 621 540 873 
+Q 454 1126 454 1376 
+Q 454 1856 608 2285 
+Q 762 2714 1056 3034 
+Q 1280 3277 1571 3481 
+Q 1862 3686 2166 3833 
+Q 2470 3981 2733 4045 
+Q 2778 4045 2790 3971 
+Q 2803 3898 2803 3866 
+Q 2605 3802 2352 3686 
+Q 2099 3571 1843 3379 
+Q 1587 3187 1382 2896 
+Q 1178 2605 1069 2189 
+Q 1235 2323 1440 2396 
+Q 1645 2470 1805 2470 
+z
+M 1018 1914 
+Q 1005 1811 998 1702 
+Q 992 1594 992 1485 
+Q 992 1274 1037 1043 
+Q 1082 813 1174 614 
+Q 1267 416 1408 291 
+Q 1549 166 1734 166 
+Q 2035 166 2227 448 
+Q 2419 730 2419 1152 
+Q 2419 1421 2339 1651 
+Q 2259 1882 2086 2022 
+Q 1914 2163 1632 2163 
+Q 1498 2163 1334 2121 
+Q 1171 2080 1018 1914 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-1848"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 256.702098 181.444 
+L 256.702098 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m1d87e3c137" x="256.702098" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 7 -->
+      <g style="fill: #1b2a38" transform="translate(253.775926 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-1849" d="M 2547 3955 
+Q 2669 3955 2809 3964 
+Q 2950 3974 2976 3974 
+Q 3014 3974 3014 3917 
+Q 3014 3853 2956 3741 
+Q 2899 3629 2835 3501 
+L 1190 -13 
+Q 1171 -32 1126 -32 
+Q 1056 -32 953 3 
+Q 851 38 851 83 
+Q 1011 326 1203 672 
+Q 1395 1018 1596 1402 
+Q 1798 1786 1980 2157 
+Q 2163 2528 2307 2832 
+Q 2451 3136 2537 3318 
+Q 2624 3501 2624 3501 
+L 1037 3501 
+Q 851 3501 755 3385 
+Q 659 3270 589 3021 
+Q 582 2982 512 2982 
+Q 493 2982 451 2995 
+Q 410 3008 390 3021 
+Q 474 3277 547 3542 
+Q 621 3808 653 3955 
+L 2547 3955 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-1849"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 286.250878 181.444 
+L 286.250878 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m1d87e3c137" x="286.250878" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 8 -->
+      <g style="fill: #1b2a38" transform="translate(283.324706 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-184a" d="M 1734 4019 
+Q 2016 4019 2249 3910 
+Q 2483 3802 2624 3597 
+Q 2765 3392 2765 3098 
+Q 2765 2854 2649 2675 
+Q 2534 2496 2371 2368 
+Q 2208 2240 2061 2150 
+Q 2016 2138 2061 2112 
+Q 2253 2010 2441 1843 
+Q 2630 1677 2755 1472 
+Q 2880 1267 2880 1043 
+Q 2880 730 2713 480 
+Q 2547 230 2275 86 
+Q 2003 -58 1690 -58 
+Q 1350 -58 1084 70 
+Q 819 198 672 428 
+Q 525 659 525 960 
+Q 525 1165 614 1331 
+Q 704 1498 838 1626 
+Q 973 1754 1110 1843 
+Q 1248 1933 1338 1990 
+Q 1363 2010 1338 2022 
+Q 1210 2099 1059 2243 
+Q 909 2387 803 2579 
+Q 698 2771 698 3002 
+Q 698 3270 842 3500 
+Q 986 3731 1222 3875 
+Q 1459 4019 1734 4019 
+z
+M 1702 166 
+Q 2010 166 2192 358 
+Q 2374 550 2374 864 
+Q 2374 1056 2265 1225 
+Q 2157 1395 2009 1526 
+Q 1862 1658 1734 1741 
+Q 1606 1824 1574 1843 
+Q 1549 1856 1536 1856 
+Q 1517 1856 1510 1850 
+Q 1254 1690 1136 1485 
+Q 1018 1280 1018 979 
+Q 1018 723 1120 540 
+Q 1222 358 1379 262 
+Q 1536 166 1702 166 
+z
+M 1702 3802 
+Q 1478 3802 1321 3597 
+Q 1165 3392 1165 3110 
+Q 1165 2874 1277 2710 
+Q 1389 2547 1542 2444 
+Q 1696 2342 1811 2272 
+Q 1824 2266 1850 2266 
+Q 1856 2266 1856 2266 
+Q 1875 2266 1888 2272 
+Q 2080 2400 2195 2592 
+Q 2310 2784 2310 3040 
+Q 2310 3226 2236 3398 
+Q 2163 3571 2028 3686 
+Q 1894 3802 1702 3802 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-184a"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 315.799657 181.444 
+L 315.799657 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m1d87e3c137" x="315.799657" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 9 -->
+      <g style="fill: #1b2a38" transform="translate(312.873485 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-184b" d="M 602 141 
+Q 800 205 1053 320 
+Q 1306 435 1562 627 
+Q 1818 819 2026 1110 
+Q 2234 1402 2336 1818 
+Q 2176 1683 1968 1609 
+Q 1760 1536 1600 1536 
+Q 1274 1536 1053 1657 
+Q 832 1779 701 1968 
+Q 570 2157 515 2365 
+Q 461 2573 461 2739 
+Q 461 3091 630 3385 
+Q 800 3680 1088 3862 
+Q 1376 4045 1728 4045 
+Q 2010 4045 2237 3920 
+Q 2464 3795 2624 3590 
+Q 2784 3386 2867 3133 
+Q 2950 2880 2950 2630 
+Q 2950 2150 2800 1721 
+Q 2650 1293 2349 973 
+Q 2131 730 1836 525 
+Q 1542 320 1238 176 
+Q 934 32 672 -38 
+Q 627 -38 614 38 
+Q 602 115 602 141 
+z
+M 2387 2093 
+Q 2400 2195 2406 2304 
+Q 2413 2413 2413 2522 
+Q 2413 2733 2368 2963 
+Q 2323 3194 2233 3392 
+Q 2144 3590 2003 3715 
+Q 1862 3840 1677 3840 
+Q 1382 3840 1187 3558 
+Q 992 3277 992 2854 
+Q 992 2592 1069 2358 
+Q 1146 2125 1318 1984 
+Q 1491 1843 1773 1843 
+Q 1907 1843 2070 1884 
+Q 2234 1926 2387 2093 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-184b"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_19">
+      <path d="M 345.348437 181.444 
+L 345.348437 2.88 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m1d87e3c137" x="345.348437" y="181.444" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- 10 -->
+      <g style="fill: #1b2a38" transform="translate(339.496093 200.808) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-1842" d="M 1702 4006 
+Q 2144 4006 2448 3731 
+Q 2752 3456 2909 2998 
+Q 3066 2541 3066 1997 
+Q 3066 1453 2906 995 
+Q 2746 538 2442 259 
+Q 2138 -19 1702 -19 
+Q 1280 -19 973 259 
+Q 666 538 502 995 
+Q 339 1453 339 1997 
+Q 339 2541 499 2998 
+Q 659 3456 966 3731 
+Q 1274 4006 1702 4006 
+z
+M 1734 3776 
+Q 1472 3776 1283 3536 
+Q 1094 3296 992 2893 
+Q 890 2490 890 1997 
+Q 890 1510 992 1104 
+Q 1094 698 1270 454 
+Q 1446 211 1677 211 
+Q 1958 211 2144 460 
+Q 2330 710 2422 1126 
+Q 2515 1542 2515 2029 
+Q 2515 2522 2416 2915 
+Q 2317 3309 2141 3542 
+Q 1965 3776 1734 3776 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-1843"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(53.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_11">
+     <!-- ‏عدد سنوات الاحتفاظ بالأصل -->
+     <g style="fill: #1b2a38" transform="translate(197.009391 224.146) scale(0.11 -0.11)">
+      <defs>
+       <path id="Amiri-Regular-72d" d="M 3341 2227 
+Q 3494 672 4243 550 
+Q 4301 518 4243 230 
+Q 4205 0 4128 0 
+Q 3667 0 3398 512 
+Q 3552 -1370 3021 -1766 
+Q 2298 -2291 1702 -2298 
+Q 1056 -2310 698 -1958 
+Q 339 -1606 422 -986 
+Q 467 -672 604 -358 
+Q 742 -45 979 269 
+Q 1011 307 1056 307 
+Q 1094 307 1114 269 
+Q 1133 230 1094 173 
+Q 563 -627 768 -1101 
+Q 1018 -1677 1914 -1619 
+Q 2656 -1568 3232 -1005 
+L 2925 3347 
+Q 2906 3571 2931 3667 
+L 3053 4051 
+Q 3155 4160 3181 3923 
+L 3341 2227 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-76c" d="M 3347 1824 
+Q 3533 1824 3821 1613 
+Q 4102 1408 4064 1190 
+Q 4026 986 3859 678 
+Q 3693 378 3622 326 
+Q 3040 -102 2086 -102 
+Q 1901 -102 1721 -76 
+Q 1542 -51 1376 -6 
+Q 1325 -77 1203 -531 
+Q 1184 -627 1075 -589 
+Q 979 -550 986 -448 
+Q 1005 -333 1043 -198 
+Q 1082 -64 1146 83 
+Q 813 224 621 454 
+Q 557 538 512 538 
+Q 474 538 435 448 
+Q 256 0 0 0 
+Q -32 0 -70 70 
+Q -173 314 -128 429 
+Q -77 557 0 576 
+Q 333 653 557 1069 
+Q 602 1152 691 1152 
+Q 787 1152 845 1056 
+Q 1050 736 1523 595 
+Q 1805 902 2061 1133 
+Q 2848 1818 3347 1824 
+z
+M 3629 851 
+Q 3264 1184 2810 1146 
+Q 2630 1126 2272 896 
+Q 2093 781 1971 691 
+Q 1850 602 1786 531 
+Q 2157 474 2822 550 
+Q 3494 627 3622 787 
+Q 3661 819 3629 851 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-9d9" d="M 1786 384 
+Q 2246 339 2540 342 
+Q 2835 346 2970 390 
+Q 2906 1011 2067 2182 
+Q 1766 2605 1542 2889 
+Q 1318 3174 1171 3315 
+L 1075 3149 
+Q 992 3091 922 3174 
+L 480 3648 
+Q 384 3757 403 3898 
+L 493 4454 
+Q 506 4544 550 4544 
+Q 685 4550 1267 3846 
+Q 1562 3494 1814 3158 
+Q 2067 2822 2278 2502 
+Q 3187 1120 3245 269 
+Q 3264 -90 3059 -147 
+Q 2464 -301 1754 -186 
+Q 1683 -179 1664 -141 
+Q 1549 134 1696 326 
+Q 1747 397 1786 384 
+z
+M 1178 5133 
+Q 1005 5101 880 5075 
+Q 755 5050 685 5024 
+Q 614 4999 480 4944 
+Q 346 4890 147 4800 
+Q 64 4762 26 4826 
+Q -51 4941 275 5139 
+Q 38 5255 6 5408 
+Q -45 5677 224 6042 
+Q 493 6407 794 6381 
+Q 986 6362 966 6163 
+Q 947 5965 851 5831 
+Q 762 5703 698 5799 
+Q 627 5914 506 5920 
+Q 378 5933 307 5843 
+Q 230 5747 314 5677 
+Q 525 5479 941 5466 
+Q 973 5466 1021 5475 
+Q 1069 5485 1133 5498 
+Q 1203 5511 1248 5520 
+Q 1293 5530 1318 5530 
+Q 1376 5530 1395 5485 
+Q 1414 5447 1402 5415 
+Q 1274 5152 1178 5133 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-9d1" d="M 365 346 
+Q 173 154 -90 147 
+Q -256 147 -256 211 
+Q -256 282 -102 365 
+Q 934 941 1075 2470 
+Q 1152 3258 1094 4038 
+Q 1075 4288 1114 4352 
+Q 1184 4474 1222 4544 
+Q 1261 4614 1274 4634 
+Q 1306 4672 1338 4666 
+Q 1382 4653 1389 4621 
+Q 1485 4250 1581 4141 
+Q 1677 4038 1587 3949 
+L 1408 3763 
+Q 1421 3405 1379 2992 
+Q 1338 2579 1248 2106 
+Q 1037 998 365 346 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-607" d="M 493 4608 
+Q 518 4653 538 4646 
+Q 570 4646 589 4512 
+Q 704 3520 742 2816 
+Q 774 2150 796 1747 
+Q 819 1344 826 1203 
+Q 870 614 1466 576 
+Q 1638 563 1600 346 
+Q 1542 0 1466 0 
+Q 627 0 570 781 
+Q 544 1107 528 1436 
+Q 512 1766 499 2099 
+Q 480 2765 422 3177 
+Q 365 3590 269 4115 
+Q 250 4211 288 4275 
+L 493 4608 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-64b" d="M 384 1350 
+L 563 1747 
+Q 614 1862 678 1754 
+Q 806 1517 832 1238 
+Q 858 960 774 627 
+Q 621 0 0 0 
+Q -64 0 -134 326 
+Q -166 493 -102 550 
+Q -64 582 0 576 
+Q 378 557 570 781 
+Q 582 794 570 826 
+Q 531 1005 397 1197 
+Q 346 1267 384 1350 
+z
+M 429 -717 
+Q 441 -698 480 -704 
+Q 736 -794 934 -973 
+Q 960 -999 941 -1024 
+L 640 -1511 
+Q 621 -1543 576 -1504 
+Q 550 -1485 441 -1414 
+Q 333 -1344 128 -1223 
+Q 96 -1204 115 -1184 
+L 429 -717 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-1" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-48" d="M 1850 4301 
+Q 1914 4448 1952 4531 
+Q 1990 4614 1997 4627 
+Q 2016 4659 2054 4659 
+Q 2086 4659 2099 4621 
+Q 2170 4448 2214 4352 
+Q 2240 4307 2281 4249 
+Q 2323 4192 2387 4122 
+Q 2438 4051 2387 3987 
+L 2266 3827 
+Q 2227 3776 2234 3718 
+Q 2381 2176 2349 1702 
+Q 2336 1466 2320 1309 
+Q 2304 1152 2285 1069 
+Q 2682 1376 2966 1568 
+Q 3251 1760 3418 1843 
+Q 3750 2003 4000 2035 
+Q 4134 2054 4294 1952 
+Q 4646 1728 4666 1536 
+Q 4685 1331 4518 1018 
+Q 4352 698 4237 576 
+Q 4077 403 3200 134 
+Q 2765 0 2301 -77 
+Q 1837 -154 1357 -179 
+Q 1178 -147 1034 -89 
+Q 890 -32 768 51 
+Q 531 211 442 371 
+Q 358 525 467 512 
+Q 698 480 1002 477 
+Q 1306 474 1683 499 
+L 2106 915 
+Q 2125 1248 2115 1593 
+Q 2106 1939 2074 2304 
+Q 2042 2669 2003 2985 
+Q 1965 3302 1933 3578 
+Q 1901 3853 1878 4003 
+Q 1856 4154 1843 4186 
+Q 1830 4237 1850 4301 
+z
+M 3219 1306 
+Q 2752 1158 2061 544 
+Q 2720 614 3248 758 
+Q 3776 902 4166 1107 
+Q 3955 1530 3219 1306 
+z
+M 3520 3501 
+Q 3532 3520 3571 3514 
+Q 3827 3424 4025 3245 
+Q 4051 3219 4032 3194 
+L 3731 2707 
+Q 3712 2675 3667 2714 
+Q 3641 2733 3532 2803 
+Q 3424 2874 3219 2995 
+Q 3187 3014 3206 3034 
+L 3520 3501 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-6b0" d="M 1811 2426 
+Q 1830 2426 1843 2422 
+Q 1856 2419 1869 2413 
+Q 2022 2317 2067 2061 
+Q 2150 1574 1958 1146 
+Q 1914 1043 1856 940 
+Q 1798 838 1728 736 
+Q 1926 666 2099 624 
+Q 2272 582 2419 576 
+Q 2483 576 2496 416 
+Q 2534 13 2419 0 
+Q 1907 -58 1101 371 
+Q 858 250 493 128 
+Q 109 0 0 0 
+Q -77 0 -115 141 
+Q -134 211 -131 281 
+Q -128 352 -115 422 
+Q -83 570 0 576 
+Q 186 608 352 649 
+Q 518 691 678 742 
+Q 634 1024 755 1350 
+Q 858 1613 1034 1843 
+Q 1210 2074 1472 2272 
+Q 1677 2426 1811 2426 
+z
+M 1523 1747 
+Q 1216 1779 966 1421 
+Q 896 1331 1037 1139 
+Q 1184 947 1363 947 
+Q 1549 947 1786 1197 
+Q 1805 1677 1523 1747 
+z
+M 1415 4128 
+Q 1427 4147 1466 4141 
+Q 1722 4051 1920 3872 
+Q 1946 3846 1927 3821 
+L 1626 3334 
+Q 1607 3302 1562 3341 
+Q 1536 3360 1427 3430 
+Q 1319 3501 1114 3622 
+Q 1082 3641 1101 3661 
+L 1415 4128 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-67a" d="M 1562 576 
+Q 1677 544 1683 506 
+Q 1696 454 1683 352 
+Q 1638 0 1562 0 
+Q 1216 0 870 390 
+Q 576 38 0 0 
+Q -64 0 -83 96 
+L -134 365 
+Q -154 422 -109 499 
+Q -70 563 0 576 
+Q 704 634 947 998 
+Q 979 1050 1037 1050 
+Q 1094 1050 1094 992 
+Q 1094 941 1107 915 
+Q 1318 627 1562 576 
+z
+M 941 2829 
+Q 953 2848 992 2841 
+Q 1120 2797 1232 2733 
+Q 1344 2669 1446 2579 
+Q 1472 2553 1453 2521 
+L 1145 2035 
+Q 1133 2016 1088 2048 
+Q 1069 2067 979 2121 
+Q 889 2176 723 2272 
+L 480 1894 
+Q 461 1862 416 1901 
+Q 390 1920 281 1990 
+Q 173 2061 -32 2182 
+Q -58 2201 -39 2221 
+L 275 2688 
+Q 288 2707 326 2701 
+Q 435 2669 531 2614 
+Q 627 2560 710 2489 
+L 941 2829 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-6cb" d="M 38 1395 
+Q 90 1600 294 1798 
+Q 512 2003 749 2003 
+Q 992 2003 1862 1638 
+Q 2022 1574 2227 1520 
+Q 2432 1466 2675 1414 
+Q 3168 1318 3686 1357 
+Q 3827 1363 3770 1242 
+L 3590 851 
+Q 3552 774 3456 794 
+Q 2733 915 2086 723 
+Q 1293 461 819 230 
+Q 358 0 0 0 
+Q -38 0 -64 64 
+Q -134 256 -96 416 
+Q -58 563 0 576 
+Q 461 608 883 726 
+Q 1306 845 1696 1043 
+Q 851 1530 141 1306 
+Q 90 1286 58 1318 
+Q 32 1350 38 1395 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-9d6" d="M 1786 384 
+Q 2246 339 2540 342 
+Q 2835 346 2970 390 
+Q 2906 1011 2067 2182 
+Q 1766 2605 1542 2889 
+Q 1318 3174 1171 3315 
+L 1075 3149 
+Q 992 3091 922 3174 
+L 480 3648 
+Q 384 3757 403 3898 
+L 493 4454 
+Q 506 4544 550 4544 
+Q 685 4550 1267 3846 
+Q 1562 3494 1814 3158 
+Q 2067 2822 2278 2502 
+Q 3187 1120 3245 269 
+Q 3264 -90 3059 -147 
+Q 2464 -301 1754 -186 
+Q 1683 -179 1664 -141 
+Q 1549 134 1696 326 
+Q 1747 397 1786 384 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-37" d="M 570 4288 
+Q 704 4602 742 4301 
+L 890 2733 
+Q 1133 614 832 45 
+Q 787 -32 762 6 
+Q 736 38 736 115 
+Q 749 653 659 1325 
+Q 659 1350 525 2541 
+L 384 3699 
+Q 371 3827 410 3917 
+L 570 4288 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-3a" d="M 5254 2381 
+Q 5344 2278 5405 2131 
+Q 5466 1984 5498 1798 
+Q 5562 1434 5485 1082 
+Q 5408 736 5229 634 
+Q 4717 339 4077 166 
+Q 3437 -6 2669 -45 
+Q 1133 -122 608 531 
+Q 269 954 506 1510 
+Q 557 1626 643 1750 
+Q 730 1875 851 2010 
+Q 890 2054 934 2042 
+Q 966 2035 979 1990 
+Q 992 1952 960 1920 
+Q 845 1792 774 1645 
+Q 710 1504 742 1382 
+Q 966 550 2598 582 
+Q 3418 595 4086 752 
+Q 4755 909 5280 1210 
+Q 5261 1459 4973 1824 
+Q 4960 1843 4986 1978 
+Q 4992 1990 4992 1997 
+Q 5024 2150 5133 2381 
+Q 5171 2470 5254 2381 
+z
+M 3168 3232 
+Q 3180 3251 3219 3244 
+Q 3347 3200 3459 3136 
+Q 3571 3072 3673 2982 
+Q 3699 2956 3680 2924 
+L 3372 2438 
+Q 3360 2419 3315 2451 
+Q 3296 2470 3206 2524 
+Q 3116 2579 2950 2675 
+L 2707 2297 
+Q 2688 2265 2643 2304 
+Q 2617 2323 2508 2393 
+Q 2400 2464 2195 2585 
+Q 2169 2604 2188 2624 
+L 2502 3091 
+Q 2515 3110 2553 3104 
+Q 2662 3072 2758 3017 
+Q 2854 2963 2937 2892 
+L 3168 3232 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-7a8" d="M 2080 -70 
+Q 1882 -1210 871 -1664 
+Q 743 -1722 621 -1757 
+Q 500 -1792 391 -1798 
+Q 160 -1811 -428 -1408 
+Q -499 -1357 -473 -1312 
+Q -448 -1267 -384 -1299 
+Q 148 -1574 954 -1114 
+Q 1639 -723 1888 -32 
+Q 1888 -6 1869 0 
+Q 1396 13 1184 128 
+Q 960 256 1018 627 
+Q 1024 672 1037 720 
+Q 1050 768 1069 826 
+Q 1204 1222 1466 1370 
+Q 1728 1517 1908 1267 
+Q 2093 1011 2119 576 
+Q 2144 576 2166 579 
+Q 2189 582 2215 582 
+Q 2311 582 2330 435 
+Q 2349 294 2311 147 
+Q 2272 0 2215 0 
+L 2093 0 
+Q 2093 -19 2080 -70 
+z
+M 1773 646 
+Q 1645 915 1466 909 
+Q 1357 890 1293 806 
+Q 1261 768 1306 717 
+Q 1408 582 1748 595 
+Q 1786 595 1773 646 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-677" d="M 1562 576 
+Q 1677 544 1683 506 
+Q 1696 454 1683 352 
+Q 1638 0 1562 0 
+Q 1216 0 870 390 
+Q 576 38 0 0 
+Q -64 0 -83 96 
+L -134 365 
+Q -154 422 -109 499 
+Q -70 563 0 576 
+Q 704 634 947 998 
+Q 979 1050 1037 1050 
+Q 1094 1050 1094 992 
+Q 1094 941 1107 915 
+Q 1318 627 1562 576 
+z
+M 679 3091 
+Q 691 3110 730 3104 
+Q 986 3014 1184 2835 
+Q 1210 2809 1191 2784 
+L 890 2297 
+Q 871 2265 826 2304 
+Q 800 2323 691 2393 
+Q 583 2464 378 2585 
+Q 346 2604 365 2624 
+L 679 3091 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-77f" d="M 3104 1824 
+Q 3130 1856 3174 1786 
+Q 3226 1709 3232 1466 
+Q 3245 1210 3187 979 
+Q 3053 461 2854 454 
+Q 2387 435 2054 781 
+Q 1837 256 1440 147 
+Q 1050 45 640 480 
+Q 307 0 0 0 
+Q -64 0 -115 282 
+Q -160 557 0 576 
+Q 627 646 960 1222 
+Q 979 1254 1005 1254 
+Q 1037 1254 1056 1229 
+Q 1088 1184 960 947 
+Q 1062 762 1478 749 
+Q 1978 736 2240 1613 
+Q 2253 1658 2278 1658 
+Q 2317 1658 2336 1632 
+Q 2355 1600 2349 1568 
+L 2285 1299 
+Q 2419 1158 2675 1082 
+Q 2938 1005 2976 1101 
+Q 3014 1190 2918 1472 
+Q 2906 1510 3104 1824 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-3f" d="M 1088 2061 
+Q 1139 2221 1187 2320 
+Q 1235 2419 1274 2464 
+Q 1331 2528 1421 2477 
+Q 2266 2010 2413 1216 
+Q 2451 998 2444 800 
+Q 2438 602 2381 435 
+Q 2342 339 2246 282 
+Q 1946 122 1606 45 
+Q 1267 -32 902 -38 
+Q 390 -51 544 614 
+Q 563 685 621 698 
+Q 666 698 717 653 
+Q 845 550 1197 595 
+Q 1965 691 2214 838 
+Q 2234 851 2227 915 
+Q 2112 1555 1184 1914 
+Q 1056 1965 1088 2061 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-68e" d="M 3014 576 
+Q 3117 544 3142 410 
+Q 3174 256 3136 128 
+Q 3098 0 3014 0 
+Q 2598 26 2445 698 
+Q 2419 806 2406 860 
+Q 2394 915 2394 915 
+Q 2374 966 2355 909 
+Q 2150 365 1843 243 
+Q 1453 83 768 128 
+Q 237 166 493 966 
+Q 525 1062 589 1069 
+Q 653 1075 678 986 
+Q 736 800 851 774 
+Q 1472 640 1971 838 
+Q 2214 934 2298 1197 
+Q 2304 1235 2208 1882 
+Q 2163 2202 2137 2403 
+Q 2112 2605 2099 2675 
+Q 2080 2816 2118 2893 
+Q 2170 3002 2208 3082 
+Q 2246 3162 2266 3213 
+Q 2285 3264 2330 3258 
+Q 2381 3245 2387 3194 
+Q 2464 2522 2550 1987 
+Q 2637 1453 2726 1056 
+Q 2822 621 3014 576 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-f1f" d="M 2157 1043 
+L 1984 659 
+Q 1939 576 1901 550 
+Q 1709 410 1459 304 
+Q 1210 198 909 115 
+Q 326 -45 0 0 
+Q -160 32 -134 307 
+Q -109 557 -26 576 
+Q -13 576 0 576 
+Q 96 563 186 576 
+Q 13 794 -19 1107 
+Q -77 1677 269 2010 
+Q 653 2387 1005 2451 
+Q 1363 2522 1926 2022 
+Q 2003 1958 1952 1875 
+Q 1907 1798 1818 1837 
+Q 1216 2067 608 1850 
+Q 339 1754 294 1613 
+Q 243 1466 461 1126 
+Q 691 768 870 730 
+Q 1274 646 1683 909 
+L 1869 1037 
+Q 2080 1184 2138 1126 
+Q 2176 1088 2157 1043 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#Amiri-Regular-72d"/>
+      <use xlink:href="#Amiri-Regular-76c" transform="translate(64.40625 0)"/>
+      <use xlink:href="#Amiri-Regular-9d9" transform="translate(134.203125 0)"/>
+      <use xlink:href="#Amiri-Regular-9d1" transform="translate(168.203125 0)"/>
+      <use xlink:href="#Amiri-Regular-607" transform="translate(198.40625 0)"/>
+      <use xlink:href="#Amiri-Regular-64b" transform="translate(221.3125 0)"/>
+      <use xlink:href="#Amiri-Regular-1" transform="translate(240.3125 0)"/>
+      <use xlink:href="#Amiri-Regular-48" transform="translate(269.515625 0)"/>
+      <use xlink:href="#Amiri-Regular-607" transform="translate(348.71875 0)"/>
+      <use xlink:href="#Amiri-Regular-6b0" transform="translate(371.625 0)"/>
+      <use xlink:href="#Amiri-Regular-67a" transform="translate(409.421875 0)"/>
+      <use xlink:href="#Amiri-Regular-6cb" transform="translate(433.828125 0)"/>
+      <use xlink:href="#Amiri-Regular-9d6" transform="translate(499.328125 0)"/>
+      <use xlink:href="#Amiri-Regular-9d1" transform="translate(533.328125 0)"/>
+      <use xlink:href="#Amiri-Regular-37" transform="translate(563.53125 0)"/>
+      <use xlink:href="#Amiri-Regular-1" transform="translate(585.234375 0)"/>
+      <use xlink:href="#Amiri-Regular-3a" transform="translate(614.4375 0)"/>
+      <use xlink:href="#Amiri-Regular-37" transform="translate(707.03125 0)"/>
+      <use xlink:href="#Amiri-Regular-7a8" transform="translate(728.734375 0)"/>
+      <use xlink:href="#Amiri-Regular-677" transform="translate(763.234375 0)"/>
+      <use xlink:href="#Amiri-Regular-77f" transform="translate(787.640625 0)"/>
+      <use xlink:href="#Amiri-Regular-1" transform="translate(844.4375 0)"/>
+      <use xlink:href="#Amiri-Regular-3f" transform="translate(873.640625 0)"/>
+      <use xlink:href="#Amiri-Regular-68e" transform="translate(918.640625 0)"/>
+      <use xlink:href="#Amiri-Regular-f1f" transform="translate(965.734375 0)"/>
+      <use xlink:href="#Amiri-Regular-1" transform="translate(1004.734375 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_21">
+      <path d="M 64.635031 161.73239 
+L 439.904531 161.73239 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <defs>
+       <path id="m3ec797c9d6" d="M 0 0 
+L -3.5 0 
+" style="stroke: #1b2a38; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3ec797c9d6" x="64.635031" y="161.73239" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <!-- 6,000 -->
+      <g style="fill: #1b2a38" transform="translate(32.070344 167.91439) scale(0.11 -0.11)">
+       <defs>
+        <path id="Amiri-Regular-1840" d="M 666 768 
+Q 749 768 826 723 
+Q 858 666 896 566 
+Q 934 467 934 288 
+Q 934 154 867 -19 
+Q 800 -192 688 -361 
+Q 576 -531 448 -668 
+Q 320 -806 198 -870 
+Q 166 -870 137 -816 
+Q 109 -762 109 -736 
+Q 173 -685 265 -601 
+Q 358 -518 428 -380 
+Q 499 -243 499 -45 
+Q 499 58 448 125 
+Q 397 192 345 265 
+Q 294 339 294 461 
+Q 294 563 396 665 
+Q 499 768 666 768 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Amiri-Regular-1848"/>
+       <use xlink:href="#Amiri-Regular-1840" transform="translate(53.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(72.796875 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(126 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(179.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_23">
+      <path d="M 64.635031 138.54226 
+L 439.904531 138.54226 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m3ec797c9d6" x="64.635031" y="138.54226" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <!-- 8,000 -->
+      <g style="fill: #1b2a38" transform="translate(32.070344 144.72426) scale(0.11 -0.11)">
+       <use xlink:href="#Amiri-Regular-184a"/>
+       <use xlink:href="#Amiri-Regular-1840" transform="translate(53.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(72.796875 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(126 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(179.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_25">
+      <path d="M 64.635031 115.35213 
+L 439.904531 115.35213 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m3ec797c9d6" x="64.635031" y="115.35213" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <!-- 10,000 -->
+      <g style="fill: #1b2a38" transform="translate(26.218 121.53413) scale(0.11 -0.11)">
+       <use xlink:href="#Amiri-Regular-1843"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(53.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1840" transform="translate(106.40625 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(126 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(179.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(232.40625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_27">
+      <path d="M 64.635031 92.162 
+L 439.904531 92.162 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m3ec797c9d6" x="64.635031" y="92.162" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <!-- 12,000 -->
+      <g style="fill: #1b2a38" transform="translate(26.218 98.344) scale(0.11 -0.11)">
+       <use xlink:href="#Amiri-Regular-1843"/>
+       <use xlink:href="#Amiri-Regular-1844" transform="translate(53.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1840" transform="translate(106.40625 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(126 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(179.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(232.40625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_29">
+      <path d="M 64.635031 68.97187 
+L 439.904531 68.97187 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m3ec797c9d6" x="64.635031" y="68.97187" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <!-- 14,000 -->
+      <g style="fill: #1b2a38" transform="translate(26.218 75.15387) scale(0.11 -0.11)">
+       <use xlink:href="#Amiri-Regular-1843"/>
+       <use xlink:href="#Amiri-Regular-1846" transform="translate(53.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1840" transform="translate(106.40625 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(126 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(179.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(232.40625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_31">
+      <path d="M 64.635031 45.78174 
+L 439.904531 45.78174 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m3ec797c9d6" x="64.635031" y="45.78174" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <!-- 16,000 -->
+      <g style="fill: #1b2a38" transform="translate(26.218 51.96374) scale(0.11 -0.11)">
+       <use xlink:href="#Amiri-Regular-1843"/>
+       <use xlink:href="#Amiri-Regular-1848" transform="translate(53.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1840" transform="translate(106.40625 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(126 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(179.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(232.40625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_33">
+      <path d="M 64.635031 22.59161 
+L 439.904531 22.59161 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #dfe5eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m3ec797c9d6" x="64.635031" y="22.59161" style="fill: #1b2a38; stroke: #1b2a38; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <!-- 18,000 -->
+      <g style="fill: #1b2a38" transform="translate(26.218 28.77361) scale(0.11 -0.11)">
+       <use xlink:href="#Amiri-Regular-1843"/>
+       <use xlink:href="#Amiri-Regular-184a" transform="translate(53.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1840" transform="translate(106.40625 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(126 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(179.203125 0)"/>
+       <use xlink:href="#Amiri-Regular-1842" transform="translate(232.40625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_19">
+     <!-- ‏القيمة السنوية للتكلفة، دينار -->
+     <g style="fill: #1b2a38" transform="translate(15.244 141.56575) rotate(-90) scale(0.11 -0.11)">
+      <defs>
+       <path id="Amiri-Regular-41" d="M 1574 1786 
+Q 1581 1811 1594 1818 
+Q 1626 1830 1690 1766 
+Q 1939 1510 2061 1082 
+Q 2189 640 2150 224 
+Q 2074 -339 1702 -813 
+Q 1331 -1293 730 -1446 
+Q 576 -1491 422 -1440 
+Q 51 -1312 -182 -1219 
+Q -416 -1126 -506 -1069 
+Q -531 -1050 -531 -1030 
+Q -531 -1005 -512 -986 
+Q -493 -966 -454 -979 
+Q -230 -1043 -44 -1065 
+Q 141 -1088 301 -1069 
+Q 461 -1050 643 -976 
+Q 826 -902 1030 -768 
+Q 1638 -378 1920 154 
+Q 1946 192 1933 256 
+Q 1837 595 1434 1094 
+Q 1414 1126 1421 1146 
+L 1574 1786 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-a0d" d="M 1203 493 
+Q 1069 237 947 307 
+Q 934 314 889 349 
+Q 845 384 755 448 
+Q 365 6 0 0 
+Q -134 0 -173 282 
+Q -211 557 0 582 
+Q 563 646 800 960 
+Q 864 1043 966 966 
+Q 979 960 1011 931 
+Q 1043 902 1094 851 
+Q 1306 672 1203 493 
+z
+M 679 2253 
+Q 691 2272 730 2266 
+Q 986 2176 1184 1997 
+Q 1210 1971 1191 1946 
+L 890 1459 
+Q 871 1427 826 1466 
+Q 800 1485 691 1555 
+Q 583 1626 378 1747 
+Q 346 1766 365 1786 
+L 679 2253 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-cb1" d="M -154 333 
+Q -326 448 -230 698 
+Q -90 947 6 870 
+Q 486 506 966 518 
+Q 986 518 986 544 
+Q 986 576 890 691 
+Q 870 723 877 755 
+L 1030 1197 
+Q 1043 1235 1069 1235 
+Q 1094 1235 1107 1203 
+Q 1222 915 1184 634 
+Q 1133 250 992 128 
+Q 890 32 819 26 
+Q 410 -38 -154 333 
+z
+M 986 -755 
+Q 998 -736 1037 -743 
+Q 1165 -787 1277 -851 
+Q 1389 -915 1491 -1005 
+Q 1517 -1031 1498 -1063 
+L 1190 -1549 
+Q 1178 -1568 1133 -1536 
+Q 1114 -1517 1024 -1462 
+Q 934 -1408 768 -1312 
+L 525 -1690 
+Q 506 -1722 461 -1683 
+Q 435 -1664 326 -1593 
+Q 218 -1523 13 -1402 
+Q -13 -1383 6 -1363 
+L 320 -896 
+Q 333 -877 371 -883 
+Q 480 -915 576 -969 
+Q 672 -1024 755 -1095 
+L 986 -755 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-1c" d="M 1318 2541 
+Q 1427 2611 1491 2534 
+Q 1555 2464 1466 2374 
+Q 678 1555 928 864 
+Q 954 794 998 838 
+Q 1139 1018 1376 1018 
+Q 1574 1018 1722 870 
+Q 1862 730 1862 531 
+Q 1862 333 1709 186 
+Q 1549 38 1350 45 
+Q 1114 58 966 160 
+Q 576 467 640 1312 
+Q 659 1504 723 1689 
+Q 787 1875 902 2054 
+Q 1133 2413 1318 2541 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-6f0" d="M 1638 2810 
+Q 1722 2925 1741 2758 
+Q 1747 2694 1772 2508 
+Q 1798 2323 1837 2003 
+Q 1875 1690 1897 1501 
+Q 1920 1312 1926 1254 
+Q 1978 736 2144 634 
+Q 2240 563 2426 576 
+Q 2541 576 2560 442 
+Q 2579 301 2534 154 
+Q 2490 13 2426 0 
+Q 2067 -26 1894 179 
+Q 1715 397 1651 941 
+Q 1472 602 1280 525 
+Q 1139 474 890 518 
+Q 621 570 512 659 
+Q 390 762 410 883 
+Q 429 1024 531 1229 
+Q 640 1446 698 1504 
+Q 1037 1830 1504 2080 
+Q 1485 2342 1485 2470 
+Q 1485 2598 1542 2675 
+L 1638 2810 
+z
+M 1549 1690 
+Q 1050 1549 832 1261 
+Q 806 1222 851 1197 
+Q 979 1133 1152 1123 
+Q 1325 1114 1542 1158 
+Q 1574 1165 1613 1203 
+Q 1606 1306 1590 1427 
+Q 1574 1549 1549 1690 
+z
+M 1127 3956 
+Q 1139 3975 1178 3968 
+Q 1306 3924 1418 3860 
+Q 1530 3796 1632 3706 
+Q 1658 3680 1639 3648 
+L 1331 3162 
+Q 1319 3143 1274 3175 
+Q 1255 3194 1165 3248 
+Q 1075 3303 909 3399 
+L 666 3021 
+Q 647 2989 602 3028 
+Q 576 3047 467 3117 
+Q 359 3188 154 3309 
+Q 128 3328 147 3348 
+L 461 3815 
+Q 474 3834 512 3828 
+Q 621 3796 717 3741 
+Q 813 3687 896 3616 
+L 1127 3956 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-106f" d="M 634 986 
+Q 499 0 0 0 
+Q -77 0 -147 109 
+Q -422 576 0 576 
+Q 282 576 448 851 
+Q 448 851 419 1232 
+Q 390 1613 333 2374 
+Q 282 3059 256 3446 
+Q 230 3834 230 3923 
+Q 230 4058 269 4141 
+L 397 4422 
+Q 435 4499 480 4467 
+Q 512 4442 525 4378 
+L 678 2682 
+Q 717 2125 765 1741 
+Q 813 1357 858 1139 
+Q 960 678 1229 602 
+Q 1370 563 1408 282 
+Q 1453 -109 1229 -70 
+Q 762 19 634 986 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-107d" d="M 0 602 
+Q 742 454 1306 960 
+Q 1094 1754 -416 2227 
+Q -506 2259 -506 2477 
+Q -506 2688 -474 2784 
+Q -230 3450 1088 4205 
+Q 1619 4506 2124 4752 
+Q 2630 4998 3104 5190 
+Q 3277 5254 3238 5088 
+L 3149 4685 
+Q 3130 4595 3046 4563 
+Q 2694 4435 2233 4217 
+Q 1773 4000 1203 3686 
+Q 640 3373 285 3145 
+Q -70 2918 -218 2771 
+Q 301 2579 771 2316 
+Q 1242 2054 1658 1734 
+Q 1920 1536 2077 1408 
+Q 2234 1280 2291 1229 
+Q 2976 627 3386 576 
+Q 3616 550 3482 122 
+Q 3443 0 3386 0 
+Q 2970 0 2048 890 
+Q 1901 1037 1747 1168 
+Q 1594 1299 1434 1414 
+Q 1446 1312 1440 1193 
+Q 1434 1075 1421 934 
+Q 1286 109 435 -51 
+Q 205 -102 6 -70 
+Q -186 -45 -154 301 
+Q -122 627 0 602 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-12ed" d="M 666 3488 
+Q 819 1574 979 1133 
+Q 1146 678 1459 614 
+Q 1786 550 1638 77 
+Q 1581 -96 1466 -115 
+Q 1235 -160 1018 45 
+Q 806 250 640 826 
+Q 448 6 0 0 
+Q -58 0 -115 179 
+Q -205 525 0 576 
+Q 339 666 429 800 
+Q 525 947 544 1184 
+L 307 3654 
+Q 288 3808 339 3891 
+L 493 4166 
+Q 531 4230 570 4218 
+Q 608 4211 608 4154 
+Q 608 4128 624 3961 
+Q 640 3795 666 3488 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-12e7" d="M 77 3904 
+L 198 4179 
+Q 218 4237 269 4237 
+Q 314 4237 333 4166 
+Q 448 3853 589 3712 
+Q 672 3629 474 3405 
+Q 429 3360 429 3302 
+Q 442 3142 461 2928 
+Q 480 2714 506 2445 
+L 563 1850 
+Q 602 1440 611 1136 
+Q 621 832 589 646 
+Q 493 -51 -6 -128 
+Q -115 -147 -160 186 
+Q -218 525 -102 614 
+Q -64 640 -26 634 
+Q 218 589 339 659 
+Q 352 826 333 1203 
+Q 314 1581 250 2170 
+Q 128 3354 96 3648 
+L 77 3904 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-644" d="M 384 1350 
+L 563 1747 
+Q 614 1862 678 1754 
+Q 806 1517 832 1238 
+Q 858 960 774 627 
+Q 621 0 0 0 
+Q -64 0 -134 326 
+Q -166 493 -102 550 
+Q -64 582 0 576 
+Q 378 557 570 781 
+Q 582 794 570 826 
+Q 531 1005 397 1197 
+Q 346 1267 384 1350 
+z
+M 954 -723 
+Q 966 -704 1005 -711 
+Q 1133 -755 1245 -819 
+Q 1357 -883 1459 -973 
+Q 1485 -999 1466 -1031 
+L 1158 -1517 
+Q 1146 -1536 1101 -1504 
+Q 1082 -1485 992 -1430 
+Q 902 -1376 736 -1280 
+L 493 -1658 
+Q 474 -1690 429 -1651 
+Q 403 -1632 294 -1561 
+Q 186 -1491 -19 -1370 
+Q -45 -1351 -26 -1331 
+L 288 -864 
+Q 301 -845 339 -851 
+Q 448 -883 544 -937 
+Q 640 -992 723 -1063 
+L 954 -723 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-78a" d="M 819 1037 
+Q 858 1114 909 1133 
+Q 960 1152 998 1101 
+Q 1037 1050 992 954 
+Q 966 909 944 857 
+Q 922 806 890 755 
+Q 1664 442 1971 1171 
+Q 2010 1248 2054 1267 
+Q 2106 1286 2144 1242 
+Q 2182 1197 2150 1114 
+Q 2074 909 2086 826 
+Q 2106 672 2323 627 
+Q 2547 582 2656 691 
+Q 2765 800 2861 1210 
+Q 2867 1261 2938 1261 
+Q 3008 1261 3027 1210 
+Q 3258 614 3642 576 
+Q 3725 563 3750 397 
+Q 3782 230 3744 122 
+Q 3706 0 3642 0 
+Q 3117 0 2874 634 
+Q 2861 672 2842 634 
+Q 2720 237 2624 102 
+Q 2522 -32 2374 -45 
+Q 1920 -64 1690 294 
+Q 1440 0 1075 0 
+Q 717 0 531 250 
+Q 282 0 0 0 
+Q -122 0 -147 429 
+Q -154 557 0 576 
+Q 634 621 819 1037 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-733" d="M 102 4224 
+Q 198 4454 218 4512 
+Q 237 4570 282 4570 
+Q 333 4570 352 4506 
+Q 448 4218 627 4038 
+Q 691 3981 621 3891 
+L 480 3693 
+Q 499 3514 518 3347 
+Q 538 3181 557 3027 
+Q 768 1434 704 1094 
+Q 499 77 0 0 
+Q -13 0 -26 0 
+Q -115 26 -96 422 
+Q -96 570 0 576 
+Q 352 614 486 864 
+Q 480 1114 438 1510 
+Q 397 1907 326 2438 
+Q 262 2970 217 3296 
+Q 173 3622 160 3744 
+L 96 4109 
+Q 90 4186 102 4224 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-744" d="M 1427 1600 
+Q 1466 1619 1485 1587 
+Q 1715 1242 2099 934 
+Q 2490 621 2970 576 
+Q 3091 570 3091 416 
+Q 3091 0 2970 0 
+Q 2534 0 2067 320 
+Q 2035 -38 1990 -83 
+Q 1939 -134 1869 -134 
+Q 1146 -77 672 499 
+Q 653 525 627 493 
+Q 307 13 0 0 
+Q -70 0 -96 102 
+Q -173 390 -90 512 
+Q -45 576 0 576 
+Q 602 595 736 883 
+Q 1018 1453 1427 1600 
+z
+M 1402 1126 
+Q 1389 1146 1357 1139 
+Q 1165 1094 1082 979 
+Q 1050 934 1088 909 
+Q 1203 813 1340 739 
+Q 1478 666 1638 614 
+Q 1683 602 1692 614 
+Q 1702 627 1677 653 
+Q 1613 742 1542 860 
+Q 1472 979 1402 1126 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-66d" d="M 1562 576 
+Q 1677 544 1683 506 
+Q 1696 454 1683 352 
+Q 1638 0 1562 0 
+Q 1216 0 870 390 
+Q 576 38 0 0 
+Q -64 0 -83 96 
+L -134 365 
+Q -154 422 -109 499 
+Q -70 563 0 576 
+Q 704 634 947 998 
+Q 979 1050 1037 1050 
+Q 1094 1050 1094 992 
+Q 1094 941 1107 915 
+Q 1318 627 1562 576 
+z
+M 1076 -409 
+Q 1088 -390 1127 -397 
+Q 1255 -441 1367 -505 
+Q 1479 -569 1581 -659 
+Q 1607 -685 1588 -717 
+L 1280 -1203 
+Q 1268 -1222 1223 -1190 
+Q 1204 -1171 1114 -1116 
+Q 1024 -1062 858 -966 
+L 615 -1344 
+Q 596 -1376 551 -1337 
+Q 525 -1318 416 -1247 
+Q 308 -1177 103 -1056 
+Q 77 -1037 96 -1017 
+L 410 -550 
+Q 423 -531 461 -537 
+Q 570 -569 666 -623 
+Q 762 -678 845 -749 
+L 1076 -409 
+z
+" transform="scale(0.015625)"/>
+       <path id="Amiri-Regular-6af" d="M 1811 2426 
+Q 1830 2426 1843 2422 
+Q 1856 2419 1869 2413 
+Q 2022 2317 2067 2061 
+Q 2150 1574 1958 1146 
+Q 1914 1043 1856 940 
+Q 1798 838 1728 736 
+Q 1926 666 2099 624 
+Q 2272 582 2419 576 
+Q 2483 576 2496 416 
+Q 2534 13 2419 0 
+Q 1907 -58 1101 371 
+Q 858 250 493 128 
+Q 109 0 0 0 
+Q -77 0 -115 141 
+Q -134 211 -131 281 
+Q -128 352 -115 422 
+Q -83 570 0 576 
+Q 186 608 352 649 
+Q 518 691 678 742 
+Q 634 1024 755 1350 
+Q 858 1613 1034 1843 
+Q 1210 2074 1472 2272 
+Q 1677 2426 1811 2426 
+z
+M 1523 1747 
+Q 1216 1779 966 1421 
+Q 896 1331 1037 1139 
+Q 1184 947 1363 947 
+Q 1549 947 1786 1197 
+Q 1805 1677 1523 1747 
+z
+M 1504 4269 
+Q 1516 4288 1555 4281 
+Q 1683 4237 1795 4173 
+Q 1907 4109 2009 4019 
+Q 2035 3993 2016 3961 
+L 1708 3475 
+Q 1696 3456 1651 3488 
+Q 1632 3507 1542 3561 
+Q 1452 3616 1286 3712 
+L 1043 3334 
+Q 1024 3302 979 3341 
+Q 953 3360 844 3430 
+Q 736 3501 531 3622 
+Q 505 3641 524 3661 
+L 838 4128 
+Q 851 4147 889 4141 
+Q 998 4109 1094 4054 
+Q 1190 4000 1273 3929 
+L 1504 4269 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#Amiri-Regular-41"/>
+      <use xlink:href="#Amiri-Regular-607" transform="translate(39.90625 0)"/>
+      <use xlink:href="#Amiri-Regular-a0d" transform="translate(62.8125 0)"/>
+      <use xlink:href="#Amiri-Regular-cb1" transform="translate(79.609375 0)"/>
+      <use xlink:href="#Amiri-Regular-3f" transform="translate(109.109375 0)"/>
+      <use xlink:href="#Amiri-Regular-1" transform="translate(154.109375 0)"/>
+      <use xlink:href="#Amiri-Regular-1c" transform="translate(183.3125 0)"/>
+      <use xlink:href="#Amiri-Regular-6f0" transform="translate(220.21875 0)"/>
+      <use xlink:href="#Amiri-Regular-6b0" transform="translate(258.125 0)"/>
+      <use xlink:href="#Amiri-Regular-106f" transform="translate(295.921875 0)"/>
+      <use xlink:href="#Amiri-Regular-107d" transform="translate(315.015625 0)"/>
+      <use xlink:href="#Amiri-Regular-67a" transform="translate(367.921875 0)"/>
+      <use xlink:href="#Amiri-Regular-12ed" transform="translate(392.328125 0)"/>
+      <use xlink:href="#Amiri-Regular-12e7" transform="translate(414.421875 0)"/>
+      <use xlink:href="#Amiri-Regular-1" transform="translate(430.21875 0)"/>
+      <use xlink:href="#Amiri-Regular-6f0" transform="translate(459.421875 0)"/>
+      <use xlink:href="#Amiri-Regular-644" transform="translate(497.328125 0)"/>
+      <use xlink:href="#Amiri-Regular-7a8" transform="translate(528.53125 0)"/>
+      <use xlink:href="#Amiri-Regular-677" transform="translate(563.03125 0)"/>
+      <use xlink:href="#Amiri-Regular-78a" transform="translate(587.4375 0)"/>
+      <use xlink:href="#Amiri-Regular-733" transform="translate(644.234375 0)"/>
+      <use xlink:href="#Amiri-Regular-37" transform="translate(661.734375 0)"/>
+      <use xlink:href="#Amiri-Regular-1" transform="translate(683.4375 0)"/>
+      <use xlink:href="#Amiri-Regular-6f0" transform="translate(712.640625 0)"/>
+      <use xlink:href="#Amiri-Regular-744" transform="translate(750.546875 0)"/>
+      <use xlink:href="#Amiri-Regular-66d" transform="translate(796.84375 0)"/>
+      <use xlink:href="#Amiri-Regular-6af" transform="translate(821.25 0)"/>
+      <use xlink:href="#Amiri-Regular-733" transform="translate(859.046875 0)"/>
+      <use xlink:href="#Amiri-Regular-37" transform="translate(876.546875 0)"/>
+      <use xlink:href="#Amiri-Regular-1" transform="translate(898.25 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_35">
+    <path d="M 79.409421 68.97187 
+L 108.958201 88.296978 
+L 138.50698 103.914702 
+L 168.05576 116.60695 
+L 197.604539 126.980788 
+L 227.153319 135.508967 
+L 256.702098 142.560848 
+L 286.250878 148.426013 
+L 315.799657 153.332339 
+L 345.348437 157.459849 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #2a7f8e; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m303a29e8c4" d="M 0 1.5 
+C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066 
+C 1.341951 0.77937 1.5 0.397805 1.5 0 
+C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066 
+C 0.77937 -1.341951 0.397805 -1.5 0 -1.5 
+C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066 
+C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0 
+C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066 
+C -0.77937 1.341951 -0.397805 1.5 0 1.5 
+z
+" style="stroke: #2a7f8e"/>
+    </defs>
+    <g clip-path="url(#p9d9753ada2)">
+     <use xlink:href="#m303a29e8c4" x="79.409421" y="68.97187" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+     <use xlink:href="#m303a29e8c4" x="108.958201" y="88.296978" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+     <use xlink:href="#m303a29e8c4" x="138.50698" y="103.914702" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+     <use xlink:href="#m303a29e8c4" x="168.05576" y="116.60695" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+     <use xlink:href="#m303a29e8c4" x="197.604539" y="126.980788" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+     <use xlink:href="#m303a29e8c4" x="227.153319" y="135.508967" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+     <use xlink:href="#m303a29e8c4" x="256.702098" y="142.560848" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+     <use xlink:href="#m303a29e8c4" x="286.250878" y="148.426013" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+     <use xlink:href="#m303a29e8c4" x="315.799657" y="153.332339" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+     <use xlink:href="#m303a29e8c4" x="345.348437" y="157.459849" style="fill: #2a7f8e; stroke: #2a7f8e"/>
+    </g>
+   </g>
+   <g id="line2d_36">
+    <path d="M 79.409421 173.327455 
+L 108.958201 162.284536 
+L 138.50698 151.608602 
+L 168.05576 141.297993 
+L 197.604539 131.350398 
+L 227.153319 121.762875 
+L 256.702098 112.531862 
+L 286.250878 103.653206 
+L 315.799657 95.122186 
+L 345.348437 86.933541 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #e0b04a; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m814fdc0ded" d="M 0 1.5 
+C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066 
+C 1.341951 0.77937 1.5 0.397805 1.5 0 
+C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066 
+C 0.77937 -1.341951 0.397805 -1.5 0 -1.5 
+C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066 
+C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0 
+C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066 
+C -0.77937 1.341951 -0.397805 1.5 0 1.5 
+z
+" style="stroke: #e0b04a"/>
+    </defs>
+    <g clip-path="url(#p9d9753ada2)">
+     <use xlink:href="#m814fdc0ded" x="79.409421" y="173.327455" style="fill: #e0b04a; stroke: #e0b04a"/>
+     <use xlink:href="#m814fdc0ded" x="108.958201" y="162.284536" style="fill: #e0b04a; stroke: #e0b04a"/>
+     <use xlink:href="#m814fdc0ded" x="138.50698" y="151.608602" style="fill: #e0b04a; stroke: #e0b04a"/>
+     <use xlink:href="#m814fdc0ded" x="168.05576" y="141.297993" style="fill: #e0b04a; stroke: #e0b04a"/>
+     <use xlink:href="#m814fdc0ded" x="197.604539" y="131.350398" style="fill: #e0b04a; stroke: #e0b04a"/>
+     <use xlink:href="#m814fdc0ded" x="227.153319" y="121.762875" style="fill: #e0b04a; stroke: #e0b04a"/>
+     <use xlink:href="#m814fdc0ded" x="256.702098" y="112.531862" style="fill: #e0b04a; stroke: #e0b04a"/>
+     <use xlink:href="#m814fdc0ded" x="286.250878" y="103.653206" style="fill: #e0b04a; stroke: #e0b04a"/>
+     <use xlink:href="#m814fdc0ded" x="315.799657" y="95.122186" style="fill: #e0b04a; stroke: #e0b04a"/>
+     <use xlink:href="#m814fdc0ded" x="345.348437" y="86.933541" style="fill: #e0b04a; stroke: #e0b04a"/>
+    </g>
+   </g>
+   <g id="line2d_37">
+    <path d="M 79.409421 10.996545 
+L 108.958201 19.278735 
+L 138.50698 24.220524 
+L 168.05576 26.602164 
+L 197.604539 27.028407 
+L 227.153319 25.969063 
+L 256.702098 23.78993 
+L 286.250878 20.776439 
+L 315.799657 17.151746 
+L 345.348437 13.090611 
+" clip-path="url(#p9d9753ada2)" style="fill: none; stroke: #12324e; stroke-width: 2.4; stroke-linecap: square"/>
+    <defs>
+     <path id="me99f27da70" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #12324e"/>
+    </defs>
+    <g clip-path="url(#p9d9753ada2)">
+     <use xlink:href="#me99f27da70" x="79.409421" y="10.996545" style="fill: #12324e; stroke: #12324e"/>
+     <use xlink:href="#me99f27da70" x="108.958201" y="19.278735" style="fill: #12324e; stroke: #12324e"/>
+     <use xlink:href="#me99f27da70" x="138.50698" y="24.220524" style="fill: #12324e; stroke: #12324e"/>
+     <use xlink:href="#me99f27da70" x="168.05576" y="26.602164" style="fill: #12324e; stroke: #12324e"/>
+     <use xlink:href="#me99f27da70" x="197.604539" y="27.028407" style="fill: #12324e; stroke: #12324e"/>
+     <use xlink:href="#me99f27da70" x="227.153319" y="25.969063" style="fill: #12324e; stroke: #12324e"/>
+     <use xlink:href="#me99f27da70" x="256.702098" y="23.78993" style="fill: #12324e; stroke: #12324e"/>
+     <use xlink:href="#me99f27da70" x="286.250878" y="20.776439" style="fill: #12324e; stroke: #12324e"/>
+     <use xlink:href="#me99f27da70" x="315.799657" y="17.151746" style="fill: #12324e; stroke: #12324e"/>
+     <use xlink:href="#me99f27da70" x="345.348437" y="13.090611" style="fill: #12324e; stroke: #12324e"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 64.635031 181.444 
+L 64.635031 2.88 
+" style="fill: none; stroke: #8a96a3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 64.635031 181.444 
+L 439.904531 181.444 
+" style="fill: none; stroke: #8a96a3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <!-- ‏العمر الاقتصادي: 5 سنوات، 17,617 سنويا -->
+    <g style="fill: #b5473a" transform="translate(124.791258 49.028407) scale(0.1 -0.1)">
+     <defs>
+      <path id="Amiri-Regular-184c" d="M 365 2355 
+Q 365 2496 467 2595 
+Q 570 2694 710 2694 
+Q 851 2694 950 2595 
+Q 1050 2496 1050 2355 
+Q 1050 2214 950 2108 
+Q 851 2003 710 2003 
+Q 570 2003 467 2108 
+Q 365 2214 365 2355 
+z
+M 365 282 
+Q 365 422 467 521 
+Q 570 621 710 621 
+Q 851 621 950 521 
+Q 1050 422 1050 282 
+Q 1050 141 950 35 
+Q 851 -70 710 -70 
+Q 570 -70 467 35 
+Q 365 141 365 282 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-5a" d="M 4294 1843 
+Q 3904 2048 3322 1722 
+Q 2938 1498 2790 1082 
+Q 2765 1005 2803 915 
+Q 2938 608 3622 570 
+Q 4314 531 4339 282 
+Q 4403 -211 4051 -499 
+Q 3130 -1235 1958 -1286 
+Q 557 -1344 410 -250 
+Q 346 250 653 928 
+Q 742 1114 841 1274 
+Q 941 1434 1056 1574 
+Q 1120 1651 1158 1587 
+Q 1190 1530 1152 1472 
+Q 518 582 742 26 
+Q 1030 -698 2022 -678 
+Q 3238 -659 3994 -58 
+Q 4058 -13 4000 32 
+Q 3891 122 3277 160 
+Q 2650 198 2554 480 
+Q 2451 768 2566 1114 
+Q 2797 1805 3469 2285 
+Q 3635 2413 3782 2477 
+Q 3930 2541 4051 2547 
+Q 4634 2586 4461 1952 
+Q 4410 1773 4294 1843 
+z
+M 2503 -1849 
+Q 2515 -1830 2554 -1837 
+Q 2682 -1881 2794 -1945 
+Q 2906 -2009 3008 -2099 
+Q 3034 -2125 3015 -2157 
+L 2707 -2643 
+Q 2695 -2662 2650 -2630 
+Q 2631 -2611 2541 -2556 
+Q 2451 -2502 2285 -2406 
+L 2042 -2784 
+Q 2023 -2816 1978 -2777 
+Q 1952 -2758 1843 -2687 
+Q 1735 -2617 1530 -2496 
+Q 1504 -2477 1523 -2457 
+L 1837 -1990 
+Q 1850 -1971 1888 -1977 
+Q 1997 -2009 2093 -2063 
+Q 2189 -2118 2272 -2189 
+L 2503 -1849 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-771" d="M 1498 70 
+Q 1402 -224 1382 -346 
+Q 1363 -474 1293 -506 
+Q 1229 -531 1178 -499 
+Q 1075 -416 1274 141 
+Q 1075 198 941 294 
+Q 806 390 685 550 
+Q 346 32 0 0 
+Q -70 -6 -109 109 
+Q -186 346 -102 506 
+Q -58 589 0 576 
+Q 288 531 685 1005 
+Q 730 1062 774 1043 
+Q 800 1037 825 1011 
+Q 851 986 883 954 
+Q 1165 634 1587 602 
+Q 1952 1158 2509 1600 
+Q 3059 2035 3430 2125 
+Q 3680 2182 3974 2003 
+Q 4262 1830 4320 1594 
+Q 4205 1069 3955 730 
+Q 4147 666 4313 624 
+Q 4480 582 4621 576 
+Q 4678 576 4691 416 
+Q 4730 13 4621 0 
+Q 4122 -45 3386 326 
+Q 2458 -141 1498 70 
+z
+M 3834 1229 
+Q 3347 1715 2509 1158 
+Q 2086 883 1875 563 
+Q 2355 544 3040 749 
+Q 3475 883 3834 1158 
+Q 3878 1190 3834 1229 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-6a2" d="M 736 2618 
+Q 819 2618 941 2515 
+Q 1517 2016 1485 1248 
+Q 1466 845 1286 608 
+Q 813 0 0 0 
+Q -83 0 -122 147 
+Q -141 218 -137 294 
+Q -134 371 -122 435 
+Q -96 563 0 576 
+Q 800 634 1203 1037 
+Q 1184 1235 1146 1286 
+Q 1101 1357 1069 1344 
+Q 1043 1338 1037 1318 
+Q 928 1037 704 986 
+Q 0 832 58 1530 
+Q 83 1862 314 2246 
+Q 531 2618 736 2618 
+z
+M 525 1926 
+Q 384 1920 352 1677 
+Q 352 1638 358 1638 
+Q 486 1600 621 1619 
+Q 749 1638 794 1702 
+Q 646 1939 525 1926 
+z
+M 941 4109 
+Q 953 4128 992 4121 
+Q 1120 4077 1232 4013 
+Q 1344 3949 1446 3859 
+Q 1472 3833 1453 3801 
+L 1145 3315 
+Q 1133 3296 1088 3328 
+Q 1069 3347 979 3401 
+Q 889 3456 723 3552 
+L 480 3174 
+Q 461 3142 416 3181 
+Q 390 3200 281 3270 
+Q 173 3341 -32 3462 
+Q -58 3481 -39 3501 
+L 275 3968 
+Q 288 3987 326 3981 
+Q 435 3949 531 3894 
+Q 627 3840 710 3769 
+L 941 4109 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-760" d="M 1472 397 
+L 1671 909 
+Q 1716 1011 1754 947 
+Q 1863 755 1959 666 
+Q 2061 576 2202 576 
+Q 2356 576 2356 294 
+Q 2356 13 2202 0 
+Q 2100 -6 1991 0 
+Q 1972 0 1959 -38 
+Q 1940 -653 1524 -1197 
+Q 1108 -1741 749 -1779 
+Q 391 -1818 148 -1760 
+Q 26 -1728 -131 -1670 
+Q -288 -1613 -473 -1517 
+Q -524 -1498 -531 -1466 
+Q -544 -1421 -518 -1408 
+Q -492 -1389 -454 -1402 
+Q -38 -1504 276 -1440 
+Q 602 -1370 899 -1181 
+Q 1197 -992 1472 -691 
+Q 1703 -429 1760 -173 
+Q 1773 -6 1498 262 
+Q 1447 314 1472 397 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-623" d="M 2342 576 
+Q 2560 576 2534 352 
+Q 2483 6 2342 0 
+Q 1754 -38 1158 659 
+Q 352 -6 0 0 
+Q -147 0 -198 243 
+Q -256 563 0 576 
+Q 198 589 387 653 
+Q 576 717 755 838 
+Q 557 1037 173 1094 
+Q 134 1101 141 1165 
+Q 166 1350 474 1619 
+Q 1024 2067 1709 1651 
+Q 2035 1453 2016 1267 
+Q 1997 1075 1568 806 
+Q 1798 576 2342 576 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Amiri-Regular-607"/>
+     <use xlink:href="#Amiri-Regular-644" transform="translate(22.90625 0)"/>
+     <use xlink:href="#Amiri-Regular-7a8" transform="translate(54.109375 0)"/>
+     <use xlink:href="#Amiri-Regular-677" transform="translate(88.609375 0)"/>
+     <use xlink:href="#Amiri-Regular-77f" transform="translate(113.015625 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(169.8125 0)"/>
+     <use xlink:href="#Amiri-Regular-1843" transform="translate(199.015625 0)"/>
+     <use xlink:href="#Amiri-Regular-1849" transform="translate(252.21875 0)"/>
+     <use xlink:href="#Amiri-Regular-1840" transform="translate(305.421875 0)"/>
+     <use xlink:href="#Amiri-Regular-1848" transform="translate(325.015625 0)"/>
+     <use xlink:href="#Amiri-Regular-1843" transform="translate(378.21875 0)"/>
+     <use xlink:href="#Amiri-Regular-1849" transform="translate(431.421875 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(484.625 0)"/>
+     <use xlink:href="#Amiri-Regular-1c" transform="translate(513.828125 0)"/>
+     <use xlink:href="#Amiri-Regular-3a" transform="translate(550.734375 0)"/>
+     <use xlink:href="#Amiri-Regular-37" transform="translate(643.328125 0)"/>
+     <use xlink:href="#Amiri-Regular-7a8" transform="translate(665.03125 0)"/>
+     <use xlink:href="#Amiri-Regular-677" transform="translate(699.53125 0)"/>
+     <use xlink:href="#Amiri-Regular-77f" transform="translate(723.9375 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(780.734375 0)"/>
+     <use xlink:href="#Amiri-Regular-1847" transform="translate(809.9375 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(863.140625 0)"/>
+     <use xlink:href="#Amiri-Regular-184c" transform="translate(892.34375 0)"/>
+     <use xlink:href="#Amiri-Regular-5a" transform="translate(914.34375 0)"/>
+     <use xlink:href="#Amiri-Regular-3f" transform="translate(990.75 0)"/>
+     <use xlink:href="#Amiri-Regular-607" transform="translate(1035.75 0)"/>
+     <use xlink:href="#Amiri-Regular-771" transform="translate(1058.65625 0)"/>
+     <use xlink:href="#Amiri-Regular-67a" transform="translate(1130.859375 0)"/>
+     <use xlink:href="#Amiri-Regular-6a2" transform="translate(1155.265625 0)"/>
+     <use xlink:href="#Amiri-Regular-9d6" transform="translate(1184.765625 0)"/>
+     <use xlink:href="#Amiri-Regular-9d1" transform="translate(1218.765625 0)"/>
+     <use xlink:href="#Amiri-Regular-37" transform="translate(1248.96875 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(1270.671875 0)"/>
+     <use xlink:href="#Amiri-Regular-760" transform="translate(1299.875 0)"/>
+     <use xlink:href="#Amiri-Regular-744" transform="translate(1334.171875 0)"/>
+     <use xlink:href="#Amiri-Regular-623" transform="translate(1380.46875 0)"/>
+     <use xlink:href="#Amiri-Regular-733" transform="translate(1417.0625 0)"/>
+     <use xlink:href="#Amiri-Regular-37" transform="translate(1434.5625 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(1456.265625 0)"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- ‏استرداد رأس المال -->
+    <g style="fill: #2a7f8e" transform="translate(349.348437 159.909849) scale(0.1 -0.1)">
+     <defs>
+      <path id="Amiri-Regular-54" d="M 2963 4762 
+Q 2982 4806 3027 4806 
+Q 3072 4806 3091 4749 
+Q 3206 4435 3354 4282 
+Q 3411 4224 3347 4128 
+Q 3315 4083 3289 4044 
+Q 3264 4006 3245 3981 
+Q 3206 3936 3206 3853 
+Q 3219 3642 3251 3350 
+Q 3283 3059 3328 2688 
+Q 3379 2317 3408 2032 
+Q 3437 1747 3450 1542 
+Q 3501 890 3277 371 
+Q 3142 45 2605 -186 
+Q 2061 -416 1645 -410 
+Q 410 -390 403 666 
+Q 397 1363 890 2003 
+Q 922 2048 960 2035 
+Q 1005 2022 1011 1990 
+Q 1024 1946 998 1907 
+Q 659 1293 685 1018 
+Q 774 230 1856 269 
+Q 2784 301 3194 826 
+Q 3187 1030 3152 1385 
+Q 3117 1741 3046 2253 
+Q 2982 2765 2931 3245 
+Q 2880 3725 2848 4173 
+L 2822 4390 
+Q 2822 4442 2842 4480 
+L 2963 4762 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-9ce" d="M 902 1229 
+Q 1069 1267 1107 1101 
+Q 1120 1030 1229 966 
+Q 1286 934 1369 886 
+Q 1453 838 1562 787 
+Q 1779 685 1830 640 
+Q 1888 595 1875 544 
+Q 1824 134 1754 -58 
+Q 1741 -90 1690 -90 
+Q 1626 -90 1606 -70 
+Q 1274 262 1018 333 
+Q 774 397 326 128 
+Q 109 0 0 0 
+Q -64 0 -90 83 
+Q -243 557 0 576 
+Q 205 595 429 652 
+Q 653 710 890 813 
+Q 787 1203 902 1229 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-9ca" d="M -90 3046 
+Q -6 2195 58 1702 
+Q 122 1210 166 1082 
+Q 262 838 141 749 
+Q 19 659 -58 806 
+Q -198 1069 -371 2822 
+Q -435 3565 -467 3763 
+L -538 4058 
+Q -563 4166 -531 4237 
+Q -410 4442 -384 4480 
+Q -301 4595 -269 4486 
+Q -224 4262 19 4000 
+Q 70 3949 32 3898 
+Q -13 3834 -48 3786 
+Q -83 3738 -109 3706 
+Q -154 3648 -147 3590 
+Q -134 3514 -90 3046 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-43" d="M 5715 2323 
+Q 5734 2387 5779 2387 
+Q 5837 2387 5862 2336 
+Q 5946 2195 5946 1901 
+Q 5946 1440 5722 1069 
+Q 5658 966 5568 947 
+Q 5267 890 4870 1133 
+Q 4576 614 4045 691 
+Q 4032 416 3990 182 
+Q 3949 -51 3878 -256 
+Q 3750 -646 3405 -922 
+Q 2682 -1491 1786 -1472 
+Q 698 -1446 435 -557 
+Q 365 -301 461 160 
+Q 557 627 851 1171 
+Q 870 1210 909 1210 
+Q 947 1210 966 1184 
+Q 986 1152 966 1114 
+Q 563 339 646 70 
+Q 877 -762 1850 -794 
+Q 3174 -832 3744 64 
+Q 3782 563 3494 1178 
+Q 3456 1242 3475 1280 
+Q 3546 1427 3603 1539 
+Q 3661 1651 3706 1715 
+Q 3731 1754 3763 1722 
+Q 3776 1709 3814 1657 
+Q 3853 1606 3904 1517 
+Q 4013 1331 4058 1325 
+Q 4390 1254 4723 1523 
+Q 4845 1626 4960 2112 
+Q 4966 2157 5011 2176 
+Q 5050 2195 5082 2176 
+Q 5146 2131 5088 1805 
+Q 5338 1619 5658 1651 
+Q 5658 1754 5626 1786 
+Q 5587 1824 5600 1862 
+L 5715 2323 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-33" d="M 647 4288 
+Q 781 4602 819 4301 
+L 967 2733 
+Q 1210 614 909 45 
+Q 864 -32 839 6 
+Q 813 38 813 115 
+Q 826 653 736 1325 
+Q 736 1350 602 2541 
+L 461 3699 
+Q 448 3827 487 3917 
+L 647 4288 
+z
+M 1229 5197 
+Q 1056 5165 931 5139 
+Q 806 5114 736 5088 
+Q 665 5063 531 5008 
+Q 397 4954 198 4864 
+Q 115 4826 77 4890 
+Q 0 5005 326 5203 
+Q 89 5319 57 5472 
+Q 6 5741 275 6106 
+Q 544 6471 845 6445 
+Q 1037 6426 1017 6227 
+Q 998 6029 902 5895 
+Q 813 5767 749 5863 
+Q 678 5978 557 5984 
+Q 429 5997 358 5907 
+Q 281 5811 365 5741 
+Q 576 5543 992 5530 
+Q 1024 5530 1072 5539 
+Q 1120 5549 1184 5562 
+Q 1254 5575 1299 5584 
+Q 1344 5594 1369 5594 
+Q 1427 5594 1446 5549 
+Q 1465 5511 1453 5479 
+Q 1325 5216 1229 5197 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-b2b" d="M -480 -947 
+Q -524 -922 -531 -890 
+Q -537 -864 -512 -838 
+Q -492 -819 -448 -832 
+Q 167 -1011 647 -826 
+Q 1472 -499 1844 166 
+Q 1850 179 1853 185 
+Q 1856 192 1856 198 
+Q 1856 435 1530 838 
+Q 1517 864 1524 877 
+L 1709 1530 
+Q 1735 1619 1882 1382 
+Q 2061 1101 2106 698 
+Q 2132 506 2048 96 
+Q 1965 -307 1556 -774 
+Q 1152 -1235 794 -1274 
+Q 148 -1344 -480 -947 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-b10" d="M 1075 1978 
+Q 1139 1965 1146 1875 
+Q 1152 1830 1168 1699 
+Q 1184 1568 1210 1357 
+Q 1254 941 1350 781 
+Q 1446 614 1651 576 
+Q 1862 538 1811 333 
+Q 1734 0 1658 0 
+Q 1248 0 1114 384 
+Q 1082 486 1053 617 
+Q 1024 749 1011 915 
+Q 998 1082 988 1178 
+Q 979 1274 979 1286 
+Q 979 1299 972 1296 
+Q 966 1293 954 1267 
+Q 742 742 154 723 
+Q -102 717 -154 973 
+Q -192 1190 -115 1286 
+Q -38 1382 38 1331 
+Q 109 1280 147 1280 
+Q 544 1242 730 1408 
+Q 851 1504 992 1920 
+Q 1011 1990 1075 1978 
+z
+M 1127 3642 
+Q 1139 3661 1178 3654 
+Q 1306 3610 1418 3546 
+Q 1530 3482 1632 3392 
+Q 1658 3366 1639 3334 
+L 1331 2848 
+Q 1319 2829 1274 2861 
+Q 1255 2880 1165 2934 
+Q 1075 2989 909 3085 
+L 666 2707 
+Q 647 2675 602 2714 
+Q 576 2733 467 2803 
+Q 359 2874 154 2995 
+Q 128 3014 147 3034 
+L 461 3501 
+Q 474 3520 512 3514 
+Q 621 3482 717 3427 
+Q 813 3373 896 3302 
+L 1127 3642 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Amiri-Regular-54"/>
+     <use xlink:href="#Amiri-Regular-607" transform="translate(60.296875 0)"/>
+     <use xlink:href="#Amiri-Regular-9ce" transform="translate(83.203125 0)"/>
+     <use xlink:href="#Amiri-Regular-9ca" transform="translate(97.90625 0)"/>
+     <use xlink:href="#Amiri-Regular-37" transform="translate(118.703125 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(140.40625 0)"/>
+     <use xlink:href="#Amiri-Regular-43" transform="translate(169.609375 0)"/>
+     <use xlink:href="#Amiri-Regular-33" transform="translate(268.8125 0)"/>
+     <use xlink:href="#Amiri-Regular-41" transform="translate(292.21875 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(332.125 0)"/>
+     <use xlink:href="#Amiri-Regular-3f" transform="translate(361.328125 0)"/>
+     <use xlink:href="#Amiri-Regular-37" transform="translate(406.328125 0)"/>
+     <use xlink:href="#Amiri-Regular-3f" transform="translate(428.03125 0)"/>
+     <use xlink:href="#Amiri-Regular-b2b" transform="translate(473.03125 0)"/>
+     <use xlink:href="#Amiri-Regular-b10" transform="translate(502.125 0)"/>
+     <use xlink:href="#Amiri-Regular-77f" transform="translate(527.921875 0)"/>
+     <use xlink:href="#Amiri-Regular-37" transform="translate(584.71875 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(606.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- ‏التشغيل والصيانة -->
+    <g style="fill: #9a7417" transform="translate(349.348437 89.383541) scale(0.1 -0.1)">
+     <defs>
+      <path id="Amiri-Regular-64e" d="M 384 1350 
+L 563 1747 
+Q 614 1862 678 1754 
+Q 806 1517 832 1238 
+Q 858 960 774 627 
+Q 621 0 0 0 
+Q -64 0 -134 326 
+Q -166 493 -102 550 
+Q -64 582 0 576 
+Q 378 557 570 781 
+Q 582 794 570 826 
+Q 531 1005 397 1197 
+Q 346 1267 384 1350 
+z
+M 442 3187 
+Q 454 3206 493 3200 
+Q 749 3110 947 2931 
+Q 973 2905 954 2880 
+L 653 2393 
+Q 634 2361 589 2400 
+Q 563 2419 454 2489 
+Q 346 2560 141 2681 
+Q 109 2700 128 2720 
+L 442 3187 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-58" d="M 1082 1242 
+Q 1306 1862 1607 1856 
+Q 1792 1856 1952 1600 
+Q 2036 1472 2080 1331 
+Q 2125 1190 2151 1030 
+Q 2202 710 2055 141 
+Q 1908 -429 1492 -902 
+Q 1069 -1382 820 -1408 
+Q 564 -1434 141 -1370 
+Q -70 -1338 -220 -1296 
+Q -371 -1254 -467 -1216 
+Q -537 -1184 -531 -1139 
+Q -518 -1088 -448 -1101 
+Q 52 -1171 506 -1062 
+Q 640 -1030 835 -902 
+Q 1031 -774 1287 -550 
+Q 1543 -326 1696 -140 
+Q 1850 45 1895 198 
+Q 1863 467 1818 493 
+Q 1575 115 1197 307 
+Q 820 499 1082 1242 
+z
+M 1664 1005 
+Q 1479 1306 1268 1030 
+Q 1428 851 1664 1005 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-61e" d="M 2342 576 
+Q 2560 576 2534 352 
+Q 2483 6 2342 0 
+Q 1754 -38 1158 659 
+Q 352 -6 0 0 
+Q -147 0 -198 243 
+Q -256 563 0 576 
+Q 198 589 387 653 
+Q 576 717 755 838 
+Q 557 1037 173 1094 
+Q 134 1101 141 1165 
+Q 166 1350 474 1619 
+Q 1024 2067 1709 1651 
+Q 2035 1453 2016 1267 
+Q 1997 1075 1568 806 
+Q 1798 576 2342 576 
+z
+M 711 3501 
+Q 723 3520 762 3514 
+Q 1018 3424 1216 3245 
+Q 1242 3219 1223 3194 
+L 922 2707 
+Q 903 2675 858 2714 
+Q 832 2733 723 2803 
+Q 615 2874 410 2995 
+Q 378 3014 397 3034 
+L 711 3501 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-78d" d="M 819 1037 
+Q 858 1114 909 1133 
+Q 960 1152 998 1101 
+Q 1037 1050 992 954 
+Q 966 909 944 857 
+Q 922 806 890 755 
+Q 1664 442 1971 1171 
+Q 2010 1248 2054 1267 
+Q 2106 1286 2144 1242 
+Q 2182 1197 2150 1114 
+Q 2074 909 2086 826 
+Q 2106 672 2323 627 
+Q 2547 582 2656 691 
+Q 2765 800 2861 1210 
+Q 2867 1261 2938 1261 
+Q 3008 1261 3027 1210 
+Q 3258 614 3642 576 
+Q 3725 563 3750 397 
+Q 3782 230 3744 122 
+Q 3706 0 3642 0 
+Q 3117 0 2874 634 
+Q 2861 672 2842 634 
+Q 2720 237 2624 102 
+Q 2522 -32 2374 -45 
+Q 1920 -64 1690 294 
+Q 1440 0 1075 0 
+Q 717 0 531 250 
+Q 282 0 0 0 
+Q -122 0 -147 429 
+Q -154 557 0 576 
+Q 634 621 819 1037 
+z
+M 2054 2944 
+Q 2067 2963 2105 2956 
+Q 2233 2912 2345 2848 
+Q 2457 2784 2560 2694 
+Q 2585 2668 2566 2636 
+L 2259 2150 
+Q 2246 2131 2201 2163 
+Q 2182 2176 2102 2227 
+Q 2022 2278 1881 2361 
+L 1657 2003 
+Q 1638 1977 1593 2016 
+Q 1568 2035 1459 2105 
+Q 1350 2176 1145 2297 
+Q 1120 2316 1139 2336 
+L 1452 2796 
+Q 1465 2816 1504 2809 
+Q 1593 2777 1679 2735 
+Q 1766 2694 1843 2636 
+L 2054 2944 
+z
+M 1612 3609 
+Q 1625 3628 1664 3622 
+Q 1792 3577 1904 3513 
+Q 2016 3449 2118 3360 
+Q 2150 3328 2131 3302 
+L 1824 2816 
+Q 1804 2790 1760 2828 
+Q 1734 2848 1625 2918 
+Q 1516 2988 1312 3110 
+Q 1280 3129 1299 3148 
+L 1612 3609 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-fa5" d="M 563 1971 
+Q 557 2016 627 2157 
+Q 698 2291 723 2330 
+Q 787 2394 813 2266 
+Q 826 2202 854 2083 
+Q 883 1965 915 1798 
+Q 1075 1062 1165 864 
+Q 1293 602 1562 576 
+Q 1638 570 1677 499 
+Q 1722 422 1690 307 
+Q 1632 0 1562 0 
+Q 1011 13 800 813 
+Q 787 845 781 819 
+Q 499 51 0 0 
+Q -58 -6 -83 77 
+Q -109 166 -141 365 
+Q -173 570 0 576 
+Q 531 595 749 966 
+Q 762 986 710 1184 
+Q 685 1280 649 1478 
+Q 614 1677 563 1971 
+z
+M 826 4026 
+Q 838 4045 877 4038 
+Q 1005 3994 1117 3930 
+Q 1229 3866 1331 3776 
+Q 1357 3750 1338 3718 
+L 1030 3232 
+Q 1018 3213 973 3245 
+Q 954 3264 864 3318 
+Q 774 3373 608 3469 
+L 365 3091 
+Q 346 3059 301 3098 
+Q 275 3117 166 3187 
+Q 58 3258 -147 3379 
+Q -173 3398 -154 3418 
+L 160 3885 
+Q 173 3904 211 3898 
+Q 320 3866 416 3811 
+Q 512 3757 595 3686 
+L 826 4026 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Amiri-Regular-6f0"/>
+     <use xlink:href="#Amiri-Regular-64e" transform="translate(37.90625 0)"/>
+     <use xlink:href="#Amiri-Regular-607" transform="translate(56.90625 0)"/>
+     <use xlink:href="#Amiri-Regular-66d" transform="translate(79.8125 0)"/>
+     <use xlink:href="#Amiri-Regular-771" transform="translate(104.21875 0)"/>
+     <use xlink:href="#Amiri-Regular-733" transform="translate(176.421875 0)"/>
+     <use xlink:href="#Amiri-Regular-37" transform="translate(193.921875 0)"/>
+     <use xlink:href="#Amiri-Regular-58" transform="translate(215.625 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(255.625 0)"/>
+     <use xlink:href="#Amiri-Regular-72d" transform="translate(284.828125 0)"/>
+     <use xlink:href="#Amiri-Regular-66d" transform="translate(349.234375 0)"/>
+     <use xlink:href="#Amiri-Regular-61e" transform="translate(373.640625 0)"/>
+     <use xlink:href="#Amiri-Regular-78d" transform="translate(410.234375 0)"/>
+     <use xlink:href="#Amiri-Regular-fa5" transform="translate(467.03125 0)"/>
+     <use xlink:href="#Amiri-Regular-733" transform="translate(491.4375 0)"/>
+     <use xlink:href="#Amiri-Regular-37" transform="translate(508.9375 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(530.640625 0)"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- ‏المجموع -->
+    <g style="fill: #12324e" transform="translate(349.348437 15.540611) scale(0.1 -0.1)">
+     <defs>
+      <path id="Amiri-Regular-49" d="M 1389 2938 
+Q 1581 3021 1843 2874 
+Q 1978 2797 2070 2717 
+Q 2163 2637 2214 2560 
+Q 2278 2470 2131 2496 
+Q 1338 2656 768 1946 
+Q 742 1907 787 1862 
+Q 1235 1453 1837 1517 
+Q 1926 1523 2138 1645 
+Q 2515 1875 2726 2003 
+Q 2938 2131 2982 2157 
+Q 3098 2214 3040 2048 
+Q 2893 1638 2816 1600 
+Q 2560 1485 2243 1289 
+Q 1926 1094 1549 819 
+Q 717 218 602 -838 
+Q 544 -1402 870 -1811 
+Q 1402 -2477 3245 -2413 
+Q 3494 -2400 3824 -2361 
+Q 4154 -2323 4557 -2253 
+Q 4634 -2240 4640 -2272 
+Q 4672 -2368 3942 -2733 
+Q 3533 -2938 3315 -2957 
+Q 2374 -3053 1766 -2918 
+Q 358 -2598 410 -1184 
+Q 461 237 1267 1024 
+Q 762 1229 602 1446 
+Q 538 1530 544 1645 
+Q 576 1952 704 2195 
+Q 998 2746 1389 2938 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-bf5" d="M 1069 1600 
+Q 1370 1478 1722 1395 
+Q 2074 1312 2464 1261 
+Q 3251 1152 3699 1203 
+Q 3757 1210 3776 1165 
+Q 3795 1120 3770 1069 
+L 3578 730 
+Q 3546 666 3469 678 
+Q 2426 736 1555 474 
+Q 1523 467 1350 406 
+Q 1178 346 864 230 
+Q 243 0 0 0 
+Q -77 0 -128 218 
+Q -192 570 6 576 
+Q 205 582 832 742 
+Q 1139 819 1302 860 
+Q 1466 902 1478 909 
+Q 1491 915 1497 918 
+Q 1504 922 1510 922 
+Q 1562 941 1517 960 
+Q 1376 1030 1203 1078 
+Q 1030 1126 826 1158 
+Q 627 1190 438 1203 
+Q 250 1216 83 1203 
+Q 32 1203 38 1248 
+Q 58 1318 96 1382 
+Q 134 1446 186 1517 
+Q 294 1664 403 1690 
+Q 659 1754 1069 1600 
+z
+M 1876 -249 
+Q 1888 -230 1927 -236 
+Q 2183 -326 2381 -505 
+Q 2407 -531 2388 -556 
+L 2087 -1043 
+Q 2068 -1075 2023 -1036 
+Q 1997 -1017 1888 -946 
+Q 1780 -876 1575 -755 
+Q 1543 -736 1562 -716 
+L 1876 -249 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-bef" d="M 2355 2579 
+Q 2592 2534 2861 2336 
+Q 2899 2304 2893 2253 
+Q 2867 1939 2778 1696 
+Q 2758 1651 2733 1670 
+Q 2221 2048 1773 2080 
+Q 1248 2112 141 1446 
+Q -173 1402 -13 1670 
+Q 1715 2714 2355 2579 
+z
+" transform="scale(0.015625)"/>
+      <path id="Amiri-Regular-beb" d="M -186 4794 
+Q -166 4826 -128 4826 
+Q -77 4826 -70 4787 
+Q 51 4493 230 4320 
+Q 288 4269 262 4211 
+Q 250 4186 224 4150 
+Q 198 4115 166 4064 
+Q 96 3962 96 3955 
+Q 96 3949 115 3798 
+Q 134 3648 166 3360 
+Q 237 2784 294 2682 
+Q 346 2598 397 2586 
+Q 480 2579 378 2426 
+Q 269 2272 154 2310 
+Q 32 2349 13 2618 
+Q 6 2669 -19 2841 
+Q -45 3014 -96 3315 
+Q -166 3770 -214 4019 
+Q -262 4269 -282 4320 
+Q -320 4429 -294 4506 
+L -186 4794 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Amiri-Regular-49"/>
+     <use xlink:href="#Amiri-Regular-7a8" transform="translate(54 0)"/>
+     <use xlink:href="#Amiri-Regular-744" transform="translate(88.5 0)"/>
+     <use xlink:href="#Amiri-Regular-bf5" transform="translate(134.796875 0)"/>
+     <use xlink:href="#Amiri-Regular-bef" transform="translate(140.5 0)"/>
+     <use xlink:href="#Amiri-Regular-beb" transform="translate(170.203125 0)"/>
+     <use xlink:href="#Amiri-Regular-37" transform="translate(198.109375 0)"/>
+     <use xlink:href="#Amiri-Regular-1" transform="translate(219.8125 0)"/>
+    </g>
+   </g>
+   <g id="line2d_38">
+    <defs>
+     <path id="mdff15dd74f" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #b5473a"/>
+    </defs>
+    <g clip-path="url(#p9d9753ada2)">
+     <use xlink:href="#mdff15dd74f" x="197.604539" y="27.028407" style="fill: #b5473a; stroke: #b5473a"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9d9753ada2">
+   <rect x="64.635031" y="2.88" width="375.2695" height="178.564"/>
+  </clipPath>
+ </defs>
+</svg>
