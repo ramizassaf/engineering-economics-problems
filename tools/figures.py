@@ -1364,6 +1364,54 @@ def ch13_4():
     return fig
 
 
+# ======================================================================= appendix: design optimization
+
+def opt_1():
+    """A truck's cost per kilometre by speed: one part rises, one falls, the total has a minimum."""
+    a, b, k = 0.0016, 18, 0.15
+    vs = list(range(40, 141, 2))
+    up = [a * v for v in vs]
+    down = [b / v for v in vs]
+    tot = [a * v + b / v + k for v in vs]
+    vstar = math.sqrt(b / a)
+    fig, ax = axes("السرعة، كم في الساعة", "دينار لكل كيلومتر")
+    ax.plot(vs, tot, color=NAVY, lw=2.6)
+    ax.plot(vs, up, color=GOLD, lw=2)
+    ax.plot(vs, down, color=TEAL, lw=2)
+    ax.axhline(k, color=GREY, ls=":", lw=1)
+    ax.axvline(100, color=RED, lw=1.2, ls="--")
+    ax.plot([vstar], [a * vstar + b / vstar + k], "o", color=NAVY, ms=7)
+    ax.annotate(ar(f"أقل تكلفة عند {vstar:.0f} كم/ساعة"), (vstar, a * vstar + b / vstar + k), xytext=(-10, 16),
+                textcoords="offset points", ha="right", fontsize=10)
+    ax.annotate(ar("الحد القانوني 100"), (100, 0.05), xytext=(-4, 0), textcoords="offset points", ha="right",
+                fontsize=10, color=RED)
+    label_end(ax, vs[-1], tot[-1], "المجموع", NAVY)
+    label_end(ax, vs[-1], up[-1], "الوقود والإهلاك: يزيد مع السرعة", "#9a7417")
+    label_end(ax, vs[-1], down[-1], "أجر السائق والشاحنة: يقل مع السرعة", TEAL)
+    label_end(ax, vs[-1], k, "ثابت", GREY)
+    ax.set_xlim(40, 200)
+    ax.set_ylim(0, 0.65)
+    return fig
+
+
+def opt_2():
+    """The bottom of the cost curve is flat: missing the optimum by 20% costs about 2% more."""
+    rs = [r / 100 for r in range(40, 251)]
+    extra = [((r + 1 / r) / 2 - 1) * 100 for r in rs]
+    fig, ax = axes("القيمة المختارة مقسومة على القيمة المثلى", "زيادة التكلفة المتغيرة")
+    ax.plot(rs, extra, color=NAVY, lw=2.4)
+    for r in (0.8, 1.2, 1.5, 2.0):
+        e = ((r + 1 / r) / 2 - 1) * 100
+        ax.plot([r], [e], "o", color=GOLD, ms=6)
+        ax.annotate(f"{e:.1f}%", (r, e), xytext=(6, 4), textcoords="offset points", fontsize=10)
+    ax.axvspan(0.8, 1.2, color=LIGHT)
+    ax.annotate(ar("بين 80% و120% من القيمة المثلى: أقل من 2.5%"), (1.0, 40), ha="center", fontsize=10)
+    ax.yaxis.set_major_formatter(FuncFormatter(pct))
+    ax.set_xlim(0.4, 2.5)
+    ax.set_ylim(0, 60)
+    return fig
+
+
 FIGURES = {
     "ch01": [ch01_1, ch01_2, ch01_3, ch01_4],
     "ch02": [ch02_1, ch02_2, ch02_3, ch02_4],
@@ -1378,6 +1426,7 @@ FIGURES = {
     "ch11": [ch11_1, ch11_2, ch11_3, ch11_4],
     "ch12": [ch12_1, ch12_2, ch12_3, ch12_4],
     "ch13": [ch13_1, ch13_2, ch13_3, ch13_4],
+    "opt": [opt_1, opt_2],
 }
 
 
