@@ -434,6 +434,21 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
+<div class="ee-opener">
+<p><img src="../_generated/figs/opener-ch05.svg" class="ee-open-bg img-fluid"></p>
+<p><strong>في هذا الفصل</strong></p>
+<ul>
+<li><a href="#sec-5-concept"><span class="ee-open-num">5.1</span> ما الاستهلاك؟</a></li>
+<li><a href="#sec-5-sl"><span class="ee-open-num">5.2</span> القسط الثابت</a></li>
+<li><a href="#sec-5-db"><span class="ee-open-num">5.3</span> القسط المتناقص</a></li>
+<li><a href="#sec-5-syd"><span class="ee-open-num">5.4</span> مجموع أرقام السنوات ووحدات الإنتاج</a></li>
+<li><a href="#sec-5-tax-rules"><span class="ee-open-num">5.5</span> قواعد القوانين الضريبية</a></li>
+<li><a href="#sec-5-tax"><span class="ee-open-num">5.6</span> ضريبة الدخل</a></li>
+<li><a href="#sec-5-disposal"><span class="ee-open-num">5.7</span> بيع الأصل وترحيل الخسائر</a></li>
+<li><a href="#sec-5-python"><span class="ee-open-num">5.8</span> Python: جداول الاستهلاك</a></li>
+<li><a href="#sec-5-problems"><span class="ee-open-num">5.9</span> مسائل الفصل الخامس</a></li>
+</ul>
+</div>
 <p>حتى الآن قارنا المشاريع قبل الضريبة. لكن الشركات تدفع ضريبة على أرباحها، والضريبة تغير التدفقات النقدية، وقد تغير القرار. الاستهلاك هو الجسر بين الاثنين: ليس نقدا يخرج من الشركة، لكنه مصروف يخفض الضريبة. في هذا الفصل نشرح طرق الاستهلاك وحساب الضريبة بشكل عام، لأن المبادئ واحدة في كل الدول. أما النسب والقواعد في فلسطين والسعودية والأردن ومصر ففي ملحق مستقل، لأنها تتغير مع تعديل القوانين.</p>
 <section id="sec-5-concept" class="level2" data-number="5.1">
 <h2 data-number="5.1" class="anchored" data-anchor-id="sec-5-concept"><span class="header-section-number">5.1</span> ما الاستهلاك؟</h2>
@@ -1056,7 +1071,7 @@ t = t_2 + t_1(1 - t_2) = t_1 + t_2(1 - t_1) = 20.80\%
 <section id="sec-5-python" class="level2" data-number="5.8">
 <h2 data-number="5.8" class="anchored" data-anchor-id="sec-5-python"><span class="header-section-number">5.8</span> Python: جداول الاستهلاك</h2>
 <p>هذا البرنامج يبني جداول الطرق الأربع لنفس الأصل، ويقارن القيمة الحالية للاستهلاك بنسبة 10%:</p>
-<div id="68449e86" class="cell" data-execution_count="1">
+<div id="7344bb31" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> straight_line(B, S, n):</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> [(B <span class="op">-</span> S) <span class="op">/</span> n] <span class="op">*</span> n</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>

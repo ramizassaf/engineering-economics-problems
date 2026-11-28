@@ -74,3 +74,17 @@ details.ee-sol[open] summary { background: #1f4e8c; color: #fff; margin-bottom: 
 math[display="block"] { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
 main table { display: block; max-width: 100%; overflow-x: auto; }
 .ee-eqbox { max-width: 100%; overflow-x: auto; }
+
+/* Chapter opening: the chapter's sections over a faded drawing of its idea */
+.ee-opener { position: relative; margin: 1rem 0 2rem; padding: 1rem 1.2rem 0.6rem; border: 1px solid #b8c4d0;
+  border-right: 5px solid #E0B04A; border-radius: 4px; overflow: hidden; background: #fff; }
+.ee-opener p:has(> img.ee-open-bg) { margin: 0; }
+.ee-opener img.ee-open-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; opacity: 0.9;
+  pointer-events: none; z-index: 0; }
+.ee-opener > p, .ee-opener > ul { position: relative; z-index: 1; }
+.ee-opener > p:has(> img.ee-open-bg) { position: static; }  /* the drawing fills the whole box */
+.ee-opener > p strong { color: #12324E; font-size: 1.1rem; }
+.ee-opener ul { list-style: none; padding: 0; margin: 0.4rem 0 0; }
+.ee-opener li { margin: 0.25rem 0; }
+.ee-opener li a { text-decoration: none; color: #12324E; background: rgba(255,255,255,0.85); padding: 0 0.2rem; }
+.ee-opener .ee-open-num { display: inline-block; min-width: 2.6em; color: #b8902f; font-weight: 700; }
