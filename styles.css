@@ -68,3 +68,9 @@ details.ee-sol[open] summary { background: #1f4e8c; color: #fff; margin-bottom: 
 
 /* References in APA style: left to right, hanging indent */
 .apa-refs p { direction: ltr; text-align: left; padding-left: 2em; text-indent: -2em; margin-bottom: .6em; }
+
+/* Phones: a long equation or a wide table scrolls inside its own box,
+   instead of widening the whole page */
+math[display="block"] { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+main table { display: block; max-width: 100%; overflow-x: auto; }
+.ee-eqbox { max-width: 100%; overflow-x: auto; }

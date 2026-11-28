@@ -8,3 +8,4 @@ __pycache__/
 /*.tex
 
 **/*.quarto_ipynb
+/_generated/figs/preview.pdf

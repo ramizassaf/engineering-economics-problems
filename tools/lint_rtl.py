@@ -48,6 +48,8 @@ def check_text(text: str, where: str):
         plain = re.sub(r"\{[#.][^}]*\}", "", plain)                # heading ids and classes
         plain = re.sub(r"\]\((#|https?://)[^)]*\)", "]", plain)     # link targets: (#sec-ch1), (https://...)
         plain = re.sub(r"\*\*([^*]+)\*\*", r"\1", plain)          # bold markers
+        plain = re.sub(r"@(fig|sec|tbl|eq)-[\w-]+", "ref", plain)   # cross-references such as @fig-1-2
+        plain = re.sub(r"^!\[(.*)\]\([^)]*\)", r"\1", plain)       # figure: only its caption is text
         if plain.startswith("|"):                                  # table: check cells one by one
             cells = [c.strip() for c in plain.strip("|").split("|")]
             for c in cells:
