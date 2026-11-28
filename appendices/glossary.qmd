@@ -56,6 +56,7 @@
 | تدفقات غير منتظمة | [irregular (uneven) cash flows]{.en dir="ltr"} | تدفقات لا يجمعها نمط واحد، فتنقل كل دفعة وحدها. | [2](#sec-ch2) |
 | الترتيب المعجمي | [lexicography]{.en dir="ltr"} | اختيار الأفضل في المعيار الأهم، ثم فصل التعادل بالمعيار التالي. | [13](#sec-ch13) |
 | ترحيل الخسائر | [loss carryforward]{.en dir="ltr"} | خصم خسارة سنة من أرباح السنوات التالية. | [5](#sec-ch5) |
+| التصميم الأمثل بالتكلفة | [cost-driven design optimization]{.en dir="ltr"} | اختيار قيمة متغير التصميم التي تجعل التكلفة الكلية أقل ما يمكن. | [6](#sec-ch6) |
 | التضخم | [inflation]{.en dir="ltr"} | ارتفاع عام في الأسعار يخفض القوة الشرائية للنقود. | [8](#sec-ch8) |
 | التضخم العام | [general inflation]{.en dir="ltr"} | متوسط ارتفاع الأسعار في الاقتصاد كله. | [8](#sec-ch8) |
 | تعدد المعدلات | [multiple rates of return]{.en dir="ltr"} | أكثر من معدل يجعل القيمة الحالية صفرا، عندما تتغير إشارة التدفقات أكثر من مرة. | [4](#sec-ch4) |
@@ -99,6 +100,7 @@
 | المصطلح | English | التعريف | الفصل |
 | ---------------- | ---------------- | ---------------------------------- | ------ |
 | الحالة الأساسية | [base case]{.en dir="ltr"} | القيمة الحالية محسوبة بأفضل التقديرات لكل المتغيرات. | [7](#sec-ch7) |
+| حجم الطلبية الاقتصادي | [economic order quantity (EOQ)]{.en dir="ltr"} | حجم الطلبية الذي يجعل تكلفة الطلب والتخزين في السنة أقل ما يمكن. | [6](#sec-ch6) |
 | الحد الأدنى لكل معيار | [conjunctive (satisficing) method]{.en dir="ltr"} | حذف كل بديل لا يحقق الحد المقبول في أي معيار. | [13](#sec-ch13) |
 | الحد الأدنى للعائد | [minimum attractive rate of return (MARR)]{.en dir="ltr"} | أقل نسبة عائد تقبلها الشركة لمشروع جديد. | [3](#sec-ch3) |
 | الحصر الكامل | [exhaustive enumeration of bundles]{.en dir="ltr"} | تجربة كل مجموعة ممكنة من المشاريع داخل الميزانية. | [11](#sec-ch11) |
@@ -252,6 +254,7 @@
 | ---------------- | ---------------- | ---------------------------------- | ------ |
 | المبلغ الأصلي | [principal]{.en dir="ltr"} | المبلغ المقترض أو المستثمر في البداية، قبل أي فائدة. | [1](#sec-ch1) |
 | المتحدي | [challenger]{.en dir="ltr"} | الأصل الجديد المقترح ليحل محل المدافع. | [9](#sec-ch9) |
+| متغير التصميم | [design variable]{.en dir="ltr"} | القيمة التي يختارها المصمم، مثل السماكة أو السرعة أو الحجم، وتتغير معها التكاليف. | [6](#sec-ch6) |
 | متوسط التكلفة | [average unit cost]{.en dir="ltr"} | التكلفة الكلية مقسومة على عدد الوحدات. | [6](#sec-ch6) |
 | المتوسط المرجح لتكلفة رأس المال | [weighted average cost of capital (WACC)]{.en dir="ltr"} | متوسط تكلفة الدين وتكلفة حقوق الملكية، كل منهما بوزن حصته في التمويل. | [11](#sec-ch11) |
 | مجموع أرقام السنوات | [sum-of-years'-digits depreciation (SOYD)]{.en dir="ltr"} | استهلاك كل سنة يساوي عدد السنوات المتبقية من العمر مقسوما على مجموع أرقام السنوات، مضروبا في المبلغ القابل للاستهلاك. | [5](#sec-ch5) |
@@ -387,6 +390,7 @@
 | [cost of debt]{.en dir="ltr"} | تكلفة الدين |
 | [cost of equity]{.en dir="ltr"} | تكلفة حقوق الملكية |
 | [cost of goods sold (COGS)]{.en dir="ltr"} | تكلفة البضاعة المباعة |
+| [cost-driven design optimization]{.en dir="ltr"} | التصميم الأمثل بالتكلفة |
 | [cost-effectiveness analysis]{.en dir="ltr"} | الفعالية مقابل التكلفة |
 | [cost-estimating relationship (CER)]{.en dir="ltr"} | علاقة تقدير التكلفة |
 | [coupon rate]{.en dir="ltr"} | نسبة الكوبون |
@@ -403,6 +407,7 @@
 | [deferred annuity]{.en dir="ltr"} | السلسلة المؤجلة |
 | [depreciation]{.en dir="ltr"} | الاستهلاك |
 | [Descartes' rule of signs]{.en dir="ltr"} | قاعدة الإشارات |
+| [design variable]{.en dir="ltr"} | متغير التصميم |
 | [differential (incremental) costs]{.en dir="ltr"} | التكاليف التفاضلية |
 | [disbenefits]{.en dir="ltr"} | الأضرار |
 | [discounted payback period]{.en dir="ltr"} | فترة الاسترداد المخصومة |
@@ -414,6 +419,7 @@
 | [dominated alternative]{.en dir="ltr"} | البديل المسيطر عليه |
 | [double-declining-balance depreciation (DDB)]{.en dir="ltr"} | القسط المتناقص المضاعف |
 | [economic equivalence]{.en dir="ltr"} | التكافؤ |
+| [economic order quantity (EOQ)]{.en dir="ltr"} | حجم الطلبية الاقتصادي |
 | [economic service life (ESL)]{.en dir="ltr"} | العمر الاقتصادي |
 | [effective interest rate]{.en dir="ltr"} | الفائدة الفعلية |
 | [engineering economy]{.en dir="ltr"} | الاقتصاد الهندسي |

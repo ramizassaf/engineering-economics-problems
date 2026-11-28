@@ -1261,6 +1261,51 @@ CHECKS.update({
 })
 
 
+# ---- chapter 6: cost-driven design optimization. The optimum is found by a
+# numerical search on the cost function itself, not by the square-root formula.
+def argmin(f, lo, hi):
+    """Lowest point of a smooth one-variable cost: where its numerical slope,
+    taken from the cost function alone, changes sign. A direct search of a flat
+    minimum stops at about 1e-8; the slope's root is exact to rounding."""
+    from scipy.optimize import brentq
+    slope = lambda x: (f(x * (1 + 1e-6)) - f(x * (1 - 1e-6))) / (2e-6 * x)
+    if slope(hi) <= 0:                           # still falling at the upper limit
+        return hi
+    return brentq(slope, lo, hi, xtol=1e-14, rtol=1e-15)
+
+
+def cheapest(f, sizes):
+    return min(sizes, key=f)
+
+
+CHECKS.update({
+    "c06-ex-opt-speed": {
+        "v": lambda v: argmin(lambda x: v["a"] * x + v["b"] / x, 1, 2000),
+        "vc": lambda v: argmin(lambda x: v["a"] * x + v["b"] / x, 1, v["L"]),
+        "Tc": lambda v: (lambda x: v["a"] * x + v["b"] / x + v["k"])(argmin(lambda x: v["a"] * x + v["b"] / x, 1, v["L"]))},
+    "c06-ex-opt-insul": {
+        "X": lambda v: argmin(lambda x: v["P"] * pmt(1, v["i"], v["n"]) * x + v["b"] / x, 0.01, 100),
+        "best": lambda v: cheapest(lambda x: v["P"] * pmt(1, v["i"], v["n"]) * x + v["b"] / x,
+                                   [2.5 * k for k in range(1, 41)])},
+    "c06-ex-opt-eoq": {
+        "Q": lambda v: argmin(lambda q: v["D"] * v["S"] / q + v["h"] * q / 2, 1, 1e6),
+        "Tm": lambda v: v["D"] * v["S"] / (v["D"] / 12) + v["h"] * v["D"] / 24},
+    "c06-o-01": {"X": lambda v: argmin(lambda x: v["a"] * x + v["b"] / x, 0.01, 1e5),
+                 "T": lambda v: (lambda x: v["a"] * x + v["b"] / x + v["k"])(argmin(lambda x: v["a"] * x + v["b"] / x, 0.01, 1e5))},
+    "c06-o-02": {"v1": lambda v: argmin(lambda x: v["a"] * (1 + v["r"]) * x + v["b"] / x, 1, 2000)},
+    "c06-o-03": {"D": lambda v: 1000 * ((v["a"] * v["L"] + v["b"] / v["L"]) -
+                                       min(v["a"] * x + v["b"] / x for x in [argmin(lambda y: v["a"] * y + v["b"] / y, 1, 2000)]))},
+    "c06-o-04": {"best": lambda v: cheapest(lambda x: v["P"] * pmt(1, v["i"], v["n"]) * x + v["b"] / x,
+                                            [2.5 * k for k in range(1, 41)])},
+    "c06-o-05": {"Q": lambda v: argmin(lambda q: v["D"] * v["S"] / q + v["h"] * q / 2, 1, 1e6)},
+    "c06-o-06": {"Tm": lambda v: v["D"] * v["S"] * v["m"] / v["D"] + v["h"] * v["D"] / v["m"] / 2},
+    "c06-o-07": {"best": lambda v: cheapest(lambda x: v["c"] * pmt(1, v["i"], v["n"]) * x + v["b"] / x, [35, 50, 70, 95])},
+    "c06-o-08": {"e": lambda v: (lambda a, b, xs: (a * v["r"] * xs + b / (v["r"] * xs)) / (a * xs + b / xs) - 1)(
+        3.0, 12.0, argmin(lambda x: 3.0 * x + 12.0 / x, 0.01, 100))},
+    "c06-o-10": {"X": lambda v: argmin(lambda x: v["c"] * x ** 2 + v["b"] / x, 0.01, 1e4)},
+})
+
+
 def main():
     items = {}
     for f in sorted((ROOT / "bank").glob("ch*/*.yaml")):

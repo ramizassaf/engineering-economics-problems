@@ -3,7 +3,7 @@ c02: 117 of 118 items with a calculation are recomputed by separate code (a reco
 c03: 133 of 133 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 c04: 102 of 102 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 c05: 103 of 103 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
-c06: 110 of 112 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
+c06: 122 of 124 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 c07: 115 of 115 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 c08: 101 of 101 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 c09: 90 of 92 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)

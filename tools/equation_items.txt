@@ -421,6 +421,7 @@ c06-ex-lcc
 c06-ex-learning
 c06-ex-make-buy
 c06-ex-opportunity
+c06-ex-opt-insul
 c06-ex-power
 c06-ex-safety
 c06-ex-special-order
@@ -477,6 +478,12 @@ c06-l-14
 c06-l-15
 c06-l-16
 c06-l-17
+c06-o-01
+c06-o-04
+c06-o-05
+c06-o-06
+c06-o-07
+c06-o-08
 c07-b-01
 c07-b-02
 c07-b-03
