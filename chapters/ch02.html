@@ -198,43 +198,49 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">التدفقات النقدية للمشروع</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">تقدير التكاليف</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">التضخم وأسعار الصرف</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">التدفقات النقدية للمشروع</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">قرار الاستبدال</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">التضخم وأسعار الصرف</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">المخاطرة وعدم التأكد</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">قرار الاستبدال</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">تكلفة رأس المال والحد الأدنى للعائد</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">المخاطرة وعدم التأكد</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">المشاريع العامة ونسبة المنفعة إلى التكلفة</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">تكلفة رأس المال والحد الأدنى للعائد</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">القرارات متعددة المعايير</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">المشاريع العامة ونسبة المنفعة إلى التكلفة</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">القرارات متعددة المعايير</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -373,6 +379,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <div class="sidebar-item-container"> 
   <a href="../appendices/solutions-ch13.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">U</span>&nbsp; <span class="chapter-title">حلول مسائل الفصل الثالث عشر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/solutions-ch14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">V</span>&nbsp; <span class="chapter-title">حلول مسائل الفصل الرابع عشر</span></span></a>
   </div>
 </li>
       </ul>
@@ -1095,7 +1107,7 @@ P = -50\mathord{,}000 + 10\mathord{,}909.09 + 33\mathord{,}911.62 + 12\mathord{,
 <section id="sec-2-python" class="level2" data-number="2.10">
 <h2 data-number="2.10" class="anchored" data-anchor-id="sec-2-python"><span class="header-section-number">2.10</span> Python: جدول إطفاء قرض</h2>
 <p>حلقة تكرار تبني جدول الإطفاء سنة بسنة. غير المدخلات في أول سطرين لأي قرض:</p>
-<div id="2cce298a" class="cell" data-execution_count="1">
+<div id="353d13d0" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>P, i, n <span class="op">=</span> <span class="dv">30000</span>, <span class="fl">0.08</span>, <span class="dv">5</span></span>
@@ -1117,7 +1129,7 @@ P = -50\mathord{,}000 + 10\mathord{,}909.09 + 33\mathord{,}911.62 + 12\mathord{,
 </div>
 </div>
 <p>والقيمة الحالية لتكاليف متدرجة بدون جداول:</p>
-<div id="b5d7f00a" class="cell" data-execution_count="2">
+<div id="0e4f6879" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>A1, G, n, i <span class="op">=</span> <span class="dv">1500</span>, <span class="dv">300</span>, <span class="dv">8</span>, <span class="fl">0.10</span></span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>costs <span class="op">=</span> [A1 <span class="op">+</span> G <span class="op">*</span> (t <span class="op">-</span> <span class="dv">1</span>) <span class="cf">for</span> t <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n <span class="op">+</span> <span class="dv">1</span>)]</span>
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(costs)</span>
@@ -2631,7 +2643,7 @@ F' = 1200\,(F/A,\ 6\%,\ 25) = 65\mathord{,}837.41, \qquad W'' = 65\mathord{,}837
 </section>
 <section id="refs-ch02" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="refs-ch02">المراجع</h2>
-<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:</p>
+<p>هذا الفصل يقابل الفصول التالية في الكتب المنهجية:</p>
 <div class="apa-refs">
 <p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Factors: How time and interest affect money. In <em>Engineering economy</em> (9th ed., Chapter 2). McGraw Hill.</span></p>
 <p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Combining factors and spreadsheet functions. In <em>Engineering economy</em> (9th ed., Chapter 3). McGraw Hill.</span></p>

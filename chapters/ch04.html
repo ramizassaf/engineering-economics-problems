@@ -198,43 +198,49 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">التدفقات النقدية للمشروع</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">تقدير التكاليف</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">التضخم وأسعار الصرف</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">التدفقات النقدية للمشروع</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">قرار الاستبدال</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">التضخم وأسعار الصرف</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">المخاطرة وعدم التأكد</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">قرار الاستبدال</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">تكلفة رأس المال والحد الأدنى للعائد</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">المخاطرة وعدم التأكد</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">المشاريع العامة ونسبة المنفعة إلى التكلفة</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">تكلفة رأس المال والحد الأدنى للعائد</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">القرارات متعددة المعايير</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">المشاريع العامة ونسبة المنفعة إلى التكلفة</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">القرارات متعددة المعايير</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -373,6 +379,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <div class="sidebar-item-container"> 
   <a href="../appendices/solutions-ch13.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">U</span>&nbsp; <span class="chapter-title">حلول مسائل الفصل الثالث عشر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/solutions-ch14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">V</span>&nbsp; <span class="chapter-title">حلول مسائل الفصل الرابع عشر</span></span></a>
   </div>
 </li>
       </ul>
@@ -1039,12 +1051,12 @@ A = 20\mathord{,}000\,(A/P,\ 8\%,\ 5) = 5\mathord{,}009.13
 </annotation></semantics></math></p>
 <p>النسبة التزايدية أكبر من 1، فالمبلغ الإضافي يستحق، وتختار البلدية التصميم الثاني.</p>
 </div>
-<p><strong>لمن يريد أن يستزيد:</strong> المشاريع العامة ونسبة المنفعة إلى التكلفة بالتفصيل في <a href="ch12.html" class="quarto-xref"><span>الفصل 12</span></a>.</p>
+<p><strong>لمن يريد أن يستزيد:</strong> المشاريع العامة ونسبة المنفعة إلى التكلفة بالتفصيل في <a href="ch13.html" class="quarto-xref"><span>الفصل 13</span></a>.</p>
 </section>
 <section id="sec-4-python" class="level2" data-number="4.8">
 <h2 data-number="4.8" class="anchored" data-anchor-id="sec-4-python"><span class="header-section-number">4.8</span> Python: حساب المعدل بالتنصيف</h2>
 <p>الدالة irr في numpy_financial تحسب المعدل مباشرة. لكن فهم طريقة الحساب يساعدك عندما تفشل الدالة، كما في المشاريع التي لها أكثر من معدل. أبسط طريقة هي التنصيف: نبدأ بنسبتين قيمتاهما الحاليتان بإشارتين مختلفتين، ثم نقسم المسافة بينهما إلى نصفين مرة بعد مرة:</p>
-<div id="d1f8475a" class="cell" data-execution_count="1">
+<div id="1a0a4747" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> npv(i, flows):</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">sum</span>(cf <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> t <span class="cf">for</span> t, cf <span class="kw">in</span> <span class="bu">enumerate</span>(flows))</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1071,7 +1083,7 @@ A = 20\mathord{,}000\,(A/P,\ 8\%,\ 5) = 5\mathord{,}009.13
 </div>
 <p>البرنامج يجد المعدلين في المشروع الثاني، لأننا حددنا له مجالين منفصلين. هذا يبين لماذا تعطي الدالة IRR في Excel معدلا واحدا فقط: هي تبدأ من تخمين واحد، وتقف عند أول جذر تصل إليه.</p>
 <p>ورسم منحنى القيمة الحالية أفضل طريقة لرؤية كل المعدلات معا:</p>
-<div id="34ef13e4" class="cell" data-execution_count="2">
+<div id="8b545bff" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>rates <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="fl">0.3</span>, <span class="dv">7</span>)</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> r <span class="kw">in</span> rates:</span>
@@ -2609,7 +2621,7 @@ A = 4{,}500\,(A/P,\ 0.708\%,\ 36) = 142.05
 </section>
 <section id="refs-ch04" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="refs-ch04">المراجع</h2>
-<p>هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:</p>
+<p>هذا الفصل يقابل الفصول التالية في الكتب المنهجية:</p>
 <div class="apa-refs">
 <p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Rate of return analysis: One project. In <em>Engineering economy</em> (9th ed., Chapter 7). McGraw Hill.</span></p>
 <p><span class="en" dir="ltr">Blank, L. T., &amp; Tarquin, A. J. (2024). Rate of return analysis: Multiple alternatives. In <em>Engineering economy</em> (9th ed., Chapter 8). McGraw Hill.</span></p>
