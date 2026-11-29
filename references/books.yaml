@@ -1,4 +1,5 @@
-# The three textbooks this book follows, and which of their chapters each
+# The textbooks this book follows (three engineering economy texts, and
+# Ostwald & McLaren for cost estimating in chapter 7), and which of their chapters each
 # chapter or appendix matches. Chapter numbers follow these editions.
 # tools/glossary.py builds the references appendix and one short section per
 # chapter from this file; tools/build.py places that section in the chapter.
@@ -24,6 +25,13 @@ books:
     title: Engineering Economy
     edition: 18th ed.
     publisher: Pearson
+  ostwald:
+    short: Ostwald & McLaren
+    authors: "Ostwald, P. F., & McLaren, T. S."
+    year: 2004
+    title: Cost Analysis and Estimating for Engineering and Management
+    edition:
+    publisher: Pearson Prentice Hall
 
 # chapter titles as printed in each book's table of contents (checked against the
 # publishers' catalog pages, November 2026). The references are written in APA 7,
@@ -82,6 +90,18 @@ titles:
     13: The Capital Budgeting Process
     14: Decision Making Considering Multiattributes
     A: Accounting Fundamentals
+  # contents as listed in the Stanford SearchWorks catalog record (1st ed., 2004)
+  ostwald:
+    1: Importance
+    2: Labor Analysis
+    3: Material Analysis
+    4: Accounting Analysis
+    5: Forecasting
+    6: Estimating Methods
+    7: Operation Estimating
+    8: Product Estimating
+    9: Cost Analysis
+    10: Engineering Economy
 
 # which chapters of each book match each part of this book
 map:
@@ -90,12 +110,13 @@ map:
   ch03: {park: [4, 5, 6], blank: [4, 5, 6, 13], sullivan: [4, 5, 6]}
   ch04: {park: [7], blank: [7, 8, 9], sullivan: [5, 6, 10]}
   ch05: {park: [9], blank: [16, 17], sullivan: [7]}
-  ch06: {park: [8], blank: [13, 15], sullivan: [2, 3]}
-  ch07: {park: [10, 12], blank: [17, 18], sullivan: [7, 11]}
-  ch08: {park: [11], blank: [14], sullivan: [8]}
-  ch09: {park: [14], blank: [11], sullivan: [9]}
-  ch10: {park: [12, 13], blank: [18, 19], sullivan: [12]}
-  ch11: {park: [15], blank: [10, 12], sullivan: [13]}
-  ch12: {park: [16], blank: [9], sullivan: [10]}
-  ch13: {blank: [10], sullivan: [14]}
+  ch06: {park: [8], blank: [13], sullivan: [2]}
+  ch07: {blank: [15], sullivan: [3], ostwald: [2, 3, 6, 8]}
+  ch08: {park: [10, 12], blank: [17, 18], sullivan: [7, 11]}
+  ch09: {park: [11], blank: [14], sullivan: [8]}
+  ch10: {park: [14], blank: [11], sullivan: [9]}
+  ch11: {park: [12, 13], blank: [18, 19], sullivan: [12]}
+  ch12: {park: [15], blank: [10, 12], sullivan: [13]}
+  ch13: {park: [16], blank: [9], sullivan: [10]}
+  ch14: {blank: [10], sullivan: [14]}
   accounting: {park: [2], sullivan: [A]}

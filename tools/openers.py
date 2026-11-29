@@ -131,6 +131,20 @@ def ch06(ax):
 
 def ch07(ax):
     grid(ax)
+    xs = [1 + x / 4 for x in range(0, 257)]
+    for r, col in ((0.75, NAVY), (0.85, TEAL), (0.92, GOLD)):
+        b = math.log(r) / math.log(2)
+        curve(ax, [(u - 1) / 64 for u in xs], [0.05 + 0.5 * u ** b for u in xs], col, lw=2.6)
+    for k, (m, l, o) in enumerate([(0.10, 0.05, 0.07), (0.13, 0.06, 0.08), (0.08, 0.09, 0.12), (0.16, 0.04, 0.06)]):
+        x = 0.58 + k * 0.1
+        y = 0.04
+        for v, col in ((m, NAVY), (l, TEAL), (o, GOLD)):
+            ax.add_patch(Rectangle((x, y), 0.065, v, color=col, alpha=A, lw=0))
+            y += v
+
+
+def ch08(ax):
+    grid(ax)
     base = 0.32
     ax.plot([0.03, 0.97], [base, base], color=NAVY, lw=1.5, alpha=A)
     vals = [-0.26, 0.12, 0.14, 0.15, 0.14, 0.13, 0.12, 0.11, 0.10, 0.18]
@@ -140,7 +154,7 @@ def ch07(ax):
                                color=NAVY if v < 0 else (GOLD if k == len(vals) - 1 else TEAL), alpha=A, lw=0))
 
 
-def ch08(ax):
+def ch09(ax):
     grid(ax)
     xs = [x / 200 for x in range(201)]
     for f, col in ((0.03, TEAL), (0.06, NAVY), (0.09, GOLD)):
@@ -151,7 +165,7 @@ def ch08(ax):
         ax.add_patch(Circle((0.12 + k * 0.13, 0.52), r, fill=False, color=GOLD, lw=2, alpha=A))
 
 
-def ch09(ax):
+def ch10(ax):
     grid(ax)
     xs = [1 + x / 30 for x in range(0, 271)]
     for C, G in ((0.5, 0.010), (0.4, 0.016), (0.6, 0.007)):
@@ -159,7 +173,7 @@ def ch09(ax):
         curve(ax, [(n - 1) / 9 for n in xs], [y for y in ys], [NAVY, TEAL, GOLD][int(C * 10) % 3], lw=2.6)
 
 
-def ch10(ax):
+def ch11(ax):
     grid(ax)
     xs = [x / 300 for x in range(301)]
     for mu, sd, col in ((0.35, 0.08, NAVY), (0.55, 0.13, TEAL), (0.7, 0.05, GOLD)):
@@ -175,7 +189,7 @@ def ch10(ax):
     branch(0.05, 0.50, 0.14, 3)
 
 
-def ch11(ax):
+def ch12(ax):
     grid(ax)
     xs = [x / 200 for x in range(201)]
     curve(ax, xs, [0.10 + 0.45 * (x - 0.38) ** 2 + 0.05 for x in xs], NAVY, lw=3)
@@ -186,7 +200,7 @@ def ch11(ax):
                                w - 0.006, 0.18 - 0.025 * k, color=[NAVY, TEAL][k % 2], alpha=0.09, lw=0))
 
 
-def ch12(ax):
+def ch13(ax):
     grid(ax)
     ax.plot([0, 1], [0.18, 0.18], color=NAVY, lw=2.5, alpha=A)
     for k in range(5):
@@ -200,7 +214,7 @@ def ch12(ax):
     curve(ax, xs, [0.36 + 0.24 * PA(0.01 + 0.11 * x, 50) / PA(0.01, 50) for x in xs], GOLD, lw=2.4)
 
 
-def ch13(ax):
+def ch14(ax):
     random.seed(13)
     for r in range(7):
         for c in range(9):
@@ -211,7 +225,7 @@ def ch13(ax):
         ax.plot([0.03 + k * 0.105, 0.03 + k * 0.105], [0.02, 0.6], color=NAVY, lw=0.6, alpha=0.06)
 
 
-ART = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, ch11, ch12, ch13]
+ART = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, ch11, ch12, ch13, ch14]
 
 
 def main():

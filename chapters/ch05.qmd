@@ -2791,7 +2791,7 @@ $$
 
 ## المراجع {.unnumbered #refs-ch05}
 
-هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:
+هذا الفصل يقابل الفصول التالية في الكتب المنهجية:
 
 ::: {.apa-refs}
 [Blank, L. T., & Tarquin, A. J. (2024). Depreciation and depletion methods. In *Engineering economy* (9th ed., Chapter 16). McGraw Hill.]{.en dir="ltr"}

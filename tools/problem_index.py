@@ -1,6 +1,6 @@
 """Write tools/problem_index.csv: each bank id with its printed number and pages.
 
-The PDF prints problem numbers such as 12.48, not bank ids such as c12-e-04.
+The PDF prints problem numbers such as 12.48, not bank ids such as c13-e-04.
 A reviewer who reads the PDF needs this table to find the item behind a number.
 Run after `quarto render --to pdf`:  python3 tools/problem_index.py [book.pdf]
 """
@@ -18,7 +18,7 @@ LABEL = re.compile(r'data-id="([^"]+)" data-kind="problem" data-label="([^"]+)"'
 def main():
     pdf = Path(sys.argv[1]) if len(sys.argv) > 1 else next((ROOT / "_book").glob("*.pdf"))
     items = []
-    for ch in range(1, 14):
+    for ch in range(1, 15):
         text = (ROOT / "chapters" / f"ch{ch:02d}.qmd").read_text(encoding="utf-8")
         items += [(i, lab, ch) for i, lab in LABEL.findall(text)]
     doc = pymupdf.open(pdf)
@@ -45,8 +45,8 @@ def main():
         for ch, word in WORDS.items():
             if title.strip() == f"مسائل الفصل {word}":
                 start[ch] = page - 1
-    if len(start) != 13:
-        raise SystemExit(f"problems headings found for {len(start)} chapters, not 13")
+    if len(start) != 14:
+        raise SystemExit(f"problems headings found for {len(start)} chapters, not 14")
     out = ROOT / "tools" / "problem_index.csv"
     with out.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)

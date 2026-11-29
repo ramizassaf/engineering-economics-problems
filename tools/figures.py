@@ -623,7 +623,7 @@ def ch06_2():
     return fig
 
 
-def ch06_3():
+def ch07_1():
     """Power-sizing: cost grows slower than capacity when the exponent is below 1."""
     C1, Q1 = 1_000_000, 100
     Q = list(range(25, 401, 5))
@@ -642,7 +642,7 @@ def ch06_3():
     return fig
 
 
-def ch06_4():
+def ch07_2():
     """Learning curves: time per unit falls by a fixed ratio each time output doubles."""
     K = 100
     u = list(range(1, 65))
@@ -663,7 +663,7 @@ def ch06_4():
 
 # ======================================================================= chapter 7
 
-def ch07_1():
+def ch08_1():
     """A project's cash flows by type: investment, working capital, operating, salvage."""
     n = 5
     inv = [-100000] + [0] * n
@@ -691,7 +691,7 @@ def ch07_1():
     return fig
 
 
-def ch07_2():
+def ch08_2():
     """Same project, two depreciation methods: DDB moves cash toward the early years."""
     B, n, t, R = 100000, 5, 0.20, 34000
     sl = [B / n] * n
@@ -720,7 +720,7 @@ def ch07_2():
     return fig
 
 
-def ch07_3():
+def ch08_3():
     """Borrowing half the investment: the owners' cash flows against the project's."""
     C, n, t, i_loan = 100000, 5, 0.20, 0.08
     op = 30000
@@ -744,7 +744,7 @@ def ch07_3():
     return fig
 
 
-def ch07_4():
+def ch08_4():
     """Lease or buy: after-tax present cost of each, by the discount rate."""
     B, S, n, t, lease = 60000, 10000, 5, 0.20, 14000
     dep = (B - S) / n
@@ -782,7 +782,7 @@ def ch07_4():
 
 # ======================================================================= chapter 8
 
-def ch08_1():
+def ch09_1():
     """A fixed 1,000 a year in actual dinars loses purchasing power at 5% inflation."""
     f, n = 0.05, 10
     k = list(range(0, n + 1))
@@ -800,7 +800,7 @@ def ch08_1():
     return fig
 
 
-def ch08_2():
+def ch09_2():
     """Market rate needed for a real return of 5%, by the inflation rate."""
     ir = 0.05
     fs = [x / 2 for x in range(0, 41)]
@@ -819,7 +819,7 @@ def ch08_2():
     return fig
 
 
-def ch08_3():
+def ch09_3():
     """A deposit of 10,000 at 4% while prices rise 6%: more dinars, less purchasing power."""
     P, i, f, n = 10000, 0.04, 0.06, 10
     k = list(range(n + 1))
@@ -836,7 +836,7 @@ def ch08_3():
     return fig
 
 
-def ch08_4():
+def ch09_4():
     """Inflation lowers a project's real after-tax present worth: depreciation does not rise with prices."""
     B, n, t, ir, net = 100000, 5, 0.20, 0.08, 30000
     dep = B / n
@@ -873,7 +873,7 @@ def esl_data(C=40000, keep=0.75, O1=5000, G=2000, i=0.10, N=10):
     return rows
 
 
-def ch09_1():
+def ch10_1():
     """Economic service life: capital recovery falls with age, operating cost rises, the total has a minimum."""
     rows = esl_data()
     n = [r[0] for r in rows]
@@ -894,7 +894,7 @@ def ch09_1():
     return fig
 
 
-def ch09_2():
+def ch10_2():
     """Keep the defender one more year while its marginal cost stays below the challenger's annual cost."""
     M0, keep, O1, G, i = 12000, 0.80, 7000, 1800, 0.10
     challenger = 11800
@@ -918,7 +918,7 @@ def ch09_2():
     return fig
 
 
-def ch09_3():
+def ch10_3():
     """Which value of the old machine enters the analysis: only its market value today."""
     items = [("الثمن الأصلي قبل 4 سنوات", 50000, GREY), ("القيمة الدفترية اليوم", 30000, GREY),
              ("القيمة السوقية اليوم", 18000, NAVY)]
@@ -940,7 +940,7 @@ def ch09_3():
     return fig
 
 
-def ch09_4():
+def ch10_4():
     """An overhaul in year 4: a large cost now, lower operating costs after it."""
     k = list(range(1, 9))
     without = [6000 + 1500 * (j - 1) + (0 if j < 5 else 900 * (j - 4) ** 2) for j in k]
@@ -961,7 +961,7 @@ def ch09_4():
 
 # ======================================================================= chapter 10
 
-def ch10_1():
+def ch11_1():
     """Two projects with the same expected present worth and different risk."""
     A = [(-5000, 0.25), (10000, 0.50), (25000, 0.25)]
     B = [(5000, 0.25), (10000, 0.50), (15000, 0.25)]
@@ -982,7 +982,7 @@ def ch10_1():
     return fig
 
 
-def ch10_2():
+def ch11_2():
     """A decision tree: a square for the decision, circles for chance, values rolled back."""
     fig, ax = plt.subplots(figsize=(6.6, 3.4))
     ax.axis("off")
@@ -1023,7 +1023,7 @@ def ch10_2():
     return fig
 
 
-def ch10_3():
+def ch11_3():
     """A normal present worth: mean 5,000, standard deviation 4,000. The shaded area is the chance of a loss."""
     mu, sd = 5000, 4000
     xs = [mu + sd * (z / 20) for z in range(-80, 81)]
@@ -1043,7 +1043,7 @@ def ch10_3():
     return fig
 
 
-def ch10_4():
+def ch11_4():
     """The option to abandon cuts off the worst outcome and raises the expected value."""
     outs = [("فشل", 0.3, -40000), ("متوسط", 0.4, 10000), ("نجاح", 0.3, 50000)]
     salvage = -8000
@@ -1067,7 +1067,7 @@ def ch10_4():
 
 # ======================================================================= chapter 11
 
-def ch11_1():
+def ch12_1():
     """Cost of capital and the debt ratio: debt is cheaper, but both costs rise with debt."""
     ws = [w / 100 for w in range(0, 81, 2)]
     kd = [0.07 + 0.10 * w ** 2 for w in ws]
@@ -1092,7 +1092,7 @@ def ch11_1():
     return fig
 
 
-def ch11_2():
+def ch12_2():
     """Price of a 1,000 bond with an 8% coupon and 10 years left, by the market yield."""
     F, c, n = 1000, 0.08, 10
     ys = [y / 4 for y in range(8, 65)]
@@ -1111,7 +1111,7 @@ def ch11_2():
     return fig
 
 
-def ch11_3():
+def ch12_3():
     """The budget example: projects in order of profitability index, against the budget of 100,000."""
     pr = {"A": (30000, 9000), "B": (40000, 14000), "C": (25000, 6500), "D": (50000, 15500), "E": (20000, 7000)}
     order = sorted(pr, key=lambda k: -pr[k][1] / pr[k][0])
@@ -1132,7 +1132,7 @@ def ch11_3():
     return fig
 
 
-def ch11_4():
+def ch12_4():
     """Owners' return against the project's return, for three debt ratios; loan at 8%, tax 20%."""
     kd, t = 0.08, 0.20
     rs = [r / 2 for r in range(0, 41)]
@@ -1157,7 +1157,7 @@ PUB = {"A": (4000000, 120000, 520000, 40000), "B": (5500000, 150000, 680000, 500
        "C": (7500000, 180000, 820000, 60000)}
 
 
-def ch12_1():
+def ch13_1():
     """Each public project's flows sorted by who bears them: people (benefits, disbenefits) or government (costs)."""
     fig, ax = axes(None, "مليون دينار في السنة")
     pa = PA(0.06, 30)
@@ -1179,7 +1179,7 @@ def ch12_1():
     return fig
 
 
-def ch12_2():
+def ch13_2():
     """Incremental B/C: compare each alternative with the best so far, not with zero."""
     pa = PA(0.06, 30)
     pts = sorted(((I + M * pa) / 1e6, (B - D) * pa / 1e6, k) for k, (I, M, B, D) in PUB.items())
@@ -1205,7 +1205,7 @@ def ch12_2():
     return fig
 
 
-def ch12_3():
+def ch13_3():
     """The discount rate decides long projects: B/C of a 50-year dam by the rate."""
     I, B = 10e6, 0.9e6
     rs = [r / 4 for r in range(4, 49)]
@@ -1230,7 +1230,7 @@ def ch12_3():
     return fig
 
 
-def ch12_4():
+def ch13_4():
     """Cost-effectiveness: options by cost and lives saved; the efficient ones form the lower edge."""
     opts = {"أ": (2.0, 4), "ب": (3.0, 9), "ج": (4.5, 10), "د": (5.0, 14), "هـ": (7.5, 17), "و": (6.0, 12)}
     fig, ax = axes("التكلفة، مليون دينار", "حوادث قاتلة تمنع في السنة")
@@ -1269,7 +1269,7 @@ def scaled():
     return out
 
 
-def ch13_1():
+def ch14_1():
     """Dominance: a supplier worse or equal on both criteria and worse on one is removed."""
     pts = {"A": (41, 8), "B": (38, 6), "C": (47, 9), "D": (44, 7), "E": (40, 9)}
     fig, ax = axes("التكلفة، ألف دينار: الأقل أفضل", "الجودة من 10: الأعلى أفضل")
@@ -1287,7 +1287,7 @@ def ch13_1():
     return fig
 
 
-def ch13_2():
+def ch14_2():
     """Scaling to 0 to 1: the worst value becomes 0 and the best becomes 1, in either direction."""
     fig, (a2, a1) = plt.subplots(1, 2, figsize=(6.6, 3.0), sharey=True)
     lo, hi = 6, 9
@@ -1312,7 +1312,7 @@ def ch13_2():
     return fig
 
 
-def ch13_3():
+def ch14_3():
     """Weighted sum: each bar is an alternative's score, split by what each criterion adds."""
     sc = scaled()
     cols = [NAVY, GOLD, TEAL]
@@ -1335,7 +1335,7 @@ def ch13_3():
     return fig
 
 
-def ch13_4():
+def ch14_4():
     """How the best alternative changes with the weight of cost; the other two weights keep their 3 : 2 ratio."""
     sc = scaled()
     ws = [k / 100 for k in range(0, 101)]
@@ -1361,6 +1361,61 @@ def ch13_4():
     ax.xaxis.set_major_formatter(FuncFormatter(pct))
     ax.set_xlim(0, 112)
     ax.set_ylim(0, 1.02)
+    return fig
+
+
+# ======================================================================= chapter 7
+
+def ch07_3():
+    """From the observed time to the time the company pays for: one part, in minutes."""
+    OT, R, al, e = 4.2, 1.10, 0.15, 0.90
+    NT = OT * R
+    ST = NT * (1 + al)
+    paid = ST / e
+    steps = [("الزمن المرصود", OT, GREY), ("تصحيح الأداء 110%", NT - OT, TEAL), ("السماحات 15%", ST - NT, GOLD),
+             ("الكفاءة 90%", paid - ST, RED)]
+    fig, ax = axes(None, "دقيقة لكل قطعة")
+    level = 0
+    for x, (name, v, col) in enumerate(steps):
+        ax.bar(x, v, bottom=level, color=col, width=0.6)
+        level += v
+        ax.annotate(f"{level:.2f}", (x, level), xytext=(0, 3), textcoords="offset points", ha="center", fontsize=10)
+    ax.bar(len(steps), level, color=NAVY, width=0.6)
+    ax.annotate(f"{level:.2f}", (len(steps), level), xytext=(0, 3), textcoords="offset points", ha="center", fontsize=10)
+    names = [n for n, _, _ in steps] + ["الزمن المدفوع"]
+    ax.set_xticks(range(len(names)))
+    ax.set_xticklabels([ar(n) for n in names], fontsize=9.5)
+    ax.set_ylim(0, level * 1.15)
+    ax.grid(axis="x", visible=False)
+    ax.set_title(ar(f"الزمن المعياري {ST:.2f} دقيقة، والمدفوع أكثر من المرصود بنسبة {(paid / OT - 1) * 100:.0f}%"),
+                 fontsize=10.5)
+    return fig
+
+
+def ch07_4():
+    """Material bought for one good shaft, in kilograms: what stays in it and where the rest goes."""
+    Wn, h, r = 2.0, 0.20, 0.04
+    Wg = Wn / (1 - h)
+    Wb = Wg / (1 - r)
+    parts = [("في العمود", Wn, NAVY), ("رايش التشغيل", Wg - Wn, GOLD), ("مع المرفوض", Wb - Wg, RED)]
+    fig, ax = axes("كيلوغرام لكل عمود جيد", None, size=(6.4, 2.3))
+    left = 0
+    for name, v, col in parts:
+        ax.barh(0, v, left=left, color=col, height=0.5)
+        if v > 0.3:
+            ax.annotate(ar(f"{name}\n{v:.3f}"), (left + v / 2, 0), ha="center", va="center", fontsize=9.5,
+                        color="white" if col == NAVY else INK)
+        else:                                    # too narrow: label above, with a leader
+            ax.annotate(ar(f"{name}: {v:.3f}"), (left + v / 2, 0.25), xytext=(0, 16), textcoords="offset points",
+                        ha="center", fontsize=9.5, color=INK, arrowprops=dict(arrowstyle="-", color=GREY))
+        left += v
+    ax.annotate(ar(f"المشترى {Wb:.3f} كغ"), (Wb, 0), xytext=(6, 0), textcoords="offset points", va="center",
+                fontsize=10.5)
+    ax.set_yticks([])
+    ax.set_xlim(0, Wb * 1.3)
+    ax.set_ylim(-0.5, 0.9)
+    ax.grid(axis="y", visible=False)
+    ax.spines["left"].set_visible(False)
     return fig
 
 
@@ -1418,7 +1473,7 @@ FIGURES = {
     "ch03": [ch03_1, ch03_2, ch03_3, ch03_4],
     "ch04": [ch04_1, ch04_2, ch04_3, ch04_4],
     "ch05": [ch05_1, ch05_2, ch05_3, ch05_4],
-    "ch06": [ch06_1, ch06_2, ch06_3, ch06_4],
+    "ch06": [ch06_1, ch06_2, opt_1, opt_2],
     "ch07": [ch07_1, ch07_2, ch07_3, ch07_4],
     "ch08": [ch08_1, ch08_2, ch08_3, ch08_4],
     "ch09": [ch09_1, ch09_2, ch09_3, ch09_4],
@@ -1426,7 +1481,7 @@ FIGURES = {
     "ch11": [ch11_1, ch11_2, ch11_3, ch11_4],
     "ch12": [ch12_1, ch12_2, ch12_3, ch12_4],
     "ch13": [ch13_1, ch13_2, ch13_3, ch13_4],
-    "opt": [opt_1, opt_2],
+    "ch14": [ch14_1, ch14_2, ch14_3, ch14_4],
 }
 
 

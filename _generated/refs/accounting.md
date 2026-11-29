@@ -1,6 +1,6 @@
 ## المراجع {.unnumbered #refs-accounting}
 
-هذا الملحق يقابل الفصول التالية في الكتب الثلاثة:
+هذا الملحق يقابل الفصول التالية في الكتب المنهجية:
 
 ::: {.apa-refs}
 [Park, C. S. (2023). Accounting information for engineering economic decisions. In *Contemporary engineering economics* (7th ed., Chapter 2). Pearson.]{.en dir="ltr"}

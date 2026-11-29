@@ -13,7 +13,7 @@ RULES = {
     "ch02": [(r"_t\b", "_k"), (r"\(t - 1\)", "(k - 1)"), (r"\^\{t-1\}", "^{k-1}"), (r"\^t\b", "^k")],
     "ch03": [(r"\\sum_\{t=", r"\\sum_{k="), (r"_t\b", "_k"), (r"\^t\b", "^k")],
     "ch04": [(r"\\sum_\{t=", r"\\sum_{k="), (r"_t\b", "_k"), (r"\^t\b", "^k")],
-    "ch10": [(r"\\sum_\{t=", r"\\sum_{k="), (r"_t\b", "_k"), (r"\^\{2t\}", "^{2k}"), (r"\^t\b", "^k")],
+    "ch11": [(r"\\sum_\{t=", r"\\sum_{k="), (r"_t\b", "_k"), (r"\^\{2t\}", "^{2k}"), (r"\^t\b", "^k")],
     # basis B -> I (Park); gain G -> word; fixed cost F -> FC; size S -> Q; break-even sales S* -> R*
     "ch05": [(L + "B" + R + r"(?!V)", "I"), (L + "G = M - BV", r"\\mathrm{gain} = M - BV")],
     "ch06": [(r"\\sum_\{t=", r"\\sum_{k="), (r",\\ t\)", r",\\ k)"),
@@ -21,20 +21,20 @@ RULES = {
              (r"(?<![A-Za-z\\/'])F(?![A-Za-z/'])", "FC"),
              (r"(?<![A-Za-z\\])b = \\frac\{\\sum", r"b_1 = \\frac{\\sum"), (r"a = \\bar\{y\} - b\\,", r"b_0 = \\bar{y} - b_1\\,"),
              (r"C = a \+ b\\,x", r"C = b_0 + b_1\\,x")],
-    "ch07": [(r"T_t = t", "T_k = t"), (r"I_t\b", "I_k"), (L + "B" + R + r"(?!V)", "I"),
+    "ch08": [(r"T_t = t", "T_k = t"), (r"I_t\b", "I_k"), (L + "B" + R + r"(?!V)", "I"),
              (r"\(p - v\) - F\\right\)", r"(p - v) - FC\\right)"),
              (r"r_\{after\} = r\\,\(1 - t\)", r"k_d\\,(1 - t)"),
              (r"\[S - t\\,\(S - BV\)\]", r"[M - t\\,(M - BV)]"), (r"S - t\\,\(S - 0\)", r"M - t\\,(M - 0)")],
     # market and real rate -> Park's i and i'
-    "ch08": [(r"i_\{m(\d)\}", r"i_\1"), (r"i_\{r(\d)\}", r"i'_\1"), (r"i_\{?m\}?" + R + r"(?!\d)", "i"), (r"i_\{?r\}?" + R, "i'")],
+    "ch09": [(r"i_\{m(\d)\}", r"i_\1"), (r"i_\{r(\d)\}", r"i'_\1"), (r"i_\{?m\}?" + R + r"(?!\d)", "i"), (r"i_\{?r\}?" + R, "i'")],
     # budget B_t -> C_k, coupon C -> A, dividends D -> Div, debt/equity D, E -> V_d, V_e, flotation f -> f_c
-    "ch11": [(r"c_\{jt\}", "c_{jk}"), (r"B_t\b", "C_k"), (r"^C = ", "A = "),
+    "ch12": [(r"c_\{jt\}", "c_{jk}"), (r"B_t\b", "C_k"), (r"^C = ", "A = "),
              (r"D_([01p])\b", r"\\mathrm{Div}_\1"), (r"\\frac\{D\}\{E\}", r"\\frac{V_d}{V_e}"), (r"D/E", "V_d/V_e"),
              (r"(?<![A-Za-z\\'_])f(?![A-Za-z'_])", "f_c")],
     # O&M M -> C' (Park), disbenefits D -> Dis
-    "ch12": [(L + "M" + R, "C'"), (L + "D" + r"(?![A-Za-z_'])", r"\\mathrm{Dis}"), (r"D_([12])\b", r"\\mathrm{Dis}_\1")],
+    "ch13": [(L + "M" + R, "C'"), (L + "D" + r"(?![A-Za-z_'])", r"\\mathrm{Dis}"), (r"D_([12])\b", r"\\mathrm{Dis}_\1")],
     # total score S -> U
-    "ch13": [(r"(?<![A-Za-z\\])S_", "U_"), (r"(?<![A-Za-z\\])s(?![A-Za-z])", "u")],
+    "ch14": [(r"(?<![A-Za-z\\])S_", "U_"), (r"(?<![A-Za-z\\])s(?![A-Za-z])", "u")],
 }
 
 TEMPLATE = re.compile(r"\[\[.*?\]\]")

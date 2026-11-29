@@ -3495,7 +3495,7 @@ $$
 
 ## المراجع {.unnumbered #refs-ch02}
 
-هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:
+هذا الفصل يقابل الفصول التالية في الكتب المنهجية:
 
 ::: {.apa-refs}
 [Blank, L. T., & Tarquin, A. J. (2024). Factors: How time and interest affect money. In *Engineering economy* (9th ed., Chapter 2). McGraw Hill.]{.en dir="ltr"}

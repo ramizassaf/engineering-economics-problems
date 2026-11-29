@@ -3546,7 +3546,7 @@ $$
 
 ## المراجع {.unnumbered #refs-ch01}
 
-هذا الفصل يقابل الفصول التالية في الكتب الثلاثة:
+هذا الفصل يقابل الفصول التالية في الكتب المنهجية:
 
 ::: {.apa-refs}
 [Blank, L. T., & Tarquin, A. J. (2024). Foundations of engineering economy. In *Engineering economy* (9th ed., Chapter 1). McGraw Hill.]{.en dir="ltr"}

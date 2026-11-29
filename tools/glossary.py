@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 APPS = {"acc": ("ملحق المحاسبة", "sec-accounting"),
         "est": ("ملحق تقدير التكاليف", "sec-cost-estimation"),
         "cb": ("ملحق الميزانية المحدودة", "sec-capital-budgeting")}
-BOOK_ORDER = ["park", "blank", "sullivan"]
+BOOK_ORDER = ["park", "blank", "sullivan", "ostwald"]
 
 
 def sort_key(ar):
@@ -111,14 +111,16 @@ def sentence_case(t):
 
 def apa_book(b):
     """Blank, L. T., & Tarquin, A. J. (2024). *Engineering economy* (9th ed.). McGraw Hill."""
-    return f"{b['authors']} ({b['year']}). *{sentence_case(b['title'])}* ({b['edition']}). {b['publisher']}."
+    ed = f" ({b['edition']})" if b.get("edition") else ""
+    return f"{b['authors']} ({b['year']}). *{sentence_case(b['title'])}*{ed}. {b['publisher']}."
 
 
 def apa_chapter(b, c, title):
     """A chapter of an authored book: the chapter title, then the book, with the chapter number."""
     where = f"Appendix {c}" if isinstance(c, str) else f"Chapter {c}"
+    ed = f"{b['edition']}, " if b.get("edition") else ""
     return (f"{b['authors']} ({b['year']}). {sentence_case(title)}. In *{sentence_case(b['title'])}* "
-            f"({b['edition']}, {where}). {b['publisher']}.")
+            f"({ed}{where}). {b['publisher']}.")
 
 
 def apa_list(entries):
@@ -142,15 +144,15 @@ def references():
                 entries.append(apa_chapter(books[b], c, titles[b][c]))
         what = "هذا الفصل" if key.startswith("ch") else "هذا الملحق"
         md = [f"## المراجع {{.unnumbered #refs-{key}}}", "",
-              f"{what} يقابل الفصول التالية في الكتب الثلاثة:", "", *apa_list(entries)]
+              f"{what} يقابل الفصول التالية في الكتب المنهجية:", "", *apa_list(entries)]
         (rdir / f"{key}.md").write_text("\n".join(md), encoding="utf-8")
 
     out = ["# المراجع {#sec-references}", "",
-           "الكتاب يتبع أسلوب ثلاثة كتب منهجية معروفة في الاقتصاد الهندسي. أرقام الفصول في قسم المراجع آخر كل فصل حسب هذه الطبعات:", "",
+           "الكتاب يتبع أسلوب ثلاثة كتب منهجية معروفة في الاقتصاد الهندسي، ويعتمد في الفصل السابع، تقدير التكاليف، على كتاب Ostwald وMcLaren. أرقام الفصول في قسم المراجع آخر كل فصل حسب هذه الطبعات:", "",
            *apa_list([apa_book(books[b]) for b in alpha])]
     out += ["## الفصول المقابلة في كل كتاب {.unnumbered}", "",
             "| في هذا الكتاب | " + " | ".join(en(books[b]["short"]) for b in BOOK_ORDER) + " |",
-            "| --- | --- | --- | --- |"]
+            "| --- |" + " --- |" * len(BOOK_ORDER)]
     names = {"capital-budgeting": "[ملحق الميزانية المحدودة](#sec-capital-budgeting)",
              "cost-estimation": "[ملحق تقدير التكاليف](#sec-cost-estimation)",
              "accounting": "[ملحق المحاسبة](#sec-accounting)"}
