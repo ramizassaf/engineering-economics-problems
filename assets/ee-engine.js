@@ -147,7 +147,7 @@
       return s + '%';
     }
     if (f === '%2') return fnum(v * 100, 2) + '%';
-    if (f === 'r') return Math.abs(v - Math.round(v)) < 1e-9 ? String(Math.round(v)) : String(v);
+    if (f === 'r') return Math.abs(v - Math.round(v)) < 1e-9 ? String(Math.round(v)) : String(parseFloat(v.toPrecision(12)));
     if (f === 'd2') return v >= 0 ? (Math.floor(v * 100 + 0.5 + 1e-9) / 100).toFixed(2) : '-' + fmt(-v, 'd2');
     if (f === 'n') return String(Math.round(v));
     if (f === 'f4') return v >= 0 ? (Math.floor(v * 1e4 + 0.5 + 1e-9) / 1e4).toFixed(4) : '-' + fmt(-v, 'f4');

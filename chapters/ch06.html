@@ -1202,7 +1202,7 @@ TC(1\mathord{,}000.00) = 2\mathord{,}800.00
 <section id="في-excel-وpython" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="في-excel-وpython">في Excel وPython</h3>
 <p>عندما لا تكون التكلفة بالشكل البسيط السابق، أو فيها أكثر من متغير، نبحث عن الحد الأمثل عدديا. في Excel اكتب التكلفة في خلية بدلالة خلية متغير التصميم، ثم افتح Solver من قائمة Data: الهدف خلية التكلفة بأقل قيمة، والخلية المتغيرة خلية X، وقيد واحد على الأقل يجعل X موجبة. في Python تكفي الدالة minimize_scalar من مكتبة scipy:</p>
-<div id="37b581b8" class="cell" data-execution_count="1">
+<div id="8a769513" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.optimize <span class="im">import</span> minimize_scalar</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>a, b, k <span class="op">=</span> <span class="fl">0.0016</span>, <span class="dv">18</span>, <span class="fl">0.15</span>        <span class="co"># truck example</span></span>
@@ -1222,7 +1222,7 @@ formula    106.07 km/h</code></pre>
 <section id="sec-6-python" class="level2" data-number="6.10">
 <h2 data-number="6.10" class="anchored" data-anchor-id="sec-6-python"><span class="header-section-number">6.10</span> Python: رسم نقطة التعادل</h2>
 <p>الرسم يجعل نقطة التعادل واضحة: خط الإيراد يبدأ من الصفر، وخط التكلفة يبدأ من التكاليف الثابتة، ويلتقيان عند نقطة التعادل.</p>
-<div id="a6764278" class="cell" data-execution_count="2">
+<div id="6f38982c" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>FC, p, v <span class="op">=</span> <span class="dv">1910</span>, <span class="fl">0.50</span>, <span class="fl">0.27</span></span>
@@ -1901,7 +1901,7 @@ B4 =B2/B1</code></pre>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>16.00</mn><mo>−</mo><mn>12</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>2</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>8</mn><mo>×</mo><mn>1</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>0.00</mn></mrow><annotation encoding="application/x-tex">
 (16.00 - 12) \times 2\mathord{,}000 - 8 \times 1\mathord{,}000 = 0.00
 </annotation></semantics></math></p>
-<p>الربح الإضافي سالب، فيرفض.</p>
+<p>الربح الإضافي صفر: الطلبية لا تضيف شيئا ولا تنقص، فلا سبب لقبولها وتحمل مخاطرتها.</p>
 </details>
 </div>
 <div id="prob-6-50" class="ee-item" data-id="c06-e-05" data-kind="problem" data-label="6.50">
