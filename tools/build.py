@@ -126,6 +126,8 @@ def build_chapter(ch: str):
     parts = meta["parts"]
     p_lines, s_lines = [], []
     s_lines.append(f"# حلول مسائل الفصل {num_word(num)} {{#sec-sol-{num}}}\n")
+    # in print, the solutions are set 1pt smaller with 1pt less leading (11/13.6 -> 10/12.6)
+    s_lines.append("```{=latex}\n\\fontsize{10pt}{12.6pt}\\selectfont\n```\n")
     s_lines.append("الحلول التالية محسوبة ببرنامج من نفس بنك الأسئلة الذي ولد نصوص المسائل. "
                    "إذا حللت بالجداول قد يختلف جوابك في الخانة العشرية الأخيرة.\n")
     k = 0
@@ -176,6 +178,7 @@ def build_chapter(ch: str):
 
     (ROOT / "chapters" / f"{ch}.qmd").write_text(out, encoding="utf-8")
     (ROOT / "appendices").mkdir(exist_ok=True)
+    s_lines.append("```{=latex}\n\\normalsize\n```\n")
     (ROOT / "appendices" / f"solutions-{ch}.qmd").write_text("\n".join(s_lines), encoding="utf-8")
 
     # ---- website bank: everything needed to redraw an item with new numbers

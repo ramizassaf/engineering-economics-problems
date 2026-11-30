@@ -289,7 +289,8 @@ def fmt(v, f: str) -> str:
     if f == "%2":           # percent, always 2 decimals
         return fnum(v * 100, 2) + "%"
     if f == "r":            # plain number for code lines: 1400, 0.04
-        return str(int(round(v))) if abs(v - round(v)) < 1e-9 else repr(float(v))
+        # 12 significant digits: 0.3 stays 0.3, not 0.29999999999999993
+        return str(int(round(v))) if abs(v - round(v)) < 1e-9 else repr(float(f"{v:.12g}"))
     if f == "d2":           # 2 decimals without separators, for code comments
         return f"{math.floor(abs(v) * 100 + 0.5 + 1e-9) / 100:.2f}" if v >= 0 else "-" + fmt(-v, "d2")
     if f == "n":            # integer without separators

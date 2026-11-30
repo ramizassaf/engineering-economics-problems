@@ -28,9 +28,17 @@ def final_answer(it, env):
         return None
     calc_vars = {ln.split("=", 1)[0].strip() for ln in it["calc"]}
     given = set(it.get("vars") or {})
-    marks = re.findall(r"\[\[([A-Za-z_]\w*)\|([^\]]*)\]\]", it.get("solution", ""))
-    for var, fmt in reversed(marks):
+    # the final answer is in the worked solution, not in a code line
+    sol = re.sub(r"```.*?```", "", it.get("solution", ""), flags=re.S)
+    marks = []
+    for line in sol.split("\n"):
+        for var, fmt in re.findall(r"\[\[([A-Za-z_]\w*)\|([^\]]*)\]\]", line):
+            marks.append((var, fmt, line.lstrip().startswith("|")))
+    for var, fmt, in_table in reversed(marks):
         if var in calc_vars and var not in given:
+            if in_table:
+                # a solution that ends in a table has no single final number
+                return None
             if fmt in ("f4", "4", "r") and not isinstance(env[var], str) and abs(env[var]) >= 100:
                 fmt = "2"
             text = render(f"[[{var}|{fmt}]]", env).strip()
