@@ -5,6 +5,7 @@ project:
     - python3 tools/lint_rtl.py
     - python3 tools/glossary.py
     - python3 tools/build.py
+    - python3 tools/answers.py
     - python3 tools/tables.py
   resources:
     - assets/**
@@ -43,6 +44,7 @@ book:
     - appendices/tax-countries.qmd
     - appendices/glossary.qmd
     - appendices/references.qmd
+    - appendices/answers.qmd
     - appendices/solutions-ch01.qmd
     - appendices/solutions-ch02.qmd
     - appendices/solutions-ch03.qmd

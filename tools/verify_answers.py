@@ -1496,6 +1496,31 @@ CHECKS.update({
 })
 
 
+
+# the running case: one plant through all chapters, recomputed with numpy-financial
+_RC = [-270000] + [85000] * 7 + [115000]
+_CF8 = 85000 * 0.85 + 0.15 * 30000
+CHECKS.update({
+    "c01-r-01": {"gap": lambda v: 270000 - float(npf.fv(0.06, 3, 0, -60000))},
+    "c02-r-01": {"A": lambda v: float(npf.pmt(0.06, 3, 0, -(270000 - 60000 * 1.06 ** 3))),
+                 "T": lambda v: 6 * float(npf.pmt(0.08, 6, -200000)) - 200000},
+    "c03-r-01": {"PW": lambda v: npv_(0.12, _RC)},
+    "c04-r-01": {"r": lambda v: float(npf.irr(_RC)), "M": lambda v: float(npf.mirr(_RC, 0.12, 0.12))},
+    "c05-r-01": {"D2": lambda v: ddb_plain(270000, 8)[1]},
+    "c06-r-01": {"Q2": lambda v: (30000 + float(npf.pmt(0.12, 8, -270000, 30000))) / 2.3},
+    "c07-r-01": {"Ce": lambda v: 180000 * (5 / 3) ** 0.6 * 165 / 140, "cl": lambda v: lab_hours(0.5, 1.1, 0.15) / 0.9 * 4 * 1.3},
+    "c08-r-01": {"PW": lambda v: npv_(0.12, [-290000] + [_CF8] * 7 + [_CF8 + 50000])},
+    "c09-r-01": {"Pin": lambda v: npv_(0.12, [-270000] + [85000 * 1.04 ** k * 0.85 + 4500 for k in range(1, 9)]) + 30000 / 1.12 ** 8},
+    "c10-r-01": {"Ac": lambda v: float(npf.pmt(0.12, 8, -300000, 40000)) + 80000,
+                 "Ad": lambda v: float(npf.pmt(0.12, 3, -90000, 30000)) + 100000},
+    "c11-r-01": {"E": lambda v: sum(p * npv_(0.12, [-270000] + [q * 2.3 - 30000] * 7 + [q * 2.3], ) for p, q in ((0.2, 35000), (0.5, 50000), (0.3, 60000)))},
+    "c12-r-01": {"PW": lambda v: npv_(wacc(0.4, 0.08, 0.15, 0.16), [-290000] + [_CF8] * 7 + [_CF8 + 50000])},
+    "c13-r-01": {"R1": lambda v: 70000 / (float(npf.pmt(0.06, 20, -400000)) + 15000)},
+    "c14-r-01": {"Ub": lambda v: max(0.5 * u + 0.3 * q + 0.2 * sv for u, q, sv in zip(
+        scaled([float(npf.pmt(0.12, 8, -c, s)) + o for c, s, o in ((270000, 30000, 95000), (240000, 20000, 101000), (300000, 45000, 90000))], "-"),
+        (0.5, 0, 1), (1, 0, 0.5)))},
+})
+
 def inc_bc_pick(alts):
     """Mandatory project: start with the cheapest, accept each costlier one if dB/dC >= 1."""
     order = sorted(range(len(alts)), key=lambda k: alts[k][0])

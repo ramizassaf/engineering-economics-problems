@@ -48,6 +48,19 @@ local function fit_math(el)
   end
 end
 
+-- Problem numbers sit in a small gold label, so 3.117 (a problem) does not
+-- read like 3.10.11 (a section).
+function Span(el)
+  if el.classes:includes("ee-pnum") and FORMAT:match("latex") then
+    -- the earlier filters may already have turned the digits into raw LaTeX,
+    -- so the content is wrapped as it is, not rebuilt from its text
+    local out = { pandoc.RawInline("latex", "\\eepnum{") }
+    for _, x in ipairs(el.content) do table.insert(out, x) end
+    table.insert(out, pandoc.RawInline("latex", "}"))
+    return out
+  end
+end
+
 function Pandoc(doc)
   -- The PDF book is one document, so the current chapter comes from its heading;
   -- the website renders one file at a time, so the file name decides there.

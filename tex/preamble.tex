@@ -39,6 +39,7 @@
   overlay unbroken and first={\fill[eeNavy] ([xshift=-3pt]frame.north east) rectangle (frame.south east);},
   overlay middle and last={\fill[eeNavy] ([xshift=-3pt]frame.north east) rectangle (frame.south east);}}
 % a plain framed box: tcolorbox boxes on a line misplace their frame in right-to-left text
+\newcommand{\eepnum}[1]{{\setlength\fboxsep{1.6pt}\colorbox{eeGold!30}{\bfseries\color{eeNavy}\babelsublr{#1}}}}
 \newcommand{\eqbox}[1]{{\setlength\fboxsep{5pt}\setlength\fboxrule{0.6pt}\fcolorbox{eeGold}{eeEq}{\hspace{4pt}#1\hspace{4pt}}}}
 
 % ---------------------------------------------------------------- chapter opening pages

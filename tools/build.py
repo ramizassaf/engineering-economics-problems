@@ -151,7 +151,7 @@ def build_chapter(ch: str):
             # button the new-numbers mode uses. The PDF keeps it in the solutions appendix.
             p_lines.append(
                 f'::: {{.ee-item #prob-{num}-{k} data-id="{it["id"]}" data-kind="problem" data-label="{tag}"}}\n'
-                f"**{tag}** {first}" + (f"\n\n{rest}" if rest else "") + fig +
+                f"[{tag}]{{.ee-pnum}} {first}" + (f"\n\n{rest}" if rest else "") + fig +
                 en_block(f"**{tag}**", statement_en(it, env)) +
                 '\n\n::: {.content-visible when-format="html"}\n'
                 '```{=html}\n<details class="ee-sol"><summary>إظهار الحل</summary>\n```\n\n'
@@ -160,7 +160,7 @@ def build_chapter(ch: str):
             # A solution that opens with a block (code, display math, table, list)
             # needs the block on its own line, or Markdown reads it as plain text.
             sep = "\n\n" if body.lstrip().startswith(("```", "$$", "|", "- ")) else " "
-            s_lines.append(f"[**{tag}**]{{#sol-{num}-{k}}}" + sep + body + "\n")
+            s_lines.append(f"[[{tag}]{{.ee-pnum}}]{{#sol-{num}-{k}}}" + sep + body + "\n")
     out = out.replace("@problems", "\n".join(p_lines))
     # the problems section is named after its chapter: "مسائل الفصل الرابع"
     out = re.sub(r"^## مسائل (?:الفصل )?\{", f"## مسائل الفصل {num_word(num)} {{", out, count=1, flags=re.M)
