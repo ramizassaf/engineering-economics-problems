@@ -105,4 +105,4 @@ format:
     number-depth: 3
     include-in-header: tex/preamble.tex
     include-before-body: tex/frontmatter.tex
-    filters: [tex/percent-ltr.lua, tex/en-ltr.lua, tex/openers.lua, tex/boxes.lua]
+    filters: [tex/percent-ltr.lua, tex/en-ltr.lua, tex/openers.lua, tex/boxes.lua, tex/soltables.lua]

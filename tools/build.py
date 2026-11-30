@@ -13,6 +13,7 @@ Run from the project root:  python3 tools/build.py
 from __future__ import annotations
 
 import json
+import os
 import re
 import subprocess
 import sys
@@ -21,6 +22,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+# solutions in print: 1 column (default) or 2 columns (EE_SOL_COLUMNS=2)
+SOL_COLS = int(os.environ.get("EE_SOL_COLUMNS", "1"))
 sys.path.insert(0, str(ROOT))
 from ee.engine import compute, render, diagram_svg  # noqa: E402
 
@@ -127,7 +130,7 @@ def build_chapter(ch: str):
     p_lines, s_lines = [], []
     s_lines.append(f"# حلول مسائل الفصل {num_word(num)} {{#sec-sol-{num}}}\n")
     # in print, the solutions are set 1pt smaller with 1pt less leading (11/13.6 -> 10/12.6)
-    s_lines.append("```{=latex}\n\\fontsize{10pt}{12.6pt}\\selectfont\n```\n")
+    s_lines.append("```{=latex}\n\\fontsize{10pt}{12.6pt}\\selectfont\n" + ("\\begin{multicols}{2}\n" if SOL_COLS == 2 else "") + "```\n")
     s_lines.append("الحلول التالية محسوبة ببرنامج من نفس بنك الأسئلة الذي ولد نصوص المسائل. "
                    "إذا حللت بالجداول قد يختلف جوابك في الخانة العشرية الأخيرة.\n")
     k = 0
@@ -178,7 +181,7 @@ def build_chapter(ch: str):
 
     (ROOT / "chapters" / f"{ch}.qmd").write_text(out, encoding="utf-8")
     (ROOT / "appendices").mkdir(exist_ok=True)
-    s_lines.append("```{=latex}\n\\normalsize\n```\n")
+    s_lines.append("```{=latex}\n" + ("\\end{multicols}\n" if SOL_COLS == 2 else "") + "\\normalsize\n```\n")
     (ROOT / "appendices" / f"solutions-{ch}.qmd").write_text("\n".join(s_lines), encoding="utf-8")
 
     # ---- website bank: everything needed to redraw an item with new numbers
