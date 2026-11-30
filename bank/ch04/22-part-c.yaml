@@ -50,6 +50,12 @@ items:
     C_{max} = [[R|g]]\,(P/A,\ [[i|%]],\ [[n|n]]) = [[C|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[R|r]]*PV([[i|r]],[[n|r]],-1)
+    ```
+
 - id: c04-c-04
   kind: problem
   part: C

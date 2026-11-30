@@ -4,14 +4,14 @@ c03: 133 of 133 items with a calculation are recomputed by separate code (a reco
 c04: 102 of 102 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 c05: 103 of 103 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 c06: 100 of 102 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
-c07: 44 of 44 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
+c07: 91 of 91 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 c08: 115 of 115 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 c09: 101 of 101 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
-c10: 90 of 92 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
-c11: 103 of 104 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
-c12: 94 of 96 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
-c13: 70 of 70 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
-c14: 44 of 44 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
+c10: 97 of 99 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
+c11: 106 of 107 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
+c12: 100 of 102 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
+c13: 76 of 76 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
+c14: 49 of 49 items with a calculation are recomputed by separate code (a recomputed answer, or printed steps that recompute)
 
 Items without a separate check:
 c02-ex-find-i

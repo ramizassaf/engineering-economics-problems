@@ -275,6 +275,12 @@ items:
     Y = [[X|g]]\,(P/F,\ [[i|%]],\ [[a-b|n]]) = [[Y|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[X|r]]*(1+[[i|r]])^-([[a|r]]-[[b|r]])
+    ```
+
 - id: c01-d-13
   kind: problem
   part: D
@@ -288,6 +294,12 @@ items:
     $$
     Y = [[X|g]]\,(F/P,\ [[i|%]],\ [[b-a|n]]) = [[Y|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[X|r]]*(1+[[i|r]])^([[b|r]]-[[a|r]])
+    ```
 
 - id: c01-d-14
   kind: problem
@@ -411,6 +423,12 @@ items:
     $$
     X = [[X|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[L|r]]/((1+[[i|r]])^-2+(1+[[i|r]])^-4+(1+[[i|r]])^-6)
+    ```
 
 - id: c01-d-20
   kind: problem

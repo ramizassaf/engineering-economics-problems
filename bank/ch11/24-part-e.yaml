@@ -66,6 +66,12 @@ items:
 
     الأفضل: [[pick(Ea >= Eb, 'أ', 'ب')]].
 
+    في Excel:
+
+    ```excel
+    =[[p1|r]]*[[b1|r]]+[[p2|r]]*[[b2|r]]+[[p3|r]]*[[b3|r]]
+    ```
+
 - id: c11-e-04
   kind: problem
   part: E

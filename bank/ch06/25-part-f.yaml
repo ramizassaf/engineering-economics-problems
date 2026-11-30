@@ -115,6 +115,12 @@ items:
     [[used|g]] \times [[ps|d2]] = [[c|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[used|r]]*[[ps|r]]
+    ```
+
 - id: c06-f-08
   kind: problem
   part: F
@@ -175,6 +181,12 @@ items:
     $$
     ([[p|g]] - [[v|g]]) \times [[q|g]] = [[lost|g]]
     $$
+
+    في Excel:
+
+    ```excel
+    =([[p|r]]-[[v|r]])*[[q|r]]
+    ```
 
 - id: c06-f-12
   kind: problem

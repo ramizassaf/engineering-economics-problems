@@ -20,6 +20,12 @@ items:
     T = [[t|r]] \times [[TI|2]] = [[T|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[t|r]]*([[R|r]]-[[O|r]]-[[D|r]])
+    ```
+
 - id: c05-f-02
   kind: problem
   part: F
@@ -79,6 +85,12 @@ items:
     [[t|r]] \times [[D|g]] = [[s|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[t|r]]*[[D|r]]
+    ```
+
 - id: c05-f-05
   kind: problem
   part: F
@@ -96,6 +108,12 @@ items:
 
     هذا [[f|%2]] من ثمن الآلة.
 
+    في Excel:
+
+    ```excel
+    =[[t|r]]*[[B|r]]/[[n|r]]*PV([[i|r]],[[n|r]],-1)/[[B|r]]
+    ```
+
 - id: c05-f-06
   kind: problem
   part: F
@@ -111,6 +129,12 @@ items:
     $$
     [[O|g]]\,(1 - [[t|r]]) = [[net|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[O|r]]*(1-[[t|r]])
+    ```
 
 - id: c05-f-07
   kind: problem
@@ -128,6 +152,12 @@ items:
     [[S|g]]\,(1 - [[t|r]]) = [[net|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[S|r]]*(1-[[t|r]])
+    ```
+
 - id: c05-f-08
   kind: problem
   part: F
@@ -142,6 +172,12 @@ items:
     $$
     CF = [[R|g]]\,(1 - [[t|r]]) + [[t|r]] \times [[D|2]] = [[CF|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[R|r]]*(1-[[t|r]])+[[t|r]]*[[B|r]]/[[n|r]]
+    ```
 
 - id: c05-f-09
   kind: problem
@@ -182,6 +218,12 @@ items:
     [[t1+t2|r]] \times [[TI|g]] = [[T|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[t1|r]]+[[t2|r]])*[[TI|r]]
+    ```
+
 - id: c05-f-11
   kind: problem
   part: F
@@ -195,6 +237,12 @@ items:
     $$
     t = [[t1|r]] + [[t2|r]]\,(1 - [[t1|r]]) = [[t|%2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[t1|r]]+[[t2|r]]*(1-[[t1|r]])
+    ```
 
 - id: c05-f-12
   kind: problem
@@ -229,6 +277,12 @@ items:
     $$
     P = [[O|g]]\,(1 - [[t|r]])\,(P/A,\ [[i|%]],\ [[n|n]]) = [[P|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[O|r]]*(1-[[t|r]])*PV([[i|r]],[[n|r]],-1)
+    ```
 
 - id: c05-f-14
   kind: problem

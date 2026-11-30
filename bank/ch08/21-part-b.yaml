@@ -98,6 +98,12 @@ items:
     CF = [[NI|g]] + [[D|g]] = [[CF|g]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[NI|r]]+[[D|r]]
+    ```
+
 - id: c08-b-05
   kind: problem
   part: B

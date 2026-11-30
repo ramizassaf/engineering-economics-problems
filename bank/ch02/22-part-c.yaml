@@ -156,6 +156,12 @@ items:
     A = [[F|g]]\,(A/F,\ [[i|%]],\ [[n|n]]) = [[A|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[F|r]]*PMT([[i|r]],[[n|r]],0,-1)
+    ```
+
 - id: c02-c-09
   kind: problem
   part: C

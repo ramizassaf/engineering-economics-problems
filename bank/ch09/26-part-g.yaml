@@ -14,6 +14,12 @@ items:
     [[U|g]] \times [[e|d2]] = [[D|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[U|r]]*[[e|r]]
+    ```
+
 - id: c09-g-02
   kind: problem
   part: G
@@ -27,6 +33,12 @@ items:
     $$
     e_{[[n|n]]} = [[e0|d2]]\,(1 + [[d|r]])^{[[n|n]]} = [[en|f4]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[e0|r]]*(1+[[d|r]])^[[n|r]]
+    ```
 
 - id: c09-g-03
   kind: problem
@@ -69,6 +81,12 @@ items:
     $$
     i_{\mathrm{dollar}} = \frac{[[1+idn|f4]]}{[[1+d|f4]]} - 1 = [[iu|%2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =(1+[[idn|r]])/(1+[[d|r]])-1
+    ```
 
 - id: c09-g-05
   kind: problem

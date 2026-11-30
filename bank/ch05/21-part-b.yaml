@@ -14,6 +14,12 @@ items:
     D = \frac{[[B|g]] - [[S|g]]}{[[n|n]]} = [[D|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[B|r]]-[[S|r]])/[[n|r]]
+    ```
+
 - id: c05-b-02
   kind: problem
   part: B
@@ -28,6 +34,12 @@ items:
     $$
     BV_{[[k|n]]} = [[B|g]] - [[k|n]] \times [[D|2]] = [[BV|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[B|r]]-[[k|r]]*([[B|r]]-[[S|r]])/[[n|r]]
+    ```
 
 - id: c05-b-03
   kind: problem
@@ -48,6 +60,12 @@ items:
     D = \frac{[[B|g]] - [[S|g]]}{[[n|n]]} = [[D|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[P|r]]+[[T|r]]+[[I|r]]-[[S|r]])/[[n|r]]
+    ```
+
 - id: c05-b-04
   kind: problem
   part: B
@@ -62,6 +80,12 @@ items:
     $$
     D = \frac{[[B|g]] - [[BV|g]]}{[[k|n]]} = [[D|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =([[B|r]]-[[BV|r]])/[[k|r]]
+    ```
 
 - id: c05-b-05
   kind: problem
@@ -91,6 +115,12 @@ items:
     $$
     d = \frac{1}{[[n|n]]} = [[r|%2]], \qquad D = [[r|%2]] \times [[B|g]] = [[D|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[B|r]]/[[n|r]]
+    ```
 
 - id: c05-b-07
   kind: problem
@@ -128,6 +158,12 @@ items:
     $$
     D = \frac{[[B|g]] - [[L|g]]}{[[n|n]]} = [[D|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =([[B|r]]-[[L|r]])/[[n|r]]
+    ```
 
 - id: c05-b-09
   kind: problem
@@ -182,6 +218,12 @@ items:
     $$
     P = [[D|2]]\,(P/A,\ [[i|%]],\ [[n|n]]) = [[PD|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =([[B|r]]-[[S|r]])/[[n|r]]*PV([[i|r]],[[n|r]],-1)
+    ```
 
 - id: c05-b-12
   kind: problem

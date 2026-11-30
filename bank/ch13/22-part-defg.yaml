@@ -211,6 +211,12 @@ items:
     \frac{[[B|g]]}{[[I|g]] \times [[i|%]] + [[M|g]]} = [[R|f4]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[B|r]]/([[I|r]]*[[i|r]]+[[M|r]])
+    ```
+
 - id: c13-e-02
   kind: problem
   part: E
@@ -267,6 +273,12 @@ items:
     $$
     B = [[I|g]] \times [[i|%]] + [[M|g]] = [[Bmin|g]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[I|r]]*[[i|r]]+[[M|r]]
+    ```
 
 - id: c13-e-05
   kind: problem
@@ -329,6 +341,12 @@ items:
     $$
 
     إذا كانت المنافع السنوية أكبر من هذا المبلغ، فالمشروع مجد.
+
+    في Excel:
+
+    ```excel
+    =[[P|r]]*[[i|r]]
+    ```
 
 - id: c13-e-08
   kind: problem

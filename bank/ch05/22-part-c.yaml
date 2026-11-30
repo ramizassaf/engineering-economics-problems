@@ -234,6 +234,12 @@ items:
     [[B|g]]\left[1 - (1 - [[d|r]])^{[[k|n]]}\right] = [[S|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[B|r]]*(1-(1-[[d|r]])^[[k|r]])
+    ```
+
 - id: c05-c-12
   kind: problem
   part: C

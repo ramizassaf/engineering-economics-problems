@@ -33,6 +33,12 @@ items:
     C = [[F|g]] + [[v|d2]] \times [[Q|g]] = [[C|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[F|r]]+[[v|r]]*[[Q|r]]
+    ```
+
 - id: c06-b-03
   kind: problem
   part: B
@@ -46,6 +52,12 @@ items:
     $$
     AC = \frac{[[F|g]]}{[[Q|g]]} + [[v|d2]] = [[AC|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[F|r]]/[[Q|r]]+[[v|r]]
+    ```
 
 - id: c06-b-04
   kind: problem
@@ -61,6 +73,12 @@ items:
     $$
     Q = \frac{C - FC}{v} = \frac{[[C|g]] - [[F|g]]}{[[v|d2]]} = [[Q|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =([[C|r]]-[[F|r]])/[[v|r]]
+    ```
 
 - id: c06-b-05
   kind: problem
@@ -139,6 +157,12 @@ items:
 
     الزيادة [[inc|%2]]. أقل من [[g|%]] لأن الجزء الثابت لا يزيد.
 
+    في Excel:
+
+    ```excel
+    =([[F|r]]+[[v|r]]*[[Q|r]]*(1+[[g|r]]))/([[F|r]]+[[v|r]]*[[Q|r]])-1
+    ```
+
 - id: c06-b-09
   kind: problem
   part: B
@@ -184,6 +208,12 @@ items:
     $$
     P = [[p|d2]] \times [[Q|g]] - [[F|g]] - [[v|d2]] \times [[Q|g]] = [[P|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[p|r]]*[[Q|r]]-[[F|r]]-[[v|r]]*[[Q|r]]
+    ```
 
 - id: c06-b-12
   kind: problem

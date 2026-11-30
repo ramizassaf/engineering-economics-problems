@@ -58,6 +58,12 @@ items:
     ([[a0|g]] - [[a1|g]]) \times [[c|g]] = [[B|g]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[a0|r]]-[[a1|r]])*[[c|r]]
+    ```
+
 - id: c13-b-04
   kind: problem
   part: B
@@ -129,6 +135,12 @@ items:
     $$
     [[e|g]] \times ([[x|g]] + [[w|g]]) \times 12 = [[B|g]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[e|r]]*([[x|r]]+[[w|r]])*12
+    ```
 
 - id: c13-b-09
   kind: problem

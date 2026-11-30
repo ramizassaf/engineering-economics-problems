@@ -63,6 +63,12 @@ items:
     \frac{[[AW|2]]}{[[U|g]]} = [[u|f4]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[C|r]]*PMT([[i|r]],[[n|r]],-1)+[[O|r]])/[[U|r]]
+    ```
+
 - id: c06-h-04
   kind: problem
   part: H
@@ -130,6 +136,12 @@ items:
     $$
     LCC = [[C|g]] + [[O1|g]]\,(P/A,\ [[i|%]],\ [[n|n]]) + [[G|g]]\,(P/G,\ [[i|%]],\ [[n|n]]) = [[P|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[C|r]]+[[O1|r]]*PV([[i|r]],[[n|r]],-1)+[[G|r]]*(PV([[i|r]],[[n|r]],-1)-[[n|r]]*(1+[[i|r]])^-[[n|r]])/[[i|r]]
+    ```
 
 - id: c06-h-08
   kind: problem

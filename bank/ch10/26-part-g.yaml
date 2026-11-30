@@ -30,6 +30,12 @@ items:
     ([[Od|g]] - [[Oc|g]])(1 - [[t|r]]) = [[S|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[Od|r]]-[[Oc|r]])*(1-[[t|r]])
+    ```
+
 - id: c10-g-03
   kind: problem
   part: G
@@ -49,6 +55,12 @@ items:
     $$
     [[t|r]] \times ([[Dc|2]] - [[Dd|2]]) = [[x|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[t|r]]*([[C|r]]/[[n|r]]-[[Bd|r]]/[[n|r]])
+    ```
 
 - id: c10-g-04
   kind: problem

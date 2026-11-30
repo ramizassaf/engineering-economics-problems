@@ -1366,6 +1366,125 @@ CHECKS.update({
 })
 
 
+def lc_sum(K, s, a, b):
+    """Learning-curve hours for units a..b, unit model."""
+    return sum(K * u ** math.log2(s) for u in range(a, b + 1))
+
+
+def bar_parts(Lb, Lp, k):
+    n, used = 0, 0
+    while used + Lp <= Lb + 1e-9:
+        n += 1
+        used += Lp + k
+    return n
+
+
+CHECKS.update({
+    "c07-b-07": {"cl": lambda v: lab_hours(v["S1"] + v["S2"] + v["S3"], 1, 0) / v["e"] * v["w"] * (1 + v["f"])},
+    "c07-b-08": {"n": lambda v: math.ceil(v["D"] * v["ST"] / 60 / v["e"] / v["H"] - 1e-9)},
+    "c07-b-09": {"L": lambda v: (v["C"] + (v["Q"] * v["ST"] / 60 / v["e"] - v["C"]) * v["k"]) * v["w"] * (1 + v["f"])},
+    "c07-b-10": {"ST": lambda v: lab_hours(v["T"] * (1 - v["p"]) / v["Q"], v["R"], v["al"]) * 60},
+    "c07-b-11": {"mx": lambda v: (v["S1"] - v["S2"]) / v["S2"] * v["w"] * (1 + v["f"]),
+                 "c2": lambda v: v["S2"] / 60 * v["w"] * (1 + v["f"]) + v["S2"] / 60 * v["m"]},
+    "c07-b-12": {"S2": lambda v: v["OT"] * v["R"] / (1 - v["a"])},
+    "c07-b-13": {"S": lambda v: v["Q"] * v["ST"] / 60 * v["w"] * (1 + v["f"]) * (v["e2"] - v["e1"]) / (v["e1"] * v["e2"])},
+    "c07-b-14": {"cl": lambda v: (v["ST"] / v["e"] + v["n"] * v["S"] / v["B"]) / 60 * v["w"] * (1 + v["f"])},
+    "c07-c-07": {"n": lambda v: bar_parts(v["Lb"], v["Lp"], v["k"])},
+    "c07-c-08": {"C": lambda v: batch_material(v["Wn"], 0, 1 - (1 - v["r1"]) * (1 - v["r2"]), v["p"], 0)[1] * v["Q"]},
+    "c07-c-09": {"c": lambda v: v["A"] * v["pp"] / (v["k"] * (1 - v["z"]))},
+    "c07-c-10": {"c": lambda v: v["Wn"] / v["y"] / (1 - v["m"]) * (v["p"] - (1 - v["m"]) * v["ps"]) + v["Wn"] * v["ps"]},
+    "c07-c-11": {"pb": lambda v: v["p1"] * (1 - v["h2"]) / (1 - v["h1"])},
+    "c07-c-12": {"c": lambda v: math.pi * (v["d"] / 10) ** 2 / 4 * (v["L"] / 10) * v["rho"] / 1000 / (1 - v["h"]) * v["p"]},
+    "c07-c-13": {"rm": lambda v: 1 - v["Wn"] * v["p"] / ((1 - v["h"]) * v["T"])},
+    "c07-c-14": {"c1": lambda v: batch_material(v["Wn"], v["h"], v["r"], v["p1"], 0, good=v["Q"])[1] * v["Q"]},
+    "c07-d-05": {"p2": lambda v: v["c"] + v["m"] * v["c"] / (1 - v["m"])},
+    "c07-d-06": {"d": lambda v: v["c"] - v["P"] + v["m"] * v["P"]},
+    "c07-d-07": {"G": lambda v: v["Q"] * v["po"] - v["Q"] * (v["m"] + v["l"]) - v["Q"] * v["vo"] * v["o"]},
+    "c07-d-08": {"uc": lambda v: v["m"] + v["l"] + v["OM"] * v["hm"] / v["HM"] + v["OL"] * v["hl"] / v["HL"]},
+    "c07-d-09": {"c": lambda v: (v["cu"] * v["Q"] + v["T"] + v["S"] * v["Q"] / v["B"]) / v["Q"]},
+    "c07-d-10": {"p2": lambda v: (v["cu"] * v["Q2"] + v["E"] + v["T"]) * (1 + v["mk"]) / v["Q2"]},
+    "c07-d-11": {"p": lambda v: (v["v"] * v["Q"] + v["F"] + v["Pr"]) / v["Q"]},
+    "c07-d-12": {"mr": lambda v: (1 + v["mk"]) * (1 - v["d"]) - 1},
+    "c07-e-21": {"g": lambda v: (v["In"] / v["Ik"]) ** (1 / v["n"]) - 1},
+    "c07-e-22": {"T": lambda v: lc_sum(v["K"], v["s"], 5, 8)},
+    "c07-e-23": {"n": lambda v: next(u for u in range(1, 100000) if v["K"] * u ** math.log2(v["s"]) <= v["Zt"] + 1e-9)},
+    "c07-e-24": {"d": lambda v: v["C"] * (2 ** (1 - v["X"]) - 1)},
+    "c07-e-25": {"Cf": lambda v: v["C"] * (1 + v["g"]) ** v["m"]},
+    "c07-e-26": {"P": lambda v: (lc_sum(v["K"], v["s"], 1, 6) * v["w"] * (1 + v["f"]) + 6 * v["M"]) * (1 + v["mk"])},
+    "c07-f-03": {"T20": lambda v: lc_sum(v["K"], v["s"], 1, 20), "Z20": lambda v: v["K"] * 20 ** math.log2(v["s"])},
+    "c07-f-04": {"ST": lambda v: lab_hours(v["T"] * v["k"] / v["N"] / v["Q"], v["R"], v["al"]) * 60},
+    "c07-f-05": {"Xf": lambda v: float(np.polyfit(np.log([10, 20, 40, 80, 160]), np.log([v["C1"], v["C2"], v["C3"], v["C4"], v["C5"]]), 1)[0]),
+                 "Cq": lambda v: float(np.exp(np.polyval(np.polyfit(np.log([10, 20, 40, 80, 160]), np.log([v["C1"], v["C2"], v["C3"], v["C4"], v["C5"]]), 1), np.log(60))))},
+    "c07-f-06": {"p5000": lambda v: (v["cu"] + v["T"] / 5000 + v["S"] / v["B"]) * (1 + v["mk"])},
+    "c07-g-01": {"ST": lambda v: lab_hours(v["OT"], v["R"], v["al"]) * 60},
+    "c07-g-03": {"Z4": lambda v: v["K"] * 4 ** math.log2(v["s"])},
+    "c07-g-04": {"C2": lambda v: v["C"] * (v["S2"] / v["S1"]) ** 0.6},
+    "c07-g-07": {"p": lambda v: v["c"] / (1 - v["m"])},
+    "c07-g-08": {"cp": lambda v: v["w"] * (1 + v["f"]) * v["N"] / v["k"]},
+    "c07-g-11": {"c": lambda v: v["cu"] + v["T"] / v["Q"] + v["S"] / v["B"]},
+    "c07-h-01": {"Qb": lambda v: 12000 / (1.2 * ((45 / place(2.5, 1.25, 0.40, 0.30)) / 0.96 + 1.2 + 2.6 * lab_hours(6.5, 1.05, 0.14) / 0.88 * 4.5 * 1.3)
+                                           - ((45 / place(2.5, 1.25, 0.40, 0.30)) / 0.96 + 1.2 + 1.64 * lab_hours(6.5, 1.05, 0.14) / 0.88 * 4.5 * 1.3))},
+    "c07-h-02": {"Ct": lambda v: (1400000 * 1.6 ** 0.62 + 520000 * 3.1) * 186 / 152 / 2 * 1.188},
+    "c07-h-03": {"loss": lambda v: 1.15 * 2.2 * 8.1 * (lc_sum(240, 0.85, 1, 8) - 8 * 240 * 8 ** math.log2(0.85))},
+})
+
+
+
+def aw_flows(flows, i):
+    """Annual worth of a year-0..n list by discounting and spreading again."""
+    n = len(flows) - 1
+    return float(-npf.pmt(i, n, npv_(i, flows)))
+
+
+def keep_aw(M, S, O, n, i):
+    return aw_flows([M] + [O] * (n - 1) + [O - S], i)
+
+
+CHECKS.update({
+    "c10-ex-sunk": {"Ad": lambda v: keep_aw(v["M"], v["Sd"], v["Od"], int(v["nd"]), v["i"]),
+                    "Ac": lambda v: keep_aw(v["C"], v["Sc"], v["Oc"], int(v["nc"]), v["i"])},
+    "c10-ex-maxprice": {"Cmax": lambda v: brentq(lambda C: keep_aw(C, v["Sc"], v["Oc"], int(v["nc"]), v["i"])
+                                                 - keep_aw(v["M"], v["Sd"], v["Od"], int(v["nd"]), v["i"]), -1e7, 1e8)},
+    "c10-ex-minvalue": {"Ms": lambda v: brentq(lambda M: keep_aw(M, v["Sd"], v["Od"], int(v["nd"]), v["i"])
+                                               - keep_aw(v["C"], v["Sc"], v["Oc"], int(v["nc"]), v["i"]), -1e7, 1e8)},
+    "c10-ex-remaining": {"best": lambda v: min(aw_flows([v["M"]] + [v["O1"] + v["G"] * k for k in range(n - 1)]
+                                                        + [v["O1"] + v["G"] * (n - 1) - v["M"] * (1 - v["d"]) ** n], v["i"])
+                                               for n in range(1, 5))},
+    "c10-ex-esl-simple": {"nb": lambda v: min(range(1, 200), key=lambda n: (v["C"] + sum(v["O1"] + v["G"] * k for k in range(n))) / n)},
+    "c10-ex-capacity": {"A1": lambda v: aw_flows([v["M"] + v["Cs"]] + [v["Od"] + v["Os"]] * int(v["n"]), v["i"]),
+                        "A2": lambda v: aw_flows([v["C"]] + [v["Oc"]] * int(v["n"]), v["i"])},
+    "c10-ex-lease": {"Ac": lambda v: v["Oc"] + float(npf.fv(v["i"], 1, 0, -v["L"]))},
+    "c11-ex-pstar": {"ps": lambda v: brentq(lambda p: p * pv_(v["i"], int(v["n"]), v["As"]) + (1 - p) * pv_(v["i"], int(v["n"]), v["Af"]) - v["I"], -50, 50)},
+    "c11-ex-target": {"P0": lambda v: norm.cdf(0, v["mu"], v["s"]), "PT": lambda v: norm.sf(v["T"], v["mu"], v["s"])},
+    "c11-ex-mc-hand": {"Pm": lambda v: float(np.mean([-v["I"] + pv_(v["i"], int(v["n"]), v["a"] + r * (v["b"] - v["a"]))
+                                                      for r in (0.62, 0.15, 0.88, 0.41, 0.27)]))},
+    "c12-ex-debt-tax": {"ka": lambda v: (v["L"] * v["kd"] - v["L"] * v["kd"] * v["t"]) / v["L"]},
+    "c12-ex-flotation": {"kn": lambda v: gordon(v["D0"] * (1 + v["g"]), v["P0"], v["g"], v["fc"])},
+    "c12-ex-preferred": {"kp": lambda v: brentq(lambda r: v["Dp"] / r - v["Pp"] * (1 - v["fc"]), 1e-6, 5)},
+    "c12-ex-wacc3": {"W": lambda v: (v["D"] * v["kd"] * (1 - v["t"]) + v["Pr"] * v["kp"] + v["E"] * v["ke"]) / (v["D"] + v["Pr"] + v["E"])},
+    "c12-ex-project-beta": {"P2": lambda v: npv_(capm(v["rf"], v["bp"], v["rm"]), [-v["I"]] + [v["A"]] * int(v["n"]))},
+    "c12-ex-breakpoint": {"W2": lambda v: wacc(1 - v["we"], v["kd"], v["t"], v["kn"]), "BP": lambda v: v["RE"] / v["we"]},
+    "c13-ex-fees": {"R1": lambda v: v["B"] / (float(-npf.pmt(v["i"], int(v["n"]), v["I"])) + v["O"] - v["F"])},
+    "c13-ex-min-benefit": {"Bmin": lambda v: aw_flows([v["I"]] + [v["O"]] * (int(v["n"]) - 1) + [v["O"] - v["S"]], v["i"]) + v["D"]},
+    "c13-ex-rate-be": {"r": lambda v: float(npf.irr([-v["I"]] + [v["B"]] * int(v["n"])))},
+    "c13-ex-delay": {"R": lambda v: npv_(v["i"], [0] * (int(v["k"]) + 1) + [v["B"]] * int(v["n"])) / npv_(v["i"], [0] + [v["I"] / v["k"]] * int(v["k"]))},
+    "c13-ex-lives": {"Ri": lambda v: (v["B2"] - v["B1"]) / (aw_flows([v["I2"]] + [v["O2"]] * int(v["n2"]), v["i"]) - aw_flows([v["I1"]] + [v["O1"]] * int(v["n1"]), v["i"]))},
+    "c13-ex-repair": {"Rt": lambda v: v["B"] / (v["i"] * (v["I"] + v["O"] / v["i"] + sum(v["R"] * (1 + v["i"]) ** (-v["k"] * m) for m in range(1, 4000))))},
+    "c14-ex-points": {"UA": lambda v: float(np.dot([v["p1"], v["p2"], 100 - v["p1"] - v["p2"]], [v["a1"], v["a2"], v["a3"]]) / 100)},
+    "c14-ex-money": {"Ub": lambda v: max(mcda_best_simple(v))},
+    "c14-ex-reversal": {"VB": lambda v: 0.6 * 40 / 60 + 0.4 * 3 / 4},
+    "c14-ex-tradeoff": {"k": lambda v: brentq(lambda k: v["w"] * k / (v["Cmax"] - v["Cmin"]) - (1 - v["w"]) / (v["qmax"] - v["qmin"]), 0, 1e9)},
+    "c14-ex-screen-score": {"Ub": lambda v: max(v["w"] * (52 - c) / 14 + (1 - v["w"]) * (q - 6) / 2 for c, q in ((44, 8), (52, 7), (38, 6)))},
+})
+
+
+def mcda_best_simple(v):
+    aws = [aw_flows([v["C%d" % k]] + [v["O%d" % k]] * int(v["n"]), v["i"]) for k in (1, 2, 3)]
+    qs = [v["q1"], v["q2"], v["q3"]]
+    return [v["w"] * (max(aws) - a) / (max(aws) - min(aws)) + (1 - v["w"]) * (q - min(qs)) / (max(qs) - min(qs))
+            for a, q in zip(aws, qs)]
+
+
 def main():
     items = {}
     for f in sorted((ROOT / "bank").glob("ch*/*.yaml")):

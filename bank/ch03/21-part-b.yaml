@@ -19,6 +19,12 @@ items:
     i_a = (1 + [[im|r]])^{12} - 1 = [[ia|%2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =(1+[[r|r]]/12)^12-1
+    ```
+
 - id: c03-b-02
   kind: problem
   part: B
@@ -80,6 +86,12 @@ items:
     F = [[A|g]]\,(F/A,\ [[im|%2]],\ [[N|n]]) = [[F|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[A|r]]*FV([[r|r]]/12,12*[[y|r]],-1)
+    ```
+
 - id: c03-b-05
   kind: problem
   part: B
@@ -95,6 +107,12 @@ items:
     $$
     P = [[A|g]]\,(P/A,\ [[im|%2]],\ [[N|n]]) = [[P|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[A|r]]*PV([[r|r]]/12,12*[[y|r]],-1)
+    ```
 
 - id: c03-b-06
   kind: problem
@@ -132,6 +150,12 @@ items:
     $$
     A = [[F|g]]\,(A/F,\ [[im|%2]],\ [[N|n]]) = [[A|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[F|r]]*PMT((1+[[ia|r]])^(1/12)-1,12*[[y|r]],0,-1)
+    ```
 
 - id: c03-b-08
   kind: problem
@@ -173,6 +197,12 @@ items:
     $$
 
     مجموع الفوائد [[I|2]] دينار.
+
+    في Excel:
+
+    ```excel
+    =[[P|r]]*PMT([[r|r]]/12,12*[[y|r]],-1)*12*[[y|r]]-[[P|r]]
+    ```
 
 - id: c03-b-10
   kind: problem
@@ -343,6 +373,12 @@ items:
     i_a = (1 + [[iq|f4]])^4 - 1 = [[ia|%2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =(1+[[r|r]]/4)^4-1
+    ```
+
 - id: c03-b-17
   kind: problem
   part: B
@@ -402,6 +438,12 @@ items:
     i_m = (1 + [[ia|r]])^{1/12} - 1 = [[im|%2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =(1+[[ia|r]])^(1/12)-1
+    ```
+
 - id: c03-b-20
   kind: problem
   part: B
@@ -418,6 +460,12 @@ items:
     $$
 
     الحساب الشهري يعطي [[e12|%2]]. الفرق [[ec-e12|%2]] نقطة مئوية فقط.
+
+    في Excel:
+
+    ```excel
+    =(1+[[r|r]]/12)^12-1
+    ```
 
 - id: c03-b-21
   kind: problem

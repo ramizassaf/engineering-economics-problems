@@ -16,6 +16,12 @@ items:
     k_d\,(1 - t) = [[r|r]] \times (1 - [[t|r]]) = [[ra|%2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[r|r]]*(1-[[t|r]])
+    ```
+
 - id: c08-e-02
   kind: problem
   part: E

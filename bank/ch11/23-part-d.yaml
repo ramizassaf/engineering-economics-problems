@@ -66,6 +66,12 @@ items:
 
     الأقل مخاطرة نسبيا: [[pick(ca <= cb, 'أ', 'ب')]].
 
+    في Excel:
+
+    ```excel
+    =[[sb|r]]/[[mb|r]]
+    ```
+
 - id: c11-d-04
   kind: problem
   part: D

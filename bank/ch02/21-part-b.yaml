@@ -36,6 +36,12 @@ items:
     A = [[L|g]]\,(A/P,\ [[i|%]],\ [[n|n]]) = [[A|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[P|r]]-[[D|r]])*PMT([[i|r]],[[n|r]],-1)
+    ```
+
 - id: c02-b-03
   kind: problem
   part: B
@@ -49,6 +55,12 @@ items:
     $$
     P = [[A|g]]\,(P/A,\ [[i|%]],\ [[n|n]]) = [[P|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[A|r]]*PV([[i|r]],[[n|r]],-1)
+    ```
 
 - id: c02-b-04
   kind: problem
@@ -93,6 +105,12 @@ items:
 
     مجموع الأقساط [[T|2]] دينار، فالزيادة [[T-P|2]] دينار.
 
+    في Excel:
+
+    ```excel
+    =[[A|r]]*[[n|r]]
+    ```
+
 - id: c02-b-06
   kind: problem
   part: B
@@ -110,6 +128,12 @@ items:
     $$
 
     مجموع الأقساط [[T|2]] دينار، منها [[I|2]] دينار فوائد.
+
+    في Excel:
+
+    ```excel
+    =[[P|r]]*PMT([[i|r]],[[n|r]],-1)*[[n|r]]-[[P|r]]
+    ```
 
 - id: c02-b-07
   kind: problem
@@ -186,6 +210,12 @@ items:
 
     يقبل أي مبلغ لا يقل عن [[P|2]] دينار.
 
+    في Excel:
+
+    ```excel
+    =[[A|r]]*PV([[i|r]],[[n|r]],-1)
+    ```
+
 - id: c02-b-11
   kind: problem
   part: B
@@ -222,6 +252,12 @@ items:
     $$
 
     الاستثمار [[dec]].
+
+    في Excel:
+
+    ```excel
+    =[[A|r]]*PV([[i|r]],[[n|r]],-1)-[[C|r]]
+    ```
 
 - id: c02-b-13
   kind: problem

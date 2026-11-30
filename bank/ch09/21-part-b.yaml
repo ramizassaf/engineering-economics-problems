@@ -15,6 +15,12 @@ items:
     f = \frac{[[I1|1]]}{[[I0|1]]} - 1 = [[g|%2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[I1|r]]/[[I0|r]]-1
+    ```
+
 - id: c09-b-02
   kind: problem
   part: B
@@ -48,6 +54,12 @@ items:
     I_{[[n|n]]} = [[I0|g]]\,(1 + [[f|r]])^{[[n|n]]} = [[In|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[I0|r]]*(1+[[f|r]])^[[n|r]]
+    ```
+
 - id: c09-b-04
   kind: problem
   part: B
@@ -62,6 +74,12 @@ items:
     R = [[A|g]]\,(P/F,\ [[f|%]],\ [[k|n]]) = [[R|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[A|r]]*(1+[[f|r]])^-[[k|r]]
+    ```
+
 - id: c09-b-05
   kind: problem
   part: B
@@ -75,6 +93,12 @@ items:
     $$
     A_{[[k|n]]} = [[R|g]]\,(F/P,\ [[f|%]],\ [[k|n]]) = [[A|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[R|r]]*(1+[[f|r]])^[[k|r]]
+    ```
 
 - id: c09-b-06
   kind: problem
@@ -91,6 +115,12 @@ items:
     $$
     R = \frac{[[A|g]]}{(1 + [[f|r]])^{[[k-b|n]]}} = [[R|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[A|r]]/(1+[[f|r]])^([[k|r]]-[[b|r]])
+    ```
 
 - id: c09-b-07
   kind: problem
@@ -124,6 +154,12 @@ items:
 
     قوة شرائه [[pick(x >= 0, 'ارتفعت', 'انخفضت')]].
 
+    في Excel:
+
+    ```excel
+    =(1+[[s|r]])/(1+[[f|r]])-1
+    ```
+
 - id: c09-b-09
   kind: problem
   part: B
@@ -139,6 +175,12 @@ items:
     $$
 
     الزيادة المطلوبة أكبر من [[n|n]] ضرب [[f|%]]، لأن التضخم يتراكم.
+
+    في Excel:
+
+    ```excel
+    =(1+[[f|r]])^[[n|r]]-1
+    ```
 
 - id: c09-b-10
   kind: problem
@@ -176,6 +218,12 @@ items:
     $$
     R = \frac{[[A|g]]}{(1 + [[f1|r]])(1 + [[f2|r]])(1 + [[f3|r]])} = [[R|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[A|r]]/((1+[[f1|r]])*(1+[[f2|r]])*(1+[[f3|r]]))
+    ```
 
 - id: c09-b-12
   kind: problem

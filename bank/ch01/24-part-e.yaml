@@ -88,6 +88,12 @@ items:
     i = \left(\frac{[[F|g]]}{[[P|g]]}\right)^{1/[[n|n]]} - 1 = [[i|%2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[F|r]]/[[P|r]])^(1/[[n|r]])-1
+    ```
+
 - id: c01-e-06
   kind: problem
   part: E
@@ -274,3 +280,9 @@ items:
     $$
 
     الاستثمار [[dec]].
+
+    في Excel:
+
+    ```excel
+    =([[F|r]]/[[P|r]])^(1/[[n|r]])-1
+    ```

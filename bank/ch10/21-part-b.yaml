@@ -74,6 +74,12 @@ items:
     [[M|g]] - [[X|g]] = [[V|g]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[M|r]]-[[X|r]]
+    ```
+
 - id: c10-b-05
   kind: problem
   part: B
@@ -143,6 +149,12 @@ items:
 
     الأفضل: [[pick(P > MA, 'الثاني', 'الأول')]].
 
+    في Excel:
+
+    ```excel
+    =[[MB|r]]*(1+[[i|r]])^-1
+    ```
+
 - id: c10-b-09
   kind: problem
   part: B
@@ -179,6 +191,12 @@ items:
     [[M|g]] - [[t|r]]\,([[M|g]] - [[B|g]]) = [[NS|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[M|r]]-[[t|r]]*([[M|r]]-[[B|r]])
+    ```
+
 - id: c10-b-11
   kind: problem
   part: B
@@ -213,3 +231,9 @@ items:
     $$
     [[M|g]] + [[U|g]] = [[V|g]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[M|r]]+[[U|r]]
+    ```

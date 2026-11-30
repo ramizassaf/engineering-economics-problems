@@ -16,6 +16,12 @@ items:
     CM = [[p|d2]] - [[v|d2]] = [[cm|d2]], \qquad \frac{CM}{p} = [[r|%2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[p|r]]-[[v|r]])/[[p|r]]
+    ```
+
 - id: c06-c-02
   kind: problem
   part: C
@@ -32,6 +38,12 @@ items:
     $$
 
     أي [[ceil(Q)|g]] وحدة على الأقل.
+
+    في Excel:
+
+    ```excel
+    =[[F|r]]/([[p|r]]-[[v|r]])
+    ```
 
 - id: c06-c-03
   kind: problem
@@ -64,6 +76,12 @@ items:
     Q = \frac{[[F|g]] + [[T|g]]}{[[p|g]] - [[v|g]]} = [[Q|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[F|r]]+[[T|r]])/([[p|r]]-[[v|r]])
+    ```
+
 - id: c06-c-05
   kind: problem
   part: C
@@ -77,6 +95,12 @@ items:
     $$
     FC = Q^*\,(p - v) = [[Q|g]] \times [[p-v|g]] = [[F|g]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[Q|r]]*([[p|r]]-[[v|r]])
+    ```
 
 - id: c06-c-06
   kind: problem
@@ -112,6 +136,12 @@ items:
 
     هامش الأمان [[m|%2]] من المبيعات.
 
+    في Excel:
+
+    ```excel
+    =([[Q|r]]-[[F|r]]/([[p|r]]-[[v|r]]))/[[Q|r]]
+    ```
+
 - id: c06-c-08
   kind: problem
   part: C
@@ -128,6 +158,12 @@ items:
     $$
 
     نقطة التعادل ترتفع من [[Q1|2]] إلى [[Q2|2]] وحدة.
+
+    في Excel:
+
+    ```excel
+    =([[F|r]]+[[dF|r]])/([[p|r]]-[[v|r]])
+    ```
 
 - id: c06-c-09
   kind: problem
@@ -148,6 +184,12 @@ items:
 
     ارتفعت من [[Q1|2]] وحدة.
 
+    في Excel:
+
+    ```excel
+    =[[F|r]]/([[p|r]]-[[v|r]])
+    ```
+
 - id: c06-c-10
   kind: problem
   part: C
@@ -162,6 +204,12 @@ items:
     ([[p|g]] - [[v|g]]) \times [[Q|g]] - [[F|g]] = [[P|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[p|r]]-[[v|r]])*[[Q|r]]-[[F|r]]
+    ```
+
 - id: c06-c-11
   kind: problem
   part: C
@@ -175,6 +223,12 @@ items:
     $$
     p = v + \frac{FC + \mathrm{profit}}{Q} = [[v|d2]] + \frac{[[F|g]] + [[T|g]]}{[[Q|g]]} = [[p|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[v|r]]+([[F|r]]+[[T|r]])/[[Q|r]]
+    ```
 
 - id: c06-c-12
   kind: problem

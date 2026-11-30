@@ -16,6 +16,8 @@
 
 @example(c14-ex-matrix)
 
+@example(c14-ex-dominance)
+
 ## الطرق غير التعويضية {#sec-14-noncomp}
 
 في هذه الطرق، التفوق في معيار لا يعوض الضعف في معيار آخر.
@@ -27,6 +29,8 @@
 @example(c14-ex-satisfice)
 
 @example(c14-ex-lexico)
+
+@example(c14-ex-disjunctive)
 
 ## توحيد المقاييس {#sec-14-scale}
 
@@ -45,6 +49,8 @@ u = \frac{x_{max} - x}{x_{max} - x_{min}}
 $$
 
 @example(c14-ex-scale)
+
+@example(c14-ex-reversal)
 
 @fig-14-2 يرسم المعادلتين لبيانات برنامج Python في آخر الفصل. في الجودة، الأعلى أفضل، فالخط صاعد. في التكلفة، الأقل أفضل، فالخط نازل. في الحالتين الأسوأ يأخذ 0، والأفضل يأخذ 1.
 
@@ -66,6 +72,8 @@ $$
 
 @example(c14-ex-additive)
 
+@example(c14-ex-screen-score)
+
 ## تحديد الأوزان {#sec-14-weights}
 
 الأوزان أهم خطوة وأكثرها خلافا. ثلاث طرق شائعة:
@@ -78,9 +86,15 @@ $$
 
 @example(c14-ex-pairwise)
 
+@example(c14-ex-points)
+
 ## المال معيار من المعايير {#sec-14-money}
 
 التكلفة لا تختفي في هذا الفصل. نحسبها بطرق الفصول السابقة، القيمة السنوية مثلا، ثم ندخلها في المصفوفة معيارا. بهذا يبقى الحساب المالي صحيحا، ويضاف إليه ما لا يقاس بالمال.
+
+@example(c14-ex-money)
+
+@example(c14-ex-tradeoff)
 
 ## حساسية القرار للأوزان {#sec-14-sensitivity}
 

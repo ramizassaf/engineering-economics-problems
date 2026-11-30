@@ -14,6 +14,12 @@ items:
     i = [[ir|r]] + [[f|r]] + [[ir|r]] \times [[f|r]] = [[im|%2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =(1+[[ir|r]])*(1+[[f|r]])-1
+    ```
+
 - id: c09-c-02
   kind: problem
   part: C
@@ -27,6 +33,12 @@ items:
     $$
     i' = \frac{1 + [[im|r]]}{1 + [[f|r]]} - 1 = [[ir|%2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =(1+[[im|r]])/(1+[[f|r]])-1
+    ```
 
 - id: c09-c-03
   kind: problem
@@ -43,6 +55,12 @@ items:
     $$
     f = \frac{1 + [[im|r]]}{1 + [[ir|r]]} - 1 = [[f|%2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =(1+[[im|r]])/(1+[[ir|r]])-1
+    ```
 
 - id: c09-c-04
   kind: problem
@@ -144,6 +162,12 @@ items:
     $$
 
     قارنه بحد أدنى حقيقي، أو قارن [[rm|%]] بحد أدنى سوقي.
+
+    في Excel:
+
+    ```excel
+    =(1+[[rm|r]])/(1+[[f|r]])-1
+    ```
 
 - id: c09-c-09
   kind: problem

@@ -16,6 +16,12 @@ items:
     [[L|g]] \times (1 - [[t|%]]) = [[La|g]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[L|r]]*(1-[[t|r]])
+    ```
+
 - id: c08-l-02
   kind: problem
   part: L
@@ -35,6 +41,12 @@ items:
     PW = -[[C|g]] + [[t*D|g]]\,(P/A,\ [[i|%]],\ [[n|n]]) = [[PB|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =-[[C|r]]+[[t|r]]*[[C|r]]/[[n|r]]*PV([[i|r]],[[n|r]],-1)
+    ```
+
 - id: c08-l-03
   kind: problem
   part: L
@@ -48,6 +60,12 @@ items:
     $$
     PW = -[[L|g]] \times (1 - [[t|%]])\,(P/A,\ [[i|%]],\ [[n|n]]) = [[PL|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =-[[L|r]]*(1-[[t|r]])*PV([[i|r]],[[n|r]],-1)
+    ```
 
 - id: c08-l-04
   kind: problem

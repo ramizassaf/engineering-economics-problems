@@ -75,6 +75,12 @@ items:
     D = 0.25 \times [[base|g]] = [[D|2]], \qquad C = [[C|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[O|r]]+[[A|r]]-[[X|r]]-0.25*([[O|r]]+[[A|r]]-[[X|r]])
+    ```
+
 - id: c05-e-05
   kind: problem
   part: E

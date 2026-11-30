@@ -66,6 +66,12 @@ items:
     B = \frac{[[I|g]] + [[M|g]]\,(P/A,\ [[i|%]],\ 30)}{(P/A,\ [[i|%]],\ 30)} = [[B|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[I|r]]+[[M|r]]*PV([[i|r]],30,-1))/PV([[i|r]],30,-1)
+    ```
+
 - id: c04-g-05
   kind: problem
   part: G

@@ -53,6 +53,12 @@ items:
 
     الزمنان بالدقيقة.
 
+    في Excel:
+
+    ```excel
+    =[[OT|r]]*[[R|r]]*(1+[[al|r]])
+    ```
+
 - id: c07-b-02
   kind: problem
   part: B

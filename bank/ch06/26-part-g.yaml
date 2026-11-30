@@ -90,6 +90,12 @@ items:
     x = \frac{[[F2|g]] - [[F1|g]]}{[[v1|d2]] - [[v2|d2]]} = [[x|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =([[F2|r]]-[[F1|r]])/([[v1|r]]-[[v2|r]])
+    ```
+
 - id: c06-g-06
   kind: problem
   part: G
@@ -168,6 +174,12 @@ items:
     $$
 
     [[pick(g > 0, 'الحملة مربحة.', 'الحملة غير مربحة.')]]
+
+    في Excel:
+
+    ```excel
+    =[[Q|r]]*[[k|r]]-[[ex|r]]
+    ```
 
 - id: c06-g-10
   kind: problem

@@ -14,6 +14,12 @@ items:
     \mathrm{E} = [[p|d2]] \times [[c1|g]] + [[1-p|d2]] \times [[c2|g]] = [[m|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[p|r]]*[[c1|r]]+(1-[[p|r]])*[[c2|r]]
+    ```
+
 - id: c11-b-02
   kind: problem
   part: B
@@ -227,6 +233,12 @@ items:
     $$
     p = \frac{[[abs(L)|g]]}{[[G|g]] + [[abs(L)|g]]} = [[p|f4]]
     $$
+
+    في Excel:
+
+    ```excel
+    =-[[L|r]]/([[G|r]]-[[L|r]])
+    ```
 
 - id: c11-b-12
   kind: problem

@@ -18,6 +18,12 @@ items:
 
     الجزء الأول عائد التوزيع، والثاني نمو السعر مع التوزيعات.
 
+    في Excel:
+
+    ```excel
+    =[[D1|r]]/[[P0|r]]+[[g|r]]
+    ```
+
 - id: c12-c-02
   kind: problem
   part: C
@@ -59,6 +65,12 @@ items:
     $$
     k_e = [[rf|%]] + [[b|g]] \times ([[rm|%]] - [[rf|%]]) = [[ke|%2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[rf|r]]+[[b|r]]*([[rm|r]]-[[rf|r]])
+    ```
 
 - id: c12-c-04
   kind: problem

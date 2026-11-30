@@ -166,6 +166,12 @@ items:
     \mathrm{E}(AW) = -[[C|g]]\,(A/P,\ [[i|%]],\ [[n|n]]) + [[mA|2]] = [[m|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =-[[C|r]]*PMT([[i|r]],[[n|r]],-1)+[[p|r]]*[[A1|r]]+(1-[[p|r]])*[[A2|r]]
+    ```
+
 - id: c11-c-08
   kind: problem
   part: C
@@ -261,6 +267,12 @@ items:
     $$
     P(PW > [[T|g]]) = 1 - \Phi([[(T-m)/s|2]]) = [[p|%2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =1-NORM.S.DIST(([[T|r]]-[[m|r]])/[[s|r]],TRUE)
+    ```
 
 - id: c11-c-12
   kind: problem

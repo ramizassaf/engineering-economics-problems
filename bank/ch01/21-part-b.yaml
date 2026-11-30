@@ -130,6 +130,12 @@ items:
 
     مبلغ القرض [[P|2]] دينار.
 
+    في Excel:
+
+    ```excel
+    =[[I|r]]/([[i|r]]*[[n|r]])
+    ```
+
 - id: c01-b-07
   kind: problem
   part: B

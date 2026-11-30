@@ -57,6 +57,12 @@ items:
     R = [[C|g]]\,(A/P,\ [[i|%]],\ [[n|n]]) - [[S|g]]\,(A/F,\ [[i|%]],\ [[n|n]]) = [[R|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[C|r]]*PMT([[i|r]],[[n|r]],-1)-[[S|r]]*PMT([[i|r]],[[n|r]],0,-1)
+    ```
+
 - id: c03-h-04
   kind: problem
   part: H

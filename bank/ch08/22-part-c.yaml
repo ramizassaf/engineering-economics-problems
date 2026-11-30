@@ -157,6 +157,12 @@ items:
     [[W|2]]\,\left(1 - (P/F,\ [[i|%]],\ [[n|n]])\right) = [[P|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[w|r]]*[[S|r]]*(1-(1+[[i|r]])^-[[n|r]])
+    ```
+
 - id: c08-c-08
   kind: problem
   part: C
@@ -238,6 +244,12 @@ items:
     CF_0 = -[[C|g]] + [[NS|2]] = [[-X|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[M|r]]-[[t|r]]*([[M|r]]-[[B|r]])
+    ```
+
 - id: c08-c-12
   kind: problem
   part: C
@@ -273,6 +285,12 @@ items:
     $$
     M = \frac{[[X|g]] - [[t|r]] \times [[B|g]]}{1 - [[t|r]]} = [[M|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =([[X|r]]-[[t|r]]*[[B|r]])/(1-[[t|r]])
+    ```
 
 - id: c08-c-14
   kind: problem

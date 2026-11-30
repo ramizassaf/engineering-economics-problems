@@ -105,6 +105,12 @@ items:
 
     القيمة الحالية [[P|2]] دينار.
 
+    في Excel:
+
+    ```excel
+    =[[F|r]]*(1+[[i|r]])^-[[n|r]]
+    ```
+
 - id: c01-c-06
   kind: problem
   part: C
@@ -184,6 +190,12 @@ items:
     $$
 
     التكلفة المتوقعة [[F|2]] دينار.
+
+    في Excel:
+
+    ```excel
+    =[[P|r]]*(1+[[g|r]])^[[n|r]]
+    ```
 
 - id: c01-c-10
   kind: problem
@@ -331,6 +343,12 @@ items:
 
     [[dec]].
 
+    في Excel:
+
+    ```excel
+    =[[F|r]]*(1+[[i|r]])^-[[n|r]]
+    ```
+
 - id: c01-c-17
   kind: problem
   part: C
@@ -389,6 +407,12 @@ items:
     $$
 
     في سنة واحدة لا توجد فوائد متراكمة، فالطريقتان متطابقتان.
+
+    في Excel:
+
+    ```excel
+    =[[P|r]]*(1+[[i|r]])
+    ```
 
 - id: c01-c-20
   kind: problem

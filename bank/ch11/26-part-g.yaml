@@ -56,6 +56,12 @@ items:
     P = 1 - \Phi\left(\frac{[[K|g]] - [[m|g]]}{[[s|g]]}\right) = [[P|%2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =1-NORM.S.DIST(([[K|r]]-[[m|r]])/[[s|r]],TRUE)
+    ```
+
 - id: c11-g-04
   kind: problem
   part: G
@@ -71,6 +77,12 @@ items:
     $$
 
     احتمال الغرامة [[1-P|%2]].
+
+    في Excel:
+
+    ```excel
+    =NORM.S.DIST(([[T|r]]-[[m|r]])/[[s|r]],TRUE)
+    ```
 
 - id: c11-g-05
   kind: problem

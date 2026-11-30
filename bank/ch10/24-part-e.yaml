@@ -15,6 +15,12 @@ items:
     MC_1 = ([[M0|g]] - [[M1|g]]) + [[i|r]] \times [[M0|g]] + [[O1|g]] = [[mc|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[M0|r]]-[[M1|r]]+[[i|r]]*[[M0|r]]+[[O1|r]]
+    ```
+
 - id: c10-e-02
   kind: problem
   part: E

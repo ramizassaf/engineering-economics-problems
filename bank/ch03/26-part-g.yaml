@@ -14,6 +14,12 @@ items:
     P = \frac{[[A|g]]}{[[i|r]]} = [[P|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[A|r]]/[[i|r]]
+    ```
+
 - id: c03-g-02
   kind: problem
   part: G
@@ -43,6 +49,12 @@ items:
     $$
     CC = [[C|g]] + \frac{[[M|g]]}{[[i|r]]} = [[CC|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[C|r]]+[[M|r]]/[[i|r]]
+    ```
 
 - id: c03-g-04
   kind: problem

@@ -15,6 +15,12 @@ items:
     [[C|g]] \times \frac{[[In|g]]}{[[Ik|g]]} = [[Cn|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[C|r]]*[[In|r]]/[[Ik|r]]
+    ```
+
 - id: c07-e-02
   kind: problem
   part: E
@@ -70,6 +76,12 @@ items:
     [[A|g]] \times [[u|g]] \times (1 + [[f|%]]) = [[C|2]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[A|r]]*[[u|r]]*(1+[[f|r]])
+    ```
+
 - id: c07-e-05
   kind: problem
   part: E
@@ -84,6 +96,12 @@ items:
     [[L|g]] \times [[k|g]] + [[b|g]] \times [[kb|g]] = [[C|g]]
     $$
 
+    في Excel:
+
+    ```excel
+    =[[L|r]]*[[k|r]]+[[b|r]]*[[kb|r]]
+    ```
+
 - id: c07-e-06
   kind: problem
   part: E
@@ -97,6 +115,12 @@ items:
     $$
     [[E|g]] \times (1 + [[f1|g]] + [[f2|g]] + [[f3|g]]) = [[C|g]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[E|r]]*(1+[[f1|r]]+[[f2|r]]+[[f3|r]])
+    ```
 
 - id: c07-e-07
   kind: problem
@@ -138,6 +162,12 @@ items:
     $$
     [[C|g]] \times \left(\frac{[[S2|g]]}{[[S1|g]]}\right)^{[[X|g]]} = [[C2|2]]
     $$
+
+    في Excel:
+
+    ```excel
+    =[[C|r]]*([[S2|r]]/[[S1|r]])^[[X|r]]
+    ```
 
 - id: c07-e-09
   kind: problem
