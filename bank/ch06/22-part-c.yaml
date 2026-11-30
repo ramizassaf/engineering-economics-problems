@@ -47,6 +47,7 @@ items:
 
 - id: c06-c-03
   kind: problem
+  follows: c06-c-02
   part: C
   vars: {F: 20000, p: 12, v: 7}
   random: {F: [5000, 80000, 1000], p: [5, 40, 0.5], v: [2, 25, 0.5]}
@@ -167,6 +168,7 @@ items:
 
 - id: c06-c-09
   kind: problem
+  follows: c06-c-08
   part: C
   vars: {F: 30000, p: 18, v: 10, d: 1}
   random: {F: [10000, 60000, 1000], p: [12, 40, 1], v: [4, 10, 1], d: [0.5, 1.5, 0.5]}
@@ -192,6 +194,7 @@ items:
 
 - id: c06-c-10
   kind: problem
+  follows: c06-c-09
   part: C
   vars: {F: 30000, p: 18, v: 10, Q: 5000}
   random: {F: [10000, 60000, 1000], p: [12, 40, 1], v: [4, 11, 1], Q: [2000, 12000, 250]}

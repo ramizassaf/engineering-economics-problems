@@ -41,6 +41,7 @@ items:
 
 - id: c02-d-03
   kind: problem
+  follows: c02-d-02
   part: D
   vars: {A: 3000, s: 3, e: 8, i: 0.09}
   random: {A: [500, 8000, 250], s: [2, 5, 1], e: [6, 12, 1], i: [0.04, 0.14, 0.01]}
@@ -104,6 +105,7 @@ items:
 
 - id: c02-d-06
   kind: problem
+  follows: c02-d-05
   part: D
   vars: {A: 2000, B: 5000, k: 4, n: 10, i: 0.08}
   random: {A: [500, 5000, 250], B: [1000, 9000, 250], k: [2, 6, 1], n: [8, 14, 1], i: [0.04, 0.12, 0.01]}

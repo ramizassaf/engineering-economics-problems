@@ -22,6 +22,7 @@ items:
 
 - id: c03-g-02
   kind: problem
+  follows: c03-g-01
   part: G
   vars: {A: 20000, i: 0.08}
   random: {A: [5000, 60000, 1000], i: [0.04, 0.12, 0.005]}

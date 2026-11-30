@@ -13,6 +13,7 @@ python3 tools/check_equations.py
 python3 tools/verify_answers.py
 python3 tools/scan_ranges.py
 python3 tools/check_ties.py
+python3 tools/check_follows.py
 # Text inside display math follows the Arabic direction in the PDF and prints reversed.
 if grep -rn '\\text{' bank chapters/src appendices/*.qmd index.qmd | grep -v 'appendices/solutions-'; then
   echo "Use \\mathrm{...} instead of \\text{...} inside math"; exit 1

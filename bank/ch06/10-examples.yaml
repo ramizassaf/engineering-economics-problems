@@ -206,6 +206,7 @@ items:
 
 - id: c06-ex-safety
   kind: example
+  follows: c06-ex-target-profit
   title: |
     هامش الأمان
   vars: {F: 24000, p: 15, v: 9, Q: 6000}

@@ -99,6 +99,7 @@ items:
 
 - id: c08-ex-salvage
   kind: example
+  follows: c08-ex-simple
   title: |
     إضافة قيمة البيع في النهاية
   vars: {C: 60000, R: 55000, O: 25000, t: 0.20, i: 0.12, M: 15000}
@@ -132,6 +133,7 @@ items:
 
 - id: c08-ex-working-capital
   kind: example
+  follows: c08-ex-salvage
   title: |
     إضافة رأس المال العامل
   vars: {C: 60000, R: 55000, O: 25000, t: 0.20, i: 0.12, M: 15000, W: 10000}
@@ -223,6 +225,7 @@ items:
 
 - id: c08-ex-ddb
   kind: example
+  follows: c08-ex-full
   title: |
     أثر طريقة الاستهلاك على المشروع
   vars: {C: 150000, R: 120000, O: 60000, t: 0.20, i: 0.12}
@@ -498,6 +501,7 @@ items:
 
 - id: c08-ex-scenarios
   kind: example
+  follows: c08-ex-sensitivity
   title: |
     ثلاثة سيناريوهات
   vars: {C: 150000, W: 15000, R: 120000, O: 60000, M: 20000, t: 0.20, i: 0.12}

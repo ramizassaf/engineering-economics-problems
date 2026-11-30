@@ -14,6 +14,7 @@ items:
 
 - id: c05-e-02
   kind: problem
+  follows: c05-e-01
   part: E
   vars: {B: 48000, n: 6, i: 0.10}
   random: {B: [10000, 100000, 1000], n: [3, 10, 1], i: [0.05, 0.15, 0.01]}
@@ -83,6 +84,7 @@ items:
 
 - id: c05-e-05
   kind: problem
+  follows: c05-e-04
   part: E
   vars: {O: 150000, A: 40000, X: 10000}
   random: {O: [50000, 300000, 5000], A: [0, 80000, 5000], X: [0, 30000, 1000]}

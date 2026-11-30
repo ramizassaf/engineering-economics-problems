@@ -22,6 +22,7 @@ items:
 
 - id: c05-c-02
   kind: problem
+  follows: c05-c-01
   part: C
   vars: {B: 40000, n: 5, k: 3}
   random: {B: [10000, 90000, 1000], n: [4, 10, 1], k: [2, 4, 1]}
@@ -39,6 +40,7 @@ items:
 
 - id: c05-c-03
   kind: problem
+  follows: c05-c-02
   part: C
   vars: {B: 40000, n: 5, k: 3}
   random: {B: [10000, 90000, 1000], n: [4, 10, 1], k: [2, 4, 1]}

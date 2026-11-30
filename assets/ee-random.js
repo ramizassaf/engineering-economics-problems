@@ -57,8 +57,38 @@
     return '<div class="ee-fig">' + EE.diagramSvg(it.diagram, env) + '</div>';
   }
 
+  // A follow-up problem ("for the previous problem ...") does not repeat its
+  // numbers, so it must use the numbers of the problem it follows. The items of
+  // one chain are drawn together: each takes the inputs already drawn for the
+  // items before it, and every box in the chain shows the new numbers.
+  const shows = {};   // id -> function(env or null) that redraws that box
+
+  function chainOf(bank, id) {
+    let root = id;
+    while (bank[root] && bank[root].follows && bank[bank[root].follows]) root = bank[root].follows;
+    const out = [root];
+    for (let k = 0; k < out.length; k++) {
+      Object.values(bank).forEach((x) => { if (x.follows === out[k]) out.push(x.id); });
+    }
+    return out.map((x) => bank[x]);
+  }
+
+  function drawChain(chain) {
+    const acc = {};
+    const envs = {};
+    for (const m of chain) {
+      const vals = EE.draw(m, Math.random);
+      for (const k of Object.keys(m.vars || {})) if (k in acc) vals[k] = acc[k];
+      const env = EE.compute(m, vals);
+      if (!Object.values(env).every((v) => typeof v !== 'number' || Number.isFinite(v))) throw new Error('bad');
+      for (const k of Object.keys(m.vars || {}).concat(Object.keys(m.random || {}))) acc[k] = env[k];
+      envs[m.id] = env;
+    }
+    return envs;
+  }
+
   // it is the bank entry when the item has random numbers, otherwise null.
-  function build(box, it) {
+  function build(box, it, bank) {
     const original = box.innerHTML;
     const kind = box.dataset.kind;
     const label = box.dataset.label;
@@ -86,17 +116,13 @@
     bOrig.hidden = true;
     bar.prepend(bNew, bOrig);
 
-    bNew.addEventListener('click', () => {
-      // A draw with no valid answer (a rate with no root, a value that is not
-      // finite) is thrown away and drawn again. After 20 failures, nothing changes.
-      let env = null;
-      for (let tries = 0; tries < 20 && !env; tries++) {
-        try {
-          const e = EE.compute(it, EE.draw(it, Math.random));
-          if (Object.values(e).every((v) => typeof v !== 'number' || Number.isFinite(v))) env = e;
-        } catch (err) { /* draw again */ }
+    function show(env) {
+      if (!env) {
+        body.innerHTML = original;
+        body.classList.remove('ee-random');
+        bOrig.hidden = true;
+        return;
       }
-      if (!env) return;
       let html;
       if (kind === 'example') {
         const title = it.title ? ': ' + EE.render(it.title.trim(), env) : '';
@@ -113,11 +139,22 @@
       fixMinus(body);
       body.classList.add('ee-random');
       bOrig.hidden = false;
+    }
+    shows[it.id] = show;
+
+    bNew.addEventListener('click', () => {
+      // A draw with no valid answer (a rate with no root, a value that is not
+      // finite) is thrown away and drawn again. After 20 failures, nothing changes.
+      const chain = chainOf(bank, it.id);
+      let envs = null;
+      for (let tries = 0; tries < 20 && !envs; tries++) {
+        try { envs = drawChain(chain); } catch (err) { /* draw again */ }
+      }
+      if (!envs) return;
+      chain.forEach((m) => { if (shows[m.id]) shows[m.id](envs[m.id]); });
     });
     bOrig.addEventListener('click', () => {
-      body.innerHTML = original;
-      body.classList.remove('ee-random');
-      bOrig.hidden = true;
+      chainOf(bank, it.id).forEach((m) => { if (shows[m.id]) shows[m.id](null); });
     });
   }
 
@@ -148,7 +185,7 @@
       const ch = 'ch' + box.dataset.id.slice(1, 3);
       const bank = await loadBank(ch);
       const it = bank[box.dataset.id] || null;
-      if (it || box.querySelector('.ee-en')) build(box, it);
+      if (it || box.querySelector('.ee-en')) build(box, it, bank);
     });
   });
 })();

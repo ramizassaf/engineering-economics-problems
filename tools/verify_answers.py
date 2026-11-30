@@ -1478,6 +1478,33 @@ CHECKS.update({
 })
 
 
+
+CHECKS.update({
+    "c06-e-02": {"a4": lambda v: (v["C1"] + 50 * (v["m1"] + v["m2"] + v["m3"])) / 250},
+    "c10-d-06": {"nb": lambda v: 1 + int(np.argmin([aw_flows([v["C"]] + [v["O1"] + v["G"] * k for k in range(n)], v["i"]) for n in range(1, 9)]))},
+    "c10-e-03": {"k": lambda v: sum(1 for m in (v["M1"], v["M2"], v["M3"], v["M4"]) if m < v["Ac"])},
+    "c11-e-13": {"EL": lambda v: v["p"] * v["H1"] + (1 - v["p"]) * max(v["Lc"], v["Ls"]) - v["CL"],
+                 "ES": lambda v: v["p"] * max(v["He"] - v["X"], v["Hn"]) + (1 - v["p"]) * v["L2"] - v["CS"]},
+    "c11-f-08": {"net": lambda v: v["S"] - v["T"]},
+    "c13-f-07": {"kw": lambda v: inc_bc_pick([(v["C1"], v["B1"]), (v["C2"], v["B2"]), (v["C3"], v["B3"])])},
+    "c14-b-06": {"c": lambda v: math.comb(int(v["n"]), 2)},
+    "c14-b-02": {"R2": lambda v: v["R4"] + v["a"]},
+    "c14-b-08": {"A3": lambda v: min(v["A2"], v["A1"] - 1000) + v["d"]},
+    "c14-f-08": {"w2": lambda v: v["p2"] / (v["p1"] + v["p2"] + v["p3"] + v["p4"])},
+    "c14-g-09": {"lo": lambda v: brentq(lambda w: v["c1"] * w + v["c2"] * (1 - w) - (1 - w), 0, 1),
+                 "hi": lambda v: brentq(lambda w: v["c1"] * w + v["c2"] * (1 - w) - w, 0, 1)},
+})
+
+
+def inc_bc_pick(alts):
+    """Mandatory project: start with the cheapest, accept each costlier one if dB/dC >= 1."""
+    order = sorted(range(len(alts)), key=lambda k: alts[k][0])
+    best = order[0]
+    for k in order[1:]:
+        if (alts[k][1] - alts[best][1]) / (alts[k][0] - alts[best][0]) >= 1:
+            best = k
+    return best + 1
+
 def mcda_best_simple(v):
     aws = [aw_flows([v["C%d" % k]] + [v["O%d" % k]] * int(v["n"]), v["i"]) for k in (1, 2, 3)]
     qs = [v["q1"], v["q2"], v["q3"]]

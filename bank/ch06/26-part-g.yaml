@@ -23,6 +23,7 @@ items:
 
 - id: c06-g-02
   kind: problem
+  follows: c06-g-01
   part: G
   vars: {v: 6, af: 8000, pb: 7.5}
   random: {v: [3, 10, 0.5], af: [1000, 20000, 1000], pb: [4, 12, 0.5]}
@@ -40,6 +41,7 @@ items:
 
 - id: c06-g-03
   kind: problem
+  follows: c06-g-02
   part: G
   vars: {Q: 5000, v: 6, af: 8000, pb: 7.5, rent: 600}
   random: {Q: [1000, 12000, 500], v: [3, 10, 0.5], af: [0, 20000, 1000], pb: [4, 12, 0.5], rent: [200, 1500, 50]}

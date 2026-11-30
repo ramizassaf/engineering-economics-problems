@@ -179,7 +179,7 @@ def build_chapter(ch: str):
     (ROOT / "appendices" / f"solutions-{ch}.qmd").write_text("\n".join(s_lines), encoding="utf-8")
 
     # ---- website bank: everything needed to redraw an item with new numbers
-    keep = ("id", "kind", "title", "vars", "random", "calc", "text", "solution", "options", "correct", "diagram", "diagram_caption",
+    keep = ("id", "kind", "follows", "title", "vars", "random", "calc", "text", "solution", "options", "correct", "diagram", "diagram_caption",
             "title_en", "text_en", "options_en")
     web = [{k2: it[k2] for k2 in keep if k2 in it} for it in items if it.get("random")]
     (ROOT / "assets" / "bank").mkdir(parents=True, exist_ok=True)

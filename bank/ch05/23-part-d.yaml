@@ -41,6 +41,7 @@ items:
 
 - id: c05-d-03
   kind: problem
+  follows: c05-d-02
   part: D
   vars: {B: 30000, S: 3000, n: 6, k: 3}
   random: {B: [10000, 80000, 1000], S: [0, 8000, 500], n: [4, 10, 1], k: [2, 4, 1]}
