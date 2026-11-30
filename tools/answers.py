@@ -31,7 +31,7 @@ def final_answer(it, env):
     marks = re.findall(r"\[\[([A-Za-z_]\w*)\|([^\]]*)\]\]", it.get("solution", ""))
     for var, fmt in reversed(marks):
         if var in calc_vars and var not in given:
-            if fmt == "f4" and isinstance(env[var], float) and abs(env[var]) >= 100:
+            if fmt in ("f4", "4", "r") and not isinstance(env[var], str) and abs(env[var]) >= 100:
                 fmt = "2"
             text = render(f"[[{var}|{fmt}]]", env).strip()
             if 0 < len(text) <= 24 and re.search(r"\d", text):

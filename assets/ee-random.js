@@ -131,7 +131,7 @@
                enBlock('**Example ' + label + titleEn + '**\n\n', statementEn(it, env)) +
                '<details class="ee-sol"><summary>إظهار الحل</summary>' + md(solution(it, env)) + '</details>';
       } else {
-        html = md('**' + label + '** ' + statement(it, env)) + figure(it, env) +
+        html = md('<span class="ee-pnum">' + label + '</span> ' + statement(it, env)) + figure(it, env) +
                enBlock('**' + label + '** ', statementEn(it, env)) +
                '<details class="ee-sol"><summary>إظهار الحل</summary>' + md(solution(it, env)) + '</details>';
       }
