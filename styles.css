@@ -88,3 +88,15 @@ main table { display: block; max-width: 100%; overflow-x: auto; }
 .ee-opener li { margin: 0.25rem 0; }
 .ee-opener li a { text-decoration: none; color: #12324E; background: rgba(255,255,255,0.85); padding: 0 0.2rem; }
 .ee-opener .ee-open-num { display: inline-block; min-width: 2.6em; color: #b8902f; font-weight: 700; }
+
+/* Problem numbers: a small gold label, so 3.117 (a problem) does not read like 3.10.11 (a section) */
+.ee-pnum {
+  display: inline-block;
+  background: #f6e6bf;
+  color: #12324e;
+  font-weight: 700;
+  padding: 0 0.4em;
+  border-radius: 4px;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
