@@ -1258,7 +1258,7 @@ PW = -90\mathord{,}000 + 36\mathord{,}062.64 + 42\mathord{,}241.08 = -11\mathord
 <section id="sec-3-python" class="level2" data-number="3.9">
 <h2 data-number="3.9" class="anchored" data-anchor-id="sec-3-python"><span class="header-section-number">3.9</span> Python: مقارنة البدائل</h2>
 <p>هذا البرنامج يقارن آلتين بأعمار مختلفة بالقيمة السنوية. الدالة pmt تحسب تكلفة استرداد رأس المال، والإشارات فيها تتبع قاعدة Excel:</p>
-<div id="4e6cbc27" class="cell" data-execution_count="1">
+<div id="f62c756d" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.12</span></span>
@@ -1276,7 +1276,7 @@ B: CR =   6803.87   AW =   9803.87</code></pre>
 </div>
 </div>
 <p>والبرنامج التالي يحول نسبة اسمية إلى فعلية لعدة نسب، ويبين أن الفرق يكبر مع ارتفاع النسبة:</p>
-<div id="714c8ef0" class="cell" data-execution_count="2">
+<div id="716989de" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> r <span class="kw">in</span> [<span class="fl">0.06</span>, <span class="fl">0.09</span>, <span class="fl">0.12</span>, <span class="fl">0.15</span>, <span class="fl">0.18</span>]:</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    ia <span class="op">=</span> (<span class="dv">1</span> <span class="op">+</span> r <span class="op">/</span> <span class="dv">12</span>) <span class="op">**</span> <span class="dv">12</span> <span class="op">-</span> <span class="dv">1</span></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"nominal </span><span class="sc">{</span>r<span class="sc">:5.1%}</span><span class="ss">   effective </span><span class="sc">{</span>ia<span class="sc">:6.2%}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1655,7 +1655,7 @@ i_m = (1 + 0.1)^{1/12} - 1 = 0.80\%
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>a</mi></msub><mo>=</mo><msup><mi>e</mi><mn>0.08</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>8.33</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
 i_a = e^{0.08} - 1 = 8.33\%
 </annotation></semantics></math></p>
-<p>الحساب الشهري يعطي 8.30%. الفرق 0.03% نقطة مئوية فقط.</p>
+<p>الحساب الشهري يعطي 8.30%. الفرق 0.03 نقطة مئوية فقط.</p>
 <p>في Excel:</p>
 <pre class="excel"><code>=(1+0.08/12)^12-1</code></pre>
 </details>
@@ -2628,11 +2628,11 @@ R = 35\mathord{,}000\,(A/P,\ 12\%,\ 6) - 0\,(A/F,\ 12\%,\ 6) = 8\mathord{,}512.9
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>6.17</mn></mrow><annotation encoding="application/x-tex">
 n = 6.17
 </annotation></semantics></math></p>
-<p>إذا كان عمر المشروع أقل من 7 سنة فهو مرفوض.</p>
+<p>إذا كان عمر المشروع أقل من 7 سنوات فهو مرفوض.</p>
 </details>
 </div>
 <div id="prob-3-99" class="ee-item" data-id="c03-h-05" data-kind="problem" data-label="3.99">
-<p><span class="ee-pnum">3.99</span> طريقتان لإنتاج قطعة. الطريقة أ تحتاج قالبا بتكلفة 2,000 دينار، وتكلفة القطعة 12 دينار. الطريقة ب تحتاج قالبا بتكلفة 6,000 دينار، وتكلفة القطعة 8 دينار. عمر القالب 5 سنوات. ما عدد القطع السنوي الذي تتساوى عنده الطريقتان بنسبة 10%؟</p>
+<p><span class="ee-pnum">3.99</span> طريقتان لإنتاج قطعة. الطريقة أ تحتاج قالبا بتكلفة 2,000 دينار، وتكلفة القطعة 12 دينار. الطريقة ب تحتاج قالبا بتكلفة 6,000 دينار، وتكلفة القطعة 8 دنانير. عمر القالب 5 سنوات. ما عدد القطع السنوي الذي تتساوى عنده الطريقتان بنسبة 10%؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>التكلفة السنوية لكل طريقة تساوي تكلفة استرداد القالب، زائد تكلفة القطعة مضروبة في عدد القطع x:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>12</mn><mspace width="0.167em"></mspace><mi>x</mi><mo>=</mo><mn>6</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>8</mn><mspace width="0.167em"></mspace><mi>x</mi></mrow><annotation encoding="application/x-tex">

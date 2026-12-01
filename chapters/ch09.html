@@ -724,7 +724,10 @@ PW = 12\mathord{,}000\,(P/A,\ 13.42\%,\ 5) = 41\mathord{,}777.82
 <p><strong>مثال 9.7: تكلفة ترتفع مع التضخم</strong></p>
 <p>صيانة خط إنتاج تكلف 5,000 دينار في نهاية السنة الأولى، وترتفع مع التضخم 5% كل سنة، لمدة 8 سنوات. الحد الأدنى للعائد الحقيقي 6%. ما القيمة الحالية للصيانة؟</p>
 <p><strong>الحل:</strong></p>
-<p><strong>بالدينار الفعلي:</strong> سلسلة متدرجة نسبيا، كما في الفصل الثاني، بالنسبة السوقية 11.30%:</p>
+<p><strong>بالدينار الفعلي:</strong> سلسلة متدرجة نسبيا بالنسبة السوقية 11.30%. نكتب معاملها، القيمة الحالية لسلسلة أولها 1 في السنة الأولى وتنمو بنسبة ثابتة، بهذا الرمز، ومعادلته من <a href="ch02.html#sec-2-geometric" class="quarto-xref"><span>القسم 2.8</span></a>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><msub><mi>A</mi><mn>1</mn></msub><mo>,</mo><mspace width="0.222em"></mspace><mi>g</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>i</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mi>g</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>i</mi></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>n</mi></msup></mrow><mrow><mi>i</mi><mo>−</mo><mi>g</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">
+(P/A_1,\ g,\ i,\ n) = \frac{1 - \left(\frac{1+g}{1+i}\right)^n}{i - g}
+</annotation></semantics></math></p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mn>5</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><msub><mi>A</mi><mn>1</mn></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>11.30</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>29</mn><mi>,</mi><mn>570.45</mn></mrow><annotation encoding="application/x-tex">
 PW = 5\mathord{,}000\,(P/A_1,\ 5\%,\ 11.30\%,\ 8) = 29\mathord{,}570.45
 </annotation></semantics></math></p>
@@ -960,7 +963,7 @@ i_{\mathrm{dollar}} = \frac{1.1200}{1.0400} - 1 = 7.69\%
 <section id="sec-9-python" class="level2" data-number="9.9">
 <h2 data-number="9.9" class="anchored" data-anchor-id="sec-9-python"><span class="header-section-number">9.9</span> Python: الطريقتان معا</h2>
 <p>هذا البرنامج يقيم مشروعا بالطريقتين، ويبين أن النتيجة واحدة. ثم يعيد الحساب بخطأ شائع: وفر بأسعار اليوم مع نسبة سوقية.</p>
-<div id="54013c6e" class="cell" data-execution_count="1">
+<div id="40aed550" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>C, R, n <span class="op">=</span> <span class="dv">50000</span>, <span class="dv">16000</span>, <span class="dv">4</span></span>
@@ -1052,7 +1055,7 @@ f = \left(\frac{I_n}{I_0}\right)^{1/n} - 1
 </details>
 </div>
 <div id="prob-9-6" class="ee-item" data-id="c09-a-06" data-kind="problem" data-label="9.6">
-<p><span class="ee-pnum">9.6</span> مشروع يرتفع إيراده وتكاليفه مع التضخم بالضبط. لماذا تنخفض قيمته الحالية بعد الضريبة مع التضخم؟</p>
+<p><span class="ee-pnum">9.6</span> مشروع يرتفع إيراده وتكاليفه مع التضخم بالضبط، والعائد الحقيقي الذي تطلبه الشركة ثابت. لماذا تنخفض قيمته الحالية بعد الضريبة مع التضخم؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>لأن الاستهلاك محسوب على الثمن الأصلي ولا يرتفع مع الأسعار. وفره الضريبي يفقد قوة شرائه، فترتفع الضريبة الحقيقية.</p>
 </details>
@@ -1292,7 +1295,7 @@ f = \frac{1 + 0.1}{1 + 0.04} - 1 = 5.77\%
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mo>′</mo></msup><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mn>0.25</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>0.18</mn></mrow></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mn>5.93</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
 i' = \frac{1 + 0.25}{1 + 0.18} - 1 = 5.93\%
 </annotation></semantics></math></p>
-<p>التقريب 7.00%. الخطأ 1.07% نقطة مئوية. عندما تكون النسب كبيرة، استخدم العلاقة الدقيقة.</p>
+<p>التقريب 7.00%. الخطأ 1.07 نقطة مئوية. عندما تكون النسب كبيرة، استخدم العلاقة الدقيقة.</p>
 </details>
 </div>
 <div id="prob-9-30" class="ee-item" data-id="c09-c-05" data-kind="problem" data-label="9.30">
@@ -1886,7 +1889,7 @@ PW = 9\mathord{,}657.78
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1</mn><mo>+</mo><mn>0.2115</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>0.08</mn></mrow></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mn>12.18</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
 \frac{1 + 0.2115}{1 + 0.08} - 1 = 12.18\%
 </annotation></semantics></math></p>
-<p>المعدل الحقيقي انخفض 1.26% نقطة مئوية بسبب التضخم وحده.</p>
+<p>المعدل الحقيقي انخفض 1.26 نقطة مئوية بسبب التضخم وحده.</p>
 </details>
 </div>
 <div id="prob-9-67" class="ee-item" data-id="c09-f-04" data-kind="problem" data-label="9.67">
@@ -2449,7 +2452,7 @@ D5 =D2 - D3 - D4
 </details>
 </div>
 <div id="prob-9-94" class="ee-item" data-id="c09-i-02" data-kind="problem" data-label="9.94">
-<p><span class="ee-pnum">9.94</span> وفر مشروع مقدر بأسعار اليوم، ويرتفع مع التضخم. بأي نسبة نخصمه؟</p>
+<p><span class="ee-pnum">9.94</span> وفر مشروع مقدر بأسعار اليوم، أي بالدينار الثابت، ولم يحول إلى دنانير فعلية. بأي نسبة نخصمه كما هو؟</p>
 <p>أ) النسبة السوقية<br>
 ب) النسبة الحقيقية<br>
 ج) نسبة التضخم<br>
@@ -2483,7 +2486,7 @@ D5 =D2 - D3 - D4
 </details>
 </div>
 <div id="prob-9-97" class="ee-item" data-id="c09-i-05" data-kind="problem" data-label="9.97">
-<p><span class="ee-pnum">9.97</span> مشروع يرتفع إيراده وتكاليفه مع التضخم بالضبط. ماذا يحدث لقيمته الحالية بعد الضريبة إذا ارتفع التضخم؟</p>
+<p><span class="ee-pnum">9.97</span> مشروع يرتفع إيراده وتكاليفه مع التضخم بالضبط، والعائد الحقيقي الذي تطلبه الشركة ثابت. ماذا يحدث لقيمته الحالية بعد الضريبة إذا ارتفع التضخم؟</p>
 <p>أ) ترتفع<br>
 ب) لا تتغير<br>
 ج) تنخفض<br>
@@ -2724,14 +2727,14 @@ PW_{import} = 63\mathord{,}900 + 6\mathord{,}480\,(P/A_1,\ 8\%,\ 12\%,\ 6) + 6\m
 <p>هذه الحالة تتكرر في آخر كل فصل: نفس الشركة ونفس المشروع، وفي كل فصل سؤال جديد بأداة الفصل. الأرقام ثابتة حتى تبني على أجوبة الفصول السابقة.</p>
 <div id="prob-9-106" class="ee-item" data-id="c09-r-01" data-kind="problem" data-label="9.106">
 <p><span class="ee-pnum">9.106</span> <strong>الحالة المتصلة: مصنع الوادي للعصائر في نابلس</strong></p>
-<p>الحد الأدنى 12% نسبة سوقية. التضخم المتوقع 4% سنويا، والإيراد والتشغيل يرتفعان معه، فصافي الدخل قبل الضريبة 85,000 دينار بأسعار اليوم يرتفع 4% كل سنة. الاستهلاك ثابت بالقانون، 30,000 دينار في السنة، وقيمة البيع 30,000 دينار فعلي. الضريبة 15%. لتبسيط المقارنة نترك رأس المال العامل.</p>
-<p>(أ) ما الحد الأدنى الحقيقي؟ (ب) احسب القيمة الحالية بالدنانير الفعلية، وقارنها بها بدون تضخم.</p>
+<p>الحد الأدنى 12% نسبة سوقية. التضخم المتوقع 4% سنويا، والإيراد والتشغيل يرتفعان معه، فالإيراد ناقص التشغيل، 85,000 دينار بأسعار اليوم قبل الاستهلاك والضريبة، يرتفع 4% كل سنة. الاستهلاك ثابت بالقانون، 30,000 دينار في السنة، وقيمة البيع 30,000 دينار فعلي. الضريبة 15%. لتبسيط المقارنة نترك رأس المال العامل.</p>
+<p>(أ) ما الحد الأدنى الحقيقي؟ (ب) احسب القيمة الحالية بالدنانير الفعلية. (ج) قارنها بالقيمة الحالية لو لم يكن هناك تضخم. هل يضر التضخم المشروع أم ينفعه؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>(أ)</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mo>′</mo></msup><mo>=</mo><mfrac><mn>1.12</mn><mn>1.04</mn></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mn>7.69</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">
 i' = \frac{1.12}{1.04} - 1 = 7.69\%
 </annotation></semantics></math></p>
-<p>(ب) صافي الدخل بعد الضريبة ينمو 4%، وأوله في السنة 1:</p>
+<p>(ب) الإيراد ناقص التشغيل بعد الضريبة ينمو 4%، وأوله في السنة 1:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>85</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.85</mn><mo>×</mo><mn>1.04</mn><mo>=</mo><mn>75</mn><mi>,</mi><mn>140.00</mn></mrow><annotation encoding="application/x-tex">
 85{,}000 \times 0.85 \times 1.04 = 75\mathord{,}140.00
 </annotation></semantics></math></p>
@@ -2743,7 +2746,11 @@ i' = \frac{1.12}{1.04} - 1 = 7.69\%
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>W</mi><mo>=</mo><mi>−</mi><mn>270</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>420</mn><mi>,</mi><mn>087.00</mn><mo>+</mo><mn>4</mn><mo>,</mo><mn>500</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>30</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>184</mn><mi>,</mi><mn>557.87</mn></mrow><annotation encoding="application/x-tex">
 PW = -270{,}000 + 420\mathord{,}087.00 + 4{,}500\,(P/A,\ 12\%,\ 8) + 30{,}000\,(P/F,\ 12\%,\ 8) = 184\mathord{,}557.87
 </annotation></semantics></math></p>
-<p>بدون تضخم كانت 123,382.85 دينار. التضخم يرفع القيمة هنا لأن الإيراد والتشغيل يرتفعان معه، والحد الأدنى السوقي يتضمنه أصلا. لو بقيت الأسعار ثابتة والحد الأدنى 12%، لكنا نخصم دنانير ثابتة بنسبة سوقية، وهذا خطأ.</p>
+<p>(ج) بدون تضخم يبقى العائد الحقيقي الذي تطلبه الشركة 7.69%، فهو الحد الأدنى. كل التدفقات ثابتة، والبيع 30,000 دينار:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mn>0</mn></msub><mo>=</mo><mi>−</mi><mn>270</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>76</mn><mo>,</mo><mn>750</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7.69</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>30</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>7.69</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>192</mn><mi>,</mi><mn>833.85</mn></mrow><annotation encoding="application/x-tex">
+PW_0 = -270{,}000 + 76{,}750\,(P/A,\ 7.69\%,\ 8) + 30{,}000\,(P/F,\ 7.69\%,\ 8) = 192\mathord{,}833.85
+</annotation></semantics></math></p>
+<p>التضخم يخفض القيمة الحالية بمقدار 8,275.97 دينار. الإيراد والتشغيل يرتفعان مع الأسعار، فقيمتهما الحقيقية لا تتغير. لكن الوفر الضريبي من الاستهلاك، 4,500 دينار في السنة، وقيمة البيع، 30,000 دينار، ثابتان بالدينار الفعلي، فتنخفض قيمتهما الحقيقية كل سنة. لا تقارن بخصم التدفقات الثابتة بالنسبة السوقية 12%، فهذا يخلط دنانير ثابتة بنسبة سوقية.</p>
 <p>في Excel، صف لكل سنة k من 1 إلى 8:</p>
 <pre class="excel"><code>=(85000*1.04^A2*0.85+0.15*30000)/1.12^A2</code></pre>
 </details>

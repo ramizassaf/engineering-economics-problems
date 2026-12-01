@@ -500,7 +500,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>15</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>45</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
 60\mathord{,}000 - 15\mathord{,}000 = 45\mathord{,}000
 </annotation></semantics></math></p>
-<p>وهو يساوي ثمن الجديدة ناقص قيمة القديمة بأرقامنا:</p>
+<p>ونقارنه بصافي ما تدفعه إذا باعت القديمة بقيمتها السوقية واشترت الجديدة نقدا:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>56</mn><mi>,</mi><mn>900</mn><mo>−</mo><mn>12</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>44</mn><mi>,</mi><mn>900</mn></mrow><annotation encoding="application/x-tex">
 56\mathord{,}900 - 12\mathord{,}000 = 44\mathord{,}900
 </annotation></semantics></math></p>
@@ -570,7 +570,7 @@ C_{max} = \frac{12\mathord{,}363.75 - 4\mathord{,}000 + 5\mathord{,}000\,(A/F,\ 
 </annotation></semantics></math></p>
 <p>إذا عرض الوكيل الجديدة بأقل من 46,952.51 دينار، فالاستبدال الآن مجد. هذا الرقم يفيد في التفاوض أكثر من مقارنة سعر واحد.</p>
 <p>في Excel، بعد حساب القيمة السنوية للقديمة في B10، والحد الأدنى في B1، وعمر الجديدة في B6، وتشغيلها في B7، وبيعها في B8:</p>
-<pre class="excel"><code>=PV(B1,B6,-(B10-B7),B8)</code></pre>
+<pre class="excel"><code>=PV(B1,B6,-(B10-B7),-B8)</code></pre>
 <p>الدالة PV تحول الفرق السنوي إلى قيمة حالية، وتضيف القيمة الحالية للبيع في النهاية.</p>
 </div>
 <div id="ex-10-5" class="ee-item" data-id="c10-ex-minvalue" data-kind="example" data-label="10.5">
@@ -590,7 +590,7 @@ M^* = \frac{9\mathord{,}133.34 - 6\mathord{,}500 + 1\mathord{,}500\,(A/F,\ 10\%,
 </annotation></semantics></math></p>
 <p>إذا عرض التاجر أكثر من 9,371.86 دينار، فالاحتفاظ بالقديمة يحبس مالا كثيرا فيها، والاستبدال أفضل. وإذا عرض أقل، تحتفظ بها الشركة.</p>
 <p>في Excel، مع القيمة السنوية للجديدة في B10، والحد الأدنى في B1، وعمر القديمة في B2، وتشغيلها في B3، وبيعها في B4:</p>
-<pre class="excel"><code>=PV(B1,B2,-(B10-B3),B4)</code></pre>
+<pre class="excel"><code>=PV(B1,B2,-(B10-B3),-B4)</code></pre>
 </div>
 <div id="ex-10-6" class="ee-item" data-id="c10-ex-lease" data-kind="example" data-label="10.6">
 <p><strong>مثال 10.6: المتحدي بالاستئجار</strong></p>
@@ -690,7 +690,7 @@ AW_n = C\,(A/P,\ i,\ n) - S_n\,(A/F,\ i,\ n) + O_1 + G\,(A/G,\ i,\ n)
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>W</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>24</mn><mi>,</mi><mn>000</mn></mrow><mi>n</mi></mfrac><mo>+</mo><mn>3</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>1</mn><mi>,</mi><mn>200</mn><mo>×</mo><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">
 AW(n) = \frac{24\mathord{,}000}{n} + 3\mathord{,}000 + 1\mathord{,}200 \times \frac{n - 1}{2}
 </annotation></semantics></math></p>
-<p>الحد الأول ينزل مع العمر، والثالث يصعد. أقل مجموع عندما يتساويان في الميل:</p>
+<p>الحد الأول ينزل مع العمر، والثالث يصعد. أقل مجموع عند العمر الذي يتساوى فيه نقص الحد الأول مع زيادة الحد الثالث:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mo>*</mo></msup><mo>=</mo><msqrt><mfrac><mrow><mn>2</mn><mo>×</mo><mn>24</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>1</mn><mi>,</mi><mn>200</mn></mrow></mfrac></msqrt><mo>=</mo><mn>6.32</mn></mrow><annotation encoding="application/x-tex">
 n^* = \sqrt{\frac{2 \times 24\mathord{,}000}{1\mathord{,}200}} = 6.32
 </annotation></semantics></math></p>
@@ -811,8 +811,8 @@ AW(n) = 12\mathord{,}000\,(A/P,\ 10\%,\ n) - S_n\,(A/F,\ 10\%,\ n) + 6\mathord{,
 C2 =PMT($F$5,A2,-$F$1,B2)+$F$3+$F$4*(1/$F$5-A2/((1+$F$5)^A2-1))</code></pre>
 <p>الحد الأخير في C2 هو معامل A/G.</p>
 </div>
-<p>هذه القاعدة تعمل عندما تكون التكاليف الحدية متزايدة سنة بعد سنة، وهذا الشائع. إذا كانت السنة الأولى مكلفة ثم تنخفض التكاليف، مثل آلة تفقد جزءا كبيرا من قيمتها في سنتها الأولى معنا، نحسب القيمة السنوية للمدافع على سنواته الباقية، ونقارنها بالمتحدي.</p>
-<p><a href="#fig-10-2" class="quarto-xref">شكل&nbsp;<span>10.3</span></a> يطبق القاعدة على مدافع قيمته السوقية اليوم 12,000 دينار. كل عمود التكلفة الحدية لسنة احتفاظ أخرى: ما يخسره من قيمته السوقية، والفائدة على قيمته، وتشغيله. القيمة السنوية للمتحدي عند عمره الاقتصادي 11,800 دينار. السنتان الأولى والثانية أرخص منها، والثالثة أغلى. القرار: نحتفظ بالمدافع سنتين، ثم نستبدله.</p>
+<p>هذه القاعدة تعمل عندما تكون التكاليف الحدية متزايدة سنة بعد سنة، وهذا الشائع. إذا كانت السنة الأولى مكلفة ثم تنخفض التكاليف، مثل آلة تفقد جزءا كبيرا من قيمتها في السنة الأولى من الاحتفاظ بها، نحسب القيمة السنوية للمدافع على سنواته الباقية، ونقارنها بالمتحدي.</p>
+<p><a href="#fig-10-2" class="quarto-xref">شكل&nbsp;<span>10.3</span></a> يطبق القاعدة على مدافع قيمته السوقية اليوم 12,000 دينار، وتنخفض قيمته السوقية 20% كل سنة. تشغيله في السنة الأولى 7,000 دينار، ويزيد 1,800 دينار كل سنة، والحد الأدنى 10%. كل عمود التكلفة الحدية لسنة احتفاظ أخرى: ما يخسره من قيمته السوقية، والفائدة على قيمته، وتشغيله. القيمة السنوية للمتحدي عند عمره الاقتصادي 11,800 دينار. السنتان الأولى والثانية أرخص منها، والثالثة أغلى. القرار: نحتفظ بالمدافع سنتين، ثم نستبدله.</p>
 <div id="fig-10-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-10-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -889,7 +889,7 @@ AW_1 = (10\mathord{,}000 + 18\mathord{,}000)\,(A/P,\ 10\%,\ 6) + 7\mathord{,}000
 AW_2 = 45\mathord{,}000\,(A/P,\ 10\%,\ 6) + 6\mathord{,}000 = 16\mathord{,}332.33
 </annotation></semantics></math></p>
 <p>الاستبدال بآلة كبيرة أرخص سنويا بفرق 596.67 دينار. لو نسينا القيمة السوقية للقديمة، لبدا البديل الأول أرخص مما هو.</p>
-<p>في Excel، مع الحد الأدنى في B1 والعمر في B2:</p>
+<p>في Excel، مع الحد الأدنى في B1، والعمر في B2، والقيمة السوقية للقديمة في B3، وثمن الصغيرة في B4، وتشغيل القديمة في B5، وتشغيل الصغيرة في B6، وثمن الكبيرة في B7، وتشغيلها في B8:</p>
 <pre class="excel"><code>=PMT(B1,B2,-(B3+B4))+B5+B6
 =PMT(B1,B2,-B7)+B8</code></pre>
 </div>
@@ -968,7 +968,7 @@ AW_c = 40\mathord{,}000\,(A/P,\ 10\%,\ 5) + 5\mathord{,}000\,(1 - 0.2) - 0.2 \ti
 <section id="sec-10-python" class="level2" data-number="10.8">
 <h2 data-number="10.8" class="anchored" data-anchor-id="sec-10-python"><span class="header-section-number">10.8</span> Python: جدول العمر الاقتصادي</h2>
 <p>هذا البرنامج يحسب القيمة السنوية لكل عمر ممكن، ويطبع العمر الاقتصادي:</p>
-<div id="5df57677" class="cell" data-execution_count="1">
+<div id="817761e2" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>C, O1, G, i <span class="op">=</span> <span class="dv">40000</span>, <span class="dv">6000</span>, <span class="dv">2000</span>, <span class="fl">0.10</span></span>
@@ -1731,7 +1731,7 @@ AW_3 = 17\mathord{,}432.02, \qquad AW_8 = 19\mathord{,}017.03
 </details>
 </div>
 <div id="prob-10-49" class="ee-item" data-id="c10-d-11" data-kind="problem" data-label="10.49">
-<p><span class="ee-pnum">10.49</span> متحديان بدون قيمة بيع. أ: ثمنه 30,000 دينار، وتشغيله 4,000 دينار ويزيد 2,500 دينار سنويا. ب: ثمنه 45,000 دينار، وتشغيله 3,000 دينار ويزيد 1,000 دينار سنويا. الحد الأدنى 10%. احسب القيمة السنوية لكل منهما عند عمره الاقتصادي، وقرر أيهما أفضل. جرب لأ الأعمار 1 إلى 6، ولب الأعمار 4 و6 و8 و10 و12.</p>
+<p><span class="ee-pnum">10.49</span> متحديان بدون قيمة بيع. أ: ثمنه 30,000 دينار، وتشغيله 4,000 دينار ويزيد 2,500 دينار سنويا. ب: ثمنه 45,000 دينار، وتشغيله 3,000 دينار ويزيد 1,000 دينار سنويا. الحد الأدنى 10%. احسب القيمة السنوية لكل منهما عند عمره الاقتصادي، وقرر أيهما أفضل. جرب للمتحدي أ الأعمار 1 إلى 6، وللمتحدي ب الأعمار 4 و6 و8 و10 و12.</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <table class="caption-top table">
 <thead>
@@ -1790,11 +1790,11 @@ AW_3 = 17\mathord{,}432.02, \qquad AW_8 = 19\mathord{,}017.03
 </details>
 </div>
 <div id="prob-10-51" class="ee-item" data-id="c10-d-13" data-kind="problem" data-label="10.51">
-<p><span class="ee-pnum">10.51</span> آلة تكلف 26,000 دينار بدون قيمة بيع، وتشغيلها ثابت 4,000 دينار. في السنة الثالثة تحتاج إصلاحا كبيرا يكلف 9,000 دينار. الحد الأدنى 10%. احسب القيمة السنوية للأعمار 1 إلى 5. هل يستحق إجراء الإصلاح؟</p>
+<p><span class="ee-pnum">10.51</span> آلة تكلف 26,000 دينار بدون قيمة بيع، وتشغيلها ثابت 4,000 دينار. في نهاية السنة الثانية تحتاج إصلاحا كبيرا يكلف 9,000 دينار حتى تستمر في العمل. إذا استبدلناها بعد سنتين، لا ندفع الإصلاح. الحد الأدنى 10%. احسب القيمة السنوية للأعمار 1 إلى 5. هل يستحق إجراء الإصلاح؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
-<p>من عمر 3 فما فوق تدخل تكلفة الإصلاح:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>n</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>26</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>9</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>4</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
-AW_n = \left(26\mathord{,}000 + 9\mathord{,}000\,(P/F,\ 10\%,\ 3)\right)(A/P,\ 10\%,\ n) + 4\mathord{,}000
+<p>من عمر 3 فما فوق تدخل تكلفة الإصلاح في نهاية السنة الثانية:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mi>n</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>26</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>9</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>4</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+AW_n = \left(26\mathord{,}000 + 9\mathord{,}000\,(P/F,\ 10\%,\ 2)\right)(A/P,\ 10\%,\ n) + 4\mathord{,}000
 </annotation></semantics></math></p>
 <table class="caption-top table">
 <thead>
@@ -1812,9 +1812,9 @@ AW_n = \left(26\mathord{,}000 + 9\mathord{,}000\,(P/F,\ 10\%,\ 3)\right)(A/P,\ 1
 <td>القيمة السنوية</td>
 <td>32,600</td>
 <td>18,981</td>
-<td>17,174</td>
-<td>14,335</td>
-<td>12,642</td>
+<td>17,446</td>
+<td>14,549</td>
+<td>12,821</td>
 </tr>
 </tbody>
 </table>
@@ -2663,7 +2663,7 @@ F2     =4000 - 8000
 </details>
 </div>
 <div id="prob-10-96" class="ee-item" data-id="c10-i-05" data-kind="problem" data-label="10.96">
-<p><span class="ee-pnum">10.96</span> مدافع وقيمته الدفترية أعلى من سعره في السوق. بعد الضريبة، قيمته في التحليل:</p>
+<p><span class="ee-pnum">10.96</span> شركة رابحة تدفع الضريبة، ولها مدافع قيمته الدفترية أعلى من سعره في السوق. بعد الضريبة، قيمته في التحليل:</p>
 <p>أ) أقل من سعره<br>
 ب) تساوي سعره<br>
 ج) أعلى من سعره<br>
