@@ -678,10 +678,10 @@ PW_{7} = -60\mathord{,}000 + 17\mathord{,}000\,(P/A,\ 12\%,\ 7) = 17\mathord{,}5
 \sigma_{PW} = 7\mathord{,}223.06
 </annotation></semantics></math></p>
 <p><strong>احتمال الخسارة:</strong> نحسب عدد الانحرافات المعيارية بين الصفر والقيمة المتوقعة، ثم نقرأ الاحتمال من التوزيع الطبيعي المعياري:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mfrac><mrow><mn>0</mn><mo>−</mo><mn>9</mn><mi>,</mi><mn>368.90</mn></mrow><mrow><mn>7</mn><mi>,</mi><mn>223.06</mn></mrow></mfrac><mo>=</mo><mi>−</mi><mn>1.30</mn></mrow><annotation encoding="application/x-tex">
-z = \frac{0 - 9\mathord{,}368.90}{7\mathord{,}223.06} = -1.30
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mfrac><mrow><mn>0</mn><mo>−</mo><mn>9</mn><mi>,</mi><mn>368.90</mn></mrow><mrow><mn>7</mn><mi>,</mi><mn>223.06</mn></mrow></mfrac><mo>=</mo><mi>−</mi><mn>1.2971</mn></mrow><annotation encoding="application/x-tex">
+z = \frac{0 - 9\mathord{,}368.90}{7\mathord{,}223.06} = -1.2971
 </annotation></semantics></math></p>
-<pre class="excel"><code>=NORM.S.DIST(-1.30, TRUE)</code></pre>
+<pre class="excel"><code>=NORM.S.DIST(-1.2971, TRUE)</code></pre>
 <p>احتمال الخسارة 9.73%.</p>
 <p>إذا كانت التدفقات مرتبطة، فالسنة الجيدة تتبعها سنة جيدة، يكون الانحراف المعياري أكبر من هذا، والمخاطرة أعلى.</p>
 </div>
@@ -1013,7 +1013,7 @@ E(PW) = 0.60 \times 79\mathord{,}078.68 + 0.40 \times -118\mathord{,}181.82 = 17
 <p>الخيار يرفع قيمة المشروع، لأن البيع في حالة الفشل أفضل من الاستمرار. لذلك تفضل الشركات المعدات التي يمكن بيعها بسهولة لمشاريع غير مؤكدة.</p>
 </div>
 <p>الخيار له قيمة فقط إذا كان قد يغير القرار. إذا كانت الشركة ستستثمر في كل الحالات، أو لن تستثمر في أي حالة، فقيمة الخيار صفر. ولهذا تزيد قيمة الخيار كلما زادت المخاطرة: النتائج البعيدة عن المتوسط هي التي يحمينا منها الخيار أو يسمح لنا باستغلالها.</p>
-<p><a href="#fig-11-4" class="quarto-xref">شكل&nbsp;<span>11.3</span></a> يبين مصدر قيمة الخيار. مشروع قد يفشل فيخسر 40,000 دينار، أو ينجح فيربح 50,000 دينار. إذا استطاعت الشركة إيقافه وبيع أصوله عند الفشل، تصبح خسارتها 8,000 دينار فقط. القيمة المتوقعة ترتفع من 7,000 إلى 16,600 دينار، فقيمة الخيار 9,600 دينار.</p>
+<p><a href="#fig-11-4" class="quarto-xref">شكل&nbsp;<span>11.3</span></a> يبين مصدر قيمة الخيار. مشروع قد يفشل باحتمال 0.3 فيخسر 40,000 دينار، أو تكون نتيجته متوسطة باحتمال 0.4 فيربح 10,000 دينار، أو ينجح باحتمال 0.3 فيربح 50,000 دينار. إذا استطاعت الشركة إيقافه وبيع أصوله عند الفشل، تصبح خسارتها 8,000 دينار فقط. القيمة المتوقعة ترتفع من 7,000 إلى 16,600 دينار، فقيمة الخيار 9,600 دينار.</p>
 <div id="fig-11-4" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-11-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1170,7 +1170,7 @@ D2 =-$H$3+PV($H$4,$H$5,-C2)</code></pre>
 </tbody>
 </table>
 <p>الضريبة 20%، والحد الأدنى 12%، والعمر 5 سنوات، والاستهلاك بالقسط الثابت.</p>
-<div id="9a83962d" class="cell" data-execution_count="1">
+<div id="fcdf8b84" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -1382,7 +1382,7 @@ p_2 = 1 - 0.25 - 0.15 = 0.60
 </details>
 </div>
 <div id="prob-11-17" class="ee-item" data-id="c11-b-05" data-kind="problem" data-label="11.17">
-<p><span class="ee-pnum">11.17</span> شركة مقاولات تدرس التقدم لعطاء. إعداد العرض يكلف 6,000 دينار. إذا فازت، تربح 80,000 دينار. احتمال الفوز 0.30. ما الربح المتوقع من التقدم؟ وما أقل احتمال فوز يجعل التقدم مجديا؟</p>
+<p><span class="ee-pnum">11.17</span> شركة مقاولات تدرس التقدم لعطاء. إعداد العرض يكلف 6,000 دينار. إذا فازت، تربح 80,000 دينار قبل تكلفة الإعداد. احتمال الفوز 0.30. ما الربح المتوقع من التقدم؟ وما أقل احتمال فوز يجعل التقدم مجديا؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>تكلفة الإعداد تدفع في الحالتين:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">E</mi><mo>=</mo><mn>0.30</mn><mo>×</mo><mn>80</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>6</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>18</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
@@ -1459,7 +1459,7 @@ p &gt; \frac{6\mathord{,}000}{80\mathord{,}000} = 0.0750
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mn>3</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>5</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
 \sigma = \sqrt{3\mathord{,}000^2 + 4\mathord{,}000^2} = 5\mathord{,}000.00
 </annotation></semantics></math></p>
-<p>الانحراف الكلي أقل من مجموع الانحرافين، 7,000 دينار، لأن البندين نادرا ما يبتعدان في نفس الاتجاه معا.</p>
+<p>الانحراف الكلي أقل من مجموع الانحرافين، 7,000 دينار، لأن البندين مستقلان: انحراف أحدهما يعوض جزءا من انحراف الآخر في أغلب الحالات، فيقل التشتت.</p>
 </details>
 </div>
 <div id="prob-11-22" class="ee-item" data-id="c11-b-10" data-kind="problem" data-label="11.22">
@@ -2245,7 +2245,7 @@ p = \frac{40\mathord{,}000 - (-100\mathord{,}000)}{(300\mathord{,}000 - (-100\ma
 </details>
 </div>
 <div id="prob-11-63" class="ee-item" data-id="c11-e-13" data-kind="problem" data-label="11.63">
-<p><span class="ee-pnum">11.63</span> حل الشجرة التالية. القيم بالقيمة الحالية، بآلاف الدنانير.</p>
+<p><span class="ee-pnum">11.63</span> حل الشجرة التالية. القيم بالقيمة الحالية، بآلاف الدنانير. قيم النهايات قبل طرح تكلفة المشروع وتكلفة التوسعة.</p>
 <ul>
 <li>قرار: مشروع كبير، بتكلفة 300
 <ul>
@@ -2609,7 +2609,7 @@ PW_L = -500\mathord{,}000 + 40\mathord{,}000\,(P/A,\ 10\%,\ 6) = -325\mathord{,}
 <span id="cb16-13"><a href="#cb16-13" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb16-14"><a href="#cb16-14" aria-hidden="true" tabindex="-1"></a>args <span class="op">=</span> <span class="bu">dict</span>(C<span class="op">=</span><span class="dv">300000</span>, AH<span class="op">=</span><span class="dv">100000</span>, AL<span class="op">=</span><span class="dv">20000</span>, p<span class="op">=</span><span class="fl">0.6</span>, n<span class="op">=</span><span class="dv">5</span>, i<span class="op">=</span><span class="fl">0.10</span>)</span>
 <span id="cb16-15"><a href="#cb16-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(with_abandon(S<span class="op">=</span><span class="dv">180000</span>, <span class="op">**</span>args)), <span class="bu">round</span>(without(<span class="op">**</span>args)))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>النتيجة 175 تقريبا مع الخيار، و‎-42,227 بدونه، كما في المثال بأرقامه الأصلية. الدالة تسمح بتجربة أسعار بيع مختلفة لترى متى يصبح الخيار مفيدا.</p>
+<p>البرنامج يطبع 174 مع الخيار، و‎-42,226 بدونه، كما في المثال بأرقامه الأصلية. الدالة تسمح بتجربة أسعار بيع مختلفة لترى متى يصبح الخيار مفيدا.</p>
 </details>
 </div>
 <div id="prob-11-86" class="ee-item" data-id="c11-k-14" data-kind="problem" data-label="11.86">
@@ -2699,7 +2699,7 @@ P(Q &gt; Q^*) = 1 - \Phi\left(\frac{7\mathord{,}500.00 - 9\mathord{,}000}{1\math
 80\mathord{,}000 - 1.644854 \times 30\mathord{,}000 = 30\mathord{,}654.39
 </annotation></semantics></math></p>
 <pre class="excel"><code>=NORM.INV(0.05, 80000, 30000)</code></pre>
-<p>حتى في أسوأ 5% من الحالات تبقى القيمة الحالية فوق 30,654.39 دينار.</p>
+<p>في 95% من الحالات تزيد القيمة الحالية على 30,654.39 دينار، وفي أسوأ 5% تقل عنه.</p>
 </details>
 </div>
 <div id="prob-11-94" class="ee-item" data-id="c11-g-07" data-kind="problem" data-label="11.94">
@@ -2907,13 +2907,13 @@ D6 =IF(D3 &gt;= D4, "large", "small")</code></pre>
 <div id="prob-11-108" class="ee-item" data-id="c11-i-03" data-kind="problem" data-label="11.108">
 <p><span class="ee-pnum">11.108</span> تكلفتان مستقلتان انحرافهما 3,000 و4,000 دينار. ما انحراف مجموعهما؟</p>
 <p>أ) 7,000<br>
-ب) 5,000.00<br>
+ب) 5,000<br>
 ج) 1,000<br>
 د) 25,000,000</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>الجواب (ب).</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>3</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>5</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
-\sqrt{3\mathord{,}000^2 + 4\mathord{,}000^2} = 5\mathord{,}000.00
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>3</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>5</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+\sqrt{3\mathord{,}000^2 + 4\mathord{,}000^2} = 5\mathord{,}000
 </annotation></semantics></math></p>
 <p>الخيار (أ) جمع الانحرافات، وهذا صحيح فقط إذا كانا مرتبطين تماما. الخيار (د) هو التباين، وليس الانحراف.</p>
 </details>
@@ -3165,7 +3165,7 @@ PW = -140{,}000 + (\mathrm{price} \times \mathrm{output} - 4{,}000)\,(P/A,\ 10\%
 </tr>
 </tbody>
 </table>
-<p>كل محرك احتياطي في المخزن يكلف 600 دينار سنويا: فائدة ثمنه، والتخزين، واحتمال التقادم. كل محرك ناقص عند الحاجة يكلف 5,000 دينار: توقف الإنتاج حتى يصل محرك بالطائرة. كم محركا يحتفظ المصنع في المخزن في بداية السنة؟</p>
+<p>كل محرك يبقى في المخزن بلا استعمال حتى نهاية السنة يكلف 600 دينار: فائدة ثمنه، والتخزين، واحتمال التقادم. كل محرك ناقص عند الحاجة يكلف 5,000 دينار: توقف الإنتاج حتى يصل محرك بالطائرة. كم محركا يحتفظ المصنع في المخزن في بداية السنة؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>لكل مستوى مخزون k، نحسب التكلفة المتوقعة: المحركات الزائدة ضرب 600، والمحركات الناقصة ضرب 5,000.</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">E</mi><mo stretchy="false" form="prefix">(</mo><msub><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mi>k</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>600</mn><mspace width="0.167em"></mspace><mi mathvariant="normal">E</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">max</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo>−</mo><mi>D</mi><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>5</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mi mathvariant="normal">E</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">max</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><mi>k</mi><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">

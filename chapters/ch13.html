@@ -491,7 +491,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>التكاليف:</strong> ما تدفعه الحكومة، مثل الإنشاء والتشغيل والصيانة. إيرادات الحكومة من المشروع، مثل الرسوم، تطرح من التكاليف.</li>
 </ul>
 <p>القاعدة: نسأل من يتأثر. إذا كان الناس، فهو منفعة أو ضرر. إذا كانت الحكومة، فهو تكلفة أو وفر.</p>
-<p><a href="#fig-13-1" class="quarto-xref">شكل&nbsp;<span>13.1</span></a> يطبق القاعدة على البدائل الثلاثة في برنامج Python آخر هذا الفصل، بالقيمة السنوية بنسبة 6% لمدة 30 سنة. فوق الخط ما يكسبه الناس، وتحته ما يخسرونه وما تدفعه الحكومة.</p>
+<p><a href="#fig-13-1" class="quarto-xref">شكل&nbsp;<span>13.1</span></a> يطبق القاعدة على البدائل الثلاثة A وB وC التي يحللها برنامج Python في <a href="#sec-13-python" class="quarto-xref"><span>القسم 13.8</span></a>، بالقيمة السنوية بنسبة 6% لمدة 30 سنة. فوق الخط ما يكسبه الناس، وتحته ما يخسرونه وما تدفعه الحكومة.</p>
 <div id="fig-13-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-13-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1107,7 +1107,7 @@ G4 =(D3-D2)/(F3-F2)</code></pre>
 </annotation></semantics></math></p>
 </div>
 <p>البديل الأقل تكلفة لكل وحدة هو الأكفأ. وللمقارنة بين بديلين نحسب التكلفة الإضافية لكل وحدة إضافية.</p>
-<p><a href="#fig-13-4" class="quarto-xref">شكل&nbsp;<span>13.4</span></a> يقارن ستة برامج سلامة طرق بتكلفتها وعدد الحوادث القاتلة التي تمنعها. البرنامج الرمادي يوجد برنامج آخر أرخص منه يمنع حوادث أكثر، فيستبعد. الباقي على الخط المتقطع، والاختيار بينها بالتكلفة الإضافية لكل حادث إضافي.</p>
+<p><a href="#fig-13-4" class="quarto-xref">شكل&nbsp;<span>13.4</span></a> يقارن ستة برامج سلامة طرق بتكلفتها وعدد الحوادث القاتلة التي تمنعها. البرنامج و يوجد برنامج أرخص منه يمنع حوادث أكثر، هو د، فيستبعد. البرنامج ج يستبعد لسبب أدق: الانتقال من ب إلى ج يكلف 1.5 مليون دينار لكل حادث إضافي، والانتقال من ج إلى د يكلف 125 ألفا فقط. من يقبل دفع 1.5 مليون لحادث إضافي يقبل من باب أولى الانتقال إلى د، فلا يتوقف عند ج أبدا. هذا يسمى الهيمنة الممتدة. الباقي، أ وب ود وهـ، على الخط المتقطع، والتكلفة الإضافية لكل حادث ترتفع على طوله: 200 ألف، ثم 400 ألف، ثم 833 ألفا. الاختيار بينها بأعلى مبلغ يقبل المجتمع دفعه لمنع حادث.</p>
 <div id="fig-13-4" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-13-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1136,7 +1136,7 @@ G4 =(D3-D2)/(F3-F2)</code></pre>
 <section id="sec-13-python" class="level2" data-number="13.8">
 <h2 data-number="13.8" class="anchored" data-anchor-id="sec-13-python"><span class="header-section-number">13.8</span> Python: النسبة التزايدية</h2>
 <p>البرنامج التالي يرتب البدائل حسب تكاليفها، ويطبق النسبة التزايدية خطوة خطوة:</p>
-<div id="112d66ef" class="cell" data-execution_count="1">
+<div id="c90bf84c" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy_financial <span class="im">as</span> npf</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="fl">0.06</span></span>
@@ -1193,7 +1193,7 @@ A = I \times i
 <section id="أخطاء-شائعة" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="أخطاء-شائعة">أخطاء شائعة</h3>
 <ol type="1">
-<li>عد الأضرار منفعة سالبة في المقام، ثم نسيانها في البديل الآخر. المهم أن تعامل بنفس الطريقة في كل البدائل.</li>
+<li>طرح الأضرار من البسط في بديل، وإضافتها إلى المقام في بديل آخر. الطريقتان تعطيان نسبا مختلفة، فاختر طريقة واحدة وطبقها على كل البدائل. الطريقة التقليدية تطرحها من البسط.</li>
 <li>عد رسوم المستخدمين منفعة. الرسوم وفر في تكاليف الحكومة.</li>
 <li>اختيار البديل صاحب أعلى نسبة بين بدائل متنافية.</li>
 <li>مقارنة بديل بآخر رفض في التحليل الإضافي.</li>
@@ -1317,7 +1317,7 @@ B = 600\mathord{,}000 + 200\mathord{,}000 = 800\mathord{,}000
 </details>
 </div>
 <div id="prob-13-16" class="ee-item" data-id="c13-b-04" data-kind="problem" data-label="13.16">
-<p><span class="ee-pnum">13.16</span> مشروع ري يوصل الماء إلى 3,000 دونم كانت بعلية. يزيد المحصول 0.80 طن للدونم، وسعر الطن 450 دينار. يدفع المزارعون للحكومة رسوم مياه 1,200 دينار سنويا عن المشروع كله. ما المنافع السنوية؟ وأين توضع الرسوم؟</p>
+<p><span class="ee-pnum">13.16</span> مشروع ري يوصل الماء إلى 3,000 دونم كانت بعلية. يزيد المحصول 0.80 طن للدونم، وسعر الطن 450 دينار. يدفع المزارعون للحكومة رسوم مياه 40 دينار للدونم سنويا. ما المنافع السنوية؟ وأين توضع الرسوم؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>3</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>0.80</mn><mo>×</mo><mn>450</mn><mo>=</mo><mn>1</mn><mi>,</mi><mn>080</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
 B = 3\mathord{,}000 \times 0.80 \times 450 = 1\mathord{,}080\mathord{,}000
@@ -1503,7 +1503,7 @@ B = 3\mathord{,}000\mathord{,}000\,(A/P,\ 5\%,\ 30) + 80\mathord{,}000 = 275\mat
 </details>
 </div>
 <div id="prob-13-31" class="ee-item" data-id="c13-c-09" data-kind="problem" data-label="13.31">
-<p><span class="ee-pnum">13.31</span> مبنى مدرسة يبنى على سنتين: 800,000 دينار الآن، و600,000 دينار بعد سنة. تبدأ المدرسة العمل في نهاية السنة الثانية، فتعطي منافع 230,000 دينار سنويا وتكلف تشغيلا 30,000 دينار سنويا، من السنة 2 إلى السنة 21. احسب النسبة بنسبة 6%.</p>
+<p><span class="ee-pnum">13.31</span> مبنى مدرسة يبنى على سنتين: 800,000 دينار الآن، و600,000 دينار بعد سنة. تبدأ المدرسة العمل في نهاية السنة الثانية، فتعطي منافع 230,000 دينار سنويا وتكلف تشغيلا 30,000 دينار سنويا، من السنة 2 إلى السنة 21: أول منفعة وأول تشغيل في نهاية السنة 2. احسب النسبة بنسبة 6%.</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>المنافع والتشغيل سلسلة تبدأ في السنة 2، فننقلها إلى السنة 1 بالمعامل P/A، ثم إلى السنة 0:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>B</mi></msub><mo>=</mo><mn>230</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>6</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>,</mi><mn>488</mn><mi>,</mi><mn>756.49</mn></mrow><annotation encoding="application/x-tex">
@@ -1741,7 +1741,7 @@ i \le \frac{900\mathord{,}000 - 200\mathord{,}000}{10\mathord{,}000\mathord{,}00
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1</mn><mi>,</mi><mn>100</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>12</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>5</mn><mi>%</mi><mo>+</mo><mn>250</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.2941</mn></mrow><annotation encoding="application/x-tex">
 \frac{1\mathord{,}100\mathord{,}000}{12\mathord{,}000\mathord{,}000 \times 5\% + 250\mathord{,}000} = 1.2941
 </annotation></semantics></math></p>
-<p>الفرق صغير. بعد خمسين سنة تقريبا، القيمة الحالية للسنوات الإضافية قليلة، فافتراض العمر الدائم تقريب مقبول للمنشآت الطويلة.</p>
+<p>النسبة بلا نهاية أعلى بنحو 7%. القرار لا يتغير: المشروع مجد في الحالتين. بعد عقود طويلة، القيمة الحالية للسنوات الإضافية قليلة، فافتراض العمر الدائم تقريب مقبول للمنشآت الطويلة.</p>
 </details>
 </div>
 <div id="prob-13-51" class="ee-item" data-id="c13-e-07" data-kind="problem" data-label="13.51">
@@ -1774,7 +1774,7 @@ A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>600</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>100</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>5</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.5372</mn></mrow><annotation encoding="application/x-tex">
 \frac{(600\mathord{,}000 - 100\mathord{,}000)\,(P/A,\ 5\%,\ 30)}{5\mathord{,}000\mathord{,}000} = 1.5372
 </annotation></semantics></math></p>
-<p>منافع مؤجلة 3 سنوات:</p>
+<p>نفترض، كما في النص، أن التكلفة كلها تدفع اليوم، وأن البناء يؤخر المنافع والتشغيل فقط. منافع مؤجلة 3 سنوات:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>600</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>100</mn><mi>,</mi><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>5</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.3279</mn></mrow><annotation encoding="application/x-tex">
 \frac{(600\mathord{,}000 - 100\mathord{,}000)\,(P/A,\ 5\%,\ 30)\,(P/F,\ 5\%,\ 3)}{5\mathord{,}000\mathord{,}000} = 1.3279
 </annotation></semantics></math></p>
@@ -1922,7 +1922,7 @@ A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
 </details>
 </div>
 <div id="prob-13-58" class="ee-item" data-id="c13-f-04" data-kind="problem" data-label="13.58">
-<p><span class="ee-pnum">13.58</span> في المسألة السابقة، طالب قارن د بـ ج بدل ب، فحصل على نسبة تزايدية 1.40. ما الخطأ؟ وهل تغير القرار؟</p>
+<p><span class="ee-pnum">13.58</span> في المسألة السابقة، طالب قارن د بـ ج بدل ب، فحصل على نسبة تزايدية 1.42. ما الخطأ؟ وهل تغير القرار؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>ج رفض في خطوته، فلا يصلح أساسا للمقارنة. المقارنة تكون دائما مع أفضل بديل حتى الآن، وهو ب. القرار لم يتغير هنا، لأن د أفضل من ب أيضا. لكن نفس الخطأ قد يقبل بديلا أفضل من ج المرفوض وأسوأ من ب.</p>
 </details>
@@ -1938,7 +1938,7 @@ A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>−</mo><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi mathvariant="normal">Δ</mi><mi>C</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mi>,</mi><mn>600</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mi>,</mi><mn>400</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>4</mn><mi>,</mi><mn>200</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>3</mn><mi>,</mi><mn>000</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>1.0000</mn></mrow><annotation encoding="application/x-tex">
 \frac{\Delta (B - \mathrm{Dis})}{\Delta C} = \frac{4\mathord{,}600\mathord{,}000 - 3\mathord{,}400\mathord{,}000}{4\mathord{,}200\mathord{,}000 - 3\mathord{,}000\mathord{,}000} = 1.0000
 </annotation></semantics></math></p>
-<p>الثاني يبرر الإضافة. الأضرار الأكبر قرب المدينة تؤثر في الفرق، لا في كل بديل وحده فقط.</p>
+<p>النسبة تساوي 1 تماما: الإضافة تغطي تكلفتها ولا تزيد، والمنفعة الصافية متساوية في البديلين. قاعدة الفصل عند التعادل تختار الأغلى، فنختار الثاني. الأضرار الأكبر قرب المدينة تؤثر في الفرق، لا في كل بديل وحده فقط.</p>
 </details>
 </div>
 <div id="prob-13-60" class="ee-item" data-id="c13-f-06" data-kind="problem" data-label="13.60">
@@ -2024,7 +2024,7 @@ A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
 </details>
 </div>
 <div id="prob-13-65" class="ee-item" data-id="c13-f-11" data-kind="problem" data-label="13.65">
-<p><span class="ee-pnum">13.65</span> ثلاثة بدائل متنافية، بالقيم الحالية: الأول تكاليفه 1,000,000 ومنافعه 1,300,000، والثاني 1,600,000 و1,900,000، والثالث 2,500,000 و2,700,000 دينار. اختر بأكبر منفعة صافية.</p>
+<p><span class="ee-pnum">13.65</span> ثلاثة بدائل متنافية، بالقيم الحالية: الأول تكاليفه 1,000,000 ومنافعه 1,300,000، والثاني 1,600,000 و1,850,000، والثالث 2,500,000 و2,700,000 دينار. اختر بأكبر منفعة صافية.</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <table class="caption-top table">
 <thead>
@@ -2044,7 +2044,7 @@ A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
 </tr>
 <tr class="odd">
 <td>الثاني</td>
-<td>300,000</td>
+<td>250,000</td>
 </tr>
 <tr class="even">
 <td>الثالث</td>
@@ -2170,13 +2170,13 @@ A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
 </tr>
 </tbody>
 </table>
-<p>أربعة مشاريع مقبولة، بتكلفة 2,300 ألف دينار، ومنفعة صافية 1,370 ألف دينار.</p>
+<p>أربعة مشاريع مقبولة، بتكلفة 2,300 ألف دينار، ومنفعة صافية 770 ألف دينار.</p>
 </details>
 </div>
 <div id="prob-13-68" class="ee-item" data-id="c13-g-02" data-kind="problem" data-label="13.68">
 <p><span class="ee-pnum">13.68</span> في المسألة السابقة، الميزانية 1,500 ألف دينار. أي مجموعة تختار؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
-<p>المشاريع المقبولة الأربعة، ومنافعها الصافية: الممرات 120، والسوق 180، والموقف 350، والمكتبة 120. أفضل المجموعات داخل 1,500:</p>
+<p>المشاريع المقبولة الأربعة، ومنافعها الصافية: الممرات 120، والسوق 180، والموقف 350، والمكتبة 120. المجموعات داخل 1,500، من الأعلى منفعة صافية:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -2192,16 +2192,31 @@ A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
 <td>590</td>
 </tr>
 <tr class="even">
-<td>الموقف والسوق</td>
+<td>الموقف والممرات</td>
+<td>1,000</td>
+<td>470</td>
+</tr>
+<tr class="odd">
+<td>الموقف والمكتبة</td>
+<td>1,100</td>
+<td>470</td>
+</tr>
+<tr class="even">
+<td>السوق والممرات والمكتبة</td>
 <td>1,600</td>
 <td>لا تتسع</td>
 </tr>
 <tr class="odd">
+<td>الموقف والسوق</td>
+<td>1,600</td>
+<td>لا تتسع</td>
+</tr>
+<tr class="even">
 <td>السوق والممرات</td>
 <td>1,200</td>
 <td>300</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>السوق والمكتبة</td>
 <td>1,300</td>
 <td>300</td>
@@ -2362,7 +2377,7 @@ A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
 </details>
 </div>
 <div id="prob-13-79" class="ee-item" data-id="c13-h-03" data-kind="problem" data-label="13.79">
-<p><span class="ee-pnum">13.79</span> اكتب دالة Python تأخذ قائمة بدائل، لكل منها القيمة الحالية للتكاليف وللمنافع، وتعيد البديل المختار بالنسبة التزايدية. اختبرها على البدائل أ وب وج ود في الجزء و، المسألة الثالثة.</p>
+<p><span class="ee-pnum">13.79</span> اكتب دالة Python تأخذ قائمة بدائل، لكل منها القيمة الحالية للتكاليف وللمنافع، وتعيد البديل المختار بالنسبة التزايدية. اختبرها على البدائل أ وب وج ود في المسألة 13.57.</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> incremental_bc(alts):</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""alts: list of (name, cost, benefit), present worth."""</span></span>
@@ -2776,7 +2791,7 @@ A = 30\mathord{,}000\mathord{,}000 \times 4\% = 1\mathord{,}200\mathord{,}000
 <p>(أ) أي المشاريع مقبولة منفردة؟ (ب) أي مجموعة تختار داخل الميزانية؟ (ج) ما خطأ اختيار المشاريع بترتيب النسبة؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>(أ) النسب: الألواح 1.50، والمختبرات 1.28، والحافلات 1.25، والصيانة 1.55، والتدريب 1.39. كلها مقبولة. المنافع الصافية: 900، و700، و300، و1,100، و350.</p>
-<p>(ب) التكلفة الكلية 8,400، أكثر من الميزانية. أفضل المجموعات داخل 6,000:</p>
+<p>(ب) التكلفة الكلية 8,400، أكثر من الميزانية. مجموعات للمقارنة داخل 6,000:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">

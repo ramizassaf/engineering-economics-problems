@@ -827,7 +827,7 @@ Z_{10} = 120 \times 10^{-0.2345} = 69.94
 <pre class="excel"><code>=120*10^(LOG(0.85)/LOG(2))</code></pre>
 </div>
 <p>مجموع ساعات أول عشر وحدات يحسب بجمع الأزمنة واحدة واحدة:</p>
-<div id="d5c1c7b1" class="cell" data-execution_count="1">
+<div id="8753301c" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>K, s <span class="op">=</span> <span class="dv">120</span>, <span class="fl">0.85</span></span>
@@ -888,7 +888,7 @@ C = b_0 + b_1\,x
 </tr>
 </tbody>
 </table>
-<div id="2aeefe50" class="cell" data-execution_count="2">
+<div id="185dff17" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>w <span class="op">=</span> np.array([<span class="dv">200</span>, <span class="dv">350</span>, <span class="dv">500</span>, <span class="dv">650</span>, <span class="dv">800</span>, <span class="dv">1000</span>])</span>
@@ -910,7 +910,7 @@ cost of a 720 kg machine = 39,050.88</code></pre>
 <section id="sec-7-python" class="level2" data-number="7.12">
 <h2 data-number="7.12" class="anchored" data-anchor-id="sec-7-python"><span class="header-section-number">7.12</span> Python: ورقة تقدير قطعة</h2>
 <p>هذا البرنامج يجمع أقسام الفصل في دالة واحدة: المادة، والعمل، والمصاريف غير المباشرة، والسعر. ثم يبين أثر الهدر على السعر.</p>
-<div id="4362d2f2" class="cell" data-execution_count="3">
+<div id="892192dc" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> estimate(Wn, h, r, p_mat, p_scrap, ST, w, f, e, oh, markup):</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    Wb <span class="op">=</span> Wn <span class="op">/</span> (<span class="dv">1</span> <span class="op">-</span> h) <span class="op">/</span> (<span class="dv">1</span> <span class="op">-</span> r)                  <span class="co"># material bought per good part, kg</span></span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    material <span class="op">=</span> Wb <span class="op">*</span> p_mat <span class="op">-</span> (Wb <span class="op">-</span> Wn) <span class="op">*</span> p_scrap</span>
@@ -1059,7 +1059,7 @@ Z_u = K\,u^{\,b}, \qquad b = \frac{\log s}{\log 2}
 <section id="تكلفة-العمل-للوحدة" class="level3" data-number="7.14.2">
 <h3 data-number="7.14.2" class="anchored" data-anchor-id="تكلفة-العمل-للوحدة"><span class="header-section-number">7.14.2</span> تكلفة العمل للوحدة</h3>
 <div id="prob-7-13" class="ee-item" data-id="c07-b-01" data-kind="problem" data-label="7.13">
-<p><span class="ee-pnum">7.13</span> زمن مرصود 6 دقيقة، وتقدير الأداء 95%، والسماحات 12% من الزمن العادي. ما الزمن العادي والزمن المعياري؟</p>
+<p><span class="ee-pnum">7.13</span> زمن مرصود 6 دقائق، وتقدير الأداء 95%، والسماحات 12% من الزمن العادي. ما الزمن العادي والزمن المعياري؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>T</mi><mo>=</mo><mn>6</mn><mo>×</mo><mn>0.95</mn><mo>=</mo><mn>5.70</mn></mrow><annotation encoding="application/x-tex">
 NT = 6 \times 0.95 = 5.70
@@ -1082,7 +1082,7 @@ ST = 5.70 \times (1 + 0.12) = 6.38
 </details>
 </div>
 <div id="prob-7-15" class="ee-item" data-id="c07-b-03" data-kind="problem" data-label="7.15">
-<p><span class="ee-pnum">7.15</span> الزمن المعياري 5 دقيقة، والأجر 4 دنانير في الساعة مع عبء 35%. سجلات القسم تبين أن الساعات الفعلية أكثر من المعيارية، وأن الكفاءة 85%. ما تكلفة العمل للوحدة بالزمن المعياري، وما تكلفتها الفعلية؟</p>
+<p><span class="ee-pnum">7.15</span> الزمن المعياري 5 دقائق، والأجر 4 دنانير في الساعة مع عبء 35%. سجلات القسم تبين أن الساعات الفعلية أكثر من المعيارية، وأن الكفاءة 85%. ما تكلفة العمل للوحدة بالزمن المعياري، وما تكلفتها الفعلية؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>5</mn><mn>60</mn></mfrac><mo>×</mo><mn>4</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.35</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4500</mn></mrow><annotation encoding="application/x-tex">
 c_1 = \frac{5}{60} \times 4 \times (1 + 0.35) = 0.4500
@@ -1106,7 +1106,7 @@ U = \frac{312}{400} = 78\%
 </details>
 </div>
 <div id="prob-7-17" class="ee-item" data-id="c07-b-05" data-kind="problem" data-label="7.17">
-<p><span class="ee-pnum">7.17</span> طلبية 12,000 قطعة، والزمن المعياري للقطعة 4 دقيقة، والكفاءة 90%. العامل يعمل 7.50 ساعة في اليوم. كم ساعة عمل تحتاج الطلبية؟ وكم يوم عمل لعامل واحد؟</p>
+<p><span class="ee-pnum">7.17</span> طلبية 12,000 قطعة، والزمن المعياري للقطعة 4 دقائق، والكفاءة 90%. العامل يعمل 7.50 ساعة في اليوم. كم ساعة عمل تحتاج الطلبية؟ وكم يوم عمل لعامل واحد؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>12</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>4</mn></mrow><mrow><mn>60</mn><mo>×</mo><mn>0.90</mn></mrow></mfrac><mo>=</mo><mn>888.89</mn></mrow><annotation encoding="application/x-tex">
 \frac{12\mathord{,}000 \times 4}{60 \times 0.90} = 888.89
@@ -1159,7 +1159,7 @@ c_l = \frac{7.80}{60 \times 0.90} \times 5 \times (1 + 0.30) = 0.9389
 </details>
 </div>
 <div id="prob-7-21" class="ee-item" data-id="c07-b-09" data-kind="problem" data-label="7.21">
-<p><span class="ee-pnum">7.21</span> طلبية 9,000 قطعة، والزمن المعياري 4 دقيقة، والكفاءة 90%. المتاح في الدوام العادي 520 ساعة، والباقي عمل إضافي يدفع بمعامل 1.50 من الأجر. الأجر 5 دنانير في الساعة، والعبء 30% على كل الساعات. ما تكلفة العمل للطلبية وللقطعة؟</p>
+<p><span class="ee-pnum">7.21</span> طلبية 9,000 قطعة، والزمن المعياري 4 دقائق، والكفاءة 90%. المتاح في الدوام العادي 520 ساعة، والباقي عمل إضافي يدفع بمعامل 1.50 من الأجر. الأجر 5 دنانير في الساعة، والعبء 30% على كل الساعات. ما تكلفة العمل للطلبية وللقطعة؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>9</mn><mi>,</mi><mn>000</mn><mo>×</mo><mn>4</mn></mrow><mrow><mn>60</mn><mo>×</mo><mn>0.90</mn></mrow></mfrac><mo>=</mo><mn>666.67</mn></mrow><annotation encoding="application/x-tex">
 \frac{9\mathord{,}000 \times 4}{60 \times 0.90} = 666.67
@@ -1207,7 +1207,7 @@ m_{max} = \left(\frac{9}{5.50} - 1\right) \times 5 \times (1 + 0.30) = 4.14
 </details>
 </div>
 <div id="prob-7-24" class="ee-item" data-id="c07-b-12" data-kind="problem" data-label="7.24">
-<p><span class="ee-pnum">7.24</span> زمن مرصود 5 دقيقة، وتقدير الأداء 100%. شركة تعطي السماحات 12% من الزمن العادي، وشركة أخرى تعطيها 12% من زمن الوردية. ما الزمن المعياري عند كل منهما؟</p>
+<p><span class="ee-pnum">7.24</span> زمن مرصود 5 دقائق، وتقدير الأداء 100%. شركة تعطي السماحات 12% من الزمن العادي، وشركة أخرى تعطيها 12% من زمن الوردية. ما الزمن المعياري عند كل منهما؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>T</mi><mo>=</mo><mn>5</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>5.0000</mn></mrow><annotation encoding="application/x-tex">
 NT = 5 \times 1 = 5.0000
@@ -1224,7 +1224,7 @@ ST_2 = \frac{5.0000}{1 - 0.12} = 5.6818
 </details>
 </div>
 <div id="prob-7-25" class="ee-item" data-id="c07-b-13" data-kind="problem" data-label="7.25">
-<p><span class="ee-pnum">7.25</span> قسم كفاءته 78%. برنامج لتنظيم العمل يرفعها إلى 92%. الزمن المعياري 8 دقيقة، والأجر 4.50 دينار في الساعة، والعبء 35%، والإنتاج السنوي 30,000 قطعة. كم يوفر البرنامج في السنة؟</p>
+<p><span class="ee-pnum">7.25</span> قسم كفاءته 78%. برنامج لتنظيم العمل يرفعها إلى 92%. الزمن المعياري 8 دقائق، والأجر 4.50 دينار في الساعة، والعبء 35%، والإنتاج السنوي 30,000 قطعة. كم يوفر البرنامج في السنة؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>8</mn><mrow><mn>60</mn><mo>×</mo><mn>0.78</mn></mrow></mfrac><mo>×</mo><mn>4.50</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.35</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1.0385</mn></mrow><annotation encoding="application/x-tex">
 c_1 = \frac{8}{60 \times 0.78} \times 4.50 \times (1 + 0.35) = 1.0385
@@ -1240,7 +1240,7 @@ c_2 = \frac{8}{60 \times 0.92} \times 4.50 \times (1 + 0.35) = 0.8804
 </details>
 </div>
 <div id="prob-7-26" class="ee-item" data-id="c07-b-14" data-kind="problem" data-label="7.26">
-<p><span class="ee-pnum">7.26</span> زمن تشغيل القطعة 3 دقيقة، والكفاءة 90%. قبل كل دفعة يحتاج الإعداد 3 عمال لمدة 45 دقيقة. حجم الدفعة 250 قطعة. الأجر 5 دنانير في الساعة، والعبء 30%. ما تكلفة العمل للقطعة مع الإعداد؟</p>
+<p><span class="ee-pnum">7.26</span> زمن تشغيل القطعة 3 دقائق، والكفاءة 90%. قبل كل دفعة يحتاج الإعداد 3 عمال لمدة 45 دقيقة. حجم الدفعة 250 قطعة. الأجر 5 دنانير في الساعة، والعبء 30%. ما تكلفة العمل للقطعة مع الإعداد؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>تكلفة التشغيل للقطعة:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>3</mn><mrow><mn>60</mn><mo>×</mo><mn>0.90</mn></mrow></mfrac><mo>×</mo><mn>5</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.30</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.3611</mn></mrow><annotation encoding="application/x-tex">
@@ -1538,7 +1538,7 @@ c_t = 120 \times (1 - 0.20) = 96.00
 </details>
 </div>
 <div id="prob-7-47" class="ee-item" data-id="c07-d-07" data-kind="problem" data-label="7.47">
-<p><span class="ee-pnum">7.47</span> زبون يعرض شراء 4,000 وحدة بسعر 6 دينار، والمصنع فيه طاقة فائضة. المادة 3.40 دينار للوحدة، والعمل المباشر 1.20 دينار، والمصاريف غير المباشرة المحملة 1.80 دينار، 35% منها متغيرة. هل يقبل المصنع؟ وكم يربح من الطلبية؟</p>
+<p><span class="ee-pnum">7.47</span> زبون يعرض شراء 4,000 وحدة بسعر 6 دنانير، والمصنع فيه طاقة فائضة. المادة 3.40 دينار للوحدة، والعمل المباشر 1.20 دينار، والمصاريف غير المباشرة المحملة 1.80 دينار، 35% منها متغيرة. هل يقبل المصنع؟ وكم يربح من الطلبية؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>التكلفة المحملة:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.40</mn><mo>+</mo><mn>1.20</mn><mo>+</mo><mn>1.80</mn><mo>=</mo><mn>6.40</mn></mrow><annotation encoding="application/x-tex">
@@ -1555,7 +1555,7 @@ v = 3.40 + 1.20 + 0.35 \times 1.80 = 5.2300
 </details>
 </div>
 <div id="prob-7-48" class="ee-item" data-id="c07-d-08" data-kind="problem" data-label="7.48">
-<p><span class="ee-pnum">7.48</span> مصنع يقسم مصاريفه غير المباشرة إلى مجموعتين. مصاريف الآلات 480,000 دينار على 24,000 ساعة آلة، ومصاريف الإشراف والخدمات 150,000 دينار على 30,000 ساعة عمل مباشر. منتج يحتاج 0.80 ساعة آلة و0.50 ساعة عمل، ومادته 6 دينار، وعمله المباشر 2.50 دينار. ما تكلفته؟</p>
+<p><span class="ee-pnum">7.48</span> مصنع يقسم مصاريفه غير المباشرة إلى مجموعتين. مصاريف الآلات 480,000 دينار على 24,000 ساعة آلة، ومصاريف الإشراف والخدمات 150,000 دينار على 30,000 ساعة عمل مباشر. منتج يحتاج 0.80 ساعة آلة و0.50 ساعة عمل، ومادته 6 دنانير، وعمله المباشر 2.50 دينار. ما تكلفته؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>m</mi></msub><mo>=</mo><mfrac><mrow><mn>480</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>24</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>20.00</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>r</mi><mi>l</mi></msub><mo>=</mo><mfrac><mrow><mn>150</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>30</mn><mi>,</mi><mn>000</mn></mrow></mfrac><mo>=</mo><mn>5.00</mn></mrow><annotation encoding="application/x-tex">
 r_m = \frac{480\mathord{,}000}{24\mathord{,}000} = 20.00, \qquad r_l = \frac{150\mathord{,}000}{30\mathord{,}000} = 5.00
@@ -1604,7 +1604,7 @@ p = 7.50 + \frac{60\mathord{,}000 + 30\mathord{,}000}{12\mathord{,}000} = 15.000
 </details>
 </div>
 <div id="prob-7-52" class="ee-item" data-id="c07-d-12" data-kind="problem" data-label="7.52">
-<p><span class="ee-pnum">7.52</span> منتج مادته 5 دينار، وعمله المباشر 2 دينار، والمصاريف غير المباشرة 160% من العمل المباشر. الشركة تسعر بهامش 20% من التكلفة، ثم يطلب الموزع خصما 10% من السعر. ما الهامش الذي يبقى للشركة؟</p>
+<p><span class="ee-pnum">7.52</span> منتج مادته 5 دنانير، وعمله المباشر 2 دينار، والمصاريف غير المباشرة 160% من العمل المباشر. الشركة تسعر بهامش 20% من التكلفة، ثم يطلب الموزع خصما 10% من السعر. ما الهامش الذي يبقى للشركة؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>u</mi></msub><mo>=</mo><mn>5</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1.60</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>10.2000</mn></mrow><annotation encoding="application/x-tex">
 c_u = 5 + 2 \times (1 + 1.60) = 10.2000
@@ -2109,7 +2109,7 @@ ST = 3.4643 \times 1.05 \times (1 + 0.13) = 4.1104
 <h3 data-number="7.14.7" class="anchored" data-anchor-id="اختيار-من-متعدد"><span class="header-section-number">7.14.7</span> اختيار من متعدد</h3>
 <p>كل خيار خاطئ في هذا الجزء مبني على خطأ يقع فيه الطلاب فعلا.</p>
 <div id="prob-7-85" class="ee-item" data-id="c07-g-01" data-kind="problem" data-label="7.85">
-<p><span class="ee-pnum">7.85</span> زمن مرصود 4 دقيقة، وتقدير الأداء 110%، والسماحات 15% من الزمن العادي. ما الزمن المعياري بالدقيقة؟</p>
+<p><span class="ee-pnum">7.85</span> زمن مرصود 4 دقائق، وتقدير الأداء 110%، والسماحات 15% من الزمن العادي. ما الزمن المعياري بالدقيقة؟</p>
 <p>أ) 4.6000<br>
 ب) 4.4000<br>
 ج) 5.0600<br>
@@ -2246,7 +2246,7 @@ p = \frac{60}{1 - 0.25} = 80.00
 </details>
 </div>
 <div id="prob-7-95" class="ee-item" data-id="c07-g-11" data-kind="problem" data-label="7.95">
-<p><span class="ee-pnum">7.95</span> تكلفة القطعة 3 دينار، والقالب 10,000 دينار للطلبية كلها، وهي 20,000 قطعة. الإعداد 200 دينار لكل دفعة من 1,000 قطعة. ما التكلفة الكاملة للقطعة بالدينار؟</p>
+<p><span class="ee-pnum">7.95</span> تكلفة القطعة 3 دنانير، والقالب 10,000 دينار للطلبية كلها، وهي 20,000 قطعة. الإعداد 200 دينار لكل دفعة من 1,000 قطعة. ما التكلفة الكاملة للقطعة بالدينار؟</p>
 <p>أ) 3.5000<br>
 ب) 3.5100<br>
 ج) 3.7000<br>

@@ -1069,7 +1069,7 @@ A = 20\mathord{,}000\,(A/P,\ 8\%,\ 5) = 5\mathord{,}009.13
 <section id="sec-4-python" class="level2" data-number="4.8">
 <h2 data-number="4.8" class="anchored" data-anchor-id="sec-4-python"><span class="header-section-number">4.8</span> Python: حساب المعدل بالتنصيف</h2>
 <p>الدالة irr في numpy_financial تحسب المعدل مباشرة. لكن فهم طريقة الحساب يساعدك عندما تفشل الدالة، كما في المشاريع التي لها أكثر من معدل. أبسط طريقة هي التنصيف: نبدأ بنسبتين قيمتاهما الحاليتان بإشارتين مختلفتين، ثم نقسم المسافة بينهما إلى نصفين مرة بعد مرة:</p>
-<div id="11662d5e" class="cell" data-execution_count="1">
+<div id="3f1f1026" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> npv(i, flows):</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">sum</span>(cf <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> i) <span class="op">**</span> t <span class="cf">for</span> t, cf <span class="kw">in</span> <span class="bu">enumerate</span>(flows))</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1096,7 +1096,7 @@ A = 20\mathord{,}000\,(A/P,\ 8\%,\ 5) = 5\mathord{,}009.13
 </div>
 <p>البرنامج يجد المعدلين في المشروع الثاني، لأننا حددنا له مجالين منفصلين. هذا يبين لماذا تعطي الدالة IRR في Excel معدلا واحدا فقط: هي تبدأ من تخمين واحد، وتقف عند أول جذر تصل إليه.</p>
 <p>ورسم منحنى القيمة الحالية أفضل طريقة لرؤية كل المعدلات معا:</p>
-<div id="1e98651e" class="cell" data-execution_count="2">
+<div id="ac6c3d02" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>rates <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="fl">0.3</span>, <span class="dv">7</span>)</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> r <span class="kw">in</span> rates:</span>
@@ -1561,10 +1561,10 @@ AW_1 = 6\mathord{,}441.18, \qquad AW_2 = 6\mathord{,}505.89
 </details>
 </div>
 <div id="prob-4-44" class="ee-item" data-id="c04-d-12" data-kind="problem" data-label="4.44">
-<p><span class="ee-pnum">4.44</span> مشروع يكلف 9,000 دينار ويعطي 2,500 دينار سنويا لمدة 5 سنوات. إذا ضاعفنا المشروع 2 مرات، بالتكلفة والدخل، ماذا يحدث للمعدل؟ وللقيمة الحالية؟</p>
+<p><span class="ee-pnum">4.44</span> مشروع يكلف 9,000 دينار ويعطي 2,500 دينار سنويا لمدة 5 سنوات. إذا ضاعفنا المشروع مرتين، بالتكلفة والدخل، ماذا يحدث للمعدل؟ وللقيمة الحالية؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>المعدل لا يتغير: 12.05% قبل وبعد، لأن ضرب كل التدفقات في نفس الرقم لا يغير النسبة التي تجعل مجموعها صفرا. المعدل بعد المضاعفة 12.05%.</p>
-<p>القيمة الحالية تتضاعف 2 مرات. هذا يوضح لماذا لا يكفي المعدل للمقارنة: لا يرى حجم المشروع.</p>
+<p>القيمة الحالية تتضاعف مرتين. هذا يوضح لماذا لا يكفي المعدل للمقارنة: لا يرى حجم المشروع.</p>
 </details>
 </div>
 <div id="prob-4-45" class="ee-item" data-id="c04-d-13" data-kind="problem" data-label="4.45">

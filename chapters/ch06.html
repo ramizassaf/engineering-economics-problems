@@ -767,7 +767,7 @@ Q^* = \frac{24\mathord{,}000}{15 - 9} = 4\mathord{,}000.00
 </div>
 <div id="ex-6-9" class="ee-item" data-id="c06-ex-whatif" data-kind="example" data-label="6.9">
 <p><strong>مثال 6.9: أثر تغيير السعر على نقطة التعادل</strong></p>
-<p>الورشة تفكر في خفض سعر الكرسي 10% لزيادة المبيعات. السعر الحالي 15 دينار، والتكلفة المتغيرة 9 دينار، والثابتة 24,000 دينار. ماذا يحدث لنقطة التعادل؟</p>
+<p>الورشة تفكر في خفض سعر الكرسي 10% لزيادة المبيعات. السعر الحالي 15 دينار، والتكلفة المتغيرة 9 دنانير، والثابتة 24,000 دينار. ماذا يحدث لنقطة التعادل؟</p>
 <p><strong>الحل:</strong></p>
 <p>قبل التخفيض:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>Q</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mfrac><mrow><mn>24</mn><mi>,</mi><mn>000</mn></mrow><mrow><mn>15</mn><mo>−</mo><mn>9</mn></mrow></mfrac><mo>=</mo><mn>4</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
@@ -1202,7 +1202,7 @@ TC(1\mathord{,}000.00) = 2\mathord{,}800.00
 <section id="في-excel-وpython" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="في-excel-وpython">في Excel وPython</h3>
 <p>عندما لا تكون التكلفة بالشكل البسيط السابق، أو فيها أكثر من متغير، نبحث عن الحد الأمثل عدديا. في Excel اكتب التكلفة في خلية بدلالة خلية متغير التصميم، ثم افتح Solver من قائمة Data: الهدف خلية التكلفة بأقل قيمة، والخلية المتغيرة خلية X، وقيد واحد على الأقل يجعل X موجبة. في Python تكفي الدالة minimize_scalar من مكتبة scipy:</p>
-<div id="6e6315e7" class="cell" data-execution_count="1">
+<div id="b6b48757" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.optimize <span class="im">import</span> minimize_scalar</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>a, b, k <span class="op">=</span> <span class="fl">0.0016</span>, <span class="dv">18</span>, <span class="fl">0.15</span>        <span class="co"># truck example</span></span>
@@ -1222,7 +1222,7 @@ formula    106.07 km/h</code></pre>
 <section id="sec-6-python" class="level2" data-number="6.10">
 <h2 data-number="6.10" class="anchored" data-anchor-id="sec-6-python"><span class="header-section-number">6.10</span> Python: رسم نقطة التعادل</h2>
 <p>الرسم يجعل نقطة التعادل واضحة: خط الإيراد يبدأ من الصفر، وخط التكلفة يبدأ من التكاليف الثابتة، ويلتقيان عند نقطة التعادل.</p>
-<div id="6f88f173" class="cell" data-execution_count="2">
+<div id="c786811b" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>FC, p, v <span class="op">=</span> <span class="dv">1910</span>, <span class="fl">0.50</span>, <span class="fl">0.27</span></span>
@@ -1685,7 +1685,7 @@ Q^* = \frac{36\mathord{,}000}{13.20} = 2\mathord{,}727.27
 </details>
 </div>
 <div id="prob-6-37" class="ee-item" data-id="c06-c-15" data-kind="problem" data-label="6.37">
-<p><span class="ee-pnum">6.37</span> مصنع تكاليفه الثابتة 30,000 دينار، والسعر 18 والتكلفة المتغيرة 10 دينار، ونسبة الضريبة 20%. كم وحدة يجب أن يبيع ليربح بعد الضريبة مبلغا يساوي ربع تكاليفه الثابتة؟</p>
+<p><span class="ee-pnum">6.37</span> مصنع تكاليفه الثابتة 30,000 دينار، والسعر 18 والتكلفة المتغيرة 10 دنانير، ونسبة الضريبة 20%. كم وحدة يجب أن يبيع ليربح بعد الضريبة مبلغا يساوي ربع تكاليفه الثابتة؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>الربح بعد الضريبة المطلوب 7,500 دينار. قبل الضريبة يجب أن يكون:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>7</mn><mi>,</mi><mn>500</mn></mrow><mrow><mn>1</mn><mo>−</mo><mn>0.20</mn></mrow></mfrac><mo>=</mo><mn>9</mn><mi>,</mi><mn>375.00</mn></mrow><annotation encoding="application/x-tex">
@@ -1897,7 +1897,7 @@ B4 =B2/B1</code></pre>
 <div id="prob-6-49" class="ee-item" data-id="c06-e-04" data-kind="problem" data-label="6.49">
 <p><span class="ee-pnum">6.49</span> مصنع طاقته 10,000 وحدة، ويبيع 9,000 وحدة بسعر 20 دينار. تكلفته المتغيرة 12 دينار. طلبية خاصة لـ 2,000 وحدة بسعر 16.00 دينار. لقبولها يجب أن يتخلى عن جزء من مبيعاته العادية. هل يقبل؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
-<p>الطاقة الفائضة 1,000 وحدة فقط، فيتخلى عن 1,000 وحدة من المبيعات العادية. كل وحدة متروكة تكلفه هامشها 8 دينار، وهذه تكلفة فرصة بديلة.</p>
+<p>الطاقة الفائضة 1,000 وحدة فقط، فيتخلى عن 1,000 وحدة من المبيعات العادية. كل وحدة متروكة تكلفه هامشها 8 دنانير، وهذه تكلفة فرصة بديلة.</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>16.00</mn><mo>−</mo><mn>12</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>2</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>8</mn><mo>×</mo><mn>1</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>0.00</mn></mrow><annotation encoding="application/x-tex">
 (16.00 - 12) \times 2\mathord{,}000 - 8 \times 1\mathord{,}000 = 0.00
 </annotation></semantics></math></p>
@@ -1932,7 +1932,7 @@ p = 9.00 + \frac{1\mathord{,}500}{1\mathord{,}000} = 10.50
 </details>
 </div>
 <div id="prob-6-53" class="ee-item" data-id="c06-e-08" data-kind="problem" data-label="6.53">
-<p><span class="ee-pnum">6.53</span> مصنع فيه طاقة فائضة يبيع 5,000 وحدة بسعر 18 دينار. تكلفته المتغيرة 10 دينار، والثابتة 30,000 دينار. احسب ربحه قبل طلبية خاصة لـ 1,000 وحدة بسعر 12.00 دينار وبعدها.</p>
+<p><span class="ee-pnum">6.53</span> مصنع فيه طاقة فائضة يبيع 5,000 وحدة بسعر 18 دينار. تكلفته المتغيرة 10 دنانير، والثابتة 30,000 دينار. احسب ربحه قبل طلبية خاصة لـ 1,000 وحدة بسعر 12.00 دينار وبعدها.</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>قبل الطلبية:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>18</mn><mo>−</mo><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>5</mn><mi>,</mi><mn>000</mn><mo>−</mo><mn>30</mn><mi>,</mi><mn>000</mn><mo>=</mo><mn>10</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
@@ -2595,7 +2595,7 @@ TC(y^*) = 42.32
 </details>
 </div>
 <div id="prob-6-103" class="ee-item" data-id="c06-i-04" data-kind="problem" data-label="6.103">
-<p><span class="ee-pnum">6.103</span> استخدم Python لتقدير الجزء الثابت والمتغير في فاتورة الماء من بيانات الأشهر الستة في الجزء د، بالانحدار الخطي.</p>
+<p><span class="ee-pnum">6.103</span> استخدم Python لتقدير الجزء الثابت والمتغير في فاتورة الماء من بيانات الأشهر الستة في المسألة 6.40، بالانحدار الخطي.</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb37"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a>tons <span class="op">=</span> [<span class="dv">40</span>, <span class="dv">55</span>, <span class="dv">35</span>, <span class="dv">60</span>, <span class="dv">50</span>, <span class="dv">45</span>]</span>

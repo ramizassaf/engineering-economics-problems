@@ -523,7 +523,7 @@ p &gt; \frac{6\mathord{,}000}{80\mathord{,}000} = 0.0750
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mn>3</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>5</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
 \sigma = \sqrt{3\mathord{,}000^2 + 4\mathord{,}000^2} = 5\mathord{,}000.00
 </annotation></semantics></math></p>
-<p>الانحراف الكلي أقل من مجموع الانحرافين، 7,000 دينار، لأن البندين نادرا ما يبتعدان في نفس الاتجاه معا.</p>
+<p>الانحراف الكلي أقل من مجموع الانحرافين، 7,000 دينار، لأن البندين مستقلان: انحراف أحدهما يعوض جزءا من انحراف الآخر في أغلب الحالات، فيقل التشتت.</p>
 <p><span id="sol-11-22"><span class="ee-pnum">11.22</span></span> عندما يكون المتغيران مستقلين، متوسط حاصل ضربهما يساوي حاصل ضرب متوسطيهما:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">E</mi><mo stretchy="false" form="prefix">(</mo><mi>h</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>,</mi><mn>800.00</mn><mo>,</mo><mspace width="2.0em"></mspace><mi mathvariant="normal">E</mi><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>7.50</mn></mrow><annotation encoding="application/x-tex">
 \mathrm{E}(h) = 1\mathord{,}800.00, \qquad \mathrm{E}(r) = 7.50
@@ -1291,7 +1291,7 @@ PW_L = -500\mathord{,}000 + 40\mathord{,}000\,(P/A,\ 10\%,\ 6) = -325\mathord{,}
 <span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>args <span class="op">=</span> <span class="bu">dict</span>(C<span class="op">=</span><span class="dv">300000</span>, AH<span class="op">=</span><span class="dv">100000</span>, AL<span class="op">=</span><span class="dv">20000</span>, p<span class="op">=</span><span class="fl">0.6</span>, n<span class="op">=</span><span class="dv">5</span>, i<span class="op">=</span><span class="fl">0.10</span>)</span>
 <span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(with_abandon(S<span class="op">=</span><span class="dv">180000</span>, <span class="op">**</span>args)), <span class="bu">round</span>(without(<span class="op">**</span>args)))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>النتيجة 175 تقريبا مع الخيار، و‎-42,227 بدونه، كما في المثال بأرقامه الأصلية. الدالة تسمح بتجربة أسعار بيع مختلفة لترى متى يصبح الخيار مفيدا.</p>
+<p>البرنامج يطبع 174 مع الخيار، و‎-42,226 بدونه، كما في المثال بأرقامه الأصلية. الدالة تسمح بتجربة أسعار بيع مختلفة لترى متى يصبح الخيار مفيدا.</p>
 <p><span id="sol-11-86"><span class="ee-pnum">11.86</span></span></p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><msub><mi>W</mi><mi>H</mi></msub><mo>=</mo><mi>−</mi><mn>300</mn><mi>,</mi><mn>000</mn><mo>+</mo><mn>100</mn><mi>,</mi><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>/</mi><mi>A</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>10</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>79</mn><mi>,</mi><mn>078.68</mn></mrow><annotation encoding="application/x-tex">
 PW_H = -300\mathord{,}000 + 100\mathord{,}000\,(P/A,\ 10\%,\ 5) = 79\mathord{,}078.68
@@ -1346,7 +1346,7 @@ P(Q &gt; Q^*) = 1 - \Phi\left(\frac{7\mathord{,}500.00 - 9\mathord{,}000}{1\math
 80\mathord{,}000 - 1.644854 \times 30\mathord{,}000 = 30\mathord{,}654.39
 </annotation></semantics></math></p>
 <pre class="excel"><code>=NORM.INV(0.05, 80000, 30000)</code></pre>
-<p>حتى في أسوأ 5% من الحالات تبقى القيمة الحالية فوق 30,654.39 دينار.</p>
+<p>في 95% من الحالات تزيد القيمة الحالية على 30,654.39 دينار، وفي أسوأ 5% تقل عنه.</p>
 <p><span id="sol-11-94"><span class="ee-pnum">11.94</span></span> احتمال 10% في الطرف الأيسر يقابل:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mi>−</mi><mn>1.281552</mn></mrow><annotation encoding="application/x-tex">
 z = -1.281552
@@ -1476,8 +1476,8 @@ D6 =IF(D3 &gt;= D4, "large", "small")</code></pre>
 <p>الخيار (أ) تجاهل الاحتمالات. الخيار (ب) عكسها.</p>
 <p><span id="sol-11-107"><span class="ee-pnum">11.107</span></span> الجواب (ب). القيمة الحالية تزيد مع العمر بمعدل متناقص، لأن السنوات البعيدة تخصم أكثر. متوسط القيمتين أقل من القيمة عند متوسط العمر.</p>
 <p><span id="sol-11-108"><span class="ee-pnum">11.108</span></span> الجواب (ب).</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>3</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>5</mn><mi>,</mi><mn>000.00</mn></mrow><annotation encoding="application/x-tex">
-\sqrt{3\mathord{,}000^2 + 4\mathord{,}000^2} = 5\mathord{,}000.00
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>3</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>,</mi><msup><mn>000</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>5</mn><mi>,</mi><mn>000</mn></mrow><annotation encoding="application/x-tex">
+\sqrt{3\mathord{,}000^2 + 4\mathord{,}000^2} = 5\mathord{,}000
 </annotation></semantics></math></p>
 <p>الخيار (أ) جمع الانحرافات، وهذا صحيح فقط إذا كانا مرتبطين تماما. الخيار (د) هو التباين، وليس الانحراف.</p>
 <p><span id="sol-11-109"><span class="ee-pnum">11.109</span></span> الجواب (ج). عند عقدة الاحتمال نحسب القيمة المتوقعة. أكبر القيم نأخذها عند عقدة القرار فقط.</p>

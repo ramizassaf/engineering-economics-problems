@@ -570,7 +570,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tbody>
 </table>
 <p>X أفضل من Z في كل المعايير، فـ Z مسيطر عليه. نحذفه: لا توجد أوزان تجعله الأفضل.</p>
-<p>باقي العروض لا يسيطر أحدها على الآخر: W الأدق والأفضل دعما لكنه الأغلى، وY الأرخص لكنه الأقل دقة. الاختيار بينها يحتاج أوزانا أو حدودا دنيا.</p>
+<p>باقي العروض لا يسيطر أحدها على الآخر: W الأدق والأفضل دعما لكنه الأغلى، وY الأرخص لكنه الأقل دقة، وX في الوسط في المعايير الثلاثة. الاختيار بينها يحتاج أوزانا أو حدودا دنيا.</p>
 </div>
 <div id="ex-14-2" class="ee-item" data-id="c14-ex-dominance" data-kind="example" data-label="14.2">
 <p><strong>مثال 14.2: حذف البدائل المسيطر عليها بثلاثة معايير</strong></p>
@@ -1134,7 +1134,7 @@ U_C = 0.50 \times 0.0000 + 0.30 \times 1.0000 + 0.20 \times 1.0000 = 0.5000
 </div>
 <div id="ex-14-11" class="ee-item" data-id="c14-ex-pairwise" data-kind="example" data-label="14.11">
 <p><strong>مثال 14.11: الأوزان بالمقارنة الزوجية</strong></p>
-<p>مدير مشتريات قارن ثلاثة معايير لاختيار مورد، كل معيارين معا: التكلفة أهم من الجودة 2 مرة، والتكلفة أهم من مدة التسليم 4 مرة، والجودة أهم من مدة التسليم 2 مرة. احسب الأوزان.</p>
+<p>مدير مشتريات قارن ثلاثة معايير لاختيار مورد، كل معيارين معا: التكلفة أهم من الجودة مرتين، والتكلفة أهم من مدة التسليم 4 مرات، والجودة أهم من مدة التسليم مرتين. احسب الأوزان.</p>
 <p><strong>الحل:</strong></p>
 <p>نكتب جدول المقارنة: الخانة في صف معيار وعمود آخر تقول كم مرة الأول أهم. القطر 1، والخانة المقابلة مقلوبها:</p>
 <table class="caption-top table">
@@ -1325,7 +1325,7 @@ AW_3 = 30\mathord{,}000\,(A/P,\ 10\%,\ 8) + 12\mathord{,}000 = 17\mathord{,}623.
 </tr>
 </tbody>
 </table>
-<p>أعلى درجة 1.0000 للآلة 2. لو وحدنا الثمن بدل القيمة السنوية، لعاقبنا الآلة الغالية التي توفر في التشغيل.</p>
+<p>أعلى درجة 1.0000 للآلة 2. لو وحدنا الثمن بدل القيمة السنوية، لعاقبنا الآلة الغالية التي توفر في التشغيل. هنا الآلة 2 أرخص سنويا وأعلى جودة معا، فهي مسيطرة على الأخريين، وتفوز بأي أوزان. الثمن وحده كان سيخفي هذه السيطرة ويصنع مقايضة غير حقيقية.</p>
 <p>في Excel، مع الحد في H1 والعمر في H2، والثمن في B والتشغيل في C:</p>
 <pre class="excel"><code>E2 =PMT($H$1,$H$2,-B2)+C2
 F2 =(MAX($E$2:$E$4)-E2)/(MAX($E$2:$E$4)-MIN($E$2:$E$4))</code></pre>
@@ -1380,7 +1380,7 @@ w^* = \frac{0.90 - 0.30}{(0.80 - 0.20) + (0.90 - 0.30)} = 0.5000
 <section id="sec-14-python" class="level2" data-number="14.8">
 <h2 data-number="14.8" class="anchored" data-anchor-id="sec-14-python"><span class="header-section-number">14.8</span> Python: المجموع المرجح</h2>
 <p>البرنامج التالي يوحد المقاييس، ويحسب الدرجات، ثم يختبر حساسية القرار لوزن التكلفة:</p>
-<div id="3fe22b1a" class="cell" data-execution_count="1">
+<div id="a38e373c" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>alts <span class="op">=</span> {<span class="st">"A"</span>: [<span class="dv">41000</span>, <span class="dv">8</span>, <span class="dv">12</span>], <span class="st">"B"</span>: [<span class="dv">38000</span>, <span class="dv">6</span>, <span class="dv">15</span>], <span class="st">"C"</span>: [<span class="dv">47000</span>, <span class="dv">9</span>, <span class="dv">10</span>]}</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>better <span class="op">=</span> [<span class="st">"low"</span>, <span class="st">"high"</span>, <span class="st">"low"</span>]          <span class="co"># cost, quality score, delivery days</span></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>w <span class="op">=</span> [<span class="fl">0.5</span>, <span class="fl">0.3</span>, <span class="fl">0.2</span>]</span>
@@ -1592,9 +1592,9 @@ U_k = \sum_j w_j\,u_{kj}
 </details>
 </div>
 <div id="prob-14-15" class="ee-item" data-id="c14-b-03" data-kind="problem" data-label="14.15">
-<p><span class="ee-pnum">14.15</span> حول التقديرات التالية إلى أرقام على سلم من 1 إلى 5: ضعيف، ومقبول، وجيد، وجيد جدا، وممتاز. ثم ابن مصفوفة القرار لثلاثة مكيفات: الأول سعره 900 دينار، وكفاءته جيد جدا، وضجيجه مقبول. الثاني 750، وجيد، وجيد جدا. الثالث 1,100، وممتاز، وممتاز.</p>
+<p><span class="ee-pnum">14.15</span> حول التقديرات التالية إلى أرقام على سلم من 1 إلى 5: ضعيف، ومقبول، وجيد، وجيد جدا، وممتاز. ثم ابن مصفوفة القرار لثلاثة مكيفات: الأول سعره 900 دينار، وكفاءته جيد جدا، وهدوؤه مقبول. الثاني 750، وجيد، وجيد جدا. الثالث 1,100، وممتاز، وممتاز.</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
-<p>السلم: ضعيف 1، ومقبول 2، وجيد 3، وجيد جدا 4، وممتاز 5. الضجيج هنا تقدير لهدوء الجهاز، فكلما ارتفع كان أفضل.</p>
+<p>السلم: ضعيف 1، ومقبول 2، وجيد 3، وجيد جدا 4، وممتاز 5.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1625,7 +1625,7 @@ U_k = \sum_j w_j\,u_{kj}
 </tr>
 </tbody>
 </table>
-<p>لا يوجد بديل مسيطر عليه: الثاني الأرخص، والثالث الأفضل في الباقي، والأول بينهما في كل شيء تقريبا.</p>
+<p>لا يوجد بديل مسيطر عليه: الثاني الأرخص، والثالث الأفضل في الكفاءة والهدوء، والأول في الوسط في السعر والكفاءة لكنه الأسوأ في الهدوء. لا يسيطر عليه أحد: الثاني أقل منه كفاءة، والثالث أغلى.</p>
 </details>
 </div>
 <div id="prob-14-16" class="ee-item" data-id="c14-b-04" data-kind="problem" data-label="14.16">
@@ -1644,7 +1644,7 @@ U_k = \sum_j w_j\,u_{kj}
 <div id="prob-14-18" class="ee-item" data-id="c14-b-06" data-kind="problem" data-label="14.18">
 <p><span class="ee-pnum">14.18</span> ما عدد المقارنات الزوجية التي تحتاجها لفحص السيطرة بين 6 بدائل؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
-<p>كل بديلين مرة واحدة. لكل بديل 5 منافسين، وكل زوج يعد مرتين إذا ضربنا:</p>
+<p>كل بديلين مرة واحدة. لكل بديل 5 منافسين. ضرب عدد البدائل في عدد المنافسين يعد كل زوج مرتين، فنقسم على 2:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>6</mn><mo>×</mo><mn>5</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">
 \frac{6 \times 5}{2} = 15
 </annotation></semantics></math></p>
@@ -3171,7 +3171,7 @@ U_B = 0.50 \times 1.0000 + 0.30 \times 0.0000 + 0.20 \times 0.0000 = 0.5000
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>C</mi></msub><mo>=</mo><mn>0.50</mn><mo>×</mo><mn>0.0000</mn><mo>+</mo><mn>0.30</mn><mo>×</mo><mn>1.0000</mn><mo>+</mo><mn>0.20</mn><mo>×</mo><mn>1.0000</mn><mo>=</mo><mn>0.5000</mn></mrow><annotation encoding="application/x-tex">
 U_C = 0.50 \times 0.0000 + 0.30 \times 1.0000 + 0.20 \times 1.0000 = 0.5000
 </annotation></semantics></math></p>
-<p>الأفضل: A، بدرجة 0.5006.</p>
+<p>الأفضل: A، بدرجة 0.5006. لكن الفرق عن البديل التالي أقل من 0.01، فالبديلان متعادلان عمليا. تغيير صغير في الأوزان يقلب القرار، فنراجع الأوزان أو نضيف معيارا قبل الاختيار.</p>
 </details>
 </div>
 <div id="prob-14-50" class="ee-item" data-id="c14-e-08" data-kind="problem" data-label="14.50">
@@ -3629,7 +3629,7 @@ w_1 = \frac{5}{15} = 0.3333 \qquad w_{5} = \frac{1}{15} = 0.0667
 </details>
 </div>
 <div id="prob-14-57" class="ee-item" data-id="c14-f-03" data-kind="problem" data-label="14.57">
-<p><span class="ee-pnum">14.57</span> مقارنة زوجية لثلاثة معايير لاختيار موقع مصنع: السلامة أهم من التكلفة 3 مرات، والسلامة أهم من القرب من السوق 6 مرات، والتكلفة أهم من القرب 2 مرة. احسب الأوزان بالوسط الهندسي.</p>
+<p><span class="ee-pnum">14.57</span> مقارنة زوجية لثلاثة معايير لاختيار موقع مصنع: السلامة أهم من التكلفة 3 مرات، والسلامة أهم من القرب من السوق 6 مرات، والتكلفة أهم من القرب مرتين. احسب الأوزان بالوسط الهندسي.</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <table class="caption-top table">
 <thead>
@@ -3695,7 +3695,7 @@ g_3 = (0.1667 \times 0.5000 \times 1)^{1/3} = 0.4368
 </details>
 </div>
 <div id="prob-14-58" class="ee-item" data-id="c14-f-04" data-kind="problem" data-label="14.58">
-<p><span class="ee-pnum">14.58</span> في مقارنة زوجية، المعيار الأول أهم من الثاني 3 مرات، والثاني أهم من الثالث 2 مرة. كم مرة يجب أن يكون الأول أهم من الثالث حتى تكون الأحكام متسقة؟</p>
+<p><span class="ee-pnum">14.58</span> في مقارنة زوجية، المعيار الأول أهم من الثاني 3 مرات، والثاني أهم من الثالث مرتين. كم مرة يجب أن يكون الأول أهم من الثالث حتى تكون الأحكام متسقة؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>الأحكام المتسقة تتضاعف عبر السلسلة:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>13</mn></msub><mo>=</mo><msub><mi>a</mi><mn>12</mn></msub><mo>×</mo><msub><mi>a</mi><mn>23</mn></msub><mo>=</mo><mn>3</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">
@@ -3750,7 +3750,7 @@ a_{13} = a_{12} \times a_{23} = 3 \times 2 = 6
 </table>
 <p>احسب أوزان الترتيب لكل عضو، ثم متوسطها.</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
-<p>خمسة معايير: الأول يأخذ 5 نقاط، والخامس نقطة. المجموع 15.</p>
+<p>خمسة معايير: الأول يأخذ 5 نقاط، والخامس نقطة. المجموع 15، فوزن كل معيار نقاطه مقسومة على 15:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -3764,37 +3764,37 @@ a_{13} = a_{12} \times a_{23} = 3 \times 2 = 6
 <tbody>
 <tr class="odd">
 <td>التكلفة</td>
-<td>5/15</td>
-<td>4/15</td>
-<td>5/15</td>
+<td>0.333</td>
+<td>0.267</td>
+<td>0.333</td>
 <td>0.311</td>
 </tr>
 <tr class="even">
 <td>الجودة</td>
-<td>4/15</td>
-<td>5/15</td>
-<td>3/15</td>
+<td>0.267</td>
+<td>0.333</td>
+<td>0.200</td>
 <td>0.267</td>
 </tr>
 <tr class="odd">
 <td>التسليم</td>
-<td>3/15</td>
-<td>2/15</td>
-<td>4/15</td>
+<td>0.200</td>
+<td>0.133</td>
+<td>0.267</td>
 <td>0.200</td>
 </tr>
 <tr class="even">
 <td>الخدمة</td>
-<td>2/15</td>
-<td>3/15</td>
-<td>1/15</td>
+<td>0.133</td>
+<td>0.200</td>
+<td>0.067</td>
 <td>0.133</td>
 </tr>
 <tr class="odd">
 <td>البيئة</td>
-<td>1/15</td>
-<td>1/15</td>
-<td>2/15</td>
+<td>0.067</td>
+<td>0.067</td>
+<td>0.133</td>
 <td>0.089</td>
 </tr>
 </tbody>
@@ -3812,7 +3812,7 @@ a_{13} = a_{12} \times a_{23} = 3 \times 2 = 6
 </details>
 </div>
 <div id="prob-14-61" class="ee-item" data-id="c14-f-07" data-kind="problem" data-label="14.61">
-<p><span class="ee-pnum">14.61</span> مقارنة زوجية: الأول أهم من الثاني 2 مرة، والأول أهم من الثالث 3 مرات، والثاني أهم من الثالث 2 مرة. هل الأحكام متسقة؟</p>
+<p><span class="ee-pnum">14.61</span> مقارنة زوجية: الأول أهم من الثاني مرتين، والأول أهم من الثالث 3 مرات، والثاني أهم من الثالث مرتين. هل الأحكام متسقة؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
 <p>الاتساق يتطلب:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>13</mn></msub><mo>=</mo><msub><mi>a</mi><mn>12</mn></msub><mo>×</mo><msub><mi>a</mi><mn>23</mn></msub><mo>=</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">
@@ -3879,13 +3879,13 @@ a_{13} = a_{12} \times a_{23} = 2 \times 2 = 4
 <section id="المال-وحساسية-الأوزان" class="level3" data-number="14.10.7">
 <h3 data-number="14.10.7" class="anchored" data-anchor-id="المال-وحساسية-الأوزان"><span class="header-section-number">14.10.7</span> المال وحساسية الأوزان</h3>
 <div id="prob-14-65" class="ee-item" data-id="c14-g-01" data-kind="problem" data-label="14.65">
-<p><span class="ee-pnum">14.65</span> بديلان ومعياران بالدرجات الموحدة: A يأخذ 0.90 و0.20، وB يأخذ 0.30 و0.80. وزن المعيار الأول 0.50. أي بديل تختار؟ وعند أي وزن يتغير القرار؟</p>
+<p><span class="ee-pnum">14.65</span> بديلان ومعياران بالدرجات الموحدة: A يأخذ 0.90 و0.20، وB يأخذ 0.30 و0.80. وزن المعيار الأول 0.60. أي بديل تختار؟ وعند أي وزن يتغير القرار؟</p>
 <details class="ee-sol"><summary>إظهار الحل</summary>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>=</mo><mn>0.50</mn><mo>×</mo><mn>0.90</mn><mo>+</mo><mn>0.50</mn><mo>×</mo><mn>0.20</mn><mo>=</mo><mn>0.5500</mn></mrow><annotation encoding="application/x-tex">
-U_A = 0.50 \times 0.90 + 0.50 \times 0.20 = 0.5500
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>=</mo><mn>0.60</mn><mo>×</mo><mn>0.90</mn><mo>+</mo><mn>0.40</mn><mo>×</mo><mn>0.20</mn><mo>=</mo><mn>0.6200</mn></mrow><annotation encoding="application/x-tex">
+U_A = 0.60 \times 0.90 + 0.40 \times 0.20 = 0.6200
 </annotation></semantics></math></p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mn>0.50</mn><mo>×</mo><mn>0.30</mn><mo>+</mo><mn>0.50</mn><mo>×</mo><mn>0.80</mn><mo>=</mo><mn>0.5500</mn></mrow><annotation encoding="application/x-tex">
-U_B = 0.50 \times 0.30 + 0.50 \times 0.80 = 0.5500
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mn>0.60</mn><mo>×</mo><mn>0.30</mn><mo>+</mo><mn>0.40</mn><mo>×</mo><mn>0.80</mn><mo>=</mo><mn>0.5000</mn></mrow><annotation encoding="application/x-tex">
+U_B = 0.60 \times 0.30 + 0.40 \times 0.80 = 0.5000
 </annotation></semantics></math></p>
 <p>الأفضل A. نقطة التحول:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><mn>0.80</mn><mo>−</mo><mn>0.20</mn></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.90</mn><mo>−</mo><mn>0.30</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.80</mn><mo>−</mo><mn>0.20</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mn>0.5000</mn></mrow><annotation encoding="application/x-tex">
@@ -4428,7 +4428,7 @@ U_A = w \qquad U_B = 1 - w \qquad U_C = 0.60\,w + 0.60\,(1 - w)
 </tr>
 </tbody>
 </table>
-<p>الاختيار: المحلي المطور. الآسيوي الأرخص ثمنا، لكن تشغيله يرفع قيمته الحالية، وهو الأسوأ في الباقي.</p>
+<p>الاختيار: المحلي المطور. الآسيوي الأرخص ثمنا، لكن تشغيله يرفع قيمته الحالية، وهو الأسوأ في الباقي. لاحظ أن المحلي المطور أفضل في المعايير الثلاثة معا، فهو مسيطر على العرضين الآخرين. فحص السيطرة في أول الحل كان يكفي للقرار، والأوزان لا تغيره. الأوزان تهم فقط عندما تتعارض المعايير.</p>
 </details>
 </div>
 <div id="prob-14-98" class="ee-item" data-id="c14-j-02" data-kind="problem" data-label="14.98">
@@ -4588,7 +4588,11 @@ g_3 = (0.2 \times 0.5 \times 1)^{1/3} = 0.4642
 </tr>
 </tbody>
 </table>
-<p>نختار X. X الأرخص، لكن ضعفه في الالتزام خطير لمستشفى: نقص دواء يكلف أكثر من فرق السعر.</p>
+<p>بالأوزان المحسوبة يفوز X بفارق 0.0146 فقط عن Y. نختبر حساسية القرار: نبقي وزن الخدمة 0.1220، وننقل جزءا من وزن السعر إلى الالتزام. يتعادل X وY عندما:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mrow><mi>p</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>e</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>0.8</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.1220</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>0.1220</mn></mrow><mn>1.2</mn></mfrac><mo>=</mo><mn>0.6362</mn></mrow><annotation encoding="application/x-tex">
+w_{price} = \frac{0.8\,(1 - 0.1220) + 0.5 \times 0.1220}{1.2} = 0.6362
+</annotation></semantics></math></p>
+<p>يكفي أن ينزل وزن السعر من 0.6483 إلى 0.6362، أي 0.0122، حتى يتغير القرار. هذا الفرق أصغر من دقة أي لجنة في المقارنة الزوجية، فالقرار هش. وضعف X في الالتزام خطير لمستشفى: نقص دواء يكلف أكثر من فرق السعر. لذلك نوصي بالمورد Y، ونكتب السبب صراحة في التقرير: الأوزان لا تفصل بينهما، والالتزام بالمواعيد يرجح Y.</p>
 <p>(ج) الاتساق يتطلب أن يكون السعر أهم من الخدمة 3 ضرب 2، أي 6 مرات. الحكم الفعلي 5، قريب من 6. عدم الاتساق قليل، والأوزان مقبولة.</p>
 </details>
 </div>
@@ -4703,7 +4707,7 @@ w = \frac{0.8889}{0.5 + 0.8889} = 0.64
 </tr>
 <tr class="odd">
 <td>3</td>
-<td>300,000</td>
+<td>330,000</td>
 <td>90,000</td>
 <td>45,000</td>
 <td>10</td>
@@ -4720,8 +4724,8 @@ AW_1 = 270{,}000\,(A/P,\ 12\%,\ 8) - 30{,}000\,(A/F,\ 12\%,\ 8) + 95{,}000 = 146
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mn>2</mn></msub><mo>=</mo><mn>240</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>20</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>101</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>147</mn><mi>,</mi><mn>686.63</mn></mrow><annotation encoding="application/x-tex">
 AW_2 = 240{,}000\,(A/P,\ 12\%,\ 8) - 20{,}000\,(A/F,\ 12\%,\ 8) + 101{,}000 = 147\mathord{,}686.63
 </annotation></semantics></math></p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mn>3</mn></msub><mo>=</mo><mn>300</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>45</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>90</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>146</mn><mi>,</mi><mn>732.22</mn></mrow><annotation encoding="application/x-tex">
-AW_3 = 300{,}000\,(A/P,\ 12\%,\ 8) - 45{,}000\,(A/F,\ 12\%,\ 8) + 90{,}000 = 146\mathord{,}732.22
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>W</mi><mn>3</mn></msub><mo>=</mo><mn>330</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>45</mn><mo>,</mo><mn>000</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>/</mi><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>90</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>152</mn><mi>,</mi><mn>771.31</mn></mrow><annotation encoding="application/x-tex">
+AW_3 = 330{,}000\,(A/P,\ 12\%,\ 8) - 45{,}000\,(A/F,\ 12\%,\ 8) + 90{,}000 = 152\mathord{,}771.31
 </annotation></semantics></math></p>
 <p>الجودة الموحدة: 8 تعطي 0.5، و6 تعطي 0، و10 تعطي 1.</p>
 <table class="caption-top table">
@@ -4737,28 +4741,29 @@ AW_3 = 300{,}000\,(A/P,\ 12\%,\ 8) - 45{,}000\,(A/F,\ 12\%,\ 8) + 90{,}000 = 146
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>0.8109</td>
+<td>1.0000</td>
 <td>0.5</td>
 <td>1</td>
-<td>0.7555</td>
+<td>0.8500</td>
 </tr>
 <tr class="even">
 <td>2</td>
-<td>0.0000</td>
+<td>0.8679</td>
 <td>0</td>
 <td>0</td>
-<td>0.0000</td>
+<td>0.4339</td>
 </tr>
 <tr class="odd">
 <td>3</td>
-<td>1.0000</td>
+<td>0.0000</td>
 <td>1</td>
 <td>0.5</td>
-<td>0.9000</td>
+<td>0.4000</td>
 </tr>
 </tbody>
 </table>
-<p>تختار الشركة المورد 3. المورد 2 أرخص ثمنا، لكن تشغيله الأعلى يجعله ليس الأرخص سنويا، وجودته أقل.</p>
+<p>تختار الشركة المورد 1، وهو المورد الذي بنينا عليه الحالة في الفصول السابقة. المورد 3 أعلى جودة، لكن تكلفته السنوية أعلى بمبلغ 5,859 دينار، ووكيله أبعد. المورد 2 أرخص ثمنا، لكن تشغيله الأعلى يجعله أغلى سنويا من المورد 1، وجودته أقل.</p>
+<p>لاحظ أن التوحيد بين الأدنى والأعلى يكبر الفروق الصغيرة: فرق 774 دينار سنويا بين المورد 1 والمورد 2، أقل من 1% من التكلفة، صار 0.13 في الدرجة الموحدة. قبل الاعتماد على الدرجات، انظر إلى حجم الفروق الأصلية.</p>
 <p>في Excel، مع الدرجات الموحدة في B2 إلى D4 والأوزان في B6 إلى D6:</p>
 <pre class="excel"><code>=SUMPRODUCT($B$6:$D$6,B2:D2)</code></pre>
 </details>
