@@ -147,6 +147,7 @@
       return s + '%';
     }
     if (f === '%2') return fnum(v * 100, 2) + '%';
+    if (f === '%4') return fnum(v * 100, 4) + '%';
     if (f === 'r') return Math.abs(v - Math.round(v)) < 1e-9 ? String(Math.round(v)) : String(parseFloat(v.toPrecision(12)));
     if (f === 'd2') return v >= 0 ? (Math.floor(v * 100 + 0.5 + 1e-9) / 100).toFixed(2) : '-' + fmt(-v, 'd2');
     if (f === 'n') return String(Math.round(v));
@@ -162,8 +163,9 @@
 
   // Arabic counted nouns: plural after a whole number from 3 to 10 (same rule as ee/engine.py).
   const PLURAL = {"دقيقة": "دقائق", "دينار": "دنانير", "ساعة": "ساعات", "قطعة": "قطع", "عامل": "عمال", "آلة": "آلات", "وحدة": "وحدات", "شهر": "أشهر", "يوم": "أيام", "أسبوع": "أسابيع", "سنة": "سنوات", "كرتونة": "كراتين", "مرة": "مرات", "نقطة": "نقاط", "مشروع": "مشاريع", "بديل": "بدائل", "ملاحظة": "ملاحظات", "دفعة": "دفعات", "موظف": "موظفين", "طن": "أطنان"};
-  const COUNTED = new RegExp('(^|[^\\d.,\\u066b\\u066c])(\\d+) (' + Object.keys(PLURAL).join('|') + ')(?![\\u0600-\\u06ff])', 'g');
-  const counted = (t) => t.replace(COUNTED, (m, a, n, w) => a + n + ' ' + (+n >= 3 && +n <= 10 ? PLURAL[w] : w));
+  const COUNTED = new RegExp('(^|[^\\d.,\\u066b\\u066c])(\\d+) (' + Object.keys(PLURAL).join('|') + ')(?![\\u0621-\\u064a])', 'g');
+  const DUAL = {"مرة": "مرتين"};
+  const counted = (t) => t.replace(COUNTED, (m, a, n, w) => (+n === 2 && DUAL[w]) ? a + DUAL[w] : a + n + ' ' + (+n >= 3 && +n <= 10 ? PLURAL[w] : w));
 
   function render(tpl, env) {
     if (!tpl) return '';

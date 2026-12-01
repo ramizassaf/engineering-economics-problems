@@ -33,7 +33,7 @@ def check_text(text: str, where: str):
     problems = []
     in_math = in_code = False
     for k, line in enumerate(text.splitlines(), 1):
-        s = line.strip()
+        s = re.sub(r"@prob\([\w-]+\)", "1.1", line.strip())   # a problem reference prints as a number
         if s.startswith("```"):
             in_code = not in_code
             continue

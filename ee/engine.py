@@ -288,6 +288,8 @@ def fmt(v, f: str) -> str:
         return s + "%"
     if f == "%2":           # percent, always 2 decimals
         return fnum(v * 100, 2) + "%"
+    if f == "%4":           # percent, 4 decimals, for checks that need the unrounded rate
+        return fnum(v * 100, 4) + "%"
     if f == "r":            # plain number for code lines: 1400, 0.04
         # 12 significant digits: 0.3 stays 0.3, not 0.29999999999999993
         return str(int(round(v))) if abs(v - round(v)) < 1e-9 else repr(float(f"{v:.12g}"))
@@ -311,12 +313,21 @@ _TOKEN = re.compile(r"\[\[(.+?)(?:\|([^\]]*))?\]\]")
 # ("6 دقائق", "5 دنانير"); after other numbers it stays singular. The numbers
 # change with every draw, so the noun is chosen after the number is written.
 PLURAL = {'دقيقة': 'دقائق', 'دينار': 'دنانير', 'ساعة': 'ساعات', 'قطعة': 'قطع', 'عامل': 'عمال', 'آلة': 'آلات', 'وحدة': 'وحدات', 'شهر': 'أشهر', 'يوم': 'أيام', 'أسبوع': 'أسابيع', 'سنة': 'سنوات', 'كرتونة': 'كراتين', 'مرة': 'مرات', 'نقطة': 'نقاط', 'مشروع': 'مشاريع', 'بديل': 'بدائل', 'ملاحظة': 'ملاحظات', 'دفعة': 'دفعات', 'موظف': 'موظفين', 'طن': 'أطنان'}
-_COUNTED = re.compile(r"(^|[^\d.,\u066b\u066c])(\d+) (" + "|".join(PLURAL) + r")(?![\u0600-\u06ff])")
+_COUNTED = re.compile(r"(^|[^\d.,\u066b\u066c])(\d+) (" + "|".join(PLURAL) + r")(?![\u0621-\u064a])")
+
+
+DUAL = {'مرة': 'مرتين'}   # "2 مرة" reads "مرتين"
+
+
+def _count(m):
+    n, w = int(m.group(2)), m.group(3)
+    if n == 2 and w in DUAL:
+        return m.group(1) + DUAL[w]
+    return m.group(1) + m.group(2) + " " + (PLURAL[w] if 3 <= n <= 10 else w)
 
 
 def counted(text: str) -> str:
-    return _COUNTED.sub(lambda m: m.group(1) + m.group(2) + " " +
-                        (PLURAL[m.group(3)] if 3 <= int(m.group(2)) <= 10 else m.group(3)), text)
+    return _COUNTED.sub(_count, text)
 
 
 def render(template: str, env: dict) -> str:

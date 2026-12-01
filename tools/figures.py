@@ -1234,16 +1234,35 @@ def ch13_4():
     """Cost-effectiveness: options by cost and lives saved; the efficient ones form the lower edge."""
     opts = {"أ": (2.0, 4), "ب": (3.0, 9), "ج": (4.5, 10), "د": (5.0, 14), "هـ": (7.5, 17), "و": (6.0, 12)}
     fig, ax = axes("التكلفة، مليون دينار", "حوادث قاتلة تمنع في السنة")
-    eff = []
-    for name, (c, e) in sorted(opts.items(), key=lambda kv: kv[1][0]):
-        dominated = any(c2 <= c and e2 >= e and (c2, e2) != (c, e) for c2, e2 in opts.values())
-        ax.plot([c], [e], "o", color=GREY if dominated else NAVY, ms=8)
+    pts = sorted(opts.items(), key=lambda kv: kv[1][0])
+    # strong dominance: another option costs no more and prevents no fewer
+    strong = {n for n, (c, e) in pts if any(c2 <= c and e2 >= e and (c2, e2) != (c, e) for c2, e2 in opts.values())}
+    # extended dominance: on the frontier the cost of each extra accident must rise;
+    # an option whose incremental cost is above the next one's is skipped
+    eff = [(n, c, e) for n, (c, e) in pts if n not in strong]
+    changed = True
+    while changed:
+        changed = False
+        for j in range(1, len(eff) - 1):
+            r1 = (eff[j][1] - eff[j - 1][1]) / (eff[j][2] - eff[j - 1][2])
+            r2 = (eff[j + 1][1] - eff[j][1]) / (eff[j + 1][2] - eff[j][2])
+            if r1 > r2:
+                eff.pop(j)
+                changed = True
+                break
+    keep = {n for n, _, _ in eff}
+    for name, (c, e) in pts:
+        col = NAVY if name in keep else GREY
+        ax.plot([c], [e], "o" if name not in strong else "o", color=col, ms=8,
+                mfc=col if name in keep or name in strong else "white")
         ax.annotate(ar(f"{name}: {c / e * 1000:,.0f} ألف للحادث"), (c, e), xytext=(7, -4), textcoords="offset points",
-                    fontsize=9.5, color=GREY if dominated else INK)
-        if not dominated:
-            eff.append((c, e))
-    ax.plot([c for c, _ in eff], [e for _, e in eff], color=TEAL, lw=1.4, ls="--")
-    ax.annotate(ar("الرمادي: يوجد بديل أرخص يمنع حوادث أكثر"), (7.9, 3), ha="right", fontsize=10, color=GREY)
+                    fontsize=9.5, color=INK if name in keep else GREY)
+    ax.plot([c for _, c, _ in eff], [e for _, _, e in eff], color=TEAL, lw=1.4, ls="--")
+    for (n1, c1, e1), (n2, c2, e2) in zip(eff, eff[1:]):
+        ax.annotate(ar(f"{(c2 - c1) / (e2 - e1) * 1000:,.0f} ألف"), ((c1 + c2) / 2, (e1 + e2) / 2), xytext=(-6, 6),
+                    textcoords="offset points", ha="right", fontsize=9, color=TEAL)
+    ax.annotate(ar("الرمادي المملوء: بديل أرخص يمنع حوادث أكثر. الرمادي المفرغ: هيمنة ممتدة"), (9.3, 2.6), ha="right",
+                fontsize=9.5, color=GREY)
     ax.set_xlim(1.5, 9.5)
     ax.set_ylim(2, 19)
     return fig
@@ -1353,8 +1372,14 @@ def ch14_4():
         lead.append(max(v, key=v.get))
     for k in range(1, len(ws)):
         if lead[k] != lead[k - 1]:
-            ax.axvline(ws[k] * 100, color=GREY, ls="--", lw=1)
-            ax.annotate(ar(f"يتغير الأفضل قرب {ws[k] * 100:.0f}%"), (ws[k] * 100, 0.02), xytext=(4, 0),
+            # exact crossing of the two lines, not the grid point after it
+            p1, p2 = sc[lead[k - 1]], sc[lead[k]]
+            f = lambda s_, wc: wc * s_[0] + (1 - wc) * (0.6 * s_[1] + 0.4 * s_[2])
+            d0 = f(p1, 0) - f(p2, 0)
+            d1 = f(p1, 1) - f(p2, 1)
+            wx = d0 / (d0 - d1)
+            ax.axvline(wx * 100, color=GREY, ls="--", lw=1)
+            ax.annotate(ar(f"يتغير الأفضل عند {wx * 100:.0f}%"), (wx * 100, 0.02), xytext=(4, 0),
                         textcoords="offset points", fontsize=9.5, color=GREY)
     ax.axvline(50, color=RED, lw=1, ls=":")
     ax.annotate(ar("الوزن المختار 50%"), (50, 0.95), xytext=(4, 0), textcoords="offset points", fontsize=9.5, color=RED)

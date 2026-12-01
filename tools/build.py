@@ -41,6 +41,21 @@ def load_bank(ch: str):
     dup = {x for x in ids if ids.count(x) > 1}
     if dup:
         raise SystemExit(f"duplicate ids: {dup}")
+    # "@prob(id)" in a text becomes that problem's printed number, so a
+    # reference stays right when problems are added or moved.
+    tags, k = {}, 0
+    for part in meta.get("parts", []):
+        for it in items:
+            if it.get("kind") in ("problem", "concept", "mcq", "case") and it.get("part") == part["key"]:
+                k += 1
+                tags[it["id"]] = f"{meta['number']}.{k}"
+
+    def sub(t):
+        return re.sub(r"@prob\(([\w-]+)\)", lambda m: tags[m.group(1)], t)
+    for it in items:
+        for key in ("text", "solution", "text_en"):
+            if isinstance(it.get(key), str) and "@prob(" in it[key]:
+                it[key] = sub(it[key])
     return meta, items
 
 
