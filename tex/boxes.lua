@@ -61,6 +61,25 @@ function Span(el)
   end
 end
 
+-- An unnumbered heading inside a chapter would put its own name in the
+-- running head ("المراجع" over a page of problems); put the chapter back.
+local chap_mark = nil
+function Header(el)
+  if not FORMAT:match("latex") then return nil end
+  if el.level == 1 then
+    local t = pandoc.utils.stringify(el):gsub("([%%&#_{}$])", "\\%1")
+    if el.classes:includes("unnumbered") then
+      chap_mark = "\\markright{" .. t .. "}"
+    else
+      chap_mark = "\\markright{\\thechapter.\\enskip " .. t .. "}"
+    end
+  elseif el.classes:includes("unnumbered") and chap_mark then
+    -- the right head takes the first mark on the page, so the chapter goes
+    -- before the heading's own mark, and again after it for the next page
+    return { pandoc.RawBlock("latex", chap_mark), el, pandoc.RawBlock("latex", chap_mark) }
+  end
+end
+
 function Pandoc(doc)
   -- The PDF book is one document, so the current chapter comes from its heading;
   -- the website renders one file at a time, so the file name decides there.

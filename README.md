@@ -42,6 +42,7 @@ Requirements: Quarto 1.11+, Python 3 with `requirements.txt`, Node 18+, LuaLaTeX
 pip install -r requirements.txt
 python3 tools/glossary.py       # glossary and references appendices, references section per chapter
 python3 tools/build.py          # bank -> chapters, solutions, website bank
+python3 tools/answers.py        # quick answers appendix
 python3 tools/tables.py         # factor tables appendix
 quarto render                   # site in _book/ and the PDF
 tools/check_all.sh              # every check below
@@ -62,6 +63,7 @@ tools/check_all.sh              # every check below
 | `figures.py` | the 56 chapter illustrations, four per chapter, computed with the book's engine; writes `_generated/figs/chNN-k.pdf` and `.svg` (needs matplotlib 3.11 or later, which shapes Arabic itself) |
 | `openers.py` | faded background drawings for the 14 chapter opening pages (`_generated/figs/opener-chNN.pdf` and `.svg`); `tex/openers.lua` places them with the list of sections |
 | `check_ties.py` | finds answers that name one best alternative when two tie, in the printed numbers and in random draws |
+| `check_follows.py` | a follow-up problem (`follows: <id>`) has the same printed inputs as its chain, and the chain draws together on the website |
 | `problem_index.py` | writes `tools/problem_index.csv`: each bank id with its printed number and its PDF and printed pages, for the problem and its solution |
 | `scan_ranges.py` | solved rates and year counts stay realistic over many random draws |
 
