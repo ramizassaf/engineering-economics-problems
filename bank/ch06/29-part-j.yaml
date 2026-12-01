@@ -16,6 +16,7 @@ items:
   vars: {F: 24000, p: 15, v: 9}
   random: {F: [6000, 60000, 1000], p: [10, 30, 1], v: [3, 9, 1]}
   calc:
+    - p = pick(p == 2*v, p + 1, p)
     - Q = F/(p - v)
     - w1 = F/p
     - w2 = F/v
@@ -67,6 +68,8 @@ items:
   vars: {F1: 10000, v1: 8, F2: 30000, v2: 4}
   random: {F1: [5000, 20000, 1000], v1: [6, 12, 0.5], F2: [25000, 60000, 1000], v2: [2, 5, 0.5]}
   calc:
+    - F1 = pick(abs((F2 + F1)/(v1 + v2) - (F2 - F1)/v1) < 0.01, F1 + 1000, F1)
+    - F1 = pick(abs(F2/v2 - (F2 - F1)/(v1 - v2)) < 0.01, F1 + 1000, F1)
     - x = (F2 - F1)/(v1 - v2)
     - w1 = (F2 + F1)/(v1 + v2)
     - w2 = F2/v2
@@ -108,6 +111,7 @@ items:
   calc:
     - Qb = F/(p - v)
     - Q = max(Q, ceil(Qb*1.1))
+    - Q = pick(abs((Q - Qb)/Q - v/p) < 0.00005, Q + 100, Q)
     - m = (Q - Qb)/Q
     - w1 = (Q - Qb)/Qb
     - w2 = Qb/Q

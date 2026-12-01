@@ -21,38 +21,57 @@ LETTERS = ["أ", "ب", "ج", "د", "هـ"]
 COLS = 3   # problem and answer pairs per table row
 
 
+DECIDE = r"(هل|أي|أيهما|لماذا|ماذا|قارن|فسر|علل|بين|اشرح|متى|كيف|اكتب|ارسم|ابن|حل ب)"
+MULTI = r"(\bو(?:ما|كم)\b|في الحالتين|لكل منهما|لكل بديل|لكل مشروع|لكل سنة|عند .*و|ثم|من .* إلى|جدول)"
+
+
 def final_answer(it, env):
+    """The final number, only where the problem asks for exactly one number.
+
+    A solution often ends by comparing, or by naming a difference or a
+    decision, so its last number is not always the answer. A number is listed
+    only when (1) the question has one question mark and asks "كم" or "ما"
+    for a single value, not a decision or a comparison, (2) the last
+    equation of the solution ends in a calculated value, and (3) nothing
+    numeric follows that equation except the same value. An item may also
+    give its answer explicitly in an `answer` field.
+    """
     if it.get("kind") == "mcq":
         return f"({LETTERS[it['correct']]})"
-    if not it.get("calc") or it.get("kind") not in ("problem", "case"):
+    if it.get("answer"):
+        return render(it["answer"], env).strip()
+    if it.get("kind") not in ("problem", "case") or not it.get("calc"):
         return None
-    calc_vars = {ln.split("=", 1)[0].strip() for ln in it["calc"]}
-    given = set(it.get("vars") or {})
-    # the final answer is in the worked solution, not in a code line
+    q = render(it["text"], env).strip()
+    if q.count("؟") != 1:
+        return None
+    last = re.split(r"(?<=[.:])\s+", q.split("؟")[0])[-1]
+    if not re.search(r"(^|\s)(كم|ما)\s", last) or re.search(DECIDE, last) or re.search(MULTI, last):
+        return None
     sol = re.sub(r"```.*?```", "", it.get("solution", ""), flags=re.S)
-    marks = []
-    for line in sol.split("\n"):
-        for var, fmt in re.findall(r"\[\[([A-Za-z_]\w*)\|([^\]]*)\]\]", line):
-            marks.append((var, fmt, line.lstrip().startswith("|")))
-    for var, fmt, in_table in reversed(marks):
-        if var in calc_vars and var not in given:
-            if in_table:
-                # a solution that ends in a table has no single final number
-                return None
-            if fmt in ("f4", "4", "r") and not isinstance(env[var], str) and abs(env[var]) >= 100:
-                fmt = "2"
-            text = render(f"[[{var}|{fmt}]]", env).strip()
-            if 0 < len(text) <= 24 and re.search(r"\d", text):
-                return text
-            return None
-    return None
+    calc = {ln.split("=", 1)[0].strip() for ln in it["calc"]} - set(it.get("vars") or {})
+    marks = [m for m in re.finditer(r"\[\[([A-Za-z_]\w*)\|([^\]]*)\]\]", sol) if m.group(1) in calc]
+    eqs = list(re.finditer(r"\$\$(.*?)\$\$", sol, flags=re.S))
+    if not marks or not eqs:
+        return None
+    m = re.findall(r"\[\[([A-Za-z_]\w*)\|([^\]]*)\]\]\s*$", eqs[-1].group(1).strip())
+    if not m or m[-1][0] != marks[-1].group(1):
+        return None
+    tail = sol[eqs[-1].end():]
+    if re.search(r"\[\[(?!%s\|)" % m[-1][0], tail) or re.search(r"^\s*\|", tail, re.M):
+        return None
+    var, fmt = m[-1]
+    if fmt in ("f4", "4", "r") and not isinstance(env[var], str) and abs(env[var]) >= 100:
+        fmt = "2"
+    text = render(f"[[{var}|{fmt}]]", env).strip()
+    return text if 0 < len(text) <= 24 and re.search(r"\d", text) else None
 
 
 def main():
     out = ["# إجابات سريعة {#sec-answers}", "",
-           "الجواب النهائي لكل مسألة فيها رقم واحد يقاس به الحل، بنفس تقريب الحل الكامل. "
+           "الجواب النهائي للمسائل التي تطلب رقما واحدا، بنفس تقريب الحل الكامل، وحرف الجواب الصحيح في أسئلة الاختيار من متعدد. "
            "قارن جوابك بهذا الجدول أولا، وإذا اختلف فافتح الحل الكامل في ملحق حلول الفصل. "
-           "المسائل التي جوابها شرح أو قرار أو برنامج ليست في الجدول.", ""]
+           "المسائل التي تطلب قرارا أو مقارنة أو أكثر من رقم ليست في الجدول، وحلها الكامل في الملحق.", ""]
     total = 0
     for n in range(1, 15):
         ch = f"ch{n:02d}"

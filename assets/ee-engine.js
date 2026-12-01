@@ -160,10 +160,15 @@
     return text.replace(/\$\$([\s\S]+?)\$\$/g, (m, body) => '$$' + body.replace(/(\d),(?=\d)/g, '$1\\mathord{,}').replace(/(^|[^\\])%/g, '$1\\%') + '$$');
   }
 
+  // Arabic counted nouns: plural after a whole number from 3 to 10 (same rule as ee/engine.py).
+  const PLURAL = {"دقيقة": "دقائق", "دينار": "دنانير", "ساعة": "ساعات", "قطعة": "قطع", "عامل": "عمال", "آلة": "آلات", "وحدة": "وحدات", "شهر": "أشهر", "يوم": "أيام", "أسبوع": "أسابيع", "سنة": "سنوات", "كرتونة": "كراتين", "مرة": "مرات", "نقطة": "نقاط", "مشروع": "مشاريع", "بديل": "بدائل", "ملاحظة": "ملاحظات", "دفعة": "دفعات", "موظف": "موظفين", "طن": "أطنان"};
+  const COUNTED = new RegExp('(^|[^\\d.,\\u066b\\u066c])(\\d+) (' + Object.keys(PLURAL).join('|') + ')(?![\\u0600-\\u06ff])', 'g');
+  const counted = (t) => t.replace(COUNTED, (m, a, n, w) => a + n + ' ' + (+n >= 3 && +n <= 10 ? PLURAL[w] : w));
+
   function render(tpl, env) {
     if (!tpl) return '';
     const out = tpl.replace(/\[\[(.+?)(?:\|([^\]]*))?\]\]/g, (m, e, f) => fmt(ev(e, env), f || ''));
-    return mathCommas(out);
+    return mathCommas(counted(out));
   }
 
   const c1 = (v) => (Math.floor(v * 10 + 0.5) / 10).toFixed(1);

@@ -307,11 +307,23 @@ def fmt(v, f: str) -> str:
 _TOKEN = re.compile(r"\[\[(.+?)(?:\|([^\]]*))?\]\]")
 
 
+# Arabic counted nouns: after a whole number from 3 to 10 the noun is plural
+# ("6 دقائق", "5 دنانير"); after other numbers it stays singular. The numbers
+# change with every draw, so the noun is chosen after the number is written.
+PLURAL = {'دقيقة': 'دقائق', 'دينار': 'دنانير', 'ساعة': 'ساعات', 'قطعة': 'قطع', 'عامل': 'عمال', 'آلة': 'آلات', 'وحدة': 'وحدات', 'شهر': 'أشهر', 'يوم': 'أيام', 'أسبوع': 'أسابيع', 'سنة': 'سنوات', 'كرتونة': 'كراتين', 'مرة': 'مرات', 'نقطة': 'نقاط', 'مشروع': 'مشاريع', 'بديل': 'بدائل', 'ملاحظة': 'ملاحظات', 'دفعة': 'دفعات', 'موظف': 'موظفين', 'طن': 'أطنان'}
+_COUNTED = re.compile(r"(^|[^\d.,\u066b\u066c])(\d+) (" + "|".join(PLURAL) + r")(?![\u0600-\u06ff])")
+
+
+def counted(text: str) -> str:
+    return _COUNTED.sub(lambda m: m.group(1) + m.group(2) + " " +
+                        (PLURAL[m.group(3)] if 3 <= int(m.group(2)) <= 10 else m.group(3)), text)
+
+
 def render(template: str, env: dict) -> str:
     if not template:
         return ""
     out = _TOKEN.sub(lambda m: fmt(ev(m.group(1), env), m.group(2) or ""), template)
-    return math_commas(out)
+    return math_commas(counted(out))
 
 
 _DISPLAY = re.compile(r"\$\$(.+?)\$\$", re.S)
